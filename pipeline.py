@@ -1,128 +1,276 @@
-import hashlib,json,re,time,os
-from datetime import datetime,timedelta
+import hashlib, json, re, time, os
+from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
-from urllib.parse import urljoin,urlparse
+from urllib.parse import urljoin, urlparse
 from bs4 import BeautifulSoup
 import httpx
 
-TZ=ZoneInfo('Europe/Berlin')
-now=datetime.now(TZ)
-file=Path('public/events.json')
-def clean(s):return ' '.join(s.split())
-def txt(x):return clean(x.get_text(' ',strip=True)) if x else ''
-def digest(s):return hashlib.sha256(s.encode()).hexdigest()[:20]
-def genre(s):
- for k,p in [('Punk','punk'),('Jazz','jazz'),('Hip-Hop','hip.?hop|rap\\b'),('Elektronik','techno|electro|elektroni|house|bass|dancehall'),('Rock','rock|metal'),('Indie','indie'),('Pop','pop'),('Soul','soul|funk'),('Literatur','lesung|literatur')]:
-  if re.search(p,s,re.I):return k
- return 'Weitere'
+TZ = ZoneInfo("Europe/Berlin")
+now = datetime.now(TZ)
+file = Path("public/events.json")
 
-def parse(src,r):
- k=src['kind']
- if k=='liga':
-  for m in r.json():
-   if m['team1']['teamId']==src['team'] and not m['matchIsFinished']:
-    yield dict(title=m['team1']['teamName']+' – '+m['team2']['teamName'],start=datetime.fromisoformat(m['matchDateTimeUTC']).astimezone(TZ).isoformat(),genre='Sport',url='https://www.openligadb.de/match/'+str(m['matchID']),info=m['leagueName']+' · '+m['group']['groupName']+' · Termin vorläufig, Spielort prüfen',ref=str(m['matchID']))
-  return
- soup=BeautifulSoup(r.text,'html.parser')
- for x in soup.select('.gig' if k=='gretchen' else '[data-event-date]'):
-  ticket=None
-  if k=='gretchen':
-   t=x.select_one('.title h2 a[href]')
-   if not t:continue
-   title=txt(t); tags=txt(t.find_parent(class_='title')).removesuffix(title).strip()
-   url=urljoin(src['url'],t['href']);ref=url
-   line=txt(x.select_one('.date'))
-   d=re.search(r'\d\d\.\d\d\.\d{4}',line)
-   if not d:continue
-   date=datetime.strptime(d[0],'%d.%m.%Y').date().isoformat()
-   info=' · '.join(txt(i) for i in x.select('.lineup')).split('*Vorverkauf')[0].split('*Abendkasse')[0][:290]
-   raw=txt(x)
-  else:
-   a=x.find_previous('a',href='#'+x['id'])
-   if not a or not a.h2:continue
-   title=txt(a.h2);tags=txt(a).split(' ')[0];date=x['data-event-date']
-   url=src['url']+'#'+x['id'];ref=url
-   b=x.select_one('.ticket-btn[href]')
-   if b:ticket=urljoin(url,b['href'])
-   line=txt(x.select_one('.event-facts p'))+' '+txt(a)
-   info=txt(x.select_one('.event-facts p')).split('Links')[0].removeprefix('Time').strip()[:100]
-   raw=txt(a)+' '+txt(x)[:300]
-  show=re.search(r'(?:show|starts?|beginn)\s*:?\s*(\d{1,2})(?:[.:h](\d\d))?',line,re.I)
-  h=show or re.search(r'(\d{1,2})(?:[.:](\d\d)|h\b)',line)
-  if not h or int(h[1])>23:continue
-  start=datetime.fromisoformat(f'{date}T{int(h[1]):02}:{h[2] or "00"}').replace(tzinfo=TZ)
-  price=re.search(r'(?:vorverkauf|abendkasse|vvk)\s*(?:ab\s*)?(\d+(?:[.,]\d+)?)\s*€',raw,re.I)
-  yield dict(title=title,start=start.isoformat(),doors=not show and 'door' in line.lower(),genre=genre(tags+' '+title),tags=tags,url=url,ref=ref,ticket=ticket,info=info,price=float(price[1].replace(',','.')) if price else 0 if re.search('eintritt frei',raw,re.I) else None,cancelled=bool(re.search(r'abgesagt|cancelled|canceled|fällt aus',raw,re.I)),_raw=raw[:600])
+
+def clean(s):
+    return " ".join(s.split())
+
+
+def txt(x):
+    return clean(x.get_text(" ", strip=True)) if x else ""
+
+
+def digest(s):
+    return hashlib.sha256(s.encode()).hexdigest()[:20]
+
+
+def genre(s):
+    for k, p in [
+        ("Punk", "punk"),
+        ("Jazz", "jazz"),
+        ("Hip-Hop", "hip.?hop|rap\\b"),
+        ("Elektronik", "techno|electro|elektroni|house|bass|dancehall"),
+        ("Rock", "rock|metal"),
+        ("Indie", "indie"),
+        ("Pop", "pop"),
+        ("Soul", "soul|funk"),
+        ("Literatur", "lesung|literatur"),
+    ]:
+        if re.search(p, s, re.I):
+            return k
+    return "Weitere"
+
+
+def parse(src, r):
+    k = src["kind"]
+    if k == "liga":
+        for m in r.json():
+            if m["team1"]["teamId"] == src["team"] and not m["matchIsFinished"]:
+                yield dict(
+                    title=m["team1"]["teamName"] + " – " + m["team2"]["teamName"],
+                    start=datetime.fromisoformat(m["matchDateTimeUTC"])
+                    .astimezone(TZ)
+                    .isoformat(),
+                    genre="Sport",
+                    url="https://www.openligadb.de/match/" + str(m["matchID"]),
+                    info=m["leagueName"]
+                    + " · "
+                    + m["group"]["groupName"]
+                    + " · Termin vorläufig, Spielort prüfen",
+                    ref=str(m["matchID"]),
+                )
+        return
+    soup = BeautifulSoup(r.text, "html.parser")
+    for x in soup.select(".gig" if k == "gretchen" else "[data-event-date]"):
+        ticket = None
+        if k == "gretchen":
+            t = x.select_one(".title h2 a[href]")
+            if not t:
+                continue
+            title = txt(t)
+            tags = txt(t.find_parent(class_="title")).removesuffix(title).strip()
+            url = urljoin(src["url"], t["href"])
+            ref = url
+            line = txt(x.select_one(".date"))
+            d = re.search(r"\d\d\.\d\d\.\d{4}", line)
+            if not d:
+                continue
+            date = datetime.strptime(d[0], "%d.%m.%Y").date().isoformat()
+            line = line[d.end() :]
+            info = (
+                " · ".join(txt(i) for i in x.select(".lineup"))
+                .split("*Vorverkauf")[0]
+                .split("*Abendkasse")[0][:290]
+            )
+            raw = txt(x)
+        else:
+            a = x.find_previous("a", href="#" + x["id"])
+            if not a or not a.h2:
+                continue
+            title = txt(a.h2)
+            tags = txt(a).split(" ")[0]
+            date = x["data-event-date"]
+            url = src["url"] + "#" + x["id"]
+            ref = url
+            b = x.select_one(".ticket-btn[href]")
+            if b:
+                ticket = urljoin(url, b["href"])
+            line = txt(x.select_one(".event-facts p")) + " " + txt(a)
+            info = (
+                txt(x.select_one(".event-facts p"))
+                .split("Links")[0]
+                .removeprefix("Time")
+                .strip()[:100]
+            )
+            raw = txt(a) + " " + txt(x)[:300]
+        show = re.search(
+            r"(?:show|starts?|beginn)\s*:?\s*(\d{1,2})(?:[.:h](\d\d))?", line, re.I
+        )
+        h = show or re.search(r"(\d{1,2})(?:[.:](\d\d)|h\b)", line)
+        if not h or int(h[1]) > 23:
+            continue
+        start = datetime.fromisoformat(f'{date}T{int(h[1]):02}:{h[2] or "00"}').replace(
+            tzinfo=TZ
+        )
+        price = re.search(
+            r"(?:vorverkauf|abendkasse|vvk)\s*(?:ab\s*)?(\d+(?:[.,]\d+)?)\s*€",
+            raw,
+            re.I,
+        )
+        yield dict(
+            title=title,
+            start=start.isoformat(),
+            doors=not show and "door" in line.lower(),
+            genre=genre(tags + " " + title),
+            tags=tags,
+            url=url,
+            ref=ref,
+            ticket=ticket,
+            info=info,
+            price=(
+                float(price[1].replace(",", "."))
+                if price
+                else 0 if re.search("eintritt frei", raw, re.I) else None
+            ),
+            cancelled=bool(
+                re.search(r"abgesagt|cancelled|canceled|fällt aus", raw, re.I)
+            ),
+            _raw=raw[:600],
+        )
+
 
 def valid(e):
- return bool(e['title'].strip() and e['venue'] and e['genre'] and datetime.fromisoformat(e['start']).tzinfo and all(urlparse(u).scheme=='https' and urlparse(u).hostname for u in [e['url'],e.get('ticket')] if u) and e['url'] and (e.get('price') is None or 0<=e['price']<=100000))
+    return bool(
+        e["title"].strip()
+        and e["venue"]
+        and e["genre"]
+        and datetime.fromisoformat(e["start"]).tzinfo
+        and all(
+            urlparse(u).scheme == "https" and urlparse(u).hostname
+            for u in [e["url"], e.get("ticket")]
+            if u
+        )
+        and e["url"]
+        and (e.get("price") is None or 0 <= e["price"] <= 100000)
+    )
+
+
 def fetch(s):
- for i in range(3):
-  try:
-   u=s['url'].format(season=now.year-int(now.month<7))
-   r=httpx.get(u,follow_redirects=True,timeout=18,headers={'User-Agent':'TaktEvents/1.0 (+https://github.com/IDenario/takt-events)'})
-   r.raise_for_status()
-   rows=[]
-   for e in parse(s,r):
-    e.update(id=digest(s['kind']+e.pop('ref')),source=s['kind'],venue=s['name'],address=s['address'],geo=s.get('geo'))
-    if valid(e):rows.append(e)
-   if not rows:raise ValueError('empty source')
-   return rows
-  except Exception:
-   if i==2:raise
-   time.sleep(2**i)
+    for i in range(3):
+        try:
+            u = s["url"].format(season=now.year - int(now.month < 7))
+            r = httpx.get(
+                u,
+                follow_redirects=True,
+                timeout=18,
+                headers={
+                    "User-Agent": "TaktEvents/1.0 (+https://github.com/IDenario/takt-events)"
+                },
+            )
+            r.raise_for_status()
+            rows = []
+            for e in parse(s, r):
+                e.update(
+                    id=digest(s["kind"] + e.pop("ref")),
+                    source=s["kind"],
+                    venue=s["name"],
+                    address=s["address"],
+                    geo=s.get("geo"),
+                )
+                if valid(e):
+                    rows.append(e)
+            if not rows:
+                raise ValueError("empty source")
+            return rows
+        except Exception:
+            if i == 2:
+                raise
+            time.sleep(2**i)
+
 
 def merge(rows):
- out={}
- for e in rows:
-  key=(re.sub(r'\W','',e['title'].casefold()),e['start'],e['venue'].casefold())
-  if key in out:
-   a=out[key];a['ticket']=a.get('ticket') or e.get('ticket');a['cancelled']=bool(a.get('cancelled') or e.get('cancelled'))
-  else:out[key]=e
- return sorted(out.values(),key=lambda x:x['start'])
+    out = {}
+    for e in rows:
+        key = (
+            re.sub(r"\W", "", e["title"].casefold()),
+            e["start"],
+            e["venue"].casefold(),
+        )
+        if key in out:
+            a = out[key]
+            a["ticket"] = a.get("ticket") or e.get("ticket")
+            a["cancelled"] = bool(a.get("cancelled") or e.get("cancelled"))
+        else:
+            out[key] = e
+    return sorted(out.values(), key=lambda x: x["start"])
+
 
 def run():
- old=json.loads(file.read_text())['events'] if file.exists() else []
- data={x['id']:x for x in old};failed=[];fresh={};pending=[]
- sources=json.loads(Path('sources.json').read_text())
- for s in sources:
-  try:
-   rows=fetch(s)
-   print(s['name'],len(rows))
-   for e in rows:
-    raw=e.pop('_raw','');finger=digest(json.dumps(e,sort_keys=True)+raw)
-    prev=data.get(e['id'],{})
-    e['hash']=finger
-    if prev.get('hash')==finger:
-     for field in ('ai','changed'):
-      if field in prev:e[field]=prev[field]
-    elif prev:e['changed']=now.isoformat()
-    if raw and 'ai' not in e:pending.append((e,raw))
-    fresh[e['id']]=e
-  except Exception as ex:
-   print('::warning::',s['name'],ex);failed.append(s['kind'])
- if not fresh:raise RuntimeError('No valid feeds')
- if pending and os.getenv('LOCAL_AI'):
-  try:
-   from enrich import enrich
-   enrich(pending[:80])
-  except Exception as ex:print('::warning::AI fallback',ex)
- for id,e in data.items():
-  if id not in fresh and e['source'] not in failed:e['unconfirmed']=True
- data.update(fresh)
- archive=Path('archive.json')
- past=json.loads(archive.read_text()) if archive.exists() else {}
- events=[]
- for e in merge(data.values()):
-  if datetime.fromisoformat(e['start'])+timedelta(hours=6)<now:past[e['id']]=e
-  else:events.append(e)
- if not events or not all(map(valid,events)):raise ValueError('Invalid output')
- payload=dict(events=events,failed=failed,credit='Sport: OpenLigaDB (www.openligadb.de), ODbL 1.0')
- previous=json.loads(file.read_text()) if file.exists() else {}
- previous.pop('updated',None)
- if previous!=payload:
-  payload['updated']=now.isoformat()
-  tmp=file.with_suffix('.tmp');tmp.write_text(json.dumps(payload,ensure_ascii=False,indent=1));tmp.replace(file)
- archive.write_text(json.dumps(dict(list(past.items())[-3000:]),ensure_ascii=False,indent=1))
-if __name__=='__main__':run()
+    old = json.loads(file.read_text())["events"] if file.exists() else []
+    data = {x["id"]: x for x in old}
+    failed = []
+    fresh = {}
+    pending = []
+    sources = json.loads(Path("sources.json").read_text())
+    for s in sources:
+        try:
+            rows = fetch(s)
+            print(s["name"], len(rows))
+            for e in rows:
+                raw = e.pop("_raw", "")
+                finger = digest(json.dumps(e, sort_keys=True) + raw)
+                prev = data.get(e["id"], {})
+                e["hash"] = finger
+                if prev.get("hash") == finger:
+                    for field in ("ai", "changed"):
+                        if field in prev:
+                            e[field] = prev[field]
+                elif prev:
+                    e["changed"] = now.isoformat()
+                if raw and "ai" not in e:
+                    pending.append((e, raw))
+                fresh[e["id"]] = e
+        except Exception as ex:
+            print("::warning::", s["name"], ex)
+            failed.append(s["kind"])
+    if not fresh:
+        raise RuntimeError("No valid feeds")
+    if pending and os.getenv("LOCAL_AI"):
+        try:
+            from enrich import enrich
+
+            enrich(pending[:80])
+        except Exception as ex:
+            print("::warning::AI fallback", ex)
+    for id, e in data.items():
+        if id not in fresh and e["source"] not in failed:
+            e["unconfirmed"] = True
+    data.update(fresh)
+    archive = Path("archive.json")
+    past = json.loads(archive.read_text()) if archive.exists() else {}
+    events = []
+    for e in merge(data.values()):
+        if datetime.fromisoformat(e["start"]) + timedelta(hours=6) < now:
+            past[e["id"]] = e
+        else:
+            events.append(e)
+    if not events or not all(map(valid, events)):
+        raise ValueError("Invalid output")
+    payload = dict(
+        events=events,
+        failed=failed,
+        credit="Sport: OpenLigaDB (www.openligadb.de), ODbL 1.0",
+    )
+    previous = json.loads(file.read_text()) if file.exists() else {}
+    previous.pop("updated", None)
+    if previous != payload:
+        payload["updated"] = now.isoformat()
+        tmp = file.with_suffix(".tmp")
+        tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=1))
+        tmp.replace(file)
+    archive.write_text(
+        json.dumps(dict(list(past.items())[-3000:]), ensure_ascii=False, indent=1)
+    )
+
+
+if __name__ == "__main__":
+    run()

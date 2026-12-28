@@ -1,0 +1,142 @@
+@import "tailwindcss";
+:root {
+  --bg: #141318;
+  --panel: #212027;
+  --ink: #faf9f5;
+  --dim: #b8b5c3;
+  --accent: #ceff61;
+  color-scheme: dark;
+}
+:root.light {
+  --bg: #f4f3ef;
+  --panel: white;
+  --ink: #191820;
+  --dim: #605d68;
+  --accent: #c0f34f;
+  color-scheme: light;
+}
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font: 15px system-ui;
+  margin: auto;
+  max-width: 970px;
+  padding: 20px 16px 110px;
+}
+button,
+input,
+select,
+.btn {
+  padding: 11px;
+  border-radius: 15px;
+  background: var(--panel);
+  min-width: 0;
+}
+button,
+.btn {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+}
+button:hover,
+.btn:hover {
+  filter: brightness(1.15);
+}
+.active,
+.btn {
+  background: var(--accent);
+  color: #16151b;
+  font-weight: 700;
+}
+small,
+.muted,
+label {
+  color: var(--dim);
+  font-size: 13px;
+}
+article,
+dialog,
+section,
+nav {
+  background: var(--panel);
+  border-radius: 24px;
+}
+article {
+  overflow: hidden;
+  position: relative;
+}
+article > button:first-child {
+  width: 100%;
+  text-align: left;
+  display: block;
+  padding: 0 0 18px;
+}
+h2 {
+  font-size: 22px;
+  letter-spacing: -0.7px;
+  line-height: 1.13;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+nav {
+  display: flex;
+  position: fixed;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 6px;
+  box-shadow: 0 6px 32px #0005;
+  width: min(94%, 510px);
+  z-index: 2;
+}
+nav button {
+  flex: 1;
+  flex-direction: column;
+  font-size: 12px;
+  padding: 7px 2px;
+}
+dialog {
+  color: inherit;
+  margin: auto;
+  padding: 24px;
+  width: min(94%, 480px);
+  max-height: 88dvh;
+}
+dialog::backdrop {
+  background: #000a;
+  backdrop-filter: blur(4px);
+}
+label > * {
+  display: block;
+  width: 100%;
+  color: var(--ink);
+  margin-top: 5px;
+}
+section button,
+dialog button {
+  background: var(--bg);
+}
+section .active,
+dialog .active {
+  background: var(--accent);
+}
+.art {
+  height: 115px;
+  position: relative;
+  overflow: hidden;
+  color: #15141a;
+}
+.art i {
+  position: absolute;
+  width: 170px;
+  height: 170px;
+  border: 3px solid;
+  right: -20px;
+  top: -25px;
+}
+a:not(.btn) {
+  text-decoration: underline;
+}

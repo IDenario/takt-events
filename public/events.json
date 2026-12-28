@@ -85,27 +85,6 @@
    "hash": "958446ef3a942d72bb4d"
   },
   {
-   "title": "AFRO HAUS",
-   "start": "2027-01-02T02:01:00+01:00",
-   "doors": true,
-   "genre": "Hip-Hop",
-   "tags": "Afrobeats, Amapiano, Dancehall, HipHop, Urban",
-   "url": "https://www.gretchen-club.de/detail.php?id=3671",
-   "ticket": null,
-   "info": "Chris K (D) MaVert (D) 21Vibez (NG/D) · Barney Millah (Concrete Jungle/D) · ",
-   "price": 10.0,
-   "cancelled": false,
-   "id": "e9376e083b020709a5bc",
-   "source": "gretchen",
-   "venue": "Gretchen",
-   "address": "Obentrautstraße 19–21, Kreuzberg",
-   "geo": [
-    52.4958,
-    13.388
-   ],
-   "hash": "b2a28313e379ff984982"
-  },
-  {
    "title": "THE SIRES (UK) + VISTA VISION (Berlin)",
    "start": "2027-01-02T20:00:00+01:00",
    "doors": false,
@@ -125,6 +104,27 @@
     13.3978
    ],
    "hash": "c22398ca0b95194a1fda"
+  },
+  {
+   "title": "AFRO HAUS",
+   "start": "2027-01-02T23:00:00+01:00",
+   "doors": true,
+   "genre": "Hip-Hop",
+   "tags": "Afrobeats, Amapiano, Dancehall, HipHop, Urban",
+   "url": "https://www.gretchen-club.de/detail.php?id=3671",
+   "ticket": null,
+   "info": "Chris K (D) MaVert (D) 21Vibez (NG/D) · Barney Millah (Concrete Jungle/D) · ",
+   "price": 10.0,
+   "cancelled": false,
+   "id": "e9376e083b020709a5bc",
+   "source": "gretchen",
+   "venue": "Gretchen",
+   "address": "Obentrautstraße 19–21, Kreuzberg",
+   "geo": [
+    52.4958,
+    13.388
+   ],
+   "hash": "9515a291796550896b03"
   },
   {
    "title": "Karaoke Night w/ KJ Der Käpt'n",
@@ -233,7 +233,7 @@
   },
   {
    "title": "SCHLOSSFEST 2",
-   "start": "2027-01-08T08:01:00+01:00",
+   "start": "2027-01-08T21:00:00+01:00",
    "doors": true,
    "genre": "Hip-Hop",
    "tags": "HipHop, House",
@@ -250,11 +250,11 @@
     52.4958,
     13.388
    ],
-   "hash": "6bc79522c02a1f52f7ce"
+   "hash": "ab6423f29703522149a4"
   },
   {
    "title": "GIRLSTOWN",
-   "start": "2027-01-09T09:01:00+01:00",
+   "start": "2027-01-09T22:00:00+01:00",
    "doors": true,
    "genre": "Hip-Hop",
    "tags": "FLINTA*// Pop, HipHop, House",
@@ -271,7 +271,7 @@
     52.4958,
     13.388
    ],
-   "hash": "829e5b6a251a596f0b8c"
+   "hash": "bec7628ae7aee88ccabc"
   },
   {
    "title": "1. FC Union Berlin – SC Paderborn 07",
@@ -309,7 +309,7 @@
   },
   {
    "title": "DUBBLE THE BASS - Reggae Dub Soundsystem Conference",
-   "start": "2027-01-15T15:01:00+01:00",
+   "start": "2027-01-15T22:00:00+01:00",
    "doors": true,
    "genre": "Elektronik",
    "tags": "Dub, Reggae",
@@ -326,11 +326,11 @@
     52.4958,
     13.388
    ],
-   "hash": "780a841d778bab426ab1"
+   "hash": "3261d3763a3c86c008e5"
   },
   {
    "title": "Recycle: METALHEADZ Blue Note Sessions ft. DJ STORM, J MAJIK & ANT TC1",
-   "start": "2027-01-16T16:01:00+01:00",
+   "start": "2027-01-16T23:30:00+01:00",
    "doors": true,
    "genre": "Elektronik",
    "tags": "Drum'n'Bass, Bass",
@@ -347,7 +347,7 @@
     52.4958,
     13.388
    ],
-   "hash": "73a3d044931221b95aa9"
+   "hash": "137b062c7a1ef4e27802"
   },
   {
    "title": "XFEST presents: AUTUMN! — Midnight Club Tour 2027",
@@ -372,7 +372,7 @@
   },
   {
    "title": "Lana Del RAVE: A Prayer for 'Stove'",
-   "start": "2027-01-21T21:01:00+01:00",
+   "start": "2027-01-21T20:00:00+01:00",
    "doors": true,
    "genre": "Pop",
    "tags": "Pop",
@@ -389,7 +389,7 @@
     52.4958,
     13.388
    ],
-   "hash": "284d500f89923861f9f8"
+   "hash": "9453f24065793b22458c"
   },
   {
    "title": "Trinity presents: YAEL NAIM",
@@ -414,7 +414,7 @@
   },
   {
    "title": "BALKANBEATS Berlin meets Paris",
-   "start": "2027-01-22T22:01:00+01:00",
+   "start": "2027-01-22T23:59:00+01:00",
    "doors": true,
    "genre": "Weitere",
    "tags": "Balkan",
@@ -431,11 +431,11 @@
     52.4958,
     13.388
    ],
-   "hash": "8490967a5ac7166138a5"
+   "hash": "c5d5152cf45c08362fd3"
   },
   {
    "title": "MOOD2MOOVE",
-   "start": "2027-01-23T23:01:00+01:00",
+   "start": "2027-01-23T21:00:00+01:00",
    "doors": true,
    "genre": "Weitere",
    "tags": "",
@@ -452,7 +452,28 @@
     52.4958,
     13.388
    ],
-   "hash": "ad0f092551cbb7434e40"
+   "hash": "25649f259391afa5df1c"
+  },
+  {
+   "title": "Berlin DUB CAFE - The Sunday Sessions",
+   "start": "2027-01-24T18:00:00+01:00",
+   "doors": true,
+   "genre": "Elektronik",
+   "tags": "Dub, Bass",
+   "url": "https://www.gretchen-club.de/detail.php?id=3684",
+   "ticket": null,
+   "info": "",
+   "price": 15.0,
+   "cancelled": false,
+   "id": "2ad1fa1b7c632e6a969c",
+   "source": "gretchen",
+   "venue": "Gretchen",
+   "address": "Obentrautstraße 19–21, Kreuzberg",
+   "geo": [
+    52.4958,
+    13.388
+   ],
+   "hash": "b282b6243e381e9fb976"
   },
   {
    "title": "TOURING",
@@ -516,6 +537,27 @@
     13.388
    ],
    "hash": "aeadc544393ff0000a69"
+  },
+  {
+   "title": "Recycle: CLASSIX",
+   "start": "2027-01-30T23:59:00+01:00",
+   "doors": true,
+   "genre": "Elektronik",
+   "tags": "Drum'n'Bass",
+   "url": "https://www.gretchen-club.de/detail.php?id=3693",
+   "ticket": null,
+   "info": "DJ Molly (D) Agem (Blasted/D) Karl8 (Rooted, Ulan Bator/IT/D) Survey b2b Phonomat (Invisible,Recycle/D) MC Jamie White (Recycle/D) · ",
+   "price": 5.0,
+   "cancelled": false,
+   "id": "8fdbde64198dc4342c09",
+   "source": "gretchen",
+   "venue": "Gretchen",
+   "address": "Obentrautstraße 19–21, Kreuzberg",
+   "geo": [
+    52.4958,
+    13.388
+   ],
+   "hash": "0104af2fadb70931f852"
   },
   {
    "title": "1. FC Union Berlin – Bayer 04 Leverkusen",
@@ -637,7 +679,7 @@
   },
   {
    "title": "15 YEARS ONE NIGHT FOR DILLA",
-   "start": "2027-02-07T07:02:00+01:00",
+   "start": "2027-02-07T17:00:00+01:00",
    "doors": true,
    "genre": "Jazz",
    "tags": "HipHop, Jazz",
@@ -654,7 +696,7 @@
     52.4958,
     13.388
    ],
-   "hash": "ad77c3e7c0168d5537c6"
+   "hash": "7839bef0dee95baaf410"
   },
   {
    "title": "RICHARD SPAVEN - 360 ° Show",
@@ -678,27 +720,6 @@
    "hash": "eed315e1e6b58ba9c62b"
   },
   {
-   "title": "Recycle: DANCE MACABRE Berlin",
-   "start": "2027-02-12T12:02:00+01:00",
-   "doors": true,
-   "genre": "Elektronik",
-   "tags": "Drum'n'Bass, Bass",
-   "url": "https://www.gretchen-club.de/detail.php?id=3676",
-   "ticket": null,
-   "info": "Recycle Simula (Dance Macabre, Neksus Sound/UK) Skantia (RAM, Critical, Vision/UK) Jakes (D STyle/Hench/UK) Ivana Mr. Jay (Recycle/D) Deskai (Soul Deep Recordings, Scientific Records/D) MC Jamie White (Recycle/D) · Rooted Anton Quasi (Stoic Music/DE) Aynaet (human made/D) BobaVeD (Rooted/D",
-   "price": 12.0,
-   "cancelled": false,
-   "id": "2b3683065fee7f92ac0f",
-   "source": "gretchen",
-   "venue": "Gretchen",
-   "address": "Obentrautstraße 19–21, Kreuzberg",
-   "geo": [
-    52.4958,
-    13.388
-   ],
-   "hash": "141be349f77bd0bf6d59"
-  },
-  {
    "title": "Trinity presents: IBIBIO SOUND MACHINE",
    "start": "2027-02-12T20:00:00+01:00",
    "doors": false,
@@ -718,6 +739,27 @@
     13.388
    ],
    "hash": "eb9bf9e9dc4b3f0df898"
+  },
+  {
+   "title": "Recycle: DANCE MACABRE Berlin",
+   "start": "2027-02-12T23:59:00+01:00",
+   "doors": true,
+   "genre": "Elektronik",
+   "tags": "Drum'n'Bass, Bass",
+   "url": "https://www.gretchen-club.de/detail.php?id=3676",
+   "ticket": null,
+   "info": "Recycle Simula (Dance Macabre, Neksus Sound/UK) Skantia (RAM, Critical, Vision/UK) Jakes (D STyle/Hench/UK) Ivana Mr. Jay (Recycle/D) Deskai (Soul Deep Recordings, Scientific Records/D) MC Jamie White (Recycle/D) · Rooted Anton Quasi (Stoic Music/DE) Aynaet (human made/D) BobaVeD (Rooted/D",
+   "price": 12.0,
+   "cancelled": false,
+   "id": "2b3683065fee7f92ac0f",
+   "source": "gretchen",
+   "venue": "Gretchen",
+   "address": "Obentrautstraße 19–21, Kreuzberg",
+   "geo": [
+    52.4958,
+    13.388
+   ],
+   "hash": "ad17bc0fa776420e09ab"
   },
   {
    "title": "1. FC Union Berlin – FC Bayern München",
@@ -754,27 +796,6 @@
    "hash": "f3ba24ac21c64099e5ab"
   },
   {
-   "title": "IVY LAB - Farewell Tour",
-   "start": "2027-02-19T19:02:00+01:00",
-   "doors": true,
-   "genre": "Elektronik",
-   "tags": "Electronica, Bass, Drum'n'Bass",
-   "url": "https://www.gretchen-club.de/detail.php?id=3655",
-   "ticket": null,
-   "info": "Ivy Lab (2020/UK) Slikback (Tempa, Planet Mu/KE) The Librarian (Chapter Three Records/CA) Madam X (Kaizen/UK) Yunis b2b d:enigma (2020,Organoid/D,AT) · ",
-   "price": 12.0,
-   "cancelled": false,
-   "id": "87b98633ba16df606eeb",
-   "source": "gretchen",
-   "venue": "Gretchen",
-   "address": "Obentrautstraße 19–21, Kreuzberg",
-   "geo": [
-    52.4958,
-    13.388
-   ],
-   "hash": "f1096c8fb88fc975647d"
-  },
-  {
    "title": "Greyzone presents: LOS BITCHOS & FRIENDS",
    "start": "2027-02-19T20:00:00+01:00",
    "doors": false,
@@ -794,6 +815,27 @@
     13.388
    ],
    "hash": "c97e1be747393a8e9c97"
+  },
+  {
+   "title": "IVY LAB - Farewell Tour",
+   "start": "2027-02-19T23:59:00+01:00",
+   "doors": true,
+   "genre": "Elektronik",
+   "tags": "Electronica, Bass, Drum'n'Bass",
+   "url": "https://www.gretchen-club.de/detail.php?id=3655",
+   "ticket": null,
+   "info": "Ivy Lab (2020/UK) Slikback (Tempa, Planet Mu/KE) The Librarian (Chapter Three Records/CA) Madam X (Kaizen/UK) Yunis b2b d:enigma (2020,Organoid/D,AT) · ",
+   "price": 12.0,
+   "cancelled": false,
+   "id": "87b98633ba16df606eeb",
+   "source": "gretchen",
+   "venue": "Gretchen",
+   "address": "Obentrautstraße 19–21, Kreuzberg",
+   "geo": [
+    52.4958,
+    13.388
+   ],
+   "hash": "bf26aae340240f61c40d"
   },
   {
    "title": "FLEXFAB & MANU KANN",
@@ -901,6 +943,27 @@
    "hash": "de71aa5accea9b9e076c"
   },
   {
+   "title": "DEEP METHOD",
+   "start": "2027-02-27T23:59:00+01:00",
+   "doors": true,
+   "genre": "Elektronik",
+   "tags": "Drum'n'Bass, Dubstep, Breaks",
+   "url": "https://www.gretchen-club.de/detail.php?id=3696",
+   "ticket": null,
+   "info": "Total Science - (classics set) SP:MC GEST - (album Launch) SubMarine ACE (Fat Bemme, CLX Crew /D) PRTCL Shiver MC Jamie White · COIDO greenish Kenzura Charades · ",
+   "price": 13.55,
+   "cancelled": false,
+   "id": "50f1d3e14de16c77810e",
+   "source": "gretchen",
+   "venue": "Gretchen",
+   "address": "Obentrautstraße 19–21, Kreuzberg",
+   "geo": [
+    52.4958,
+    13.388
+   ],
+   "hash": "bdcd7df1b2238ed8d1d1"
+  },
+  {
    "title": "1. FC Union Berlin – FC Augsburg",
    "start": "2027-03-02T20:30:00+01:00",
    "genre": "Sport",
@@ -957,7 +1020,7 @@
   },
   {
    "title": "Hollywood Tramp: BRITNEY SPEARS CLUB NIGHT (Early Event)",
-   "start": "2027-03-05T05:03:00+01:00",
+   "start": "2027-03-05T18:30:00+01:00",
    "doors": true,
    "genre": "Pop",
    "tags": "Queer-Pop",
@@ -974,7 +1037,7 @@
     52.4958,
     13.388
    ],
-   "hash": "6c29d1229fe6c9bc5946"
+   "hash": "fce36dd7a5df25c28561"
   },
   {
    "title": "Whiskeyrap presents: PREZIDENT & JAY BAEZ",
@@ -1222,7 +1285,7 @@
   },
   {
    "title": "MR. SCRUFF + MOE.",
-   "start": "2027-03-19T19:03:00+01:00",
+   "start": "2027-03-19T20:00:00+01:00",
    "doors": true,
    "genre": "Hip-Hop",
    "tags": "Electronica, Funk, HipHop",
@@ -1239,7 +1302,7 @@
     52.4958,
     13.388
    ],
-   "hash": "154a23ad4a6257ca3277"
+   "hash": "4c6a1f9d44645b761700"
   },
   {
    "title": "JOHN CARROLL KIRBY - Piano Works Europe Tour 2027",
@@ -1261,6 +1324,48 @@
     13.388
    ],
    "hash": "33e2f989768d422ab729"
+  },
+  {
+   "title": "TESTOSTERONE",
+   "start": "2027-03-26T22:00:00+01:00",
+   "doors": true,
+   "genre": "Weitere",
+   "tags": "Männerparty // Fetisch",
+   "url": "https://www.gretchen-club.de/detail.php?id=3599",
+   "ticket": null,
+   "info": "",
+   "price": 19.0,
+   "cancelled": false,
+   "id": "b04ee1852c43e0c2d43f",
+   "source": "gretchen",
+   "venue": "Gretchen",
+   "address": "Obentrautstraße 19–21, Kreuzberg",
+   "geo": [
+    52.4958,
+    13.388
+   ],
+   "hash": "d58edeb96c6c109d48b8"
+  },
+  {
+   "title": "UNSHAVED - Easter Edition",
+   "start": "2027-03-28T22:00:00+02:00",
+   "doors": true,
+   "genre": "Weitere",
+   "tags": "Männerparty",
+   "url": "https://www.gretchen-club.de/detail.php?id=3692",
+   "ticket": null,
+   "info": "",
+   "price": null,
+   "cancelled": false,
+   "id": "519f56fe24a7e8e92c60",
+   "source": "gretchen",
+   "venue": "Gretchen",
+   "address": "Obentrautstraße 19–21, Kreuzberg",
+   "geo": [
+    52.4958,
+    13.388
+   ],
+   "hash": "685c1d0e808dbb4310a9"
   },
   {
    "title": "Gondwana Records Presents: JACK WYLLIE + PHI-PSONICS",
@@ -1445,7 +1550,7 @@
   },
   {
    "title": "BREATHE. – EU Tour 2027",
-   "start": "2027-04-12T12:04:00+02:00",
+   "start": "2027-04-12T20:00:00+02:00",
    "doors": true,
    "genre": "Elektronik",
    "tags": "Electronic Soul",
@@ -1462,7 +1567,7 @@
     52.4958,
     13.388
    ],
-   "hash": "5800c4f4a02dd222ddea"
+   "hash": "274f4322fe7dbafb960e"
   },
   {
    "title": "SALIN - Tuk Tuk Tour",
@@ -1668,7 +1773,7 @@
   },
   {
    "title": "MIND Enterprises GmbH presents: WRESTLEFEST Europa - Opening Night",
-   "start": "2027-05-05T05:05:00+02:00",
+   "start": "2027-05-05T20:00:00+02:00",
    "doors": true,
    "genre": "Weitere",
    "tags": "Queer Fighters Revue + Live Shows",
@@ -1685,7 +1790,7 @@
     52.4958,
     13.388
    ],
-   "hash": "01dd26440dda8931b5e3"
+   "hash": "daa72621d5b52cf07c1e"
   },
   {
    "title": "1. FC Union Berlin – SV Werder Bremen",
@@ -1946,7 +2051,7 @@
   },
   {
    "title": "Hollywood Tramp: SLAYYYTER AFTER SHOW PARTY",
-   "start": "2027-10-04T04:10:00+02:00",
+   "start": "2027-10-04T23:00:00+02:00",
    "doors": true,
    "genre": "Pop",
    "tags": "Queer-Pop",
@@ -1963,7 +2068,7 @@
     52.4958,
     13.388
    ],
-   "hash": "eb00e1555d72ea0f27c2"
+   "hash": "a180f734b3ff668ea28d"
   },
   {
    "title": "ISEO & DODOSOUND – Many Cities Tour 2027",
@@ -2031,5 +2136,5 @@
  ],
  "failed": [],
  "credit": "Sport: OpenLigaDB (www.openligadb.de), ODbL 1.0",
- "updated": "2026-12-28T07:35:22.807249+01:00"
+ "updated": "2026-12-28T07:36:08.931562+01:00"
 }
