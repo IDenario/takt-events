@@ -372,6 +372,26 @@
    }
   },
   {
+   "title": "WinterStubb Wiesbaden",
+   "venue": "WinterStubb Wiesbaden",
+   "start": "2026-12-28T10:30:00+01:00",
+   "url": "https://www.frankfurt-tipp.de/veranstaltungen/s/event/winterstubb-wiesbaden.html",
+   "genre": "Literatur",
+   "tags": "Frankfurt-Tipp",
+   "info": "",
+   "source": "tip",
+   "id": "cd1497b195a3d116c4c4",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Region Frankfurt",
+   "hash": "a14fd1ecf29a6f1a1155",
+   "ai": {
+    "description": "Zwischen Fachwerkhäuschen, frisch gebackenen Waffeln und hessischen Spezialitäten könnt Ihr eine Pause vom Weihnachtseinkauf einlegen oder den Abend gemeinsam ausklingen lassen."
+   }
+  },
+  {
    "title": "Das Elmar-Abenteuer (3+)",
    "start": "2026-12-28T11:00:00+01:00",
    "venue": "Junges Theater",
@@ -1180,6 +1200,26 @@
    }
   },
   {
+   "title": "Magische Winterlichter auf dem Baumwipfelweg Bad Camberg",
+   "venue": "Baumwipfelweg Bad Camberg",
+   "start": "2026-12-28T13:00:00+01:00",
+   "url": "https://www.frankfurt-tipp.de/veranstaltungen/s/event/winterlichter-auf-dem-baumwipfelweg-bad-camberg.html",
+   "genre": "Soul",
+   "tags": "Frankfurt-Tipp",
+   "info": "",
+   "source": "tip",
+   "id": "20d144b91483f4a46a61",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Region Frankfurt",
+   "hash": "17fdf8360cb8dc66a5cb",
+   "ai": {
+    "description": "Ein Winterspaziergang zwischen leuchtenden Bäumen und Baumwipfeln: Ab dem 3."
+   }
+  },
+  {
    "title": "Frau Holle",
    "start": "2026-12-28T13:30:00+01:00",
    "venue": "Musiktheater Papageno",
@@ -1685,6 +1725,46 @@
    "hash": "7163006bf7cd4a3232c8",
    "ai": {
     "rank": 0.384
+   }
+  },
+  {
+   "title": "Da Capo Varieté – Darmstadt",
+   "venue": "Da Capo Varieté",
+   "start": "2026-12-28T14:00:00+01:00",
+   "url": "https://www.frankfurt-tipp.de/veranstaltungen/s/event/da-capo-variete-darmstadt.html",
+   "genre": "Punk",
+   "tags": "Frankfurt-Tipp",
+   "info": "",
+   "source": "tip",
+   "id": "566ea2bdc9620d20b821",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Region Frankfurt",
+   "hash": "dd9ff242ff2a59b170f0",
+   "ai": {
+    "description": "Wenn das große Da Capo-Zelt wieder auf dem Karolinenplatz steht, gehört das Varieté für einige Wochen fest zur Vorweihnachtszeit in Darmstadt."
+   }
+  },
+  {
+   "title": "DA CAPO VARIETÉ: WORLD CHRISTMAS SHOW",
+   "venue": "Volksfestplatz Aschaffenburg",
+   "start": "2026-12-28T14:00:00+01:00",
+   "url": "https://www.frankfurt-tipp.de/veranstaltungen/s/event/da-capo-variete-world-christmas-show.html",
+   "genre": "Punk",
+   "tags": "Frankfurt-Tipp",
+   "info": "",
+   "source": "tip",
+   "id": "27107be88faf1c527c9c",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Region Frankfurt",
+   "hash": "808a5358a644915d6f32",
+   "ai": {
+    "description": "Für das Jubiläum setzt das Varieté auf eine Mischung aus moderner Artistik, Zirkus und Live-Unterhaltung."
    }
   },
   {
@@ -2701,6 +2781,26 @@
    "hash": "875159fc5a863e8f78d3",
    "ai": {
     "rank": 0.374
+   }
+  },
+  {
+   "title": "Great Christmas Circus Frankfurt 2026",
+   "venue": "Am Ratsweg",
+   "start": "2026-12-28T15:30:00+01:00",
+   "url": "https://www.frankfurt-tipp.de/veranstaltungen/s/event/great-christmas-circus-frankfurt.html",
+   "genre": "Punk",
+   "tags": "Frankfurt-Tipp",
+   "info": "",
+   "source": "tip",
+   "id": "634bd650222aa3d8f0d9",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Region Frankfurt",
+   "hash": "cc7eba44fef838a8b006",
+   "ai": {
+    "description": "Andere Sitzkategorien kosten mehr, im Vorverkauf kommen je nach Anbieter Gebühren hinzu."
    }
   },
   {
@@ -3819,6 +3919,26 @@
    }
   },
   {
+   "title": "Christmas Garden Koblenz",
+   "venue": "Frankfurt-Tipp",
+   "start": "2026-12-28T16:30:00+01:00",
+   "url": "https://www.frankfurt-tipp.de/veranstaltungen/s/event/christmas-garden-koblenz.html",
+   "genre": "Punk",
+   "tags": "Frankfurt-Tipp",
+   "info": "",
+   "source": "tip",
+   "id": "631eaf33c555537dfb2f",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Region Frankfurt",
+   "hash": "07a65c19ca97bb507900",
+   "ai": {
+    "description": "Januar 2027 lädt der Christmas Garden zu einem abendlichen Rundgang zwischen historischen Mauern, Lichtkunst und Musik ein."
+   }
+  },
+  {
    "title": "Auch heute haben wir ab 17 Uhr für Euch geöffnet!",
    "start": "2026-12-28T17:00:00+01:00",
    "venue": "City Pub",
@@ -4856,6 +4976,26 @@
    "hash": "9c671dffe3687af6b421",
    "ai": {
     "rank": 0.27
+   }
+  },
+  {
+   "title": "Fondue-Abende im Wintercottage",
+   "venue": "Schlosshotel Kronberg",
+   "start": "2026-12-28T18:00:00+01:00",
+   "url": "https://www.frankfurt-tipp.de/veranstaltungen/s/event/fondue-abende-im-wintercottage-am-schlosshotel-kronberg.html",
+   "genre": "Weitere",
+   "tags": "Frankfurt-Tipp",
+   "info": "",
+   "source": "tip",
+   "id": "ff3ced60a17767035b74",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Region Frankfurt",
+   "hash": "3b6f490effc83c18c31f",
+   "ai": {
+    "description": "Ein Topf Käsefondue in der Mitte, eure Lieblingsmenschen gegenüber und draußen der winterliche Schlosspark: Für einen Abend im Wintercottage am Schlosshotel Kronberg lohnt es sich, den Kalender freizuhalten."
    }
   },
   {
@@ -6406,6 +6546,29 @@
    }
   },
   {
+   "title": "EMMVEE & Serdar Karibik",
+   "start": "2026-12-28T19:00:00+01:00",
+   "venue": "Jahrhunderthalle",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47550051&date=2026-12-28",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "Wir haben Fragen. Die Winter-Edition.",
+   "channel": "3884",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "5e392cc2de42b9788c83",
+   "source": "venue3884",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "f0e1d278ae9881beac57",
+   "ai": {
+    "rank": 0.281
+   }
+  },
+  {
    "title": "Unheilig & Support: Alexander Eder - Liebe, Glaube, Monster Tour 2026/27",
    "start": "2026-12-28T19:15:00+01:00",
    "venue": "Westfalenhallen, Dortmund",
@@ -7750,7 +7913,8 @@
    "hash": "7c68fb512f0dc7058d80",
    "ai": {
     "rank": 0.324
-   }
+   },
+   "ticket": null
   },
   {
    "title": "Winterspeck",
@@ -12989,6 +13153,46 @@
    }
   },
   {
+   "title": "MARIA MAGDALENA. SIN. PRAY. LOVE.",
+   "venue": "Städel Museum",
+   "start": "2026-12-29T10:00:00+01:00",
+   "url": "https://www.frankfurt-tipp.de/veranstaltungen/s/event/maria-magdalena-sin-pray-love.html",
+   "genre": "Pop",
+   "tags": "Frankfurt-Tipp",
+   "info": "",
+   "source": "tip",
+   "id": "4b2761c69525aaab4e9f",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Region Frankfurt",
+   "hash": "2c379da7aefc087eb320",
+   "ai": {
+    "description": "Januar 2027 Städel Museum, Frankfurt Heilige, Sünderin, Apostelin, Verführerin: Kaum eine Frauengestalt der europäischen Kulturgeschichte wurde über die Jahrhunderte so unterschiedlich gesehen wie Maria Magdalena."
+   }
+  },
+  {
+   "title": "Propaganda – Flooding the Zone with Shit – It’s About Money, Stupid!",
+   "venue": "Frankfurter Kunstverein",
+   "start": "2026-12-29T11:00:00+01:00",
+   "url": "https://www.frankfurt-tipp.de/veranstaltungen/s/event/propaganda-flooding-the-zone-with-shit-its-about-money-stupid.html",
+   "genre": "Soul",
+   "tags": "Frankfurt-Tipp",
+   "info": "",
+   "source": "tip",
+   "id": "539792ab0d169c7a9be8",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Region Frankfurt",
+   "hash": "e553a9da21fecb7f4556",
+   "ai": {
+    "description": "März 2027 | Frankfurter Kunstverein 101 Smartphones, im Halbkreis angeordnet, ein einziger Beitrag und binnen weniger Sekunden entsteht der Eindruck einer lebhaften öffentlichen Debatte."
+   }
+  },
+  {
    "title": "Eine Reise in die Sternenwelt",
    "start": "2026-12-29T11:30:00+01:00",
    "venue": "Planetarium, Wolfsburg",
@@ -13259,8 +13463,15 @@
     8.75173
    ],
    "hash": "56f976dc4710597053da",
-   "ai": {},
-   "changed": "2026-12-28T07:55:12.373160+01:00"
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {
+    "Spotify": "https://open.spotify.com/artist/1RAjZTPuQx4WC0R9rqBp5Z",
+    "YouTube": "https://www.youtube.com/watch?v=EPB7uM1bqio"
+   },
+   "checked": true,
+   "ai": {
+    "description": "Auf der Bühne versprühen sie eine wahnsinnige Energie und sorgen für Begeisterungsstürme bei ihren Zuschauern, unabhängig von Alter und Musikgeschmack."
+   }
   },
   {
    "title": "Grand Classic Ballet - Der Nussknacker",
@@ -13422,6 +13633,29 @@
    "ticket": null,
    "ai": {
     "rank": 0.362
+   }
+  },
+  {
+   "title": "Der Nussknacker",
+   "start": "2026-12-29T19:00:00+01:00",
+   "venue": "Jahrhunderthalle",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=43991057&date=2026-12-29",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "Basierend auf dem Märchen von E. T. A. Hoffmann",
+   "channel": "3884",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "b0639002d7fab12e605f",
+   "source": "venue3884",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "e7ff7940e66f2174e4f5",
+   "ai": {
+    "rank": 0.406
    }
   },
   {
@@ -13840,6 +14074,29 @@
    }
   },
   {
+   "title": "New York Gospel Stars",
+   "start": "2026-12-29T20:00:00+01:00",
+   "venue": "Kolosseum zu Lübeck",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45706510&date=2026-12-29",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "Die große Deutschlandtournee 2026/27, ab 40.5 € tags gospel",
+   "channel": "480",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "7f6ecb0ba0c60cb8aaf5",
+   "source": "venue480",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "929986f7e5032062a8b5",
+   "ai": {
+    "rank": 0.264
+   }
+  },
+  {
    "title": "in between days special w/ DJs future sailor & monophonic",
    "start": "2026-12-29T20:30:00+01:00",
    "doors": false,
@@ -14209,6 +14466,29 @@
    }
   },
   {
+   "title": "Der Nussknacker",
+   "start": "2026-12-30T19:00:00+01:00",
+   "venue": "Jahrhunderthalle",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=43991058&date=2026-12-30",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "Basierend auf dem Märchen von E. T. A. Hoffmann",
+   "channel": "3884",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "b3161ac9c97a0f876d0b",
+   "source": "venue3884",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "5f6bd0c1467e848ffbb8",
+   "ai": {
+    "rank": 0.406
+   }
+  },
+  {
    "title": "Carmina Burana",
    "start": "2026-12-30T19:30:00+01:00",
    "venue": "Grosses Haus",
@@ -14344,6 +14624,29 @@
    "hash": "7f423e4c96813883ab8a",
    "ai": {
     "rank": 0.33
+   }
+  },
+  {
+   "title": "A Million Dreams - Music Circus Show",
+   "start": "2026-12-30T19:30:00+01:00",
+   "venue": "Kolosseum zu Lübeck",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45979402&date=2026-12-30",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "Die Musical Circus Show, ab 34.71 €",
+   "channel": "480",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "fdefb7c227b8cae43817",
+   "source": "venue480",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "55b7707b6d8c139eb796",
+   "ai": {
+    "rank": 0.485
    }
   },
   {
@@ -15130,6 +15433,109 @@
    }
   },
   {
+   "title": "Weihnachten und Silvester 2026 im Schauspiel Frankfurt",
+   "venue": "Schauspiel Frankfurt",
+   "start": "2026-12-31T18:00:00+01:00",
+   "url": "https://www.frankfurt-tipp.de/veranstaltungen/s/event/weihnachten-und-silvester-im-schauspiel-frankfurt.html",
+   "genre": "Weitere",
+   "tags": "Frankfurt-Tipp",
+   "info": "",
+   "source": "tip",
+   "id": "f84829e808642d3db895",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Region Frankfurt",
+   "hash": "fad18be896674f32c807",
+   "ai": {
+    "description": "An den Weihnachtsfeiertagen und an Silvester stehen im Schauspiel Frankfurt sechs Stücke auf dem Programm."
+   }
+  },
+  {
+   "title": "Der aufhaltsame Aufstieg des Arturo Ui im Schauspiel Frankfurt",
+   "venue": "Schauspiel Frankfurt",
+   "start": "2026-12-31T18:00:00+01:00",
+   "url": "https://www.frankfurt-tipp.de/veranstaltungen/s/event/der-aufhaltsame-aufstieg-des-arturo-ui-im-schauspiel-frankfurt.html",
+   "genre": "Weitere",
+   "tags": "Frankfurt-Tipp",
+   "info": "",
+   "source": "tip",
+   "id": "1ce391b5eb876893618a",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Region Frankfurt",
+   "hash": "9f501c11feda1919bfcb",
+   "ai": {
+    "description": "Der aufhaltsame Aufstieg des Arturo Ui – Brechts Gangstersatire an Silvester Mit Blumenkohl lässt sich in Chicago Geld verdienen, mit der Angst der Händler gleich noch mehr."
+   }
+  },
+  {
+   "title": "Heute leider Konzert! im Schauspiel Frankfurt",
+   "venue": "Schauspiel Framkfurt",
+   "start": "2026-12-31T18:00:00+01:00",
+   "url": "https://www.frankfurt-tipp.de/veranstaltungen/s/event/heute-leider-konzert-im-schauspiel-frankfurt.html",
+   "genre": "Weitere",
+   "tags": "Frankfurt-Tipp",
+   "info": "",
+   "source": "tip",
+   "id": "62cd7b705b25834c45e4",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Region Frankfurt",
+   "hash": "72c8512c238577010911",
+   "ai": {
+    "description": "Torsten Flassig singt, Yuriy Sych spielt Klavier."
+   }
+  },
+  {
+   "title": "Phantom der Oper",
+   "start": "2026-12-31T18:00:00+01:00",
+   "venue": "Jahrhunderthalle",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=43640209&date=2026-12-31",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "Die Originalproduktion von Sasson/Sautter in Starbesetzung",
+   "channel": "3884",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "d4baeb2aec395be6d7cc",
+   "source": "venue3884",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "8c24ab5c2a64a94f668a",
+   "ai": {
+    "rank": 0.349
+   }
+  },
+  {
+   "title": "Silvester im Occhio d’Oro im Flemings Hotel",
+   "venue": "Frankfurt Rooftop des Flemings Selection Hotel",
+   "start": "2026-12-31T18:06:00+01:00",
+   "url": "https://www.frankfurt-tipp.de/veranstaltungen/s/event/silvester-im-occhio-doro-im-flemings-hotel.html",
+   "genre": "Weitere",
+   "tags": "Frankfurt-Tipp",
+   "info": "",
+   "source": "tip",
+   "id": "cd3741cbadb3a5b5d326",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Region Frankfurt",
+   "hash": "426f2931ee425a01844d",
+   "ai": {
+    "description": "Hier oben, im Occhio d’Oro, habt ihr beim „Top of Town“-Silvesterdinner die Frankfurter Skyline vor euch."
+   }
+  },
+  {
    "title": "Silvesterkonzert",
    "start": "2026-12-31T19:00:00+01:00",
    "venue": "Tonhalle",
@@ -15403,6 +15809,26 @@
    "hash": "f52e73c31420c7bdd239",
    "ai": {
     "rank": 0.532
+   }
+  },
+  {
+   "title": "Silvester in der 20High Skyline Bar",
+   "venue": "ATLANTIC Hotel Frankfurt",
+   "start": "2026-12-31T20:00:00+01:00",
+   "url": "https://www.frankfurt-tipp.de/veranstaltungen/s/event/silvester-in-der-20high-skyline-bar.html",
+   "genre": "Weitere",
+   "tags": "Frankfurt-Tipp",
+   "info": "",
+   "source": "tip",
+   "id": "214bfe5995bfefee7a68",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Region Frankfurt",
+   "hash": "a4ef3c545f381ca12b41",
+   "ai": {
+    "description": "Etage des Sparda-Bank Towers feiert die 20High Skyline Bar ihr erstes Silvester."
    }
   },
   {
@@ -15793,10 +16219,10 @@
     8.75173
    ],
    "hash": "e47baf1bf2fa4e1d9be6",
-   "ai": {
-    "description": "SILVESTER PARTY"
-   },
-   "changed": "2026-12-28T07:55:12.373160+01:00"
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {},
+   "checked": true,
+   "ai": {}
   },
   {
    "title": "Hippie New Year",
@@ -15924,7 +16350,82 @@
    "id": "0047001fc8af74af9eb6",
    "source": "gibson",
    "geo": null,
-   "hash": "ed939bc71565dab9ae3b"
+   "hash": "ed939bc71565dab9ae3b",
+   "artists": [
+    "Oli Roventa",
+    "Le Alen",
+    "E-Roll",
+    "Flowdown in the Box",
+    "NADIIA at the Entrance"
+   ]
+  },
+  {
+   "title": "SILVESTER \"GLAM\" IM FORTUNA IRGENDWO",
+   "venue": "Fortuna Irgendwo",
+   "start": "2026-12-31T22:00:00+01:00",
+   "url": "https://www.frankfurt-tipp.de/veranstaltungen/s/event/silvester-im-fortuna-irgendwo.html",
+   "genre": "Hip-Hop",
+   "tags": "Frankfurt-Tipp",
+   "info": "",
+   "source": "tip",
+   "id": "f6f87adbbc2a63738402",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Region Frankfurt",
+   "hash": "524db5b0596ae88ad913",
+   "ai": {
+    "description": "Also schmeiß dich in dein bestes Outfit, lass das alte Jahr hinter dir und feiere mit uns den Start ins neue Jahr im Fortuna Irgendwo Am 31."
+   }
+  },
+  {
+   "title": "TANZHAUS SILWESTER",
+   "url": "https://tanzhaus-west.de/veranstaltungen/tanzhaus-silwester-2/",
+   "start": "2026-12-31T22:00:00+01:00",
+   "genre": "Elektronik",
+   "info": "Tanzhaus silWESTer am silwestersten.",
+   "tags": "Club",
+   "artists": [
+    "DJ Bling b2b KFM",
+    "DJ MEY",
+    "DJ Textor b2b Nikush",
+    "felix",
+    "Frau Laura",
+    "J Shape",
+    "Hyperaktivist",
+    "Kakuzi",
+    "KIMMO",
+    "Klaps",
+    "La Medica",
+    "Laurine Philippe",
+    "Lola Palmer",
+    "LSDAVE",
+    "MARCEY99",
+    "Originaler Nusser",
+    "PAULPIRAT",
+    "Peter Eilmes",
+    "Peter Schumann",
+    "Otis b2b Joel Gross",
+    "Porco Rosso",
+    "Quentin069",
+    "Steffen Scheuermann",
+    "Trendy Andy"
+   ],
+   "listen": {},
+   "source": "west",
+   "id": "be80cb45fca060623d7b",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Gutleutstraße 294, Frankfurt",
+   "venue": "Tanzhaus West",
+   "hash": "19466a4616c6b39dea17",
+   "ai": {
+    "description": "Mit den Floorhoostings der LUCID -Crew mit Trance & Bounce und der KONKRETE -Crew im Café mit feinstem Drum’n’Bass kann dann eigenlich auch nichts mehr schiefgehen.",
+    "lineup": "DJ Bling b2b KFM · DJ MEY · DJ Textor b2b Nikush · felix · Frau Laura · J Shape · Hyperaktivist · Kakuzi · KIMMO · Klaps · La Medica · Laurine Philippe · Lola Palmer · LSDAVE · MARCEY99 · Originaler Nusser · PAULPIRAT · Peter Eilmes · Peter Schumann · Otis b2b Joel Gross · Porco Rosso · Quentin069 · Steffen Scheuermann · Trendy Andy"
+   }
   },
   {
    "title": "MEHR SCHEIN ALS SEIN Silvester",
@@ -15970,6 +16471,29 @@
    "hash": "af44231390c107eba351",
    "ai": {
     "rank": 0.415
+   }
+  },
+  {
+   "title": "BACK TO THE 90s & 2000s – SILVESTER 2026 BUNKER LÜBECK",
+   "start": "2026-12-31T23:00:00+01:00",
+   "venue": "Bunker Lübeck",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47736068&date=2026-12-31",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "tags 90er , 2000er",
+   "channel": "1421",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "37f4b08f3f78394371c0",
+   "source": "venue1421",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "bd3ffa993abccda1299d",
+   "ai": {
+    "rank": 0.444
    }
   },
   {
@@ -16039,6 +16563,26 @@
    "hash": "04ff638f0db49e870ff1",
    "ai": {
     "rank": 0.384
+   }
+  },
+  {
+   "title": "Neujahrsumzug der Garden",
+   "venue": "Frankfurt-Tipp",
+   "start": "2027-01-01T11:11:00+01:00",
+   "url": "https://www.frankfurt-tipp.de/veranstaltungen/s/event/neujahrsumzug-der-garden.html",
+   "genre": "Weitere",
+   "tags": "Frankfurt-Tipp",
+   "info": "",
+   "source": "tip",
+   "id": "2e1bf4074d3f67b5bc10",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Region Frankfurt",
+   "hash": "ea7a4573163d3f4490ec",
+   "ai": {
+    "description": "Januar mit dem Neujahrsumzug der Gardendurch die Straßen der närrischen Residenz Mainz."
    }
   },
   {
@@ -16525,6 +17069,29 @@
    }
   },
   {
+   "title": "Hüx",
+   "start": "2027-01-02T22:00:00+01:00",
+   "venue": "Hüx",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=10728137&date=2027-01-02",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "",
+   "channel": "461",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "658a96cc032fc797c0f7",
+   "source": "venue461",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "976cd79486bab0460aa8",
+   "ai": {
+    "rank": 0.373
+   }
+  },
+  {
    "title": "AFRO HAUS",
    "start": "2027-01-02T23:00:00+01:00",
    "doors": true,
@@ -16611,7 +17178,11 @@
    "id": "4633a8d75a744e6aec54",
    "source": "gibson",
    "geo": null,
-   "hash": "ee71a953467c7d48d008"
+   "hash": "ee71a953467c7d48d008",
+   "artists": [
+    "Oli Roventa",
+    "Le Alen"
+   ]
   },
   {
    "title": "Der kleine Wassermann",
@@ -17462,6 +18033,29 @@
    }
   },
   {
+   "title": "Musizierstunde für Harfe",
+   "start": "2027-01-07T17:00:00+01:00",
+   "venue": "Musikhochschule",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47822511&date=2027-01-07",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "",
+   "channel": "626",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "68b506c4b0bbb0d2ea37",
+   "source": "venue626",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "0e21e90ff0a1c0815cfe",
+   "ai": {
+    "rank": 0.395
+   }
+  },
+  {
    "title": "The Sound of Music",
    "start": "2027-01-07T19:00:00+01:00",
    "venue": "Staatstheater Oldenburg (Großes Haus)",
@@ -17646,6 +18240,29 @@
    }
   },
   {
+   "title": "Gesangsabend",
+   "start": "2027-01-07T20:00:00+01:00",
+   "venue": "Musikhochschule",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47822510&date=2027-01-07",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "",
+   "channel": "626",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "0c89ec04653853274d98",
+   "source": "venue626",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "6443fc143d64ac01af1f",
+   "ai": {
+    "rank": 0.513
+   }
+  },
+  {
    "title": "Urban Club Band",
    "start": "2027-01-07T21:00:00+01:00",
    "venue": "Gibson Club",
@@ -17662,7 +18279,11 @@
    "id": "bbf65c33805b1e47d49d",
    "source": "gibson",
    "geo": null,
-   "hash": "0df5d3ac790ba318f316"
+   "hash": "0df5d3ac790ba318f316",
+   "artists": [
+    "Urban Club Band",
+    "DJ E-Roll"
+   ]
   },
   {
    "title": "\"Aschenbrödel packt aus\" - Die schonungslose Wahrheit! Der Komödien -Erfolgsklassiker",
@@ -17804,6 +18425,30 @@
    }
   },
   {
+   "title": "The Music of Ludovico Einaudi - Tribute-Klavierkonzert",
+   "start": "2027-01-08T19:00:00+01:00",
+   "venue": "Kolosseum zu Lübeck",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=46958912&date=2027-01-08",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "Tribute-Klavierkonzert, ab 42.9 €",
+   "channel": "480",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "473eea5d76bbd98657cf",
+   "source": "venue480",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "6cbfed3cca823be368af",
+   "ai": {
+    "rank": 0.378,
+    "genre": "Klassik"
+   }
+  },
+  {
    "title": "Disco Queen – Im Fieber der 70er",
    "start": "2027-01-08T19:30:00+01:00",
    "venue": "Das Sandkorn (Fabrik)",
@@ -17870,6 +18515,29 @@
    "hash": "5d384628856bf3e47cfe",
    "ai": {
     "rank": 0.268
+   }
+  },
+  {
+   "title": "Brass Gallery zum Neuen Jahr",
+   "start": "2027-01-08T19:30:00+01:00",
+   "venue": "Musikhochschule",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47822515&date=2027-01-08",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "",
+   "channel": "626",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "4e5872535a2bf67a0985",
+   "source": "venue626",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "66b7e6492e5b5e31e2b2",
+   "ai": {
+    "rank": 0.443
    }
   },
   {
@@ -18031,6 +18699,29 @@
    "ai": {}
   },
   {
+   "title": "ABBA GOLD – THE CONCERT SHOW",
+   "start": "2027-01-08T20:00:00+01:00",
+   "venue": "Jahrhunderthalle",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=44838586&date=2027-01-08",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "EMOTION TOUR 2026–27, ab 57,35 €",
+   "channel": "3884",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "b931e66bb1289f85e1a4",
+   "source": "venue3884",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "e8aca732e7289f612003",
+   "ai": {
+    "rank": 0.5
+   }
+  },
+  {
    "title": "Live Podcast #ausgelesen mit Sarah Grund und Josi Wismar",
    "start": "2027-01-08T20:15:00+01:00",
    "venue": "Thalia Frankfurt",
@@ -18078,6 +18769,29 @@
    }
   },
   {
+   "title": "Hüx",
+   "start": "2027-01-08T22:00:00+01:00",
+   "venue": "Hüx",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=10728137&date=2027-01-08",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "",
+   "channel": "461",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "85a03e586006348eb5a8",
+   "source": "venue461",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "d20fe2dae610177fcce9",
+   "ai": {
+    "rank": 0.373
+   }
+  },
+  {
    "title": "POP GIRLY NIGHT",
    "start": "2027-01-08T23:00:00+01:00",
    "doors": true,
@@ -18095,8 +18809,13 @@
     8.75173
    ],
    "hash": "b1ff4ca75991ac658da9",
-   "ai": {},
-   "changed": "2026-12-28T07:55:12.373160+01:00"
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Your party with Power Pop by Zara, Gracie, Taylor, Sabrina and more!",
+    "genre": "Pop"
+   }
   },
   {
    "title": "ALL STAR NIGHT",
@@ -18115,7 +18834,44 @@
    "id": "986565cb543a066e4465",
    "source": "gibson",
    "geo": null,
-   "hash": "e4cd2b1d0fefe5bc38bb"
+   "hash": "e4cd2b1d0fefe5bc38bb",
+   "artists": [
+    "O´Nit",
+    "Le Alen",
+    "Ema Koof"
+   ]
+  },
+  {
+   "title": "FORWARD",
+   "url": "https://tanzhaus-west.de/veranstaltungen/forward-8/",
+   "start": "2027-01-08T23:00:00+01:00",
+   "genre": "Punk",
+   "info": "»» NO LIMITS. JUST FORWARD. ««",
+   "tags": "Club",
+   "artists": [
+    "BRUCHRILLE",
+    "JD DEEW",
+    "HÜBNOTICA",
+    "ARIX",
+    "F.A.B.I(RNO)",
+    "HELSKI",
+    "DER TONTECHNIKER"
+   ],
+   "listen": {},
+   "source": "west",
+   "id": "a5891f11e7ae327a2143",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Gutleutstraße 294, Frankfurt",
+   "venue": "Tanzhaus West",
+   "hash": "c1fe3b80361c76f30e2a",
+   "ai": {
+    "description": "Januar wird das Tanzhaus West zum Treffpunkt für kompromisslosen Techno und treibende Beats.",
+    "genre": "Techno",
+    "lineup": "BRUCHRILLE · JD DEEW · HÜBNOTICA · ARIX · F.A.B.I(RNO) · HELSKI · DER TONTECHNIKER"
+   }
   },
   {
    "title": "Magic Globe – Das Geheimnis der Jahreszeiten",
@@ -18138,6 +18894,29 @@
    "hash": "d1479116603e28400af5",
    "ai": {
     "rank": 0.266
+   }
+  },
+  {
+   "title": "BestPrime Convention 2027",
+   "start": "2027-01-09T13:00:00+01:00",
+   "venue": "Jahrhunderthalle",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47143627&date=2027-01-09",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "Produktvorstellung ePOINT & Einführung ePAY",
+   "channel": "3884",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "abd31b379e5f83a9168a",
+   "source": "venue3884",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "4ed554bd9b39fb8ee88d",
+   "ai": {
+    "rank": 0.388
    }
   },
   {
@@ -18273,11 +19052,13 @@
     8.75173
    ],
    "hash": "82c22357cffe490db4d5",
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {},
+   "checked": true,
    "ai": {
-    "lineup": "ANIME LEGENDS CONCERT",
-    "description": "ANIME LEGENDS CONCERT"
-   },
-   "changed": "2026-12-28T07:55:12.373160+01:00"
+    "description": "Mit einer brandneuen Setlist, liebevoll arrangierten Songs und der einzigartigen Kombination aus Klavier, Violine und Gesang erwartet dich ein Abend voller Emotion, Nostalgie und Atmosphäre.",
+    "genre": "Klassik"
+   }
   },
   {
    "title": "wXw WE LOVE WRESTLING 81",
@@ -18298,6 +19079,54 @@
    "geo": null,
    "hash": "3e0ec8457093ce076407",
    "ai": {}
+  },
+  {
+   "title": "Possehl-Musikpreis-Konzert 2027",
+   "start": "2027-01-09T18:00:00+01:00",
+   "venue": "Musikhochschule",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47822546&date=2027-01-09",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "tags geige",
+   "channel": "626",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "391b70e6e3c66d0a1bd9",
+   "source": "venue626",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "df1fe87e7a402950121b",
+   "ai": {
+    "rank": 0.453,
+    "genre": "Klassik"
+   }
+  },
+  {
+   "title": "Vox Mandala - Release Konzert-Echo",
+   "start": "2027-01-09T19:00:00+01:00",
+   "venue": "Kolosseum zu Lübeck",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47242868&date=2027-01-09",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "Echo tags pop , jazz",
+   "channel": "480",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "5888beaf0f7cf91fcff7",
+   "source": "venue480",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "7ac39837259dc28a4e40",
+   "ai": {
+    "rank": 0.46,
+    "genre": "Pop"
+   }
   },
   {
    "title": "fluxus 18 - Dark Music Theater",
@@ -18463,6 +19292,29 @@
    }
   },
   {
+   "title": "Hüx",
+   "start": "2027-01-09T22:00:00+01:00",
+   "venue": "Hüx",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=10728137&date=2027-01-09",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "",
+   "channel": "461",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "327952cfc0dc60956103",
+   "source": "venue461",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "a2ee21f1ab199037058d",
+   "ai": {
+    "rank": 0.373
+   }
+  },
+  {
    "title": "DJ DAG",
    "start": "2027-01-09T23:00:00+01:00",
    "venue": "Nachtleben",
@@ -18519,7 +19371,57 @@
    "id": "37b7f484bb48d986d3a7",
    "source": "gibson",
    "geo": null,
-   "hash": "75c335e05708c144464a"
+   "hash": "75c335e05708c144464a",
+   "artists": [
+    "Keey",
+    "Le Alen",
+    "Dawit in The Box"
+   ]
+  },
+  {
+   "title": "RAWK",
+   "url": "https://tanzhaus-west.de/veranstaltungen/apex-23/",
+   "start": "2027-01-09T23:00:00+01:00",
+   "genre": "Weitere",
+   "info": "tba.",
+   "tags": "Club",
+   "artists": [],
+   "listen": {},
+   "source": "west",
+   "id": "b7e26e62664995983853",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Gutleutstraße 294, Frankfurt",
+   "venue": "Tanzhaus West",
+   "hash": "7c57f43ab4bd73d75e0a",
+   "ai": {
+    "description": "Tanzhaus West & Dora Brilliant Gutleutstraße 294 60327 Frankfurt"
+   }
+  },
+  {
+   "title": "Mädchen Klamotte",
+   "start": "2027-01-10T11:00:00+01:00",
+   "venue": "Jahrhunderthalle",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=43991059&date=2027-01-10",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "Der Mädelsflohmarkt",
+   "channel": "3884",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "f9e14e2ca8666dd0837a",
+   "source": "venue3884",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "a68dfac81fe119c0103b",
+   "ai": {
+    "rank": 0.178
+   }
   },
   {
    "title": "Das Ruhrgebiet ist meins! - Ein Kindermusiktheater für die ganze Familie",
@@ -18569,6 +19471,29 @@
    }
   },
   {
+   "title": "Mare Balticum - Rund um die Ostsee",
+   "start": "2027-01-10T15:00:00+01:00",
+   "venue": "Kolosseum zu Lübeck",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47143043&date=2027-01-10",
+   "genre": "Literatur",
+   "tags": "literatur",
+   "info": "Multi-Visions-Show von Roland Marske",
+   "channel": "480",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "1f3d16db00e5636b83ca",
+   "source": "venue480",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "469d9d94dcff50cd7b60",
+   "ai": {
+    "rank": 0.111
+   }
+  },
+  {
    "title": "THE JURY EXPERIENCE",
    "start": "2027-01-10T16:00:00+01:00",
    "doors": true,
@@ -18586,8 +19511,128 @@
     8.75173
    ],
    "hash": "a68ee7fd2ce0bb28af44",
-   "ai": {},
-   "changed": "2026-12-28T07:55:12.373160+01:00"
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "A self-driving car has killed a person – and someone has to be held accountable."
+   }
+  },
+  {
+   "title": "Musizierstunde Viola",
+   "start": "2027-01-10T17:00:00+01:00",
+   "venue": "Musikhochschule",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47822552&date=2027-01-10",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "",
+   "channel": "626",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "a4f61f6b3b0cf668e613",
+   "source": "venue626",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "766be747233d25173eed",
+   "ai": {
+    "rank": 0.385
+   }
+  },
+  {
+   "title": "Afrika – Namibia & Botswana",
+   "start": "2027-01-10T18:00:00+01:00",
+   "venue": "Kolosseum zu Lübeck",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47344421&date=2027-01-10",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "Multi-Visions-Show von Roland Marske",
+   "channel": "480",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "216bca0c9459919fecad",
+   "source": "venue480",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "a99fa3c78eb3fc62364b",
+   "ai": {
+    "rank": 0.129
+   }
+  },
+  {
+   "title": "Musik für Orgel",
+   "start": "2027-01-10T19:30:00+01:00",
+   "venue": "Musikhochschule",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47822553&date=2027-01-10",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "tags orgel",
+   "channel": "626",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "520aa2280dfc92ef2195",
+   "source": "venue626",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "17dbf9a8c1b369743748",
+   "ai": {
+    "rank": 0.465,
+    "genre": "Klassik"
+   }
+  },
+  {
+   "title": "tAKiDA",
+   "start": "2027-01-10T20:00:00+01:00",
+   "venue": "Jahrhunderthalle",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=44818650&date=2027-01-10",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "SECTION 7 TOUR",
+   "channel": "3884",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "56af2a9fc97c6a01f0f8",
+   "source": "venue3884",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "2ed025330ecd4c4edf6c",
+   "ai": {
+    "rank": 0.39
+   }
+  },
+  {
+   "title": "Musizierstunde Violine",
+   "start": "2027-01-11T17:00:00+01:00",
+   "venue": "Musikhochschule",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47822557&date=2027-01-11",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "tags geige",
+   "channel": "626",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "f11e3ee7cf6f9c735033",
+   "source": "venue626",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "81bebcd5b09f51bb6c96",
+   "ai": {
+    "rank": 0.354
+   }
   },
   {
    "title": "Wiener Johann Strauß Konzert-Gala",
@@ -18633,6 +19678,52 @@
    "hash": "de62445b3734990928ac",
    "ai": {
     "rank": 0.275
+   }
+  },
+  {
+   "title": "Monday Shorts",
+   "start": "2027-01-11T19:30:00+01:00",
+   "venue": "Theaterrestaurant Dülfer",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47904687&date=2027-01-11",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "",
+   "channel": "552",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "697c70128a731c76c546",
+   "source": "venue552",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "55240110a0e0f8beacb2",
+   "ai": {
+    "rank": 0.25
+   }
+  },
+  {
+   "title": "European Outdoor Filmtour",
+   "start": "2027-01-11T19:30:00+01:00",
+   "venue": "Kolosseum zu Lübeck",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47737805&date=2027-01-11",
+   "genre": "Medien",
+   "tags": "medien",
+   "info": "Tour 2026/27",
+   "channel": "480",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "d81de23a5f72828f68ce",
+   "source": "venue480",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "4f793428d41be086ad59",
+   "ai": {
+    "rank": 0.252
    }
   },
   {
@@ -18683,6 +19774,53 @@
    }
   },
   {
+   "title": "Musik für Klavier",
+   "start": "2027-01-11T20:00:00+01:00",
+   "venue": "Musikhochschule",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47819464&date=2027-01-11",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "tags klavier",
+   "channel": "626",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "fc20b1b65887e25d30d9",
+   "source": "venue626",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "9e663c910a3921bf796d",
+   "ai": {
+    "rank": 0.419,
+    "genre": "Klassik"
+   }
+  },
+  {
+   "title": "Musizierstunde Violoncello",
+   "start": "2027-01-12T17:00:00+01:00",
+   "venue": "Musikhochschule",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47819465&date=2027-01-12",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "tags cello",
+   "channel": "626",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "083fab26c7a5737ba89f",
+   "source": "venue626",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "30a749216646abe8a3d7",
+   "ai": {
+    "rank": 0.36
+   }
+  },
+  {
    "title": "U.D.O.",
    "start": "2027-01-12T20:00:00+01:00",
    "venue": "Batschkapp",
@@ -18701,6 +19839,76 @@
    "geo": null,
    "hash": "1902cb3d076c4529633e",
    "ai": {}
+  },
+  {
+   "title": "Musik für Violine",
+   "start": "2027-01-12T20:00:00+01:00",
+   "venue": "Musikhochschule",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47819466&date=2027-01-12",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "tags geige",
+   "channel": "626",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "3beebdd9b3efbab728cf",
+   "source": "venue626",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "574cfe5f1fb49cab68d3",
+   "ai": {
+    "rank": 0.362
+   }
+  },
+  {
+   "title": "Musizierstunde Klavier",
+   "start": "2027-01-13T17:00:00+01:00",
+   "venue": "Musikhochschule",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47819467&date=2027-01-13",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "tags klavier",
+   "channel": "626",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "adf867fac35c60e1607c",
+   "source": "venue626",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "d58c58bff67520cc2327",
+   "ai": {
+    "rank": 0.431,
+    "genre": "Klassik"
+   }
+  },
+  {
+   "title": "Eiskönigin 1 & 2",
+   "start": "2027-01-13T19:00:00+01:00",
+   "venue": "Jahrhunderthalle",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45204581&date=2027-01-13",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "Mit den Musik-Highlights aus EISKÖNIGIN 1&2 Die Musik-Show auf Eis mit Starsol..",
+   "channel": "3884",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "1ab0ea724844f59138f1",
+   "source": "venue3884",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "25ec32a32432d75b68ff",
+   "ai": {
+    "rank": 0.383
+   }
   },
   {
    "title": "VON WELT",
@@ -18723,6 +19931,30 @@
    "ai": {}
   },
   {
+   "title": "Musik für Klavier",
+   "start": "2027-01-13T20:00:00+01:00",
+   "venue": "Musikhochschule",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47819468&date=2027-01-13",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "tags klavier",
+   "channel": "626",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "3bfde56fbc571f268b8e",
+   "source": "venue626",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "0306d22c6cbfe22f403e",
+   "ai": {
+    "rank": 0.419,
+    "genre": "Klassik"
+   }
+  },
+  {
    "title": "1. FC Union Berlin – SC Paderborn 07",
    "start": "2027-01-13T20:30:00+01:00",
    "genre": "Sport",
@@ -18734,6 +19966,29 @@
    "address": "Berlin",
    "geo": null,
    "hash": "760ee5c9cffd7f767a57"
+  },
+  {
+   "title": "»Open Space«",
+   "start": "2027-01-14T11:30:00+01:00",
+   "venue": "Musikhochschule",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47819469&date=2027-01-14",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "",
+   "channel": "626",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "cf661b8a0788721b0a7b",
+   "source": "venue626",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "aa5e4e96a3ef7831844c",
+   "ai": {
+    "rank": 0.39
+   }
   },
   {
    "title": "THE BLACK DAHLIA MURDER",
@@ -18754,6 +20009,30 @@
    "geo": null,
    "hash": "dbc7786774094db8e6b3",
    "ai": {}
+  },
+  {
+   "title": "Falco meets Amadeus",
+   "start": "2027-01-14T20:00:00+01:00",
+   "venue": "Jahrhunderthalle",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=46247089&date=2027-01-14",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "Zum 70. Geburtstag des „Falken“ tags rock",
+   "channel": "3884",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "a70e96804981b985b9fd",
+   "source": "venue3884",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "e356faca2e54bd935b62",
+   "ai": {
+    "rank": 0.146,
+    "genre": "Rock"
+   }
   },
   {
    "title": "G SESSIONS - 360 ° (Live) Show ft. NOVINE & ASTAN KA & TUNDE ALIBABA",
@@ -18794,7 +20073,127 @@
    "id": "a937f08574666a69eaa5",
    "source": "gibson",
    "geo": null,
-   "hash": "b85b41b46d46585bb106"
+   "hash": "b85b41b46d46585bb106",
+   "artists": [
+    "Urban Club Band",
+    "DJ E-Roll"
+   ]
+  },
+  {
+   "title": "»Open Space«",
+   "start": "2027-01-15T11:30:00+01:00",
+   "venue": "Musikhochschule",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47819470&date=2027-01-15",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "",
+   "channel": "626",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "b151dd01cb30f3eb4714",
+   "source": "venue626",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "7bb41a75e332d643c9c5",
+   "ai": {
+    "rank": 0.39
+   }
+  },
+  {
+   "title": "Die Hommage an Udo Jürgens - Das Konzert mit Alex Parker",
+   "start": "2027-01-15T19:30:00+01:00",
+   "venue": "Kolosseum zu Lübeck",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45697256&date=2027-01-15",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "Das Konzert mit Alex Parker, ab 42.9 € tags klavier",
+   "channel": "480",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "4b28b3a2161ab255a6f0",
+   "source": "venue480",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "22d7e9a60751bac3f1e7",
+   "ai": {
+    "rank": 0.351,
+    "genre": "Klassik"
+   }
+  },
+  {
+   "title": "Urban Priol",
+   "start": "2027-01-15T20:00:00+01:00",
+   "venue": "Jahrhunderthalle",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=43989075&date=2027-01-15",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "TILT! Der Jahresrückblick 2026",
+   "channel": "3884",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "0896ec73c7a96df2456c",
+   "source": "venue3884",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "6697ddc71fd80cde5ec4",
+   "ai": {
+    "rank": 0.267
+   }
+  },
+  {
+   "title": "Musik für Fagott",
+   "start": "2027-01-15T20:00:00+01:00",
+   "venue": "Musikhochschule",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47819471&date=2027-01-15",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "",
+   "channel": "626",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "d1a24b66d72ae60ad1a4",
+   "source": "venue626",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "9ffdd53577d040996b57",
+   "ai": {
+    "rank": 0.408
+   }
+  },
+  {
+   "title": "TV Cult & Billy Zach",
+   "start": "2027-01-15T20:00:00+01:00",
+   "venue": "Treibsand",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45205074&date=2027-01-15",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "Doppelshow!, 17€ tags gothic",
+   "channel": "465",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "0f54d84cba57f787135e",
+   "source": "venue465",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "230c2c21672b3f38a9b4",
+   "ai": {
+    "rank": 0.43
+   }
   },
   {
    "title": "DUBBLE THE BASS - Reggae Dub Soundsystem Conference",
@@ -18819,6 +20218,29 @@
    "ai": {}
   },
   {
+   "title": "Hüx",
+   "start": "2027-01-15T22:00:00+01:00",
+   "venue": "Hüx",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=10728137&date=2027-01-15",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "",
+   "channel": "461",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "20d9a5aef879ab9e28cb",
+   "source": "venue461",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "2a3ff1191489c090b131",
+   "ai": {
+    "rank": 0.373
+   }
+  },
+  {
    "title": "¡Wepa! BUNNY",
    "start": "2027-01-15T23:00:00+01:00",
    "doors": true,
@@ -18836,8 +20258,12 @@
     8.75173
    ],
    "hash": "6466cf0d19728e12ce4c",
-   "ai": {},
-   "changed": "2026-12-28T07:55:12.373160+01:00"
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Eine Nacht voller Hitze, Glanz und Glitzer – zwischen reggaetongetränkten Hüften und trapgetriebenen Herzen."
+   }
   },
   {
    "title": "MONDSCHEINBALL",
@@ -18876,7 +20302,119 @@
    "id": "8257bce161476de44356",
    "source": "gibson",
    "geo": null,
-   "hash": "59931b0149a96b8c1832"
+   "hash": "59931b0149a96b8c1832",
+   "artists": [
+    "Juizzed",
+    "Le Alen",
+    "Dancing Queens"
+   ]
+  },
+  {
+   "title": "HARD BOCK DRAUF",
+   "url": "https://tanzhaus-west.de/veranstaltungen/hard-bock-drauf-49/",
+   "start": "2027-01-15T23:00:00+01:00",
+   "genre": "Elektronik",
+   "info": "PHASE 001 - 2027 LOADING!",
+   "tags": "Club",
+   "artists": [
+    "Anxhela",
+    "DeGuzman",
+    "Kacy",
+    "Niikita",
+    "Sodabass",
+    "Tanja Miju",
+    "Belgii",
+    "Charnaux",
+    "Josh Yob.",
+    "Nina:W",
+    "Paranormila",
+    "Juneberry b2b Trendy Andy",
+    "DJ Clumsy b2b Kass",
+    "Eddytude"
+   ],
+   "listen": {},
+   "source": "west",
+   "id": "a0209fadb3a5cbd85440",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Gutleutstraße 294, Frankfurt",
+   "venue": "Tanzhaus West",
+   "hash": "5f1318fc69acdbf1a11e",
+   "ai": {
+    "description": "Tanzhaus West & Dora Brilliant Gutleutstraße 294 60327 Frankfurt Sie sind zurück im neuen Jahr – doch der Bock und der Sound bleiben gleich!",
+    "lineup": "Anxhela · DeGuzman · Kacy · Niikita · Sodabass · Tanja Miju · Belgii · Charnaux · Josh Yob. · Nina:W · Paranormila · Juneberry b2b Trendy Andy · DJ Clumsy b2b Kass · Eddytude"
+   }
+  },
+  {
+   "title": "Die Unfassbaren – Magic Comedy & Hypnose",
+   "start": "2027-01-16T15:30:00+01:00",
+   "venue": "Jahrhunderthalle",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=43991060&date=2027-01-16",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "Magic Comedy & Hypnose, ab 25,00 Euro.",
+   "channel": "3884",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "67e7fc1c8afab7e6a19f",
+   "source": "venue3884",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "c87fe2682527c2130b1d",
+   "ai": {
+    "rank": 0.194
+   }
+  },
+  {
+   "title": "Schwanensee",
+   "start": "2027-01-16T18:00:00+01:00",
+   "venue": "Jahrhunderthalle",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45546268&date=2027-01-16",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "UNITED CLASSIC BALLET, ab 58,90 €",
+   "channel": "3884",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "b9a49b7d68bb0c62d9ef",
+   "source": "venue3884",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "034e29ebf425b9bbb9d3",
+   "ai": {
+    "rank": 0.352
+   }
+  },
+  {
+   "title": "Possehl-Musikpreis-Konzert »Open Space« 2027",
+   "start": "2027-01-16T18:00:00+01:00",
+   "venue": "Musikhochschule",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47819472&date=2027-01-16",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "",
+   "channel": "626",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "76680f7e487220eb818f",
+   "source": "venue626",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "f2cbff3b55d9045ed5cd",
+   "ai": {
+    "rank": 0.376
+   }
   },
   {
    "title": "POIZI",
@@ -18896,8 +20434,103 @@
     8.75173
    ],
    "hash": "5bc6b0df7d9423d414b4",
-   "ai": {},
-   "changed": "2026-12-28T07:55:12.373160+01:00"
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {},
+   "checked": true,
+   "ai": {}
+  },
+  {
+   "title": "Ein Abend mit Angelika Milster - Jubiläumstournee",
+   "start": "2027-01-16T19:00:00+01:00",
+   "venue": "Kolosseum zu Lübeck",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45016624&date=2027-01-16",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "Die Jubiläumstour, ab 50.45 €",
+   "channel": "480",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "21f6a279d5a595f9cb20",
+   "source": "venue480",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "12eb8cdc0d59e28a5347",
+   "ai": {
+    "rank": 0.326
+   }
+  },
+  {
+   "title": "Die Unfassbaren – Magic Comedy & Hypnose",
+   "start": "2027-01-16T20:00:00+01:00",
+   "venue": "Jahrhunderthalle",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=43991061&date=2027-01-16",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "Magic Comedy & Hypnose, ab 25,00 Euro.",
+   "channel": "3884",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "8e783908407414923b80",
+   "source": "venue3884",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "0815d2016a390930142c",
+   "ai": {
+    "rank": 0.194
+   }
+  },
+  {
+   "title": "Lapskaos",
+   "start": "2027-01-16T20:00:00+01:00",
+   "venue": "Theaterrestaurant Dülfer",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47822107&date=2027-01-16",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "",
+   "channel": "552",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "f5831f5ad15c2592de92",
+   "source": "venue552",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "96754452de8582714cf5",
+   "ai": {
+    "rank": 0.386
+   }
+  },
+  {
+   "title": "Darkness Party",
+   "start": "2027-01-16T20:00:00+01:00",
+   "venue": "Treibsand",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=46622721&date=2027-01-16",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "tags punk , ebm",
+   "channel": "465",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "3ce1a8ee29e6f3c1f875",
+   "source": "venue465",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "96f25c0131d6860654d5",
+   "ai": {
+    "rank": 0.648,
+    "genre": "Punk"
+   }
   },
   {
    "title": "Settka's Tanzclub",
@@ -18957,8 +20590,37 @@
     8.75173
    ],
    "hash": "c8ce02292ae6b1a4a538",
-   "ai": {},
-   "changed": "2026-12-28T07:55:12.373160+01:00"
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {
+    "YouTube": "https://www.youtube.com/watch?v=2BaGshH-3mM"
+   },
+   "checked": true,
+   "ai": {
+    "description": "Januar 2027, bringen wir den Sound der goldenen Ära zurück auf den Dancefloor im ZOOM Club Frankfurt."
+   }
+  },
+  {
+   "title": "Hüx",
+   "start": "2027-01-16T22:00:00+01:00",
+   "venue": "Hüx",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=10728137&date=2027-01-16",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "",
+   "channel": "461",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "714b5b4b798a92e8f5bb",
+   "source": "venue461",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "076528c1c68287ea3bb9",
+   "ai": {
+    "rank": 0.373
+   }
   },
   {
    "title": "GIBSON LOVES SATURDAYS",
@@ -18977,7 +20639,50 @@
    "id": "d0e1ba6a8915e1b0cfbc",
    "source": "gibson",
    "geo": null,
-   "hash": "d6e4363f69c370569542"
+   "hash": "d6e4363f69c370569542",
+   "artists": [
+    "Barry Fair",
+    "Oli Roventa",
+    "Trick-E in The Box"
+   ]
+  },
+  {
+   "title": "COLOURS",
+   "url": "https://tanzhaus-west.de/veranstaltungen/colours-40/",
+   "start": "2027-01-16T23:00:00+01:00",
+   "genre": "Elektronik",
+   "info": "14 Jahre COLOURS",
+   "tags": "Club",
+   "artists": [
+    "Klanglos",
+    "OLEA",
+    "Alex D-Part",
+    "Animée",
+    "CALITA",
+    "Flo Circus",
+    "Franksen",
+    "LWYR",
+    "Mano Lorenzo",
+    "Monsieur Vide",
+    "Paul Brtschitsch",
+    "Randandi",
+    "Tom Schön",
+    "Yannick Möbius"
+   ],
+   "listen": {},
+   "source": "west",
+   "id": "3a0eb3bf246ab7d61ccd",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Gutleutstraße 294, Frankfurt",
+   "venue": "Tanzhaus West",
+   "hash": "c6b109cb96c75cbcb153",
+   "ai": {
+    "description": "Januar feiert die Frankfurter Veranstaltungsreihe COLOURS ihren Geburtstag im Tanzhaus West.",
+    "lineup": "Klanglos · OLEA · Alex D-Part · Animée · CALITA · Flo Circus · Franksen · LWYR · Mano Lorenzo · Monsieur Vide · Paul Brtschitsch · Randandi · Tom Schön · Yannick Möbius"
+   }
   },
   {
    "title": "Recycle: METALHEADZ Blue Note Sessions ft. DJ STORM, J MAJIK & ANT TC1",
@@ -19002,6 +20707,29 @@
    "ai": {}
   },
   {
+   "title": "Die Unfassbaren",
+   "start": "2027-01-17T10:30:00+01:00",
+   "venue": "Jahrhunderthalle",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47549902&date=2027-01-17",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "Magic Comedy & Hypnose tags comedy",
+   "channel": "3884",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "96a07f7bfd70584353a4",
+   "source": "venue3884",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "d6525423544b5158da05",
+   "ai": {
+    "rank": 0.262
+   }
+  },
+  {
    "title": "KELLERGOLD FLOHMARKT",
    "start": "2027-01-17T12:00:00+01:00",
    "doors": true,
@@ -19019,8 +20747,265 @@
     8.75173
    ],
    "hash": "9b8ecd952e29159e4478",
-   "ai": {},
-   "changed": "2026-12-28T07:55:12.373160+01:00"
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Am Sonntag, den 17.01.2027 gibt es viele neue und alte Schätze aus den Kellern, den Kleiderschränken oder die übriggebliebenen Geschenke von Weihnachten zu finden."
+   }
+  },
+  {
+   "title": "Loriot",
+   "start": "2027-01-17T14:00:00+01:00",
+   "venue": "Jahrhunderthalle",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=43810584&date=2027-01-17",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "Die Ente bleibt draußen!",
+   "channel": "3884",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "587b260507cb8180e51d",
+   "source": "venue3884",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "77fb7ff1f0ac2ac47fb5",
+   "ai": {
+    "rank": 0.395
+   }
+  },
+  {
+   "title": "Die Unfassbaren – Magic Comedy & Hypnose",
+   "start": "2027-01-17T14:30:00+01:00",
+   "venue": "Jahrhunderthalle",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=43991062&date=2027-01-17",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "Magic Comedy & Hypnose, Ab 25,00 Euro",
+   "channel": "3884",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "6b22d53f90c5f74d3257",
+   "source": "venue3884",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "46cae22feff902833bdc",
+   "ai": {
+    "rank": 0.194
+   }
+  },
+  {
+   "title": "Professora Bummbastic",
+   "start": "2027-01-17T15:00:00+01:00",
+   "venue": "Kolosseum zu Lübeck",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45385369&date=2027-01-17",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "Neugier ist deine Superkraft tags kinder",
+   "channel": "480",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "8eafbc00c0967fa8f54f",
+   "source": "venue480",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "cfc163e7bd6e5a8c0ad0",
+   "ai": {
+    "rank": 0.256
+   }
+  },
+  {
+   "title": "Musizierstunde Trompete",
+   "start": "2027-01-17T17:00:00+01:00",
+   "venue": "Musikhochschule",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47819473&date=2027-01-17",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "tags trompete",
+   "channel": "626",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "9c25aeb22a1700c025c5",
+   "source": "venue626",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "e743ef0b9ff8d2b4568b",
+   "ai": {
+    "rank": 0.426
+   }
+  },
+  {
+   "title": "Die Unfassbaren – Magic Comedy & Hypnose",
+   "start": "2027-01-17T19:00:00+01:00",
+   "venue": "Jahrhunderthalle",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=43991063&date=2027-01-17",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "Magic Comedy & Hypnose, Ab 25,00 Euro",
+   "channel": "3884",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "cd03a14d27e8b096d14a",
+   "source": "venue3884",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "d00583827963844efaa3",
+   "ai": {
+    "rank": 0.194
+   }
+  },
+  {
+   "title": "The Music of Queen Live",
+   "start": "2027-01-17T20:00:00+01:00",
+   "venue": "Jahrhunderthalle",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=43991064&date=2027-01-17",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "Die Authentische Queen Tribute Show",
+   "channel": "3884",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "ec3e8074c0ce9ed74b22",
+   "source": "venue3884",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "b14b472f36ca2b88b60b",
+   "ai": {
+    "rank": 0.447
+   }
+  },
+  {
+   "title": "Musik für Violine",
+   "start": "2027-01-17T20:00:00+01:00",
+   "venue": "Musikhochschule",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47819474&date=2027-01-17",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "tags geige",
+   "channel": "626",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "bb9b336deaed051f5186",
+   "source": "venue626",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "9b59edd6e1275ae9dbb3",
+   "ai": {
+    "rank": 0.362
+   }
+  },
+  {
+   "title": "Musik für Kontrabass",
+   "start": "2027-01-18T16:00:00+01:00",
+   "venue": "Musikhochschule",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47819475&date=2027-01-18",
+   "genre": "Elektronik",
+   "tags": "konzert",
+   "info": "tags cello",
+   "channel": "626",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "e1d31263d8825dcf2d90",
+   "source": "venue626",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "3f6ce2e8319591ab6681",
+   "ai": {
+    "rank": 0.478
+   }
+  },
+  {
+   "title": "Monday Shorts",
+   "start": "2027-01-18T19:30:00+01:00",
+   "venue": "Theaterrestaurant Dülfer",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47904688&date=2027-01-18",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "",
+   "channel": "552",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "33a6bb2941d9d5771811",
+   "source": "venue552",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "d2e0e6b3c5dfa61335c4",
+   "ai": {
+    "rank": 0.25
+   }
+  },
+  {
+   "title": "Musik für Violine",
+   "start": "2027-01-19T18:00:00+01:00",
+   "venue": "Musikhochschule",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47819476&date=2027-01-19",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "tags geige",
+   "channel": "626",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "c05e8ce2d8521a004b3b",
+   "source": "venue626",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "592f6c2a9f1778eb70c0",
+   "ai": {
+    "rank": 0.362
+   }
+  },
+  {
+   "title": "Musik für Violine",
+   "start": "2027-01-20T18:00:00+01:00",
+   "venue": "Musikhochschule",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47819477&date=2027-01-20",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "tags geige",
+   "channel": "626",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "560aaf17fa70a79ab332",
+   "source": "venue626",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "636ad2cc135df5ecb739",
+   "ai": {
+    "rank": 0.362
+   }
   },
   {
    "title": "XFEST presents: AUTUMN! — Midnight Club Tour 2027",
@@ -19043,6 +21028,29 @@
    ],
    "hash": "19fb31c87089c6f481e2",
    "ai": {}
+  },
+  {
+   "title": "Musizierstunde Fagott",
+   "start": "2027-01-21T17:00:00+01:00",
+   "venue": "Musikhochschule",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47918206&date=2027-01-21",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "",
+   "channel": "626",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "f6ed8ac0e3c3fbf05c20",
+   "source": "venue626",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "c3fd15c96f3600ab15e7",
+   "ai": {
+    "rank": 0.424
+   }
   },
   {
    "title": "Lana Del RAVE: A Prayer for 'Stove'",
@@ -19084,8 +21092,13 @@
     8.75173
    ],
    "hash": "9488fbe403172eba8e8f",
-   "ai": {},
-   "changed": "2026-12-28T07:55:12.373160+01:00"
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {
+    "Spotify": "https://open.spotify.com/artist/4MgKf1MjOXZipoP0Kbv4hi",
+    "YouTube": "https://www.youtube.com/watch?v=h5nasHzbTEY"
+   },
+   "checked": true,
+   "ai": {}
   },
   {
    "title": "Levin Liam",
@@ -19108,6 +21121,52 @@
    "ai": {}
   },
   {
+   "title": "Musik für Fagott",
+   "start": "2027-01-21T20:00:00+01:00",
+   "venue": "Musikhochschule",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47819478&date=2027-01-21",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "",
+   "channel": "626",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "7ba93a28b978cad77e65",
+   "source": "venue626",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "cb25517819fb56df5084",
+   "ai": {
+    "rank": 0.408
+   }
+  },
+  {
+   "title": "Markus Krebs",
+   "start": "2027-01-21T20:00:00+01:00",
+   "venue": "Kolosseum zu Lübeck",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=46707760&date=2027-01-21",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "Das Beste aus 6 Jahren",
+   "channel": "480",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "2af61fe3bbb44204cffa",
+   "source": "venue480",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "01dfa6ab4ba6e2dbe05b",
+   "ai": {
+    "rank": 0.257
+   }
+  },
+  {
    "title": "Urban Club Band",
    "start": "2027-01-21T21:00:00+01:00",
    "venue": "Gibson Club",
@@ -19124,7 +21183,34 @@
    "id": "22c584be344f17a541d2",
    "source": "gibson",
    "geo": null,
-   "hash": "4c3a0426a326d0e25dee"
+   "hash": "4c3a0426a326d0e25dee",
+   "artists": [
+    "Urban Club Band",
+    "DJ Le Alen"
+   ]
+  },
+  {
+   "title": "Gesangsabend",
+   "start": "2027-01-22T18:00:00+01:00",
+   "venue": "Musikhochschule",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47819479&date=2027-01-22",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "",
+   "channel": "626",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "54b204e8724d9be6de8b",
+   "source": "venue626",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "734ae0c26da0646528a0",
+   "ai": {
+    "rank": 0.532
+   }
   },
   {
    "title": "1VERSE",
@@ -19144,8 +21230,16 @@
     8.75173
    ],
    "hash": "91481f362bdea5e909bb",
-   "ai": {},
-   "changed": "2026-12-28T07:55:12.373160+01:00"
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {
+    "Spotify": "https://open.spotify.com/artist/4F9V7425qp8GwTYw3Nq1xS",
+    "YouTube": "https://www.youtube.com/watch?v=fs6SqNi0S6k"
+   },
+   "checked": true,
+   "ai": {
+    "description": "1VERSE ist eine fünfköpfige, internationale K-Pop-Boygroup unter dem Label Singing Beetle, die am 18.",
+    "genre": "Pop"
+   }
   },
   {
    "title": "Catch Your Breath",
@@ -19166,6 +21260,75 @@
    "geo": null,
    "hash": "63a7953c7a13e3f67fe0",
    "ai": {}
+  },
+  {
+   "title": "Stand-up Comedy cu Micutzu, Geo Adrian si George",
+   "start": "2027-01-22T19:00:00+01:00",
+   "venue": "Jahrhunderthalle",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47550052&date=2027-01-22",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "RO ALERT: Atenție, vin urșii! tags comedy",
+   "channel": "3884",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "d56cf8f98e996e005874",
+   "source": "venue3884",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "ca2db0e92749972042fc",
+   "ai": {
+    "rank": 0.247
+   }
+  },
+  {
+   "title": "Hagen Rether - Liebe",
+   "start": "2027-01-22T19:00:00+01:00",
+   "venue": "Kolosseum zu Lübeck",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=44174887&date=2027-01-22",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "Liebe, ab 34.8 € tags kabarett",
+   "channel": "480",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "b394a94b8a8b37e24edd",
+   "source": "venue480",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "58c3c7cb5be9d1e39a57",
+   "ai": {
+    "rank": 0.259
+   }
+  },
+  {
+   "title": "Shen Yun",
+   "start": "2027-01-22T19:30:00+01:00",
+   "venue": "Jahrhunderthalle",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=44818651&date=2027-01-22",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "China vor dem Kommunismus",
+   "channel": "3884",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "8b3734e91574337e8e99",
+   "source": "venue3884",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "794a76320eb772f13437",
+   "ai": {
+    "rank": 0.223
+   }
   },
   {
    "title": "Trinity presents: YAEL NAIM",
@@ -19190,6 +21353,30 @@
    "ai": {}
   },
   {
+   "title": "RasgaRasga - XX - Jubiläumstour 2027",
+   "start": "2027-01-22T21:30:00+01:00",
+   "venue": "Treibsand",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45887496&date=2027-01-22",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "Global Pop, ab 19.7 € tags electro",
+   "channel": "465",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "bde2a672628be5955c99",
+   "source": "venue465",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "702b448da00bd7c44b85",
+   "ai": {
+    "rank": 0.22,
+    "genre": "Pop"
+   }
+  },
+  {
    "title": "Ikkimel Party",
    "start": "2027-01-22T23:00:00+01:00",
    "doors": true,
@@ -19207,10 +21394,13 @@
     8.75173
    ],
    "hash": "2f1f077fe4875f922f3c",
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {},
+   "checked": true,
    "ai": {
-    "description": "Ikkimel Party"
-   },
-   "changed": "2026-12-28T07:55:12.373160+01:00"
+    "description": "💋🔥 Ein Abend voller Eskalation zu Songs von Mama Ikki und Artists mit dem selben vibe.",
+    "genre": "Techno"
+   }
   },
   {
    "title": "The Dead Kennys Party",
@@ -19251,7 +21441,34 @@
    "id": "9b5906e2a1b708ec81aa",
    "source": "gibson",
    "geo": null,
-   "hash": "438fc36e78f43d720b66"
+   "hash": "438fc36e78f43d720b66",
+   "artists": [
+    "Frizzo",
+    "Le Alen",
+    "Ema Koof"
+   ]
+  },
+  {
+   "title": "MOVE PT.1",
+   "url": "https://tanzhaus-west.de/veranstaltungen/move-54/",
+   "start": "2027-01-22T23:00:00+01:00",
+   "genre": "Weitere",
+   "info": "tba.",
+   "tags": "Club",
+   "artists": [],
+   "listen": {},
+   "source": "west",
+   "id": "c496f3760edb429fed77",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Gutleutstraße 294, Frankfurt",
+   "venue": "Tanzhaus West",
+   "hash": "2c981f0b31ef2983a008",
+   "ai": {
+    "description": "Tanzhaus West & Dora Brilliant Gutleutstraße 294 60327 Frankfurt"
+   }
   },
   {
    "title": "BALKANBEATS Berlin meets Paris",
@@ -19275,6 +21492,29 @@
    "hash": "c5d5152cf45c08362fd3",
    "ai": {
     "lineup": "DJ Tagada (BalkanBeats Paris/FR) Robert Soko (BalkanBeats Inc./BA/D)"
+   }
+  },
+  {
+   "title": "Shen Yun",
+   "start": "2027-01-23T14:00:00+01:00",
+   "venue": "Jahrhunderthalle",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=44818652&date=2027-01-23",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "China vor dem Kommunismus",
+   "channel": "3884",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "da68fd16ce0b95ed2d71",
+   "source": "venue3884",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "580e7148a65bbe6ea50f",
+   "ai": {
+    "rank": 0.223
    }
   },
   {
@@ -19320,6 +21560,76 @@
    }
   },
   {
+   "title": "Shen Yun",
+   "start": "2027-01-23T19:00:00+01:00",
+   "venue": "Jahrhunderthalle",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=44818653&date=2027-01-23",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "China vor dem Kommunismus",
+   "channel": "3884",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "255152eb88f3acccd937",
+   "source": "venue3884",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "628069f7d9cfe1c90c80",
+   "ai": {
+    "rank": 0.223
+   }
+  },
+  {
+   "title": "Musical Starlights - Best of Musicals",
+   "start": "2027-01-23T19:30:00+01:00",
+   "venue": "Kolosseum zu Lübeck",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45706512&date=2027-01-23",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "Best of Musicals 2027, ab 39.55 €",
+   "channel": "480",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "d32971d26ba806456f76",
+   "source": "venue480",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "ab865d97556aeb53264d",
+   "ai": {
+    "rank": 0.379
+   }
+  },
+  {
+   "title": "3000Grad on Tour",
+   "start": "2027-01-23T20:30:00+01:00",
+   "venue": "Treibsand",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47741853&date=2027-01-23",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "Techno tags techno",
+   "channel": "465",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "327fd5458c43d528f863",
+   "source": "venue465",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "a75cf1b1ec58b8bf7291",
+   "ai": {
+    "rank": 0.425,
+    "genre": "Techno"
+   }
+  },
+  {
    "title": "MOOD2MOOVE",
    "start": "2027-01-23T21:00:00+01:00",
    "doors": true,
@@ -19359,8 +21669,12 @@
     8.75173
    ],
    "hash": "da5debceab7ff72e5b26",
-   "ai": {},
-   "changed": "2026-12-28T07:55:12.373160+01:00"
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Heat Season Opening 2027 Line up: KLOFAMA NACHTIGALLER KNTRLVRLST B2B GO$PEL CALAMITY & MISHA"
+   }
   },
   {
    "title": "2000er Party",
@@ -19399,7 +21713,57 @@
    "id": "9074ffd1eb53c77ef8d7",
    "source": "gibson",
    "geo": null,
-   "hash": "4ab1116615493f609d99"
+   "hash": "4ab1116615493f609d99",
+   "artists": [
+    "E-Roll",
+    "Le Alen",
+    "Lil Monkey in The Box"
+   ]
+  },
+  {
+   "title": "MOVE PT.2",
+   "url": "https://tanzhaus-west.de/veranstaltungen/move-53/",
+   "start": "2027-01-23T23:00:00+01:00",
+   "genre": "Weitere",
+   "info": "tba.",
+   "tags": "Club",
+   "artists": [],
+   "listen": {},
+   "source": "west",
+   "id": "62e302b4f419d7af9938",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Gutleutstraße 294, Frankfurt",
+   "venue": "Tanzhaus West",
+   "hash": "1f5867410a7ca5b3ebee",
+   "ai": {
+    "description": "Tanzhaus West & Dora Brilliant Gutleutstraße 294 60327 Frankfurt"
+   }
+  },
+  {
+   "title": "Shen Yun",
+   "start": "2027-01-24T15:00:00+01:00",
+   "venue": "Jahrhunderthalle",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=44818654&date=2027-01-24",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "China vor dem Kommunismus",
+   "channel": "3884",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "abea5d889c78477d74c1",
+   "source": "venue3884",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "2dae51a08e8a3329a731",
+   "ai": {
+    "rank": 0.222
+   }
   },
   {
    "title": "Berlin DUB CAFE - The Sunday Sessions",
@@ -19424,6 +21788,29 @@
    "ai": {}
   },
   {
+   "title": "CrimeNight",
+   "start": "2027-01-24T18:00:00+01:00",
+   "venue": "Kolosseum zu Lübeck",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45706513&date=2027-01-24",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "Wahre Verbrechen",
+   "channel": "480",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "82c32da7da1937974eb1",
+   "source": "venue480",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "691438bc39eba3558b2d",
+   "ai": {
+    "rank": 0.308
+   }
+  },
+  {
    "title": "STEVE NORMAN (SPANDAU BALLET) & THE SLEEVZ",
    "start": "2027-01-24T19:00:00+01:00",
    "doors": true,
@@ -19441,8 +21828,15 @@
     8.75173
    ],
    "hash": "440f8fbc38727b6948d2",
-   "ai": {},
-   "changed": "2026-12-28T07:55:12.373160+01:00"
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {
+    "Spotify": "https://open.spotify.com/artist/27XeblHJWBJ90JaaGUk3ho",
+    "YouTube": "https://www.youtube.com/watch?v=QCLTmDTKKnY"
+   },
+   "checked": true,
+   "ai": {
+    "description": "Steve Norman zählt zu den prägenden Musikern der legendären britischen Band Spandau Ballet."
+   }
   },
   {
    "title": "Daniel Luis",
@@ -19465,6 +21859,52 @@
    "ai": {}
   },
   {
+   "title": "CrimeNight",
+   "start": "2027-01-24T20:45:00+01:00",
+   "venue": "Kolosseum zu Lübeck",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45706514&date=2027-01-24",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "Wahre Verbrechen",
+   "channel": "480",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "e63c62b39ef4cd5c8740",
+   "source": "venue480",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "717a22e61611272f5079",
+   "ai": {
+    "rank": 0.308
+   }
+  },
+  {
+   "title": "Monday Shorts",
+   "start": "2027-01-25T19:30:00+01:00",
+   "venue": "Theaterrestaurant Dülfer",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47904689&date=2027-01-25",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "",
+   "channel": "552",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "54c861c6404a2d17363d",
+   "source": "venue552",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "86c7cc5702b5220fdf33",
+   "ai": {
+    "rank": 0.25
+   }
+  },
+  {
    "title": "GET WELL SOON",
    "start": "2027-01-25T20:00:00+01:00",
    "doors": true,
@@ -19482,8 +21922,13 @@
     8.75173
    ],
    "hash": "d5bb5a7db2c6bb7a6ff0",
-   "ai": {},
-   "changed": "2026-12-28T07:55:12.373160+01:00"
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {
+    "Spotify": "https://open.spotify.com/artist/747B3lhFN6MsexRBAdYC9s",
+    "YouTube": "https://www.youtube.com/watch?v=pDsX9FV50vE"
+   },
+   "checked": true,
+   "ai": {}
   },
   {
    "title": "Floor Jansen",
@@ -19526,6 +21971,52 @@
    "ai": {}
   },
   {
+   "title": "Der Norden Singt",
+   "start": "2027-01-26T20:00:00+01:00",
+   "venue": "Kolosseum zu Lübeck",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48160628&date=2027-01-26",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "Der Saal wird zur Bühne!",
+   "channel": "480",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "71f8d218674facd83a7d",
+   "source": "venue480",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "761b39bf165225e385c0",
+   "ai": {
+    "rank": 0.353
+   }
+  },
+  {
+   "title": "Der Norden Singt",
+   "start": "2027-01-27T20:00:00+01:00",
+   "venue": "Kolosseum zu Lübeck",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48160629&date=2027-01-27",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "Der Saal wird zur Bühne!",
+   "channel": "480",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "713beea0b9da0dd239bb",
+   "source": "venue480",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "4f7b71237421d061598d",
+   "ai": {
+    "rank": 0.353
+   }
+  },
+  {
    "title": "ANTIFUCHS",
    "start": "2027-01-28T19:30:00+01:00",
    "doors": true,
@@ -19543,8 +22034,15 @@
     8.75173
    ],
    "hash": "227a81f270b2ce74437a",
-   "ai": {},
-   "changed": "2026-12-28T07:55:12.373160+01:00"
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {
+    "Spotify": "https://open.spotify.com/artist/5cPSq1945RxgQSIHkxp3Jq",
+    "YouTube": "https://www.youtube.com/watch?v=6lnDfVTBYlE"
+   },
+   "checked": true,
+   "ai": {
+    "description": "SCHEIß LEBEN, GUTE SONGS … und damit ist ziemlich gut zusammengefasst, wie sich Antifuchs 2024 durch das Jahr navigiert hat."
+   }
   },
   {
    "title": "CASCADA",
@@ -19564,8 +22062,39 @@
     8.75173
    ],
    "hash": "5b39fda55eba98dce65b",
-   "ai": {},
-   "changed": "2026-12-28T07:55:12.373160+01:00"
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {
+    "Spotify": "https://open.spotify.com/artist/0N0d3kjwdY2h7UVuTdJGfp",
+    "YouTube": "https://www.youtube.com/watch?v=4G6QDNC4jPs"
+   },
+   "checked": true,
+   "ai": {
+    "description": "Seit dem internationalen Durchbruch Mitte der 2000er-Jahre zählt Cascada zu den erfolgreichsten Dance-Pop-Acts Europas und begeistert Millionen Fans rund um den Globus.",
+    "genre": "Pop"
+   }
+  },
+  {
+   "title": "Michael Mittermeier - OLDBOY... sind wir bald da? Preview",
+   "start": "2027-01-28T20:00:00+01:00",
+   "venue": "Kolosseum zu Lübeck",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45016626&date=2027-01-28",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "OLDBOY …sind wir bald da? (Neues Programm), ab 50.35 € tags comedy",
+   "channel": "480",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "c39e248c1a0d7d33cf83",
+   "source": "venue480",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "c4ceb18afe91876089fb",
+   "ai": {
+    "rank": 0.24
+   }
   },
   {
    "title": "TOURING",
@@ -19609,6 +22138,30 @@
    "hash": "1e37e71659134a0cf60e"
   },
   {
+   "title": "Barry White Tribute Show by Tony Davis and Orchestra",
+   "start": "2027-01-29T16:00:00+01:00",
+   "venue": "Kolosseum zu Lübeck",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=44174889&date=2027-01-29",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "by Tony Davis, ab 39.5 € tags soul",
+   "channel": "480",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "2f4a83aa2ca8dce31134",
+   "source": "venue480",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "fdf0f9dc0f0f71e1f537",
+   "ai": {
+    "rank": 0.366,
+    "genre": "Soul"
+   }
+  },
+  {
    "title": "TRICKY",
    "start": "2027-01-29T20:00:00+01:00",
    "doors": true,
@@ -19626,8 +22179,16 @@
     8.75173
    ],
    "hash": "5c8dc9bc42205695e705",
-   "ai": {},
-   "changed": "2026-12-28T07:55:12.373160+01:00"
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {
+    "Spotify": "https://open.spotify.com/artist/6hhA8TKRNryM8FNzqCqdDO",
+    "YouTube": "https://www.youtube.com/watch?v=E3R_3h6zQEs"
+   },
+   "checked": true,
+   "ai": {
+    "description": "Mit seiner unverwechselbaren Stimme und einem Sound zwischen Trip-Hop, Dub, Rock und elektronischer Musik schafft er eine intensive Atmosphäre, die auch live ihren ganz eigenen Sog entwickelt.",
+    "genre": "Rock"
+   }
   },
   {
    "title": "Dave Hause & The Mermaid",
@@ -19670,6 +22231,29 @@
    "ai": {}
   },
   {
+   "title": "Toxic Frogs",
+   "start": "2027-01-29T20:00:00+01:00",
+   "venue": "Treibsand",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47925826&date=2027-01-29",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "Female Celtic PunkRock, 17€",
+   "channel": "465",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "7631e55056555c7ca4eb",
+   "source": "venue465",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "f5deacd881e5889e99c4",
+   "ai": {
+    "rank": 0.081
+   }
+  },
+  {
    "title": "BEARDYMAN",
    "start": "2027-01-29T20:30:00+01:00",
    "doors": false,
@@ -19692,6 +22276,30 @@
    "ai": {}
   },
   {
+   "title": "Barry White Tribute Show by Tony Davis and Orchestra",
+   "start": "2027-01-29T20:30:00+01:00",
+   "venue": "Kolosseum zu Lübeck",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=44174888&date=2027-01-29",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "by Tony Davis, ab 39.5 € tags soul",
+   "channel": "480",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "b669fc89116fd5347dfa",
+   "source": "venue480",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "0edf2d10700d0653d103",
+   "ai": {
+    "rank": 0.366,
+    "genre": "Soul"
+   }
+  },
+  {
    "title": "MUSICAL RAVE PARTY",
    "start": "2027-01-29T23:00:00+01:00",
    "doors": true,
@@ -19709,10 +22317,13 @@
     8.75173
    ],
    "hash": "3ba7613818a9f1f88718",
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {},
+   "checked": true,
    "ai": {
-    "lineup": "MUSICAL RAVE PARTY"
-   },
-   "changed": "2026-12-28T07:55:12.373160+01:00"
+    "description": "Broadway-Banger, Sing-Alongs & Dancefloor-Energy!",
+    "genre": "Techno"
+   }
   },
   {
    "title": "MoreCore",
@@ -19751,7 +22362,34 @@
    "id": "ebc6e1b904babe1a9e2f",
    "source": "gibson",
    "geo": null,
-   "hash": "7a1279c90745d046f767"
+   "hash": "7a1279c90745d046f767",
+   "artists": [
+    "Carter",
+    "O'Nit",
+    "Le Alen"
+   ]
+  },
+  {
+   "title": "APEX",
+   "url": "https://tanzhaus-west.de/veranstaltungen/rawk-50/",
+   "start": "2027-01-29T23:00:00+01:00",
+   "genre": "Weitere",
+   "info": "tba.",
+   "tags": "Club",
+   "artists": [],
+   "listen": {},
+   "source": "west",
+   "id": "4fe1937da48ef17517fb",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Gutleutstraße 294, Frankfurt",
+   "venue": "Tanzhaus West",
+   "hash": "40042173fcc072157ed1",
+   "ai": {
+    "description": "Tanzhaus West & Dora Brilliant Gutleutstraße 294 60327 Frankfurt"
+   }
   },
   {
    "title": "GIMME GIMME PARTY",
@@ -19796,6 +22434,29 @@
    "ai": {}
   },
   {
+   "title": "Aggregat",
+   "start": "2027-01-30T20:00:00+01:00",
+   "venue": "Treibsand",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48120285&date=2027-01-30",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "support DJ JayJayLove, 15€",
+   "channel": "465",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "f8a18ed7cd729f8b832a",
+   "source": "venue465",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "7a43457b62659f866af2",
+   "ai": {
+    "rank": 0.325
+   }
+  },
+  {
    "title": "WE ARE TOGETHER: HEAT X DJ TÖRKE, LOKIMITDERMASKE & HARDWICK",
    "start": "2027-01-30T23:00:00+01:00",
    "doors": true,
@@ -19813,11 +22474,12 @@
     8.75173
    ],
    "hash": "26c3d5f06ac96a32a854",
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {},
+   "checked": true,
    "ai": {
-    "genre": "Elektronik",
-    "lineup": "WE ARE TOGETHER: HEAT X DJ TÖRKE, LOKIMITDERMASKE & HARDWICK"
-   },
-   "changed": "2026-12-28T07:55:12.373160+01:00"
+    "description": "Line Up: DJ TÖRKE LOKIMITDERMASKE HARDWICK Special Guest: KOTORRI LUKE MADNESS JOZH"
+   }
   },
   {
    "title": "Just Mainscream",
@@ -19856,7 +22518,47 @@
    "id": "874702d38d8ca407a14b",
    "source": "gibson",
    "geo": null,
-   "hash": "ea9ff8e6a3ab4a5ffa24"
+   "hash": "ea9ff8e6a3ab4a5ffa24",
+   "artists": [
+    "Oli Roventa",
+    "Le Alen",
+    "Flowdown in The Box"
+   ]
+  },
+  {
+   "title": "BERLINER NAECHTE",
+   "url": "https://tanzhaus-west.de/veranstaltungen/berliner-naechte-27/",
+   "start": "2027-01-30T23:00:00+01:00",
+   "genre": "Weitere",
+   "info": "REBELLION DER TRÄUMER* SHOWCASE",
+   "tags": "Club",
+   "artists": [
+    "Anna Reinhard",
+    "Atric",
+    "Bait & Switch",
+    "Carlo Bonanza",
+    "Ele Luz",
+    "ELSA",
+    "felix b2b Cuenni",
+    "Horst Haller",
+    "niCOlodeon b2b Francesco Framor",
+    "Nina Hepburn",
+    "Otis"
+   ],
+   "listen": {},
+   "source": "west",
+   "id": "05f22725aea5ef4081d7",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Gutleutstraße 294, Frankfurt",
+   "venue": "Tanzhaus West",
+   "hash": "13124bc4bc4140691b7f",
+   "ai": {
+    "description": "Tanzhaus West & Dora Brilliant Gutleutstraße 294 60327 Frankfurt Tradition & Rebellion!",
+    "lineup": "Anna Reinhard · Atric · Bait & Switch · Carlo Bonanza · Ele Luz · ELSA · felix b2b Cuenni · Horst Haller · niCOlodeon b2b Francesco Framor · Nina Hepburn · Otis"
+   }
   },
   {
    "title": "Recycle: CLASSIX",
@@ -19914,6 +22616,53 @@
    "hash": "10639f5a77884304baf9"
   },
   {
+   "title": "Rock.Pop.Platt.",
+   "start": "2027-01-31T15:30:00+01:00",
+   "venue": "Kolosseum zu Lübeck",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45016627&date=2027-01-31",
+   "genre": "Rock",
+   "tags": "konzert",
+   "info": "Eine plattdeutsche Revue mit Ohrwurmgarantie tags pop , rock , funk",
+   "channel": "480",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "bac3d38e490ccf8fb492",
+   "source": "venue480",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "0652a023bbf7d24c4c59",
+   "ai": {
+    "rank": 0.393,
+    "genre": "Pop"
+   }
+  },
+  {
+   "title": "Lapskaos",
+   "start": "2027-01-31T18:30:00+01:00",
+   "venue": "Theaterrestaurant Dülfer",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47822108&date=2027-01-31",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "",
+   "channel": "552",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "0d9f38e60f912f879b4c",
+   "source": "venue552",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "4a9cc9db8a25f67e9cbc",
+   "ai": {
+    "rank": 0.386
+   }
+  },
+  {
    "title": "MOCKY AND FRIENDS – LA Meets Berlin Jam with Special Guest: NIA ANDREWS",
    "start": "2027-01-31T20:30:00+01:00",
    "doors": false,
@@ -19936,6 +22685,53 @@
    "ai": {}
   },
   {
+   "title": "Monday Shorts",
+   "start": "2027-02-01T18:30:00+01:00",
+   "venue": "Theaterrestaurant Dülfer",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48286807&date=2027-02-01",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "",
+   "channel": "552",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "e37de0ebca8f4d7f23ad",
+   "source": "venue552",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "7ab63827da674d566a21",
+   "ai": {
+    "rank": 0.25
+   }
+  },
+  {
+   "title": "Barry White Tribute Show by Tony Davis and Orchestra",
+   "start": "2027-02-01T20:00:00+01:00",
+   "venue": "Kolosseum zu Lübeck",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45385370&date=2027-02-01",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "by Tony Davis, ab 39.5 € tags soul",
+   "channel": "480",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "488657e96c81e8249393",
+   "source": "venue480",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "e1676fe36e68b41a94ed",
+   "ai": {
+    "rank": 0.366,
+    "genre": "Soul"
+   }
+  },
+  {
    "title": "CAROLINA DESLANDES",
    "start": "2027-02-02T20:00:00+01:00",
    "doors": true,
@@ -19953,8 +22749,15 @@
     8.75173
    ],
    "hash": "be5b26734deaba6554d9",
-   "ai": {},
-   "changed": "2026-12-28T07:55:12.373160+01:00"
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {
+    "Spotify": "https://open.spotify.com/artist/6xolQjWFT24ykWke55u9fU",
+    "YouTube": "https://www.youtube.com/watch?v=ZsnxR2MEIVU"
+   },
+   "checked": true,
+   "ai": {
+    "description": "Carolina Deslandes ist eine der bedeutendsten Künstlerinnen der aktuellen Generation portugiesischer Sängerinnen und Songwriterinnen."
+   }
   },
   {
    "title": "SYSTEM OLYMPIA",
@@ -19998,8 +22801,15 @@
     8.75173
    ],
    "hash": "b3416be9d8237ea372b0",
-   "ai": {},
-   "changed": "2026-12-28T07:55:12.373160+01:00"
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {
+    "Spotify": "https://open.spotify.com/artist/3TOydtHug7dBEddnhGvsJt",
+    "YouTube": "https://www.youtube.com/watch?v=uYYH0Zz-gpA"
+   },
+   "checked": true,
+   "ai": {
+    "description": "Seit Sommer 2026 meldet sich der Künstler mit den Singles «Alles», «Do It»,«Aspen» und «Kill Bill» feat."
+   }
   },
   {
    "title": "STILL TALK x CATAPULTS",
@@ -20020,6 +22830,52 @@
    "geo": null,
    "hash": "820aeeb6908ac0748bfe",
    "ai": {}
+  },
+  {
+   "title": "BORA - AUF NACH BORA BORA - ALL INCLUSIVE (Das neue Programm)",
+   "start": "2027-02-03T20:00:00+01:00",
+   "venue": "Kolosseum zu Lübeck",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=44174890&date=2027-02-03",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "Auf nach Bora Bora",
+   "channel": "480",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "78761530d06892905b24",
+   "source": "venue480",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "8c39c48f67cf0a32ceb4",
+   "ai": {
+    "rank": 0.266
+   }
+  },
+  {
+   "title": "Eine kulinarische Reise in fünf Akten",
+   "start": "2027-02-04T18:30:00+01:00",
+   "venue": "Theaterrestaurant Dülfer",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48286902&date=2027-02-04",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "",
+   "channel": "552",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "433dab1e865c99318e50",
+   "source": "venue552",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "9a922a9923c775a98b10",
+   "ai": {
+    "rank": 0.323
+   }
   },
   {
    "title": "YU",
@@ -20059,8 +22915,10 @@
     8.75173
    ],
    "hash": "a87e11210897ba8c66c1",
-   "ai": {},
-   "changed": "2026-12-28T07:55:12.373160+01:00"
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {},
+   "checked": true,
+   "ai": {}
   },
   {
    "title": "Lemony Rug",
@@ -20124,8 +22982,14 @@
     8.75173
    ],
    "hash": "41052678fcc075feff64",
-   "ai": {},
-   "changed": "2026-12-28T07:55:12.373160+01:00"
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {
+    "YouTube": "https://www.youtube.com/watch?v=q3_-ohNzwSI"
+   },
+   "checked": true,
+   "ai": {
+    "description": "Wer die Diskografie von Mother’s Cake betrachtet, blickt nicht auf eine Aneinanderreihung von Alben, sondern auf eine ständige Metamorphose, ein unermüdliches Ringen um die Wahrheit im Klang."
+   }
   },
   {
    "title": "Urban Club Band",
@@ -20144,7 +23008,34 @@
    "id": "66f9411af7ff96e1826f",
    "source": "gibson",
    "geo": null,
-   "hash": "2a570e74403d9e81e00b"
+   "hash": "2a570e74403d9e81e00b",
+   "artists": [
+    "Urban Club Band",
+    "DJ E-Roll"
+   ]
+  },
+  {
+   "title": "Marġot Erkner + Trigger Kid & The Ending Man",
+   "start": "2027-02-05T20:00:00+01:00",
+   "venue": "Treibsand",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45807860&date=2027-02-05",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "Doppelkonzert!, 17€",
+   "channel": "465",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "ecb8ac74f5a14df42e3e",
+   "source": "venue465",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "d1b20e1973f3a8fdf45e",
+   "ai": {
+    "rank": 0.29
+   }
   },
   {
    "title": "OMASTA",
@@ -20247,7 +23138,34 @@
    "id": "68875351dee40a817e38",
    "source": "gibson",
    "geo": null,
-   "hash": "1cc570fa5b2250181548"
+   "hash": "1cc570fa5b2250181548",
+   "artists": [
+    "O´Nit",
+    "Le Alen",
+    "Ema Koof"
+   ]
+  },
+  {
+   "title": "KUDDELMUDDEL",
+   "url": "https://tanzhaus-west.de/veranstaltungen/kuddelmuddel-9/",
+   "start": "2027-02-05T23:00:00+01:00",
+   "genre": "Weitere",
+   "info": "tba.",
+   "tags": "Club",
+   "artists": [],
+   "listen": {},
+   "source": "west",
+   "id": "7d58444c2b7c9c4cf630",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Gutleutstraße 294, Frankfurt",
+   "venue": "Tanzhaus West",
+   "hash": "b11fb586a90194863dc6",
+   "ai": {
+    "description": "Tanzhaus West & Dora Brilliant Gutleutstraße 294 60327 Frankfurt"
+   }
   },
   {
    "title": "YONAKA",
@@ -20292,6 +23210,29 @@
    "ai": {}
   },
   {
+   "title": "Gelée",
+   "start": "2027-02-06T20:30:00+01:00",
+   "venue": "Treibsand",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=46796593&date=2027-02-06",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "Pietro Gelantina und Disko Rimano Eterno, 14€ tags 80er",
+   "channel": "465",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "ae14582031e85526fbaa",
+   "source": "venue465",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "7d5f47684e51cadf69dd",
+   "ai": {
+    "rank": 0.42
+   }
+  },
+  {
    "title": "Frankfurt Helau!",
    "start": "2027-02-06T22:00:00+01:00",
    "venue": "Batschkapp",
@@ -20328,7 +23269,12 @@
    "id": "f0753eea067d019e40af",
    "source": "gibson",
    "geo": null,
-   "hash": "722ad8383e461770dc86"
+   "hash": "722ad8383e461770dc86",
+   "artists": [
+    "DJ Le Alen",
+    "DJ E-Roll",
+    "The Box: Flowdown"
+   ]
   },
   {
    "title": "15 YEARS ONE NIGHT FOR DILLA",
@@ -20355,6 +23301,29 @@
    }
   },
   {
+   "title": "Lapskaos",
+   "start": "2027-02-07T18:30:00+01:00",
+   "venue": "Theaterrestaurant Dülfer",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48286823&date=2027-02-07",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "",
+   "channel": "552",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "25fe3ff338e56f3fb510",
+   "source": "venue552",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "e277fa8b4f0495e6c4d4",
+   "ai": {
+    "rank": 0.386
+   }
+  },
+  {
    "title": "SiM",
    "start": "2027-02-07T20:00:00+01:00",
    "venue": "Batschkapp",
@@ -20373,6 +23342,29 @@
    "geo": null,
    "hash": "812cb83d77e5aaa8276b",
    "ai": {}
+  },
+  {
+   "title": "Monday Shorts",
+   "start": "2027-02-08T18:30:00+01:00",
+   "venue": "Theaterrestaurant Dülfer",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48286808&date=2027-02-08",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "",
+   "channel": "552",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "29b07af4f575c9455754",
+   "source": "venue552",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "c446dfce6b4d3e37bef5",
+   "ai": {
+    "rank": 0.25
+   }
   },
   {
    "title": "Enslaved & Solstafir",
@@ -20543,6 +23535,30 @@
    "ai": {}
   },
   {
+   "title": "Vanja Sky",
+   "start": "2027-02-12T20:00:00+01:00",
+   "venue": "Treibsand",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47056462&date=2027-02-12",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "Blues Rock, Classic Rock, 23€ tags rock , blues",
+   "channel": "465",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "73033fad325f5db895bc",
+   "source": "venue465",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "4f8452e7b5667841249c",
+   "ai": {
+    "rank": 0.287,
+    "genre": "Rock"
+   }
+  },
+  {
    "title": "Old but Gold Ü30 Hip Hop Party",
    "start": "2027-02-12T22:00:00+01:00",
    "venue": "Batschkapp",
@@ -20644,6 +23660,29 @@
    "ai": {}
   },
   {
+   "title": "Gute Stube #3",
+   "start": "2027-02-13T21:00:00+01:00",
+   "venue": "Treibsand",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48203331&date=2027-02-13",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "save the date",
+   "channel": "465",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "5121a214e23762dfd895",
+   "source": "venue465",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "e1a62bcde05e4a0f2ba5",
+   "ai": {
+    "rank": 0.292
+   }
+  },
+  {
    "title": "Mega Single Party",
    "start": "2027-02-13T22:00:00+01:00",
    "venue": "Batschkapp",
@@ -20722,6 +23761,29 @@
    "geo": null,
    "hash": "c6e5db3e03888a3e1453",
    "ai": {}
+  },
+  {
+   "title": "Monday Shorts",
+   "start": "2027-02-15T19:30:00+01:00",
+   "venue": "Theaterrestaurant Dülfer",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48286809&date=2027-02-15",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "",
+   "channel": "552",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "abd3f3dd8a4ecb8e096f",
+   "source": "venue552",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "cc179bace7417acb5658",
+   "ai": {
+    "rank": 0.25
+   }
   },
   {
    "title": "Mick Flannery",
@@ -20868,6 +23930,53 @@
    }
   },
   {
+   "title": "SKAMPIDA",
+   "start": "2027-02-19T20:00:00+01:00",
+   "venue": "Treibsand",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48019686&date=2027-02-19",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "LatinRock & SkaPunk, 17€ tags rock , punk , ska",
+   "channel": "465",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "8942fc544e65f2fef5e3",
+   "source": "venue465",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "28e5d128773155ac92eb",
+   "ai": {
+    "rank": 0.228,
+    "genre": "Punk"
+   }
+  },
+  {
+   "title": "Jerry Weldon Quartet",
+   "start": "2027-02-19T21:30:00+01:00",
+   "venue": "Jazzkeller",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=44340026&date=2027-02-19",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "",
+   "channel": "23069",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "6c4ae4db064449027499",
+   "source": "venue23069",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "cfa04827669c3a90f99e",
+   "ai": {
+    "rank": 0.509
+   }
+  },
+  {
    "title": "IVY LAB - Farewell Tour",
    "start": "2027-02-19T23:59:00+01:00",
    "doors": true,
@@ -20933,6 +24042,111 @@
    "ai": {}
   },
   {
+   "title": "MENSCH & MASCHINE",
+   "url": "https://tanzhaus-west.de/veranstaltungen/mensch-maschine/",
+   "start": "2027-02-20T20:00:00+01:00",
+   "genre": "Elektronik",
+   "info": "Die audiovisuelle Live-Show von Patrik Berg",
+   "tags": "Club",
+   "artists": [],
+   "listen": {},
+   "source": "west",
+   "id": "d54fc8265768f70ab067",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Gutleutstraße 294, Frankfurt",
+   "venue": "Tanzhaus West",
+   "hash": "48771d2f05474408edfe",
+   "ai": {
+    "description": "Tanzhaus West & Dora Brilliant Gutleutstraße 294 60327 Frankfurt Köln war die Initialisierung."
+   }
+  },
+  {
+   "title": "Lapskaos",
+   "start": "2027-02-20T20:00:00+01:00",
+   "venue": "Theaterrestaurant Dülfer",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48286824&date=2027-02-20",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "",
+   "channel": "552",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "c58fe090141d78dce523",
+   "source": "venue552",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "8901afb2d40a07412180",
+   "ai": {
+    "rank": 0.386
+   }
+  },
+  {
+   "title": "THE HIRSCH EFFEKT - Live in Lübeck",
+   "start": "2027-02-20T20:00:00+01:00",
+   "venue": "Treibsand",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45632036&date=2027-02-20",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "1 Night - 2 Sets, ab 29.45 €",
+   "channel": "465",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "abd017c051323025c59b",
+   "source": "venue465",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "4081a1ee395486d6f7c6",
+   "ai": {
+    "rank": 0.347
+   }
+  },
+  {
+   "title": "COLOURS",
+   "url": "https://tanzhaus-west.de/veranstaltungen/colours-41/",
+   "start": "2027-02-20T23:00:00+01:00",
+   "genre": "Elektronik",
+   "info": "mit Mark Dekoda, Sylvie Miles,Nic Lorenz, Ginger",
+   "tags": "Club",
+   "artists": [
+    "Mark Dekoda",
+    "Sylvie Miles",
+    "Daryl Johnson",
+    "Flo Circus",
+    "Ginger",
+    "La Medica",
+    "LWYR",
+    "Mano Lorenzo",
+    "Nic Lorenz",
+    "Randandi",
+    "Tom Schön",
+    "Who Cares",
+    "Yannick Möbius"
+   ],
+   "listen": {},
+   "source": "west",
+   "id": "28bd92a29cc5ead999a9",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Gutleutstraße 294, Frankfurt",
+   "venue": "Tanzhaus West",
+   "hash": "70a555a5b53d516730d0",
+   "ai": {
+    "description": "Mit Bassgeflüster sowie den Residents und Local Artists erwartet die Gäste eine abwechslungsreiche Nacht im Tanzhaus West.",
+    "lineup": "Mark Dekoda · Sylvie Miles · Daryl Johnson · Flo Circus · Ginger · La Medica · LWYR · Mano Lorenzo · Nic Lorenz · Randandi · Tom Schön · Who Cares · Yannick Möbius"
+   }
+  },
+  {
    "title": "Lost Society & HOKKA",
    "start": "2027-02-21T18:40:00+01:00",
    "venue": "Nachtleben",
@@ -20993,6 +24207,29 @@
    ],
    "hash": "20d40747b14cb1e7a332",
    "ai": {}
+  },
+  {
+   "title": "Monday Shorts",
+   "start": "2027-02-22T19:30:00+01:00",
+   "venue": "Theaterrestaurant Dülfer",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48286810&date=2027-02-22",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "",
+   "channel": "552",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "f023bec657b05e2722dc",
+   "source": "venue552",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "98b8f674cf5b1682daa9",
+   "ai": {
+    "rank": 0.25
+   }
   },
   {
    "title": "Keywest",
@@ -21139,6 +24376,29 @@
    "ai": {}
   },
   {
+   "title": "Theatre du Pain",
+   "start": "2027-02-26T20:00:00+01:00",
+   "venue": "Treibsand",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=46079610&date=2027-02-26",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "Theater, 20€",
+   "channel": "465",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "82510d38c81700db65f6",
+   "source": "venue465",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "547f2440bbc7a1e1671a",
+   "ai": {
+    "rank": 0.307
+   }
+  },
+  {
    "title": "DRAMA",
    "start": "2027-02-26T20:30:00+01:00",
    "doors": false,
@@ -21265,6 +24525,30 @@
    "geo": null,
    "hash": "62a01460592e7fd58bae",
    "ai": {}
+  },
+  {
+   "title": "DRITTE WAHL - LIVE",
+   "start": "2027-02-28T20:00:00+01:00",
+   "venue": "Treibsand",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=46886117&date=2027-02-28",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "special guest tags punk",
+   "channel": "465",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "36e104c0608f6f598f84",
+   "source": "venue465",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "15a678d42993029f9432",
+   "ai": {
+    "rank": 0.347,
+    "genre": "Punk"
+   }
   },
   {
    "title": "Raum & Zeit",
@@ -21509,6 +24793,30 @@
    "hash": "01291421934b95348cd3",
    "ai": {
     "lineup": "Prezident & Jay Baez (Whiskeyrap/D)"
+   }
+  },
+  {
+   "title": "BUTTERWEGGE & MUUSKE",
+   "start": "2027-03-06T20:00:00+01:00",
+   "venue": "Treibsand",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=46622722&date=2027-03-06",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "25€ tags pop , punk",
+   "channel": "465",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "c25f525d6fcbafa93c55",
+   "source": "venue465",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "3b388ab128f931971701",
+   "ai": {
+    "rank": 0.265,
+    "genre": "Punk"
    }
   },
   {
@@ -21784,7 +25092,10 @@
    "id": "81c7b8ff3a7b0b34f6af",
    "source": "batsch",
    "geo": null,
-   "hash": "98556a7428f27a861671"
+   "hash": "98556a7428f27a861671",
+   "ai": {
+    "description": "Dea Matrona Hate That I Care EU Tour 2027"
+   }
   },
   {
    "title": "Trinity presents: JORGE VERCILLO",
@@ -21825,7 +25136,8 @@
    "id": "858ab9109b34736393cb",
    "source": "batsch",
    "geo": null,
-   "hash": "ba81b2db22bd6aba0e9b"
+   "hash": "ba81b2db22bd6aba0e9b",
+   "ai": {}
   },
   {
    "title": "PA Sports",
@@ -21844,7 +25156,8 @@
    "id": "549b4de8d479e1dc4b70",
    "source": "batsch",
    "geo": null,
-   "hash": "2985fcfcbb22195510fd"
+   "hash": "2985fcfcbb22195510fd",
+   "ai": {}
   },
   {
    "title": "1. FC Union Berlin – SC Freiburg",
@@ -21876,7 +25189,8 @@
    "id": "f21043afe1bc161cc471",
    "source": "batsch",
    "geo": null,
-   "hash": "19e85891fbae6bfa974a"
+   "hash": "19e85891fbae6bfa974a",
+   "ai": {}
   },
   {
    "title": "WYNGS",
@@ -21895,7 +25209,8 @@
    "id": "e7e90789f93e016108b7",
    "source": "batsch",
    "geo": null,
-   "hash": "9598b1c5f0625fcba913"
+   "hash": "9598b1c5f0625fcba913",
+   "ai": {}
   },
   {
    "title": "ORCHESTRA BAOBAB",
@@ -21936,7 +25251,8 @@
    "id": "3fb052f484541d5242e3",
    "source": "batsch",
    "geo": null,
-   "hash": "75db99f53f0d5b49f075"
+   "hash": "75db99f53f0d5b49f075",
+   "ai": {}
   },
   {
    "title": "The Green Goblins",
@@ -21955,7 +25271,8 @@
    "id": "d42203e041bf9dfae74e",
    "source": "batsch",
    "geo": null,
-   "hash": "e6fd19612788457d6ffa"
+   "hash": "e6fd19612788457d6ffa",
+   "ai": {}
   },
   {
    "title": "KUF invites DAMIAN DALLA TORRE, OH NO NOH & COLLECTIF WOKLONI",
@@ -21998,7 +25315,8 @@
    "id": "5678c034190942c474cf",
    "source": "batsch",
    "geo": null,
-   "hash": "8ea098ef3e5ec0ad548d"
+   "hash": "8ea098ef3e5ec0ad548d",
+   "ai": {}
   },
   {
    "title": "KAHRAMAN DENIZ",
@@ -22017,7 +25335,8 @@
    "id": "e1210618eac76781e95b",
    "source": "batsch",
    "geo": null,
-   "hash": "0c2b33343b3ea6a2dcfc"
+   "hash": "0c2b33343b3ea6a2dcfc",
+   "ai": {}
   },
   {
    "title": "SYD MATTERS",
@@ -22058,7 +25377,10 @@
    "id": "a0c6e99a9fd6d853f718",
    "source": "batsch",
    "geo": null,
-   "hash": "16bca98114041f0ab8e5"
+   "hash": "16bca98114041f0ab8e5",
+   "ai": {
+    "description": "MORGAN WALLEN TRIBUTE UK EUROPEAN TOUR 2027"
+   }
   },
   {
    "title": "G SESSIONS - 360 ° (Live) Show ft. KAGAMI, SEDRIC PERRY & Guests",
@@ -22099,7 +25421,8 @@
    "id": "6ba4632077e3c578d5fd",
    "source": "batsch",
    "geo": null,
-   "hash": "0304acbc732666d7ef9f"
+   "hash": "0304acbc732666d7ef9f",
+   "ai": {}
   },
   {
    "title": "MR. SCRUFF + MOE.",
@@ -22140,7 +25463,10 @@
    "id": "4c27f2af44c87a8f80d7",
    "source": "batsch",
    "geo": null,
-   "hash": "da9fc0e811837e8ee0f8"
+   "hash": "da9fc0e811837e8ee0f8",
+   "ai": {
+    "genre": "Klassik"
+   }
   },
   {
    "title": "Flash Forward",
@@ -22159,7 +25485,8 @@
    "id": "496bbc61ca9b56d4df1b",
    "source": "batsch",
    "geo": null,
-   "hash": "06b043493b0563bebb57"
+   "hash": "06b043493b0563bebb57",
+   "ai": {}
   },
   {
    "title": "Bosca",
@@ -22178,7 +25505,32 @@
    "id": "b1f84bab641ccd513cf9",
    "source": "batsch",
    "geo": null,
-   "hash": "992e96e518699492fff5"
+   "hash": "992e96e518699492fff5",
+   "ai": {}
+  },
+  {
+   "title": "Lokalzeit",
+   "start": "2027-03-20T19:30:00+01:00",
+   "venue": "Treibsand",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45205061&date=2027-03-20",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "tags rock , funk , punk , hip-hop , indie",
+   "channel": "465",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "7ae56f74bcbafecc7cc9",
+   "source": "venue465",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "70d203f9ceb4576ad86a",
+   "ai": {
+    "rank": 0.271,
+    "genre": "Punk"
+   }
   },
   {
    "title": "RAP ÜBER HASS - DIE PARTY!",
@@ -22197,7 +25549,8 @@
    "id": "69921e47c40c8fb0fbea",
    "source": "batsch",
    "geo": null,
-   "hash": "1ab0f00249b4723b48b1"
+   "hash": "1ab0f00249b4723b48b1",
+   "ai": {}
   },
   {
    "title": "The Dead Daisies featuring Kelly Hansen",
@@ -22216,7 +25569,10 @@
    "id": "ae414c33e67fa3ddfaaf",
    "source": "batsch",
    "geo": null,
-   "hash": "2d99de1e98dc975615e6"
+   "hash": "2d99de1e98dc975615e6",
+   "ai": {
+    "description": "The Dead Daisies featuring Kelly Hansen Spring EU/UK Tour 2027"
+   }
   },
   {
    "title": "Girls Under Glass",
@@ -22235,7 +25591,8 @@
    "id": "8608aa40e322aec83b05",
    "source": "batsch",
    "geo": null,
-   "hash": "a3d8dc2c9e54441e083a"
+   "hash": "a3d8dc2c9e54441e083a",
+   "ai": {}
   },
   {
    "title": "Mallory Knox",
@@ -22254,7 +25611,8 @@
    "id": "e149015641bbb895efe1",
    "source": "batsch",
    "geo": null,
-   "hash": "8626593ccad1a2fef39a"
+   "hash": "8626593ccad1a2fef39a",
+   "ai": {}
   },
   {
    "title": "SILICA GEL",
@@ -22273,7 +25631,8 @@
    "id": "116a0fa342e81004a9a6",
    "source": "batsch",
    "geo": null,
-   "hash": "6d547eb05e1e2cffe5fd"
+   "hash": "6d547eb05e1e2cffe5fd",
+   "ai": {}
   },
   {
    "title": "Wa22ermann",
@@ -22292,7 +25651,8 @@
    "id": "c95fa9cf3adfffbc4b67",
    "source": "batsch",
    "geo": null,
-   "hash": "260374b6ba34b39883e4"
+   "hash": "260374b6ba34b39883e4",
+   "ai": {}
   },
   {
    "title": "JOHN CARROLL KIRBY - Piano Works Europe Tour 2027",
@@ -22333,7 +25693,10 @@
    "id": "ba3ca60e64f1afb15fdc",
    "source": "batsch",
    "geo": null,
-   "hash": "537f4b68eb4192c80640"
+   "hash": "537f4b68eb4192c80640",
+   "ai": {
+    "description": "Alex im Westerland Die Toten Hosen / Die Ärzte Tribute"
+   }
   },
   {
    "title": "DUMAN",
@@ -22352,7 +25715,8 @@
    "id": "d9858bea9404905657f6",
    "source": "batsch",
    "geo": null,
-   "hash": "117ae60970f405626de3"
+   "hash": "117ae60970f405626de3",
+   "ai": {}
   },
   {
    "title": "Iluka",
@@ -22371,7 +25735,8 @@
    "id": "c40354ad625d35c71ff4",
    "source": "batsch",
    "geo": null,
-   "hash": "f9367007327665940119"
+   "hash": "f9367007327665940119",
+   "ai": {}
   },
   {
    "title": "TESTOSTERONE",
@@ -22412,7 +25777,8 @@
    "id": "5d1eb86bfa25c6cb6327",
    "source": "batsch",
    "geo": null,
-   "hash": "6f2a2a5eac8c1f068234"
+   "hash": "6f2a2a5eac8c1f068234",
+   "ai": {}
   },
   {
    "title": "UNSHAVED - Easter Edition",
@@ -22453,7 +25819,11 @@
    "id": "8fc7836fed9ca72e7628",
    "source": "batsch",
    "geo": null,
-   "hash": "fca8ac4c96ee99dfc9a6"
+   "hash": "fca8ac4c96ee99dfc9a6",
+   "ai": {
+    "description": "K-Pop Showdown The Ultimate Tribute Show",
+    "genre": "Pop"
+   }
   },
   {
    "title": "Gondwana Records Presents: JACK WYLLIE + PHI-PSONICS",
@@ -22516,7 +25886,8 @@
    "id": "9a73288ec49f339eecff",
    "source": "batsch",
    "geo": null,
-   "hash": "0f51e376a02ccabad4cd"
+   "hash": "0f51e376a02ccabad4cd",
+   "ai": {}
   },
   {
    "title": "Liser",
@@ -22535,7 +25906,8 @@
    "id": "e4fef57c8168e4cc5c80",
    "source": "batsch",
    "geo": null,
-   "hash": "0ec47c2a742b9d2ca363"
+   "hash": "0ec47c2a742b9d2ca363",
+   "ai": {}
   },
   {
    "title": "The Pineapple Thief",
@@ -22554,7 +25926,10 @@
    "id": "12e688fed4f3bb965e5c",
    "source": "batsch",
    "geo": null,
-   "hash": "9f9292efb923d35a75a4"
+   "hash": "9f9292efb923d35a75a4",
+   "ai": {
+    "description": "The Pineapple Thief Far and Wide - European Tour 2027"
+   }
   },
   {
    "title": "SAINT CITY ORCHESTRA",
@@ -22573,7 +25948,8 @@
    "id": "f39ebcadb1639059ea0e",
    "source": "batsch",
    "geo": null,
-   "hash": "cf15198c1564d040da60"
+   "hash": "cf15198c1564d040da60",
+   "ai": {}
   },
   {
    "title": "Sarah Engels",
@@ -22592,7 +25968,8 @@
    "id": "02289f7fb96ed3ce5b11",
    "source": "batsch",
    "geo": null,
-   "hash": "d9535e76024b5d20bbf7"
+   "hash": "d9535e76024b5d20bbf7",
+   "ai": {}
   },
   {
    "title": "Trinity presents: PARIS JACKSON -Happiest Day of My Life Tour",
@@ -22668,7 +26045,10 @@
    "id": "ab959d9f52837ed61f55",
    "source": "batsch",
    "geo": null,
-   "hash": "f36d121170e1f8fd2ce2"
+   "hash": "f36d121170e1f8fd2ce2",
+   "ai": {
+    "description": "Betty Ford Boys TRINITY 'TIL INFINITY Tour"
+   }
   },
   {
    "title": "Lady Pank",
@@ -22687,7 +26067,32 @@
    "id": "2678757e669c6e0088e8",
    "source": "batsch",
    "geo": null,
-   "hash": "0a071419a6a649854b93"
+   "hash": "0a071419a6a649854b93",
+   "ai": {}
+  },
+  {
+   "title": "Make A Move",
+   "start": "2027-04-03T20:00:00+02:00",
+   "venue": "Treibsand",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47155718&date=2027-04-03",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "Soul, Funk, Rap, Jazz, Techno, 23€ tags pop , funk , soul , jazz",
+   "channel": "465",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "c381b40d9b08084a6dcf",
+   "source": "venue465",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "d7c9860120f97653f3e4",
+   "ai": {
+    "rank": 0.302,
+    "genre": "Soul"
+   }
   },
   {
    "title": "Landstreicher presents: ESKEI83 - \"We Taking It Higher - Club Tour 2027\"",
@@ -22728,7 +26133,8 @@
    "id": "15607dedb0a7e136f0a3",
    "source": "batsch",
    "geo": null,
-   "hash": "bae9c7dc078e0bc5d970"
+   "hash": "bae9c7dc078e0bc5d970",
+   "ai": {}
   },
   {
    "title": "Ben Felipe",
@@ -22747,7 +26153,8 @@
    "id": "73ff97d228d98fe42094",
    "source": "batsch",
    "geo": null,
-   "hash": "0fa06302067f15359b5e"
+   "hash": "0fa06302067f15359b5e",
+   "ai": {}
   },
   {
    "title": "TEMMIS",
@@ -22766,7 +26173,8 @@
    "id": "4f4ec56ed31ecf3b4102",
    "source": "batsch",
    "geo": null,
-   "hash": "19ad4054db1ddfd37e83"
+   "hash": "19ad4054db1ddfd37e83",
+   "ai": {}
   },
   {
    "title": "Konvent",
@@ -22785,7 +26193,8 @@
    "id": "5cf2f5fec82e5a460b25",
    "source": "batsch",
    "geo": null,
-   "hash": "797d5a6bb6b9967b82df"
+   "hash": "797d5a6bb6b9967b82df",
+   "ai": {}
   },
   {
    "title": "THE CINEMATIC ORCHESTRA: Counting backwards @ HUXLEYS",
@@ -22908,6 +26317,30 @@
    "source": "batsch",
    "geo": null,
    "hash": "24f663ddf405a6c4b626"
+  },
+  {
+   "title": "TWIN NOIR",
+   "start": "2027-04-10T20:00:00+02:00",
+   "venue": "Treibsand",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47455673&date=2027-04-10",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "Support: Grundlos, 21€ tags pop , punk , electro , keyboard",
+   "channel": "465",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "cd664ddfc9fe48dcefc7",
+   "source": "venue465",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "30a0c59c5c5016e33a9a",
+   "ai": {
+    "rank": 0.233,
+    "genre": "Pop"
+   }
   },
   {
    "title": "THE KOLORS",
@@ -23130,6 +26563,30 @@
    "hash": "d8ff7bbdbdd12e89e165"
   },
   {
+   "title": "Botticelli Baby",
+   "start": "2027-04-16T20:00:00+02:00",
+   "venue": "Treibsand",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48019687&date=2027-04-16",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "Swing Jazz Soul, 20€",
+   "channel": "465",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "dfce9da13d0527e4d7af",
+   "source": "venue465",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "c46a14f62814d4dfa9ba",
+   "ai": {
+    "rank": 0.16,
+    "genre": "Jazz"
+   }
+  },
+  {
    "title": "JEMBAA GROOVE // Postponed to 20.05.2027",
    "start": "2027-04-16T20:30:00+02:00",
    "doors": false,
@@ -23184,6 +26641,29 @@
    "source": "batsch",
    "geo": null,
    "hash": "1df73f11809a6cf19611"
+  },
+  {
+   "title": "Sarah Lesch - Poesie & Widerstand Tour 2027",
+   "start": "2027-04-17T20:00:00+02:00",
+   "venue": "Treibsand",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45807861&date=2027-04-17",
+   "genre": "Literatur",
+   "tags": "literatur",
+   "info": "Poesie & Widerstand Tour 2027, 30€",
+   "channel": "465",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "34e22d70d433bf98e7df",
+   "source": "venue465",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "fa39194fa03ea6ef618b",
+   "ai": {
+    "rank": 0.192
+   }
   },
   {
    "title": "CAVE",
@@ -24315,6 +27795,30 @@
    "hash": "f77094c38cbe8e01f2c0"
   },
   {
+   "title": "MANTAR",
+   "start": "2027-05-22T20:00:00+02:00",
+   "venue": "Treibsand",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48019688&date=2027-05-22",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "Support, 30€ tags stoner , punk",
+   "channel": "465",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "07348e66670ddadc9ecd",
+   "source": "venue465",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "69ca8f811b07e8be8463",
+   "ai": {
+    "rank": 0.298,
+    "genre": "Punk"
+   }
+  },
+  {
    "title": "Simon Stäblein",
    "start": "2027-05-23T19:00:00+02:00",
    "venue": "Batschkapp",
@@ -24454,6 +27958,29 @@
    "ai": {}
   },
   {
+   "title": "DINA SUMMER",
+   "start": "2027-05-28T22:00:00+02:00",
+   "venue": "Treibsand",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45904488&date=2027-05-28",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "Iptemenos Discos Label Night mit Dina Summer, Local Suicide, Kalipo und Nina N..",
+   "channel": "465",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "1b05cca934761cb95639",
+   "source": "venue465",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "f142d68488f8589a85c8",
+   "ai": {
+    "rank": 0.406
+   }
+  },
+  {
    "title": "GIMME GIMME PARTY",
    "start": "2027-05-29T19:00:00+02:00",
    "venue": "Batschkapp",
@@ -24471,6 +27998,30 @@
    "source": "batsch",
    "geo": null,
    "hash": "6a4e0946c0dcc3601600"
+  },
+  {
+   "title": "Knochenfabrik",
+   "start": "2027-05-29T20:00:00+02:00",
+   "venue": "Treibsand",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47827890&date=2027-05-29",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "Support: Die Fingernägel, 25€ tags punk",
+   "channel": "465",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "bfabefd5e7b9d08fecb1",
+   "source": "venue465",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "554caf2ac488dc48ade0",
+   "ai": {
+    "rank": 0.083,
+    "genre": "Punk"
+   }
   },
   {
    "title": "Serdar Somuncu",
@@ -25017,6 +28568,30 @@
    "source": "batsch",
    "geo": null,
    "hash": "5fe8f6fd5979d54f5a80"
+  },
+  {
+   "title": "D/TROIT (DK)",
+   "start": "2027-09-25T20:00:00+02:00",
+   "venue": "Treibsand",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47741854&date=2027-09-25",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "60s-R’n’B, Funk, Soul, Rock’n’Roll, 24€",
+   "channel": "465",
+   "center": [
+    53.8696,
+    10.6871
+   ],
+   "cancelled": false,
+   "id": "9fdcf43166f2ddc0cd67",
+   "source": "venue465",
+   "address": "Lübeck · Region",
+   "geo": null,
+   "hash": "3a5edfb45262cfd4169d",
+   "ai": {
+    "rank": 0.264,
+    "genre": "Soul"
+   }
   },
   {
    "title": "NSQK",
@@ -26350,5 +29925,5 @@
  ],
  "failed": [],
  "credit": "Sport: OpenLigaDB (www.openligadb.de), ODbL 1.0",
- "updated": "2026-12-28T08:08:33.464643+01:00"
+ "updated": "2026-12-28T08:18:14.064012+01:00"
 }

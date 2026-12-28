@@ -16,7 +16,12 @@
   "id": "c7f5d129983c8e9ae9b7",
   "source": "gibson",
   "geo": null,
-  "hash": "c08ffb8682ef2be08159"
+  "hash": "c08ffb8682ef2be08159",
+  "artists": [
+   "Urban Club Band",
+   "DJ Le Alen",
+   "DJ E-Roll"
+  ]
  },
  "8b5b13c4aaad198ea8c9": {
   "title": "ICY",
@@ -35,7 +40,12 @@
   "id": "8b5b13c4aaad198ea8c9",
   "source": "gibson",
   "geo": null,
-  "hash": "5fe68dfdf53e6d2623fc"
+  "hash": "5fe68dfdf53e6d2623fc",
+  "artists": [
+   "DJ Endrixx",
+   "DJ Ema Koof",
+   "DJ Le Alen"
+  ]
  },
  "e3a283015d5df4d711dd": {
   "title": "GIBSON LOVES SATURDAYS",
@@ -54,7 +64,12 @@
   "id": "e3a283015d5df4d711dd",
   "source": "gibson",
   "geo": null,
-  "hash": "82b29397f17245f2bcf8"
+  "hash": "82b29397f17245f2bcf8",
+  "artists": [
+   "DJ Le Alen",
+   "DJ Oli Roventa",
+   "Trick-E in the Box"
+  ]
  },
  "2fb5293f2e64fd159ec3": {
   "title": "Frankfurt School x GIBSON",
@@ -73,7 +88,10 @@
   "id": "2fb5293f2e64fd159ec3",
   "source": "gibson",
   "geo": null,
-  "hash": "2484dd1428444f7832f8"
+  "hash": "2484dd1428444f7832f8",
+  "artists": [
+   "Le Alen & Friends"
+  ]
  },
  "a97f45ee7bd836f49a46": {
   "title": "Feiertag",
@@ -111,7 +129,12 @@
   "id": "127b89df4e3e09c18129",
   "source": "gibson",
   "geo": null,
-  "hash": "aa9c6ddf7a44f134b22f"
+  "hash": "aa9c6ddf7a44f134b22f",
+  "artists": [
+   "DJ Pit",
+   "DJ O´Nit",
+   "DJ Le Alen"
+  ]
  },
  "63acc0c3c2609836a3fd": {
   "title": "GIBSON LOVES OLEN",
@@ -130,6 +153,10 @@
   "id": "63acc0c3c2609836a3fd",
   "source": "gibson",
   "geo": null,
-  "hash": "be3bbba6974d3f037d79"
+  "hash": "be3bbba6974d3f037d79",
+  "artists": [
+   "OLEN_Ger",
+   "Flowdown in the Box"
+  ]
  }
 }
