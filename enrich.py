@@ -30,6 +30,20 @@ def enrich(batch):
         v = (v * mask[:, :, None]).sum(axis=1)
         return v / np.maximum(np.linalg.norm(v, axis=1, keepdims=True), 1e-8)
 
+    channels = [e for e, _ in batch if e.get("channel")]
+    if channels:
+        target = embed(
+            ["Clubnacht DJ elektronische Musik Techno Konzert Live Band Festival Party"]
+        )[0]
+        for j in range(0, len(channels), 24):
+            group = channels[j : j + 24]
+            ranks = (
+                embed([e["venue"] + " " + e["tags"] + " " + e["title"] for e in group])
+                @ target
+            )
+            for event, score in zip(group, ranks):
+                event["ai"] = {"rank": round(float(score), 3)}
+    batch = [pair for pair in batch if not pair[0].get("channel")]
     labels = [
         "Jazz",
         "Punk",

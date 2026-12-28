@@ -19,6 +19,9 @@ import districts from "./districts.json";
 import "./style.css";
 type Point = [number, number];
 type Item = {
+  channel?: string;
+  source: string;
+  center?: Point;
   id: string;
   title: string;
   start: string;
@@ -35,7 +38,7 @@ type Item = {
   doors?: boolean;
   changed?: string;
   unconfirmed?: boolean;
-  ai?: { genre?: string; description?: string; lineup?: string };
+  ai?: { rank?: number; genre?: string; description?: string; lineup?: string };
 };
 type Feed = { events: Item[]; updated: string; failed: string[] };
 const day = (e: Item) => e.start.slice(0, 10),
@@ -224,7 +227,9 @@ function matches(a: Item, name: string) {
 import placesText from "./places.txt?raw";
 const places = (placesText as string).split("\n");
 function App() {
-  const [place, selectPlace] = state(localStorage.place || ""),
+  const [place, selectPlace] = state(
+      localStorage.place ?? "Frankfurt am Main · 60311|50.1112|8.6831",
+    ),
     [editing, edit] = state(false),
     [term, enter] = state("");
   const point = (row: string): Point | undefined =>
@@ -234,7 +239,7 @@ function App() {
     localStorage.place = row;
     loc(point(row));
     radius(row ? "25" : "");
-    edit(false);
+    edit(!!row);
     enter("");
     msg("");
   }
@@ -281,8 +286,32 @@ function App() {
     window.onhashchange = () => open(location.hash.slice(1));
     return () => clearInterval(t);
   }, []);
-  const items = feed?.events || [],
-    e = items.find((a) => a.id === id);
+  const [picked, pick] = state<string[]>(
+    JSON.parse(localStorage.channels || "[]"),
+  );
+  const all = feed?.events || [];
+  function near(a: Item) {
+    return (
+      !!pos &&
+      !!a.center &&
+      Math.hypot((pos[0] - a.center[0]) * 111, (pos[1] - a.center[1]) * 70) <=
+        +(rad || 25)
+    );
+  }
+  function enabled(a: Item) {
+    return (
+      picked.includes(a.channel!) ||
+      (a.source === "city16601" &&
+        ["konzert", "disco"].includes(a.tags || "") &&
+        !picked.includes("-" + a.channel))
+    );
+  }
+  const candidates = all
+    .filter((a) => a.channel && near(a))
+    .sort((a, b) => (b.ai?.rank ?? -1) - (a.ai?.rank ?? -1))
+    .filter((a, i, r) => r.findIndex((x) => x.channel === a.channel) === i);
+  const items = all.filter((a) => !a.channel || enabled(a)),
+    e = all.find((a) => a.id === id);
   useEffect(() => {
     if (e) dialog.current?.showModal();
     else dialog.current?.close();
@@ -302,7 +331,7 @@ function App() {
     setGenre("");
     setVenue("");
     max("");
-    choose("");
+    if (!place) radius("");
     query("");
     msg("");
   }
@@ -318,7 +347,7 @@ function App() {
       (!genre || genre === type(a)) &&
       (!venue || a.venue === venue) &&
       (!price || (a.price != null && a.price <= +price)) &&
-      (!rad || distance(a) <= +rad) &&
+      (!rad || (a.channel ? near(a) : distance(a) <= +rad)) &&
       [a.title, a.venue, a.info, a.tags, type(a), a.address]
         .join(" ")
         .toLowerCase()
@@ -367,11 +396,15 @@ function App() {
           <AudioLines className="active rounded-xl p-1" size={38} />
           takt
           <button
-            className="text-sm tracking-normal font-normal"
+            aria-label="Einstellungen"
+            className="text-sm tracking-normal font-normal max-w-48"
             onClick={() => edit(!editing)}
           >
-            <MapPin size={16} />
-            {place ? place.split("|")[0] : pos ? "GPS" : "Standort"}
+            <span>
+              <small>Einstellungen</small>
+              <br />
+              {place ? place.split("|")[0] : pos ? "GPS" : "Standort"}
+            </span>
           </button>
         </div>
         <button aria-label="Farbschema" onClick={() => theme(!light)}>
@@ -380,11 +413,15 @@ function App() {
       </header>
       {editing && (
         <section className="p-4 mt-4 grid gap-2">
+          <div className="flex justify-between items-center">
+            <b>Einstellungen</b>
+            <button onClick={() => edit(false)}>Fertig</button>
+          </div>
           <label>
             Stadt oder PLZ in Deutschland
             <input
               autoFocus
-              placeholder="z. B. Berlin oder 10115"
+              placeholder="z. B. Frankfurt oder 60311"
               value={term}
               onChange={(v) => enter(v.target.value)}
             />
@@ -404,9 +441,64 @@ function App() {
                 </button>
               ))}
           <small>
-            25 km ab PLZ-Mittelpunkt · aktuell nur Events in Berlin. Daten von{" "}
-            <a href="https://www.geonames.org/">GeoNames</a> (CC BY 4.0).
+            Regionalquellen nach Entfernung zur Stadtmitte, nicht zum einzelnen
+            Club. Daten von <a href="https://www.geonames.org/">GeoNames</a> (CC
+            BY 4.0).
           </small>
+          {place && (
+            <>
+              <h2>KI-Quellensuche</h2>
+              <small>
+                {place.split("|")[0]} · {rad} km · {candidates.length} Quellen
+                über Was geht?{" "}
+                {candidates.some((a) => a.ai?.rank != null)
+                  ? "· KI sortiert nach Club- und Musikbezug"
+                  : "· ohne KI-Ranking"}
+              </small>
+              {candidates.length === 0 && (
+                <p>Keine Regionalquelle gefunden. Vergrößere den Suchradius.</p>
+              )}
+              <div className="max-h-72 overflow-auto">
+                {candidates.map((a) => (
+                  <div
+                    key={a.channel}
+                    className="flex items-center justify-between gap-2 py-2"
+                  >
+                    <div>
+                      <a
+                        href={
+                          "https://www.wasgehtapp.de/location.php?id=" +
+                          a.channel
+                        }
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        {a.venue}
+                      </a>
+                      <br />
+                      <small>
+                        {a.address} · {a.title}
+                      </small>
+                    </div>
+                    <button
+                      onClick={() => {
+                        const next = [
+                          ...picked.filter(
+                            (x) => x !== a.channel && x !== "-" + a.channel,
+                          ),
+                          enabled(a) ? "-" + a.channel : a.channel!,
+                        ];
+                        pick(next);
+                        localStorage.channels = JSON.stringify(next);
+                      }}
+                    >
+                      {enabled(a) ? "Entfernen" : "+ Hinzufügen"}
+                    </button>
+                  </div>
+                ))}
+              </div>
+            </>
+          )}
           <button onClick={() => choose("")}>Standort zurücksetzen</button>
         </section>
       )}
@@ -425,9 +517,9 @@ function App() {
       <h1 className="text-[clamp(36px,7vw,64px)] leading-none my-7 font-black tracking-[-.06em]">
         {
           [
-            "Was geht in Berlin?",
+            "Was geht heute & bald?",
             "Dein Kalender",
-            "Berlin auf Karte",
+            "Veranstaltungsorte",
             "Deine Favoriten",
           ][mode]
         }
@@ -551,7 +643,27 @@ function App() {
         <Calendar items={chosen} date={date} set={setDate} />
       )}
       {mode === 2 && (
-        <Berlin items={list} pick={(v) => setVenue(venue === v ? "" : v)} />
+        <>
+          {list.some((a) => a.source === "zoom") && (
+            <section className="p-4 mb-4">
+              <a href="https://www.openstreetmap.org/?mlat=50.1207&mlon=8.75173#map=16/50.1207/8.75173">
+                ZOOM Frankfurt auf OpenStreetMap öffnen ↗
+              </a>
+            </section>
+          )}
+          {list.some((a) => a.channel) && (
+            <small>
+              Regionalquellen ohne genaue Koordinaten erscheinen nur in der
+              Liste.
+            </small>
+          )}
+          {list.some((a) => a.geo && a.geo[0] > 52) && (
+            <Berlin
+              items={list.filter((a) => a.geo && a.geo[0] > 52)}
+              pick={(v) => setVenue(venue === v ? "" : v)}
+            />
+          )}
+        </>
       )}
       <div className="flex items-center gap-2 mb-4 flex-wrap">
         <b>{list.length} Events</b>
@@ -563,7 +675,7 @@ function App() {
           venue ||
           genre ||
           price ||
-          rad ||
+          (rad && !place) ||
           q ||
           dj ||
           slot ||
@@ -584,7 +696,7 @@ function App() {
             <p>
               {mode === 3
                 ? "Markiere Events über das Herz oder prüfe deine Filter."
-                : "Keine passenden Events. Aktuell sind Berliner Quellen angebunden."}
+                : "Keine Treffer. Unter Einstellungen kannst du regionale Quellen hinzufügen."}
             </p>
           )}
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -623,7 +735,8 @@ function App() {
       </div>
       <footer className="mt-7 muted">
         Datenstand {feed && new Date(feed.updated).toLocaleString("de-DE")} ·
-        Zeiten in Berlin · Preise ggf. zzgl. Gebühren. Sportdaten von{" "}
+        Regionaldaten von <a href="https://www.wasgehtapp.de/">Was geht?</a> ·
+        Ortszeit · Preise ggf. zzgl. Gebühren. Sportdaten von{" "}
         <a href="https://www.openligadb.de">OpenLigaDB</a> (
         <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>).{" "}
         <a href="./events.json">JSON</a>

@@ -28,6 +28,11 @@ Sportdaten und daraus abgeleitete Spielplandaten von [OpenLigaDB](https://www.op
 
 ## Standort und Musik
 
-Standort öffnet die deutsche Orts- und PLZ-Suche. Die Auswahl und der Radius bleiben in diesem Browser, der Startwert ist 25 km. Der Feed deckt weiterhin Berlin ab. Standorte ohne Koordinaten fehlen bei aktivem Radius. places.txt enthält ausgewählte Felder von [GeoNames](https://www.geonames.org/) über [zauberware](https://github.com/zauberware/postal-codes-json-xml-csv), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Standort öffnet die deutsche Orts- und PLZ-Suche. Die Auswahl und der Radius bleiben in diesem Browser, der Startwert ist 25 km. Frankfurt am Main ist der Standard für neue Browser. Für Regionalquellen zählt die Stadtmitte. places.txt enthält ausgewählte Felder von [GeoNames](https://www.geonames.org/) über [zauberware](https://github.com/zauberware/postal-codes-json-xml-csv), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 Daytime beginnt um 06 Uhr, Night um 18 Uhr (Berliner Beginn oder gekennzeichneter Einlass). Die DJ-Suche vergleicht Namen lokal mit den von MiniLM vorausgewählten Line-ups sowie Programm und Titel. Auch Teiltreffer und andere Acts sind möglich. Eine externe Websuche findet nicht statt.
+
+## Regionale Quellensuche
+Unter Einstellungen Ort oder PLZ eingeben und einen Treffer wählen. MiniLM sortiert Veranstaltungsorte anhand der Ähnlichkeit ihrer Programme mit Konzerten und Clubnächten. Hinzufügen übernimmt die vorhandenen und zukünftigen Treffer dieses Orts in den lokalen Feed. Die Auswahl wird im Browser gespeichert. Bei fehlendem Modell bleibt die Liste ohne Ranking nutzbar.
+
+Die Suche verwendet die öffentliche Städteübersicht von [Was geht?](https://www.wasgehtapp.de/), keine freie Websuche. Frankfurt und [ZOOM](https://zoomfrankfurt.com/programm) werden stündlich geladen, die übrigen Regionen rotieren über zwölf Stunden mit bis zu 24 Einträgen je Abruf. Regionale Treffer beziehen sich auf das Einzugsgebiet, nicht die genaue Adresse. Nur ein Ausschnitt des jeweiligen Programms ist verfügbar. Bei einer Erstinstallation des Backends kann INITIAL=1 alle Regionen einlesen.

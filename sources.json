@@ -1,5 +1,40 @@
 [
-{"kind":"schoko","name":"Schokoladen","url":"https://www.schokoladen-mitte.de/","address":"Ackerstraße 169, Mitte","geo":[52.5294,13.3978]},
-{"kind":"gretchen","name":"Gretchen","url":"https://www.gretchen-club.de/","address":"Obentrautstraße 19–21, Kreuzberg","geo":[52.4958,13.388]},
-{"kind":"liga","name":"Union Berlin · Heimspiel","url":"https://api.openligadb.de/getmatchdata/bl1/{season}","address":"Berlin","team":80}
+  {
+    "kind": "zoom",
+    "name": "ZOOM Frankfurt",
+    "url": "https://zoomfrankfurt.com/programm",
+    "address": "Carl-Benz-Straße 21, Frankfurt",
+    "geo": [
+      50.1207,
+      8.75173
+    ],
+    "discover": true
+  },
+  {
+    "kind": "schoko",
+    "name": "Schokoladen",
+    "url": "https://www.schokoladen-mitte.de/",
+    "address": "Ackerstraße 169, Mitte",
+    "geo": [
+      52.5294,
+      13.3978
+    ]
+  },
+  {
+    "kind": "gretchen",
+    "name": "Gretchen",
+    "url": "https://www.gretchen-club.de/",
+    "address": "Obentrautstraße 19–21, Kreuzberg",
+    "geo": [
+      52.4958,
+      13.388
+    ]
+  },
+  {
+    "kind": "liga",
+    "name": "Union Berlin · Heimspiel",
+    "url": "https://api.openligadb.de/getmatchdata/bl1/{season}",
+    "address": "Berlin",
+    "team": 80
+  }
 ]

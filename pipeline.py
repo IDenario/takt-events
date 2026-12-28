@@ -42,6 +42,13 @@ def genre(s):
 
 def parse(src, r):
     k = src["kind"]
+    if k == "zoom" or k.startswith("city"):
+        from discovery import parse_calendar
+
+        yield from parse_calendar(
+            src, BeautifulSoup(r.text, "html.parser"), TZ, genre, txt
+        )
+        return
     if k == "liga":
         for m in r.json():
             if m["team1"]["teamId"] == src["team"] and not m["matchIsFinished"]:
@@ -103,7 +110,9 @@ def parse(src, r):
             )
             raw = txt(a) + " " + txt(x)[:300]
         show = re.search(
-            r"(?:show|starts?|beginn|concert)\s*:?\s*(\d{1,2})(?:[.:h](\d\d))?", line, re.I
+            r"(?:show|starts?|beginn|concert)\s*:?\s*(\d{1,2})(?:[.:h](\d\d))?",
+            line,
+            re.I,
         )
         h = show or re.search(r"(\d{1,2})(?:[.:](\d\d)|h\b)", line)
         if not h or int(h[1]) > 23:
@@ -172,7 +181,7 @@ def fetch(s):
                 e.update(
                     id=digest(s["kind"] + e.pop("ref")),
                     source=s["kind"],
-                    venue=s["name"],
+                    venue=e.get("venue", s["name"]),
                     address=s["address"],
                     geo=s.get("geo"),
                 )
@@ -211,7 +220,22 @@ def run():
     fresh = {}
     pending = []
     sources = json.loads(Path("sources.json").read_text())
+    if any(s.get("discover") for s in sources):
+        try:
+            from discovery import regions
+
+            sources.extend(
+                s
+                for i, s in enumerate(regions())
+                if s["kind"] == "city16601"
+                or i % 12 == now.hour % 12
+                or os.getenv("INITIAL")
+            )
+        except Exception as ex:
+            print("Directory unavailable", ex)
     for s in sources:
+        if s["kind"].startswith("city"):
+            time.sleep(0.7)
         try:
             rows = fetch(s)
             print(s["name"], len(rows))
@@ -226,7 +250,9 @@ def run():
                             e[field] = prev[field]
                 elif prev:
                     e["changed"] = now.isoformat()
-                if raw and "ai" not in e:
+                if e.get("channel") and "ai" not in e:
+                    pending.append((e, ""))
+                elif raw and "ai" not in e:
                     pending.append((e, raw))
                 fresh[e["id"]] = e
         except Exception as ex:
@@ -234,15 +260,24 @@ def run():
             failed.append(s["kind"])
     if not fresh:
         raise RuntimeError("No valid feeds")
+    pending.extend(
+        (e, "")
+        for key, e in data.items()
+        if key not in fresh and e.get("channel") and "ai" not in e
+    )
     if pending and os.getenv("LOCAL_AI"):
         try:
             from enrich import enrich
 
-            enrich(pending[:80])
+            enrich([x for x in pending if x[1]][:80] + [x for x in pending if not x[1]])
         except Exception as ex:
             print("::warning::AI fallback", ex)
     for id, e in data.items():
-        if id not in fresh and e["source"] not in failed:
+        if (
+            id not in fresh
+            and e["source"] not in failed
+            and e["source"] in {s["kind"] for s in sources}
+        ):
             e["unconfirmed"] = True
     data.update(fresh)
     archive = Path("archive.json")
