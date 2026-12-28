@@ -5096,5 +5096,21 @@
    "OLEN_Ger",
    "Lil Monkey in the Box"
   ]
+ },
+ {
+  "title": "Settka's Tanzclub",
+  "start": "2027-02-20T21:00:00+01:00",
+  "venue": "Nachtleben",
+  "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+  "url": "https://batschkapp.net/events/settkas-tanzclub-frankfurt-nachtleben-2027-01-28-1752",
+  "info": "Classics bis Charts",
+  "tags": "Party",
+  "genre": "Party",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "cancelled": false,
+  "key": "c133b233-a2be-4bc8-980b-107c19faa777"
  }
 ]

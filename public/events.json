@@ -1,101 +1,6 @@
 {
  "events": [
   {
-   "title": "Christmas Zauber mit Lion Badree",
-   "start": "2026-12-28T12:00:00+01:00",
-   "venue": "Ordinary Magic",
-   "url": "https://www.wasgehtapp.de/termin_details.php?id=48195650&date=2026-12-28",
-   "genre": "Theater",
-   "tags": "theater",
-   "info": "",
-   "address": "Berlin",
-   "center": [
-    52.5247,
-    13.4053
-   ],
-   "cancelled": false,
-   "source": "WasGehtApp",
-   "id": "313050c1eec28ac58e54",
-   "region": "Berlin",
-   "category": "Theater"
-  },
-  {
-   "title": "Schneereise",
-   "start": "2026-12-28T12:00:00+01:00",
-   "venue": "Theatre Pool",
-   "url": "https://www.wasgehtapp.de/termin_details.php?id=48013271&date=2026-12-28",
-   "genre": "Theater",
-   "tags": "theater",
-   "info": "tags kinder",
-   "address": "Berlin",
-   "center": [
-    52.5247,
-    13.4053
-   ],
-   "cancelled": false,
-   "source": "WasGehtApp",
-   "id": "3061389d9ee6957e9aeb",
-   "region": "Berlin",
-   "category": "Theater"
-  },
-  {
-   "title": "Mit Raketen zu Planeten | Zeiss-Grossplanetarium",
-   "start": "2026-12-28T12:00:00+01:00",
-   "venue": "Zeiss-Großplanetarium",
-   "url": "https://www.wasgehtapp.de/termin_details.php?id=46525307&date=2026-12-28",
-   "genre": "Medien",
-   "tags": "medien",
-   "info": "",
-   "address": "Berlin",
-   "center": [
-    52.5247,
-    13.4053
-   ],
-   "cancelled": false,
-   "source": "WasGehtApp",
-   "id": "c419d2104255e7cdf943",
-   "region": "Berlin",
-   "category": "Medien"
-  },
-  {
-   "title": "Komm aufs Schach-Deck",
-   "start": "2026-12-28T12:00:00+01:00",
-   "venue": "Bücherhallen Hamburg, Zentralbibliothek",
-   "url": "https://www.wasgehtapp.de/termin_details.php?id=48009762&date=2026-12-28",
-   "genre": "Literatur",
-   "tags": "literatur",
-   "info": "",
-   "address": "Hamburg",
-   "center": [
-    53.5544,
-    9.99458
-   ],
-   "cancelled": false,
-   "source": "WasGehtApp",
-   "id": "c5c83621716643f53cb6",
-   "region": "Hamburg",
-   "category": "Literatur"
-  },
-  {
-   "title": "Bräuhaus Musikanten",
-   "start": "2026-12-28T12:00:00+01:00",
-   "venue": "Hofbräuhaus (Schwemme)",
-   "url": "https://www.wasgehtapp.de/termin_details.php?id=48202716&date=2026-12-28",
-   "genre": "Konzert",
-   "tags": "konzert",
-   "info": "",
-   "address": "München",
-   "center": [
-    48.1374,
-    11.5755
-   ],
-   "cancelled": false,
-   "source": "WasGehtApp",
-   "id": "fbc1ce5b794fdbe51177",
-   "region": "München",
-   "category": "Konzert"
-  },
-  {
    "title": "Captain Schnuppes Weltraumreise",
    "start": "2026-12-28T12:30:00+01:00",
    "venue": "Olbers-Planetarium",
@@ -2581,30 +2486,6 @@
    "id": "92cb42d8694c7b89d994",
    "region": "Stuttgart",
    "category": "Comedy"
-  },
-  {
-   "title": "Fondue-Abende im Wintercottage",
-   "url": "https://www.frankfurt-tipp.de/veranstaltungen/s/event/fondue-abende-im-wintercottage-am-schlosshotel-kronberg.html",
-   "start": "2026-12-28T18:00:00+01:00",
-   "dateOnly": false,
-   "venue": "Schlosshotel Kronberg",
-   "address": "Hainstraße 25, Kronberg im Taunus",
-   "geo": null,
-   "center": [
-    50.1167,
-    8.68333
-   ],
-   "genre": "Sonstige",
-   "info": "Ein Topf Käsefondue in der Mitte, eure Lieblingsmenschen gegenüber und draußen der winterliche Schlosspark: Für einen Abend im Wintercottage am Schlosshotel Kronberg lohnt es sich, den Kalender freizuhalten. Die Almhütte steht auf der Rotunde vor der Schlossterrasse. Wenn es dunkel wird und die Lichtergirlanden leuchten, beginnt hier ein Winteraben",
-   "tags": "",
-   "artists": [],
-   "listen": {},
-   "price": null,
-   "cancelled": false,
-   "source": "Frankfurt-Tipp",
-   "id": "b7324e45ee7ba056fdc1",
-   "region": "Frankfurt am Main",
-   "category": "Sonstige"
   },
   {
    "title": "Slime",
@@ -9047,6 +8928,30 @@
    "category": "Konzert"
   },
   {
+   "title": "Fondue-Abende im Wintercottage",
+   "url": "https://www.frankfurt-tipp.de/veranstaltungen/s/event/fondue-abende-im-wintercottage-am-schlosshotel-kronberg.html",
+   "start": "2026-12-29T18:00:00+01:00",
+   "dateOnly": false,
+   "venue": "Schlosshotel Kronberg",
+   "address": "Hainstraße 25, Kronberg im Taunus",
+   "geo": null,
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "genre": "Sonstige",
+   "info": "Ein Topf Käsefondue in der Mitte, eure Lieblingsmenschen gegenüber und draußen der winterliche Schlosspark: Für einen Abend im Wintercottage am Schlosshotel Kronberg lohnt es sich, den Kalender freizuhalten. Die Almhütte steht auf der Rotunde vor der Schlossterrasse. Wenn es dunkel wird und die Lichtergirlanden leuchten, beginnt hier ein Winteraben",
+   "tags": "",
+   "artists": [],
+   "listen": {},
+   "price": null,
+   "cancelled": false,
+   "source": "Frankfurt-Tipp",
+   "id": "d054f7c4073a773a20b0",
+   "region": "Frankfurt am Main",
+   "category": "Sonstige"
+  },
+  {
    "title": "Die Feuerzangenbowle",
    "start": "2026-12-29T18:30:00+01:00",
    "venue": "Central Kabarett (Blauer Salon)",
@@ -10459,33 +10364,6 @@
    "category": "Konzert"
   },
   {
-   "title": "AFROCROWD NEW YEARS PARTY",
-   "url": "https://www.eventbrite.de/e/afrocrowd-new-years-party-tickets-2004110956821",
-   "start": "2026-12-31T20:00:00+01:00",
-   "dateOnly": false,
-   "venue": "Freigut Frankfurt | Summer Lounge",
-   "address": "Eiserner Steg, Frankfurt am Main",
-   "geo": [
-    50.1076276,
-    8.6828579
-   ],
-   "center": [
-    50.1076276,
-    8.6828579
-   ],
-   "genre": "Musik",
-   "info": "AFROCROWD SILVESTER NIGHT ROUND 55 | CASINO NIGHT EDITION",
-   "tags": "Cultural, Music, Party or Social Gathering, Event, Afrobeats, Frankfurt, Amapiano, Afrocrowd, Afroparty",
-   "artists": [],
-   "listen": {},
-   "price": null,
-   "cancelled": false,
-   "source": "Eventbrite",
-   "id": "6c942116f00102b5e393",
-   "region": "Frankfurt am Main",
-   "category": "Musik"
-  },
-  {
    "title": "The Finest RnB Jamz | THE NEW YEARS EVE",
    "url": "https://www.eventbrite.de/e/the-finest-rnb-jamz-the-new-years-eve-tickets-2004232510391",
    "start": "2026-12-31T20:00:00+01:00",
@@ -10772,6 +10650,36 @@
    "category": "Theater"
   },
   {
+   "title": "Bootshaus & Loonyland pres. NYE 2026",
+   "venue": "Bootshaus",
+   "address": "Auenweg 173, 51063 Köln",
+   "start": "2026-12-31T21:00:00+01:00",
+   "url": "https://bootshaus.tv/events/311226-bootshaus-loonyland-pres-nye-2026/",
+   "genre": "EDM",
+   "center": [
+    50.9685,
+    7.0054
+   ],
+   "id": "vce69bd6272aa41d5",
+   "source": "Spielstätten",
+   "exception": true,
+   "ticket": null,
+   "artists": [
+    "OBS",
+    "Borgore"
+   ],
+   "listen": {
+    "OBS": "https://www.youtube.com/watch?v=i6D1coPWcz8",
+    "Borgore": "https://www.youtube.com/watch?v=ej0TfUXsYAE"
+   },
+   "info": "OBS auf dem Mainfloor, Borgore mit einem NIHILISM Hard-Techno-Set in der BLCKBX. Ende um 06 Uhr.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "EDM"
+  },
+  {
    "title": "DIVISIONS x TO.SECTION - NYE 2027",
    "url": "https://xceed.me/de/frankfurt/event/divisions-x-tosection-nye-2027/248458",
    "start": "2026-12-31T22:00:00+01:00",
@@ -10889,6 +10797,33 @@
    "cancelled": false,
    "source": "Eventbrite",
    "id": "7b138ffad8c67019386a",
+   "region": "Frankfurt am Main",
+   "category": "Hip-Hop"
+  },
+  {
+   "title": "BAM BAM XXL NEW YEARS BASH",
+   "url": "https://www.eventbrite.de/e/bam-bam-xxl-new-years-bash-tickets-2005596386782",
+   "start": "2026-12-31T22:00:00+01:00",
+   "dateOnly": false,
+   "venue": "Grand Hotel Empire",
+   "address": "Mannheimer Straße 15, Frankfurt am Main",
+   "geo": [
+    50.10526549999999,
+    8.6634131
+   ],
+   "center": [
+    50.10526549999999,
+    8.6634131
+   ],
+   "genre": "Hip-Hop",
+   "info": "Celebrate New Year’s with Afro-Caribbean music and the best Dj´s with a top-floor skyline view over Frankfurt",
+   "tags": "Other, Music, Party or Social Gathering, Party, Hiphop, Afrobeats, Soca, Dancehall, Bash, Frankfurt, Newyear, Afrocaribbean, Amapiano",
+   "artists": [],
+   "listen": {},
+   "price": null,
+   "cancelled": false,
+   "source": "Eventbrite",
+   "id": "e5eef322d881e1d24adf",
    "region": "Frankfurt am Main",
    "category": "Hip-Hop"
   },
@@ -11033,6 +10968,99 @@
    "source": "Frankfurt-Tipp",
    "id": "cbf9502fb94a97444873",
    "region": "Frankfurt am Main",
+   "category": "Electronic"
+  },
+  {
+   "title": "SLVSTR • Hard ins neue Jahr",
+   "venue": "MS Connexion Complex",
+   "address": "Angelstraße 33, 68199 Mannheim",
+   "start": "2026-12-31T22:00:00+01:00",
+   "url": "https://www.msconnexion.com/event/slvstr-hard-ins-neue-jahr-3.html",
+   "genre": "Electronic",
+   "center": [
+    49.45,
+    8.49
+   ],
+   "id": "v81e8b6cf2b21a837",
+   "source": "Spielstätten",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "Seimen Dexter"
+   ],
+   "listen": {
+    "Seimen Dexter": "https://www.youtube.com/watch?v=fXanV9e6n1Y"
+   },
+   "info": "Seimen Dexter in der Kolbenhalle. Hard Techno, Industrial, Schranz, Hardcore und Drum & Bass bis 10 Uhr.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
+  },
+  {
+   "title": "WE ARE ONE x MTW – NYE",
+   "venue": "MTW",
+   "address": "Nordring 131, 63067 Offenbach am Main",
+   "start": "2026-12-31T22:00:00+01:00",
+   "url": "https://www.weareonekollektiv.de/events/2026/new-year/",
+   "genre": "Electronic",
+   "center": [
+    50.116,
+    8.74
+   ],
+   "id": "veb220b3108e654b1",
+   "source": "Spielstätten",
+   "exception": false,
+   "ticket": "https://shop.weeztix.com/c0ca6d25-60f2-11ed-aa54-6a57c78572ab/tickets?shop_code=urq3zmyg&event=92ec2457-884f-4f1b-8651-da84603183e0",
+   "artists": [
+    "Matthias Olck",
+    "Karamustan"
+   ],
+   "listen": {
+    "Matthias Olck": "https://www.youtube.com/watch?v=5Hehva_R6_M",
+    "Karamustan": "https://www.youtube.com/watch?v=5AkCnaYqGoU"
+   },
+   "info": "Matthias Olck und Karamustan auf dem Mainfloor. Zwei Floors von 22 bis 08 Uhr, ab 18 Jahren.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "changed": "2026-12-28T18:18:17.404443+01:00",
+   "category": "Electronic"
+  },
+  {
+   "title": "Tanzhaus silWESTer",
+   "venue": "Tanzhaus West",
+   "address": "Gutleutstraße 294, 60327 Frankfurt am Main",
+   "start": "2026-12-31T22:00:00+01:00",
+   "url": "https://tanzhaus-west.de/veranstaltungen/tanzhaus-silwester-2/",
+   "genre": "Electronic",
+   "center": [
+    50.0977,
+    8.6471
+   ],
+   "id": "v067aaa082109cdbd",
+   "source": "Spielstätten",
+   "exception": false,
+   "ticket": "https://milchsackfabrik.ticket.io/nc4ZVYTC/?lang=de",
+   "artists": [
+    "Hyperaktivist",
+    "Klaps",
+    "Lola Palmer",
+    "Peter Schumann"
+   ],
+   "listen": {
+    "Hyperaktivist": "https://www.youtube.com/watch?v=U_f_2i8OWrQ",
+    "Klaps": "https://www.youtube.com/watch?v=Vqtkc2205bw",
+    "Lola Palmer": "https://www.youtube.com/watch?v=-mExWYnSYII",
+    "Peter Schumann": "https://www.youtube.com/watch?v=5Zock--hXJg"
+   },
+   "info": "Hyperaktivist und Klaps im Tanzhaus, Lola Palmer und Peter Schumann in der Dora. Vier Floors mit Techno, House, Trance und Drum & Bass.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
    "category": "Electronic"
   },
   {
@@ -11476,7 +11504,7 @@
   {
    "title": "NYE - GOTEC",
    "venue": "GOTEC",
-   "address": "Karlsruhe",
+   "address": "Gablonzer Straße 11, 76185 Karlsruhe",
    "start": "2026-12-31T23:59:00+01:00",
    "url": "https://gotogotec.ticket.io/QTxCwxny/",
    "genre": "Electronic",
@@ -11487,40 +11515,86 @@
    "id": "v0fd76a54d38e52b0",
    "source": "Spielstätten",
    "exception": true,
-   "ticket": null,
-   "artists": [],
-   "listen": {},
-   "info": "",
+   "ticket": "https://gotogotec.ticket.io/QTxCwxny/",
+   "artists": [
+    "Dasstudach",
+    "Gustav Ørgano",
+    "DJ Sportschuh",
+    "Noise Not War",
+    "Obscure Shape",
+    "Svetec"
+   ],
+   "listen": {
+    "Dasstudach": "https://www.youtube.com/watch?v=JqwFCbAC2Rk",
+    "Gustav Ørgano": "https://www.youtube.com/watch?v=yUL83NMrGrs",
+    "DJ Sportschuh": "https://www.youtube.com/watch?v=nScoTagZePI",
+    "Noise Not War": "https://www.youtube.com/watch?v=I88seIxZUKs",
+    "Obscure Shape": "https://www.youtube.com/watch?v=JkyoYGqaR84",
+    "Svetec": "https://www.youtube.com/watch?v=UTT8sDmyHg4"
+   },
+   "info": "Dasstudach b2b Gustav Ørgano, DJ Sportschuh all night long und Svetec b2b Golpe. Auch In Furcht, NYRA und Trancy sind angekündigt.",
    "tags": "",
    "dateOnly": false,
    "cancelled": false,
    "price": 34.9,
+   "changed": "2026-12-28T18:18:17.404443+01:00",
    "category": "Electronic"
   },
   {
-   "title": "WE ARE ONE x MTW – NYE",
-   "venue": "MTW",
-   "address": "Frankfurt am Main",
+   "title": "NYE at Kurzweil with Ata",
+   "venue": "Galerie Kurzweil",
+   "address": "Bismarckstraße 133, 64293 Darmstadt",
    "start": "2026-12-31T23:59:00+01:00",
-   "url": "https://www.mtwclub.de/we-are-one-x-mtw-nye/",
-   "genre": "Club",
+   "url": "https://ra.co/events/2596000",
+   "genre": "Electronic",
    "center": [
-    50.116,
-    8.74
+    49.8875,
+    8.6446
    ],
-   "id": "veb220b3108e654b1",
+   "id": "v122425b46135d5cd",
    "source": "Spielstätten",
    "exception": false,
-   "ticket": "https://shop.weeztix.com/c0ca6d25-60f2-11ed-aa54-6a57c78572ab/tickets?shop_code=urq3zmyg&event=92ec2457-884f-4f1b-8651-da84603183e0",
-   "artists": [],
-   "listen": {},
-   "info": "",
-   "tags": "Club",
-   "dateOnly": true,
+   "ticket": null,
+   "artists": [
+    "Ata"
+   ],
+   "listen": {
+    "Ata": "https://www.youtube.com/watch?v=UaVOqiGXLO4"
+   },
+   "info": "House und Techno mit Ata und den KRZWL Residents bis 08 Uhr.",
+   "tags": "",
+   "dateOnly": false,
    "cancelled": false,
    "price": null,
-   "changed": "2026-12-28T17:57:35.141029+01:00",
-   "category": "Club & Party"
+   "category": "Electronic"
+  },
+  {
+   "title": "New Years Eve",
+   "venue": "Robert Johnson",
+   "address": "Nordring 131, 63067 Offenbach am Main",
+   "start": "2026-12-31T23:59:00+01:00",
+   "url": "https://robertjohnson.ticket.io/DWgfSGNa/?lang=de",
+   "genre": "Electronic",
+   "center": [
+    50.11,
+    8.74
+   ],
+   "id": "v0d04c5c11bd869d4",
+   "source": "Spielstätten",
+   "exception": false,
+   "ticket": "https://robertjohnson.ticket.io/DWgfSGNa/?lang=de",
+   "artists": [
+    "Alinka"
+   ],
+   "listen": {
+    "Alinka": "https://www.youtube.com/watch?v=cyglBQ9Roi4"
+   },
+   "info": "",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
   },
   {
    "title": "(NYE) – CIRCLE: Final Cut",
@@ -11623,6 +11697,34 @@
    "category": "Konzert"
   },
   {
+   "title": "Silvester presented by JOSCOT",
+   "venue": "Das Zimmer",
+   "address": "Q5 Passage 14–22, 68161 Mannheim",
+   "start": "2027-01-01T01:00:00+01:00",
+   "url": "https://www.daszimmer.com/programm/event894/",
+   "genre": "Electronic",
+   "center": [
+    49.49,
+    8.47
+   ],
+   "id": "v63ae6daf743d40ee",
+   "source": "Spielstätten",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "L.S.RAW"
+   ],
+   "listen": {
+    "L.S.RAW": "https://www.youtube.com/watch?v=nS8VRu8KTZ0"
+   },
+   "info": "Von 01 bis 09 Uhr mit Dr. Diemah, L.S.RAW, Lensch, Postmann und TLNMR. Early-Morning-Tickets gelten ab 05 Uhr.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
+  },
+  {
    "title": "Mona Moore",
    "url": "https://www.songkick.com/concerts/43495358-mona-moore-at-kater?utm_medium=organic&utm_source=microformat",
    "start": "2027-01-01T04:30:00+01:00",
@@ -11702,10 +11804,7 @@
    "source": "Songkick",
    "id": "d38ffc676a9c2679a598",
    "region": "München",
-   "ai": {
-    "genre": "Klassik"
-   },
-   "category": "Klassik"
+   "category": "Konzert"
   },
   {
    "title": "The Munich Philharmonic Orchestra",
@@ -13227,6 +13326,36 @@
    "category": "Rock"
   },
   {
+   "title": "Polis + Marek Arnolds Artrock Project",
+   "venue": "Colos-Saal Aschaffenburg",
+   "address": "Roßmarkt 19, 63739 Aschaffenburg",
+   "start": "2027-01-07T19:00:00+01:00",
+   "url": "https://colos-saal.de/komplettes-programm/frisch-gebucht/polis-marek-arnolds-artrock-project.html",
+   "genre": "Rock",
+   "center": [
+    49.9758274,
+    9.1491725
+   ],
+   "id": "v0b058591f8638c6e",
+   "source": "Spielstätten",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "Polis",
+    "Marek Arnold’s Artrock Project"
+   ],
+   "listen": {
+    "Polis": "https://www.youtube.com/watch?v=qKisx7u4dL4",
+    "Marek Arnold’s Artrock Project": "https://www.youtube.com/watch?v=jw8cvdlw1GY"
+   },
+   "info": "Das Doppelkonzert fällt aus.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": true,
+   "price": null,
+   "category": "Rock"
+  },
+  {
    "title": "Hannes Ringlstetter",
    "url": "https://www.songkick.com/concerts/42881412-hannes-ringlstetter-at-isarphilharmonie-im-gasteig-hp8?utm_medium=organic&utm_source=microformat",
    "start": "2027-01-07T20:00:00+01:00",
@@ -13589,6 +13718,34 @@
    "id": "8534427f3f1f090a5aed",
    "region": "Köln",
    "category": "Metal"
+  },
+  {
+   "title": "Gerd Janson – Extended Night",
+   "venue": "Das Zimmer",
+   "address": "Q5 Passage 14–22, 68161 Mannheim",
+   "start": "2027-01-08T23:00:00+01:00",
+   "url": "https://www.daszimmer.com/programm/event910/",
+   "genre": "Electronic",
+   "center": [
+    49.49,
+    8.47
+   ],
+   "id": "v9d6dd1606b012a1d",
+   "source": "Spielstätten",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "Gerd Janson"
+   ],
+   "listen": {
+    "Gerd Janson": "https://www.youtube.com/watch?v=02PstSNvln0"
+   },
+   "info": "House und Disco bis 07 Uhr.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": 15,
+   "category": "Electronic"
   },
   {
    "title": "ALL STAR NIGHT",
@@ -14065,6 +14222,34 @@
    "id": "a349c0c10c294fbbad2d",
    "region": "Stuttgart",
    "category": "Pop"
+  },
+  {
+   "title": "AZZEL 447",
+   "venue": "Das Zimmer",
+   "address": "Q5 Passage 14–22, 68161 Mannheim",
+   "start": "2027-01-09T23:00:00+01:00",
+   "url": "https://www.daszimmer.com/programm/event904/",
+   "genre": "Electronic",
+   "center": [
+    49.49,
+    8.47
+   ],
+   "id": "v9b529e1ed6312f25",
+   "source": "Spielstätten",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "AZZEL 447"
+   ],
+   "listen": {
+    "AZZEL 447": "https://www.youtube.com/watch?v=3wTcOrtUUG0"
+   },
+   "info": "Ausverkauft laut Clubprogramm. Mit AZZEL 447 und Sammy J.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
   },
   {
    "title": "DJ DAG",
@@ -14627,7 +14812,7 @@
    "dateOnly": false,
    "cancelled": false,
    "price": null,
-   "changed": "2026-12-28T17:57:35.141029+01:00",
+   "changed": "2026-12-28T18:18:17.404443+01:00",
    "category": "Konzert"
   },
   {
@@ -14685,7 +14870,7 @@
    "dateOnly": false,
    "cancelled": false,
    "price": null,
-   "changed": "2026-12-28T17:57:35.141029+01:00",
+   "changed": "2026-12-28T18:18:17.404443+01:00",
    "category": "Konzert"
   },
   {
@@ -14712,7 +14897,7 @@
    "dateOnly": false,
    "cancelled": false,
    "price": null,
-   "changed": "2026-12-28T17:57:35.141029+01:00",
+   "changed": "2026-12-28T18:18:17.404443+01:00",
    "category": "Konzert"
   },
   {
@@ -14979,6 +15164,34 @@
    "category": "Indie"
   },
   {
+   "title": "Hard Bock Drauf",
+   "venue": "Tanzhaus West",
+   "address": "Gutleutstraße 294, 60327 Frankfurt am Main",
+   "start": "2027-01-15T23:00:00+01:00",
+   "url": "https://tanzhaus-west.de/veranstaltungen/hard-bock-drauf-49/",
+   "genre": "Electronic",
+   "center": [
+    50.0977,
+    8.6471
+   ],
+   "id": "v4fb8e9876dd767b4",
+   "source": "Spielstätten",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "Anxhela"
+   ],
+   "listen": {
+    "Anxhela": "https://www.youtube.com/watch?v=a4wFFpIs4zY"
+   },
+   "info": "Mit Anxhela, DeGuzman, Kacy und weiteren Acts.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
+  },
+  {
    "title": "MONDSCHEINBALL",
    "venue": "Nachtleben",
    "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
@@ -15061,6 +15274,34 @@
     "genre": "Klassik"
    },
    "category": "Klassik"
+  },
+  {
+   "title": "Pressure Traxx",
+   "venue": "Robert Johnson",
+   "address": "Nordring 131, 63067 Offenbach am Main",
+   "start": "2027-01-15T23:59:00+01:00",
+   "url": "https://robertjohnson.ticket.io/ZGy1AMyg/?lang=de",
+   "genre": "Electronic",
+   "center": [
+    50.11,
+    8.74
+   ],
+   "id": "v8a4881c07422e426",
+   "source": "Spielstätten",
+   "exception": false,
+   "ticket": "https://robertjohnson.ticket.io/ZGy1AMyg/?lang=de",
+   "artists": [
+    "Cassy"
+   ],
+   "listen": {
+    "Cassy": "https://www.youtube.com/watch?v=VlptoniIKOc"
+   },
+   "info": "",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
   },
   {
    "title": "COP AN ATTITUDE",
@@ -15224,6 +15465,37 @@
    "category": "Club & Party"
   },
   {
+   "title": "Moonbootica",
+   "venue": "Das Zimmer",
+   "address": "Q5 Passage 14–22, 68161 Mannheim",
+   "start": "2027-01-16T23:00:00+01:00",
+   "url": "https://www.daszimmer.com/programm/event908/",
+   "genre": "Electronic",
+   "center": [
+    49.49,
+    8.47
+   ],
+   "id": "vc9176bab4db82bd9",
+   "source": "Spielstätten",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "Moonbootica"
+   ],
+   "listen": {
+    "Moonbootica": "https://www.youtube.com/watch?v=fbwoMtjcbO8"
+   },
+   "info": "Mit Moonbootica und Anikay.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": 15,
+   "artistGenres": {
+    "Moonbootica": "Dance"
+   },
+   "category": "Electronic"
+  },
+  {
    "title": "GIBSON LOVES SATURDAYS",
    "venue": "Gibson",
    "address": "Frankfurt am Main",
@@ -15382,19 +15654,24 @@
     50.12072,
     8.75067
    ],
-   "genre": "Konzert",
+   "genre": "Pop",
    "info": "Poizi at ZOOM at 2027-01-16",
    "tags": "",
    "artists": [
     "Poizi"
    ],
-   "listen": {},
+   "listen": {
+    "Poizi": "https://music.apple.com/de/album/uyuyamadin-di-mi/1891113607?i=1891113608&uo=4"
+   },
    "price": null,
    "cancelled": false,
    "source": "Songkick",
    "id": "129c74c8297a3b3e5d25",
    "region": "Frankfurt am Main",
-   "category": "Konzert"
+   "artistGenres": {
+    "Poizi": "Türkischer Pop"
+   },
+   "category": "Pop"
   },
   {
    "title": "Jazz for Kids",
@@ -15496,19 +15773,24 @@
     50.1053,
     8.69109
    ],
-   "genre": "Konzert",
+   "genre": "Rock",
    "info": "Flame Parade at Ponyhof at 2027-01-17T19:00:00+0100",
    "tags": "",
    "artists": [
     "Flame Parade"
    ],
-   "listen": {},
+   "listen": {
+    "Flame Parade": "https://music.apple.com/de/album/a-new-home/1153309229?i=1153309453&uo=4"
+   },
    "price": null,
    "cancelled": false,
    "source": "Songkick",
    "id": "a98a3bcdb5e63cb2d22b",
    "region": "Frankfurt am Main",
-   "category": "Konzert"
+   "artistGenres": {
+    "Flame Parade": "Folk-Rock"
+   },
+   "category": "Rock"
   },
   {
    "title": "The Music of Queen",
@@ -15554,22 +15836,24 @@
     50.10028,
     8.54535
    ],
-   "genre": "Konzert",
+   "genre": "Pop",
    "info": "Queenz of Piano at Neues Theater Höchst at 2027-01-17",
    "tags": "",
    "artists": [
     "Queenz of Piano"
    ],
-   "listen": {},
+   "listen": {
+    "Queenz of Piano": "https://music.apple.com/de/album/aerodynamic-bach/1800479783?i=1800479786&uo=4"
+   },
    "price": null,
    "cancelled": false,
    "source": "Songkick",
    "id": "409a1e3e5e04a362d21c",
    "region": "Frankfurt am Main",
-   "ai": {
-    "genre": "Klassik"
+   "artistGenres": {
+    "Queenz of Piano": "Pop"
    },
-   "category": "Klassik"
+   "category": "Pop"
   },
   {
    "title": "Fight From Within",
@@ -15586,19 +15870,24 @@
     50.1053,
     8.69109
    ],
-   "genre": "Konzert",
+   "genre": "Metal",
    "info": "Fight From Within at Ponyhof at 2027-01-18T19:00:00+0100",
    "tags": "",
    "artists": [
     "Fight From Within"
    ],
-   "listen": {},
+   "listen": {
+    "Fight From Within": "https://music.apple.com/de/album/the-waves/1570659470?i=1570659473&uo=4"
+   },
    "price": null,
    "cancelled": false,
    "source": "Songkick",
    "id": "89a7c5671f7899dc8d91",
    "region": "Frankfurt am Main",
-   "category": "Konzert"
+   "artistGenres": {
+    "Fight From Within": "Metal"
+   },
+   "category": "Metal"
   },
   {
    "title": "The Zipheads",
@@ -15621,12 +15910,17 @@
    "artists": [
     "The Zipheads"
    ],
-   "listen": {},
+   "listen": {
+    "The Zipheads": "https://music.apple.com/de/album/rampage/1151689874?i=1151690078&uo=4"
+   },
    "price": null,
    "cancelled": false,
    "source": "Songkick",
    "id": "60f91fb5aefa484e99ed",
    "region": "Frankfurt am Main",
+   "artistGenres": {
+    "The Zipheads": "Rockabilly"
+   },
    "category": "Konzert"
   },
   {
@@ -15664,7 +15958,7 @@
    "address": "Gwinnerstrasse 5 60388 Frankfurt",
    "start": "2027-01-21T20:00:00+01:00",
    "url": "https://batschkapp.net/events/levin-liam-frankfurt-batschkapp-2027-01-21-200000",
-   "genre": "Konzert",
+   "genre": "Pop",
    "center": [
     50.1167,
     8.68333
@@ -15676,14 +15970,19 @@
    "artists": [
     "Levin Liam"
    ],
-   "listen": {},
+   "listen": {
+    "Levin Liam": "https://music.apple.com/de/album/ich-hab-dich/1640216396?i=1640216397&uo=4"
+   },
    "info": "PECH TOUR 2027",
    "tags": "Konzert",
    "dateOnly": false,
    "cancelled": false,
    "price": null,
-   "changed": "2026-12-28T17:57:35.141029+01:00",
-   "category": "Konzert"
+   "changed": "2026-12-28T18:18:17.404443+01:00",
+   "artistGenres": {
+    "Levin Liam": "Pop"
+   },
+   "category": "Pop"
   },
   {
    "title": "Urban Club Band",
@@ -15818,6 +16117,34 @@
    "category": "Pop"
   },
   {
+   "title": "SHDW – Extended Set",
+   "venue": "Das Zimmer",
+   "address": "Q5 Passage 14–22, 68161 Mannheim",
+   "start": "2027-01-22T23:00:00+01:00",
+   "url": "https://www.daszimmer.com/programm/event907/",
+   "genre": "Electronic",
+   "center": [
+    49.49,
+    8.47
+   ],
+   "id": "v8ea75721de8e3d34",
+   "source": "Spielstätten",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "SHDW"
+   ],
+   "listen": {
+    "SHDW": "https://www.youtube.com/watch?v=6eDyXiQrPYA"
+   },
+   "info": "Techno mit SHDW bei Shifted Grooves.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": 15,
+   "category": "Electronic"
+  },
+  {
    "title": "The Dead Kennys Party",
    "venue": "Nachtleben",
    "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
@@ -15847,7 +16174,7 @@
    "address": "Frankfurt am Main",
    "start": "2027-01-22T23:00:00+01:00",
    "url": "https://gibson-club.de/events/icy/",
-   "genre": "Club",
+   "genre": "Electronic",
    "center": [
     50.1167,
     8.68333
@@ -15861,13 +16188,48 @@
     "Le Alen",
     "Ema Koof"
    ],
-   "listen": {},
+   "listen": {
+    "Frizzo": "https://music.apple.com/de/album/ronin/1174046844?i=1174047003&uo=4"
+   },
    "info": "Line Up: Frizzo, Le Alen, Ema Koof",
    "tags": "Club",
    "dateOnly": false,
    "cancelled": false,
    "price": null,
-   "category": "Club & Party"
+   "artistGenres": {
+    "Frizzo": "Electronic"
+   },
+   "category": "Electronic"
+  },
+  {
+   "title": "Electric Friday – Âme DJ & JAMIIE",
+   "venue": "Robert Johnson",
+   "address": "Nordring 131, 63067 Offenbach am Main",
+   "start": "2027-01-22T23:59:00+01:00",
+   "url": "https://robertjohnson.ticket.io/SxV8QFFE/?lang=de",
+   "genre": "Electronic",
+   "center": [
+    50.11,
+    8.74
+   ],
+   "id": "v4bc31a02a3b8ee0f",
+   "source": "Spielstätten",
+   "exception": false,
+   "ticket": "https://robertjohnson.ticket.io/SxV8QFFE/?lang=de",
+   "artists": [
+    "Âme DJ",
+    "JAMIIE"
+   ],
+   "listen": {
+    "Âme DJ": "https://www.youtube.com/watch?v=jveRvYaj_sg",
+    "JAMIIE": "https://www.youtube.com/watch?v=FXQqA1gDzYU"
+   },
+   "info": "",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
   },
   {
    "title": "¡Wepa! Bunny • Uebel & Gefährlich • Hamburg",
@@ -15974,7 +16336,7 @@
   {
    "title": "GOTEC OPENING 2027",
    "venue": "GOTEC",
-   "address": "Karlsruhe",
+   "address": "Gablonzer Straße 11, 76185 Karlsruhe",
    "start": "2027-01-23T22:00:00+01:00",
    "url": "https://gotogotec.ticket.io/XRPZRMLR/",
    "genre": "Electronic",
@@ -15985,14 +16347,25 @@
    "id": "v357413173275662f",
    "source": "Spielstätten",
    "exception": true,
-   "ticket": null,
-   "artists": [],
-   "listen": {},
-   "info": "",
+   "ticket": "https://gotogotec.ticket.io/XRPZRMLR/",
+   "artists": [
+    "Alex Farell",
+    "DYEN",
+    "Gustav Ørgano",
+    "Dasstudach"
+   ],
+   "listen": {
+    "Alex Farell": "https://www.youtube.com/watch?v=T4cvhXnhJUM",
+    "DYEN": "https://www.youtube.com/watch?v=dogc20LI1Hs",
+    "Gustav Ørgano": "https://www.youtube.com/watch?v=yUL83NMrGrs",
+    "Dasstudach": "https://www.youtube.com/watch?v=JqwFCbAC2Rk"
+   },
+   "info": "Zum Auftakt spielen unter anderem Alex Farell, DYEN und Gustav Ørgano b2b Dasstudach.",
    "tags": "",
    "dateOnly": false,
    "cancelled": false,
    "price": 21,
+   "changed": "2026-12-28T18:18:17.404443+01:00",
    "category": "Electronic"
   },
   {
@@ -16021,6 +16394,34 @@
    "id": "2bb226e9db956de21355",
    "region": "Berlin",
    "category": "Pop"
+  },
+  {
+   "title": "Mika Heggemann",
+   "venue": "Das Zimmer",
+   "address": "Q5 Passage 14–22, 68161 Mannheim",
+   "start": "2027-01-23T23:00:00+01:00",
+   "url": "https://www.daszimmer.com/programm/event898/",
+   "genre": "Electronic",
+   "center": [
+    49.49,
+    8.47
+   ],
+   "id": "v0c1c62d3fe5be66b",
+   "source": "Spielstätten",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "Mika Heggemann"
+   ],
+   "listen": {
+    "Mika Heggemann": "https://www.youtube.com/watch?v=CIuxYDo_MGM"
+   },
+   "info": "",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": 15,
+   "category": "Electronic"
   },
   {
    "title": "2000er Party",
@@ -16252,7 +16653,7 @@
   {
    "title": "SCHRANZ TILL DIE",
    "venue": "GOTEC",
-   "address": "Karlsruhe",
+   "address": "Gablonzer Straße 11, 76185 Karlsruhe",
    "start": "2027-01-29T22:00:00+01:00",
    "url": "https://gotogotec.ticket.io/huJeBnFi/",
    "genre": "Electronic",
@@ -16263,14 +16664,23 @@
    "id": "v444e1132eea75b55",
    "source": "Spielstätten",
    "exception": true,
-   "ticket": null,
-   "artists": [],
-   "listen": {},
-   "info": "",
+   "ticket": "https://gotogotec.ticket.io/huJeBnFi/",
+   "artists": [
+    "DRAKK",
+    "Felix Kröcher",
+    "Per Pleks"
+   ],
+   "listen": {
+    "DRAKK": "https://www.youtube.com/watch?v=aUexDG1PwGE",
+    "Felix Kröcher": "https://www.youtube.com/watch?v=x65gs0bWt70",
+    "Per Pleks": "https://www.youtube.com/watch?v=t8M9NalLsmQ"
+   },
+   "info": "Schranz mit Felix Kröcher, DRAKK, Per Pleks und weiteren Acts.",
    "tags": "",
    "dateOnly": false,
    "cancelled": false,
    "price": 18,
+   "changed": "2026-12-28T18:18:17.404443+01:00",
    "category": "Electronic"
   },
   {
@@ -16328,6 +16738,34 @@
    "category": "Pop"
   },
   {
+   "title": "Anna Reusch",
+   "venue": "Das Zimmer",
+   "address": "Q5 Passage 14–22, 68161 Mannheim",
+   "start": "2027-01-29T23:00:00+01:00",
+   "url": "https://www.daszimmer.com/programm/event909/",
+   "genre": "Electronic",
+   "center": [
+    49.49,
+    8.47
+   ],
+   "id": "vafad4e63cab60132",
+   "source": "Spielstätten",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "Anna Reusch"
+   ],
+   "listen": {
+    "Anna Reusch": "https://www.youtube.com/watch?v=eWFXTUwS0iA"
+   },
+   "info": "Mit Anna Reusch und Lorenz Harry.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
+  },
+  {
    "title": "MoreCore",
    "venue": "Batschkapp",
    "address": "Gwinnerstrasse 5 60388 Frankfurt",
@@ -16378,6 +16816,36 @@
    "cancelled": false,
    "price": null,
    "category": "Club & Party"
+  },
+  {
+   "title": "Electric Friday – Benwal, DJ Gigola, q nani",
+   "venue": "Robert Johnson",
+   "address": "Nordring 131, 63067 Offenbach am Main",
+   "start": "2027-01-29T23:59:00+01:00",
+   "url": "https://robertjohnson.ticket.io/VCZg3L6Y/?lang=de",
+   "genre": "Electronic",
+   "center": [
+    50.11,
+    8.74
+   ],
+   "id": "vf35d1f26392e243d",
+   "source": "Spielstätten",
+   "exception": false,
+   "ticket": "https://robertjohnson.ticket.io/VCZg3L6Y/?lang=de",
+   "artists": [
+    "Benwal",
+    "DJ Gigola"
+   ],
+   "listen": {
+    "Benwal": "https://www.youtube.com/watch?v=0FUTK_kY7GI",
+    "DJ Gigola": "https://www.youtube.com/watch?v=XG_34UOwRTg"
+   },
+   "info": "",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
   },
   {
    "title": "GIMME GIMME PARTY",
@@ -16484,6 +16952,34 @@
    "id": "d7c82e2633498bfd9014",
    "region": "München",
    "category": "Pop"
+  },
+  {
+   "title": "Berliner Naechte – Rebellion der Träumer* Showcase",
+   "venue": "Tanzhaus West",
+   "address": "Gutleutstraße 294, 60327 Frankfurt am Main",
+   "start": "2027-01-30T23:00:00+01:00",
+   "url": "https://tanzhaus-west.de/veranstaltungen/berliner-naechte-27/",
+   "genre": "Electronic",
+   "center": [
+    50.0977,
+    8.6471
+   ],
+   "id": "v8bf377f6156a190d",
+   "source": "Spielstätten",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "Nina Hepburn"
+   ],
+   "listen": {
+    "Nina Hepburn": "https://www.youtube.com/watch?v=whOJTRKawm0"
+   },
+   "info": "Showcase mit Nina Hepburn, Atric, Anna Reinhard und weiteren Acts.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
   },
   {
    "title": "NICOLAS JULIAN ALL NIGHT LONG PRES. BY HIVE",
@@ -16872,6 +17368,34 @@
    "category": "Pop"
   },
   {
+   "title": "In Verruf",
+   "venue": "Das Zimmer",
+   "address": "Q5 Passage 14–22, 68161 Mannheim",
+   "start": "2027-02-05T23:00:00+01:00",
+   "url": "https://www.daszimmer.com/programm/event900/",
+   "genre": "Electronic",
+   "center": [
+    49.49,
+    8.47
+   ],
+   "id": "v36a6b1565dc66b3a",
+   "source": "Spielstätten",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "In Verruf"
+   ],
+   "listen": {
+    "In Verruf": "https://www.youtube.com/watch?v=lfoDnOBO_Ts"
+   },
+   "info": "",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": 15,
+   "category": "Electronic"
+  },
+  {
    "title": "ALL STAR NIGHT",
    "venue": "Gibson",
    "address": "Frankfurt am Main",
@@ -16980,7 +17504,7 @@
   {
    "title": "VERKNIPT x GOTEC",
    "venue": "GOTEC",
-   "address": "Karlsruhe",
+   "address": "Gablonzer Straße 11, 76185 Karlsruhe",
    "start": "2027-02-06T22:00:00+01:00",
    "url": "https://gotogotec.ticket.io/2jQkJ9hp/",
    "genre": "Electronic",
@@ -16991,14 +17515,23 @@
    "id": "vabce473429ff050d",
    "source": "Spielstätten",
    "exception": true,
-   "ticket": null,
-   "artists": [],
-   "listen": {},
-   "info": "",
+   "ticket": "https://gotogotec.ticket.io/2jQkJ9hp/",
+   "artists": [
+    "Bruno Brero",
+    "CALLUSH",
+    "L.S.RAW"
+   ],
+   "listen": {
+    "Bruno Brero": "https://www.youtube.com/watch?v=X7RK9-9WORM",
+    "CALLUSH": "https://www.youtube.com/watch?v=XZvG-T0I4b0",
+    "L.S.RAW": "https://www.youtube.com/watch?v=26p-M26aJ7g"
+   },
+   "info": "Mit Bruno Brero, CALLUSH, L.S.RAW und weiteren Acts.",
    "tags": "",
    "dateOnly": false,
    "cancelled": false,
    "price": 25,
+   "changed": "2026-12-28T18:18:17.404443+01:00",
    "category": "Electronic"
   },
   {
@@ -17048,13 +17581,17 @@
     "Somewhen"
    ],
    "listen": {
-    "Ueberrest": "https://soundcloud.com/ueberrest"
+    "Ueberrest": "https://soundcloud.com/ueberrest",
+    "Somewhen": "https://music.apple.com/de/album/say-nothing/6813587711?i=6813587714&uo=4"
    },
    "price": 19.99,
    "cancelled": false,
    "source": "Xceed",
    "id": "42dfa30eeaa1476deb1a",
    "region": "Hamburg",
+   "artistGenres": {
+    "Somewhen": "Trance"
+   },
    "category": "Electronic"
   },
   {
@@ -17084,6 +17621,38 @@
    "cancelled": false,
    "price": null,
    "category": "Club & Party"
+  },
+  {
+   "title": "Lifesaver Saturday – Cecilia Tosh, FJAAK, Vincent Neumann",
+   "venue": "Robert Johnson",
+   "address": "Nordring 131, 63067 Offenbach am Main",
+   "start": "2027-02-06T23:59:00+01:00",
+   "url": "https://robertjohnson.ticket.io/0Vw19jGt/?lang=de",
+   "genre": "Electronic",
+   "center": [
+    50.11,
+    8.74
+   ],
+   "id": "ve755ba1ce3156bbb",
+   "source": "Spielstätten",
+   "exception": false,
+   "ticket": "https://robertjohnson.ticket.io/0Vw19jGt/?lang=de",
+   "artists": [
+    "Cecilia Tosh",
+    "FJAAK",
+    "Vincent Neumann"
+   ],
+   "listen": {
+    "Cecilia Tosh": "https://www.youtube.com/watch?v=yeu8MxTw9dA",
+    "FJAAK": "https://www.youtube.com/watch?v=JdAboqblhxQ",
+    "Vincent Neumann": "https://www.youtube.com/watch?v=siafMsSpCqE"
+   },
+   "info": "",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
   },
   {
    "title": "SiM",
@@ -17413,7 +17982,7 @@
   {
    "title": "HARD NIGHT",
    "venue": "GOTEC",
-   "address": "Karlsruhe",
+   "address": "Gablonzer Straße 11, 76185 Karlsruhe",
    "start": "2027-02-13T22:00:00+01:00",
    "url": "https://gotogotec.ticket.io/IxmsqRUz/",
    "genre": "Electronic",
@@ -17424,14 +17993,19 @@
    "id": "vfc8f55195dbe6134",
    "source": "Spielstätten",
    "exception": true,
-   "ticket": null,
-   "artists": [],
-   "listen": {},
-   "info": "",
+   "ticket": "https://gotogotec.ticket.io/IxmsqRUz/",
+   "artists": [
+    "SLVL"
+   ],
+   "listen": {
+    "SLVL": "https://www.youtube.com/watch?v=VK5_9gmG1-I"
+   },
+   "info": "Mit SLVL, Penelope und weiteren Acts.",
    "tags": "",
    "dateOnly": false,
    "cancelled": false,
-   "price": 25,
+   "price": 22,
+   "changed": "2026-12-28T18:18:17.404443+01:00",
    "category": "Electronic"
   },
   {
@@ -17759,7 +18333,7 @@
   {
    "title": "TEKK NIGHT",
    "venue": "GOTEC",
-   "address": "Karlsruhe",
+   "address": "Gablonzer Straße 11, 76185 Karlsruhe",
    "start": "2027-02-19T22:00:00+01:00",
    "url": "https://gotogotec.ticket.io/cP1kU4g4/",
    "genre": "Electronic",
@@ -17770,14 +18344,21 @@
    "id": "v259eb87e32021761",
    "source": "Spielstätten",
    "exception": true,
-   "ticket": null,
-   "artists": [],
-   "listen": {},
-   "info": "",
-   "tags": "",
+   "ticket": "https://gotogotec.ticket.io/cP1kU4g4/",
+   "artists": [
+    "DJ Törke",
+    "Lokimitdermaske"
+   ],
+   "listen": {
+    "DJ Törke": "https://www.youtube.com/watch?v=L8cFDPv9YHE",
+    "Lokimitdermaske": "https://www.youtube.com/watch?v=-cQA0R5nZAg"
+   },
+   "info": "DJ Törke b2b Lokimitdermaske und weitere Acts.",
+   "tags": "Tekk",
    "dateOnly": false,
    "cancelled": false,
    "price": 30,
+   "changed": "2026-12-28T18:18:17.404443+01:00",
    "category": "Electronic"
   },
   {
@@ -17879,6 +18460,30 @@
    "category": "Musik"
   },
   {
+   "title": "Settka's Tanzclub",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "start": "2027-02-20T21:00:00+01:00",
+   "url": "https://batschkapp.net/events/settkas-tanzclub-frankfurt-nachtleben-2027-01-28-1752",
+   "genre": "Party",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "id": "vf7cf932d7e7e497b",
+   "source": "Spielstätten",
+   "exception": false,
+   "ticket": null,
+   "artists": [],
+   "listen": {},
+   "info": "Classics bis Charts",
+   "tags": "Party",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Club & Party"
+  },
+  {
    "title": "ANYALISE • The Body Club Night • Zoom Frankfurt",
    "url": "https://www.eventbrite.de/e/anyalise-the-body-club-night-zoom-frankfurt-tickets-2005799197394",
    "start": "2027-02-20T23:00:00+01:00",
@@ -17932,6 +18537,34 @@
    "cancelled": false,
    "price": null,
    "category": "Club & Party"
+  },
+  {
+   "title": "Improvisationsworkshop mit Thomas Siffling",
+   "venue": "GLEIS4 Frankenthal",
+   "address": "Eisenbahnstraße 82, 67227 Frankenthal",
+   "start": "2027-02-21T10:00:00+01:00",
+   "url": "https://www.kuz-gleis4.de/improvisationsworkshop-mit-thomas-siffling-2027-02-21/",
+   "genre": "Jazz",
+   "center": [
+    49.5440495,
+    8.3510417
+   ],
+   "id": "v6acc304a16df949b",
+   "source": "Spielstätten",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "Thomas Siffling"
+   ],
+   "listen": {
+    "Thomas Siffling": "https://www.youtube.com/watch?v=K6izRuh_KCY"
+   },
+   "info": "Vom 20. auf den 21. Februar 2027 verlegt. Einlass ab 09:45 Uhr.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": 40,
+   "category": "Jazz"
   },
   {
    "title": "One Day Choir: AURORA cure for me (for treble voices SSA)",
@@ -18185,7 +18818,7 @@
   {
    "title": "BAD KID x GOTEC",
    "venue": "GOTEC",
-   "address": "Karlsruhe",
+   "address": "Gablonzer Straße 11, 76185 Karlsruhe",
    "start": "2027-02-26T22:00:00+01:00",
    "url": "https://gotogotec.ticket.io/kNG7XBZJ/",
    "genre": "Electronic",
@@ -18196,14 +18829,19 @@
    "id": "vcf1b180b8f64610a",
    "source": "Spielstätten",
    "exception": true,
-   "ticket": null,
-   "artists": [],
-   "listen": {},
-   "info": "",
+   "ticket": "https://gotogotec.ticket.io/kNG7XBZJ/",
+   "artists": [
+    "Paraçek"
+   ],
+   "listen": {
+    "Paraçek": "https://www.youtube.com/watch?v=0IuHCT5OoZo"
+   },
+   "info": "Bad Kid Showcase mit Paraçek und weiteren Acts.",
    "tags": "",
    "dateOnly": false,
    "cancelled": false,
    "price": 26.9,
+   "changed": "2026-12-28T18:18:17.404443+01:00",
    "category": "Electronic"
   },
   {
@@ -18232,6 +18870,34 @@
    "id": "dbc73c3d3914c79433e1",
    "region": "Köln",
    "category": "Hip-Hop"
+  },
+  {
+   "title": "MEDUZA pres. by We Rave You & Bootshaus",
+   "venue": "Bootshaus",
+   "address": "Auenweg 173, 51063 Köln",
+   "start": "2027-02-26T23:00:00+01:00",
+   "url": "https://bootshaus.tv/events/260227-meduza-pres-by-we-rave-you-bootshaus/",
+   "genre": "Electronic",
+   "center": [
+    50.9685,
+    7.0054
+   ],
+   "id": "v30076fcd4ea2b827",
+   "source": "Spielstätten",
+   "exception": true,
+   "ticket": null,
+   "artists": [
+    "MEDUZA"
+   ],
+   "listen": {
+    "MEDUZA": "https://www.youtube.com/watch?v=en8wxIcAJDc"
+   },
+   "info": "Melodic House auf dem Mainfloor bis 06 Uhr.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
   },
   {
    "title": "F*** L´ Amour",
@@ -18420,6 +19086,34 @@
    "dateOnly": false,
    "cancelled": false,
    "price": 19.9,
+   "category": "Electronic"
+  },
+  {
+   "title": "Nicolas Julian – All Night Long Tour 2027",
+   "venue": "Bootshaus",
+   "address": "Auenweg 173, 51063 Köln",
+   "start": "2027-02-27T23:00:00+01:00",
+   "url": "https://bootshaus.tv/events/270227-nicolas-julian-all-night-long-tour-2027/",
+   "genre": "Electronic",
+   "center": [
+    50.9685,
+    7.0054
+   ],
+   "id": "vbf133d7c27674d9d",
+   "source": "Spielstätten",
+   "exception": true,
+   "ticket": null,
+   "artists": [
+    "Nicolas Julian"
+   ],
+   "listen": {
+    "Nicolas Julian": "https://www.youtube.com/watch?v=MMRqny8MwSc"
+   },
+   "info": "Nicolas Julian spielt von 23 bis 06 Uhr auf dem Mainfloor.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
    "category": "Electronic"
   },
   {
@@ -19322,6 +20016,34 @@
    "tags": "Party",
    "dateOnly": false,
    "cancelled": false,
+   "price": null,
+   "category": "Electronic"
+  },
+  {
+   "title": "Carpenter Brut",
+   "venue": "Kulturzentrum Schlachthof",
+   "address": "Murnaustraße 1, 65189 Wiesbaden",
+   "start": "2027-03-20T23:59:00+01:00",
+   "url": "https://schlachthof-wiesbaden.de/index.php/events/carpenter-brut-2027",
+   "genre": "Electronic",
+   "center": [
+    50.0664793,
+    8.2476115
+   ],
+   "id": "v1f37e5bc4705e8f3",
+   "source": "Spielstätten",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "Carpenter Brut"
+   ],
+   "listen": {
+    "Carpenter Brut": "https://www.youtube.com/watch?v=wy9r2qeouiQ"
+   },
+   "info": "Die Europatour im März fällt aus. Tickets können bei der Verkaufsstelle zurückgegeben werden.",
+   "tags": "Darksynth, Synthwave",
+   "dateOnly": true,
+   "cancelled": true,
    "price": null,
    "category": "Electronic"
   },
@@ -20553,6 +21275,34 @@
    "category": "Konzert"
   },
   {
+   "title": "Culcha Candela – Mit 25 durch die Nacht",
+   "venue": "Kulturzentrum Schlachthof",
+   "address": "Murnaustraße 1, 65189 Wiesbaden",
+   "start": "2027-04-27T19:30:00+02:00",
+   "url": "https://schlachthof-wiesbaden.de/events/culcha-candela-04-2027",
+   "genre": "Hip-Hop",
+   "center": [
+    50.0664793,
+    8.2476115
+   ],
+   "id": "vcd1bb026db8c12c5",
+   "source": "Spielstätten",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "Culcha Candela"
+   ],
+   "listen": {
+    "Culcha Candela": "https://www.youtube.com/watch?v=CX01x81SmWQ"
+   },
+   "info": "Vom 14. März auf den 27. April 2027 verschoben. Tickets bleiben gültig oder können bei der Verkaufsstelle zurückgegeben werden. Einlass ab 18 Uhr.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": 62.9,
+   "category": "Hip-Hop"
+  },
+  {
    "title": "Marc Broussard",
    "venue": "Batschkapp",
    "address": "Gwinnerstrasse 5 60388 Frankfurt",
@@ -20766,10 +21516,7 @@
    "dateOnly": false,
    "cancelled": false,
    "price": null,
-   "ai": {
-    "genre": "Rock"
-   },
-   "category": "Rock"
+   "category": "Konzert"
   },
   {
    "title": "ELLICE",
@@ -21129,10 +21876,7 @@
    "dateOnly": false,
    "cancelled": false,
    "price": null,
-   "ai": {
-    "genre": "Klassik"
-   },
-   "category": "Klassik"
+   "category": "Konzert"
   },
   {
    "title": "DIE ÄRZTE",
@@ -21156,10 +21900,7 @@
    "dateOnly": false,
    "cancelled": false,
    "price": null,
-   "ai": {
-    "genre": "Klassik"
-   },
-   "category": "Klassik"
+   "category": "Konzert"
   },
   {
    "title": "Chasing Abbey",
@@ -21906,10 +22647,7 @@
    "dateOnly": false,
    "cancelled": false,
    "price": null,
-   "ai": {
-    "genre": "Metal"
-   },
-   "category": "Metal"
+   "category": "Konzert"
   },
   {
    "title": "Linella",
@@ -23588,5 +24326,5 @@
   "WasGehtApp",
   "Frankfurt-Tipp"
  ],
- "updated": "2026-12-28T17:57:35.141029+01:00"
+ "updated": "2026-12-28T18:18:17.404443+01:00"
 }
