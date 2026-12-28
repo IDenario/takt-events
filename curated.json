@@ -1,24 +1,707 @@
 [
  {
+  "key": "https://gotogotec.ticket.io/QTxCwxny/",
+  "title": "NYE - GOTEC",
+  "venue": "GOTEC",
+  "address": "Gablonzer Straße 11, 76185 Karlsruhe",
+  "center": [
+   49.01,
+   8.36
+  ],
+  "start": "2026-12-31T23:59:00+01:00",
+  "url": "https://gotogotec.ticket.io/QTxCwxny/",
+  "genre": "Electronic",
+  "exception": true,
+  "info": "Dasstudach b2b Gustav Ørgano, DJ Sportschuh all night long und Svetec b2b Golpe. Auch In Furcht, NYRA und Trancy sind angekündigt.",
+  "ticket": "https://gotogotec.ticket.io/QTxCwxny/",
+  "price": 34.9,
+  "artists": [
+   "Dasstudach",
+   "Gustav Ørgano",
+   "DJ Sportschuh",
+   "Noise Not War",
+   "Obscure Shape",
+   "Svetec"
+  ],
+  "listen": {
+   "Dasstudach": "https://www.youtube.com/watch?v=JqwFCbAC2Rk",
+   "Gustav Ørgano": "https://www.youtube.com/watch?v=yUL83NMrGrs",
+   "DJ Sportschuh": "https://www.youtube.com/watch?v=nScoTagZePI",
+   "Noise Not War": "https://www.youtube.com/watch?v=I88seIxZUKs",
+   "Obscure Shape": "https://www.youtube.com/watch?v=JkyoYGqaR84",
+   "Svetec": "https://www.youtube.com/watch?v=UTT8sDmyHg4"
+  }
+ },
+ {
+  "key": "https://gotogotec.ticket.io/XRPZRMLR/",
+  "title": "GOTEC OPENING 2027",
+  "venue": "GOTEC",
+  "address": "Gablonzer Straße 11, 76185 Karlsruhe",
+  "center": [
+   49.01,
+   8.36
+  ],
+  "start": "2027-01-23T22:00:00+01:00",
+  "url": "https://gotogotec.ticket.io/XRPZRMLR/",
+  "genre": "Electronic",
+  "exception": true,
+  "info": "Zum Auftakt spielen unter anderem Alex Farell, DYEN und Gustav Ørgano b2b Dasstudach.",
+  "ticket": "https://gotogotec.ticket.io/XRPZRMLR/",
+  "price": 21,
+  "artists": [
+   "Alex Farell",
+   "DYEN",
+   "Gustav Ørgano",
+   "Dasstudach"
+  ],
+  "listen": {
+   "Alex Farell": "https://www.youtube.com/watch?v=T4cvhXnhJUM",
+   "DYEN": "https://www.youtube.com/watch?v=dogc20LI1Hs",
+   "Gustav Ørgano": "https://www.youtube.com/watch?v=yUL83NMrGrs",
+   "Dasstudach": "https://www.youtube.com/watch?v=JqwFCbAC2Rk"
+  }
+ },
+ {
+  "key": "https://gotogotec.ticket.io/huJeBnFi/",
+  "title": "SCHRANZ TILL DIE",
+  "venue": "GOTEC",
+  "address": "Gablonzer Straße 11, 76185 Karlsruhe",
+  "center": [
+   49.01,
+   8.36
+  ],
+  "start": "2027-01-29T22:00:00+01:00",
+  "url": "https://gotogotec.ticket.io/huJeBnFi/",
+  "genre": "Electronic",
+  "exception": true,
+  "info": "Schranz mit Felix Kröcher, DRAKK, Per Pleks und weiteren Acts.",
+  "ticket": "https://gotogotec.ticket.io/huJeBnFi/",
+  "price": 18,
+  "artists": [
+   "DRAKK",
+   "Felix Kröcher",
+   "Per Pleks"
+  ],
+  "listen": {
+   "DRAKK": "https://www.youtube.com/watch?v=aUexDG1PwGE",
+   "Felix Kröcher": "https://www.youtube.com/watch?v=x65gs0bWt70",
+   "Per Pleks": "https://www.youtube.com/watch?v=t8M9NalLsmQ"
+  }
+ },
+ {
+  "title": "NICOLAS JULIAN INNER CIRCLE SESSION",
   "key": "https://gotogotec.ticket.io/Z4eVsHK9/",
-  "supplement": true,
+  "url": "https://gotogotec.ticket.io/Z4eVsHK9/",
+  "start": "2027-01-30T20:30:00+01:00",
+  "venue": "GOTEC",
+  "address": "Karlsruhe",
+  "center": [
+   49.01,
+   8.36
+  ],
+  "genre": "Electronic",
+  "price": 9.9,
+  "cancelled": false,
+  "mainAct": "Nicolas Julian",
+  "exception": true,
   "listen": {
    "Nicolas Julian": "https://music.apple.com/de/album/la-la-la/1695515572?i=1695515573&uo=4"
   }
  },
  {
+  "title": "NICOLAS JULIAN ALL NIGHT LONG PRES. BY HIVE",
   "key": "https://gotogotec.ticket.io/IISGknYG/",
-  "supplement": true,
+  "url": "https://gotogotec.ticket.io/IISGknYG/",
+  "start": "2027-01-30T23:00:00+01:00",
+  "venue": "GOTEC",
+  "address": "Karlsruhe",
+  "center": [
+   49.01,
+   8.36
+  ],
+  "genre": "Electronic",
+  "price": 26.9,
+  "cancelled": false,
+  "mainAct": "Nicolas Julian",
+  "exception": true,
   "listen": {
    "Nicolas Julian": "https://music.apple.com/de/album/la-la-la/1695515572?i=1695515573&uo=4"
   }
  },
  {
+  "key": "https://gotogotec.ticket.io/2jQkJ9hp/",
+  "title": "VERKNIPT x GOTEC",
+  "venue": "GOTEC",
+  "address": "Gablonzer Straße 11, 76185 Karlsruhe",
+  "center": [
+   49.01,
+   8.36
+  ],
+  "start": "2027-02-06T22:00:00+01:00",
+  "url": "https://gotogotec.ticket.io/2jQkJ9hp/",
+  "genre": "Electronic",
+  "exception": true,
+  "info": "Mit Bruno Brero, CALLUSH, L.S.RAW und weiteren Acts.",
+  "ticket": "https://gotogotec.ticket.io/2jQkJ9hp/",
+  "price": 25,
+  "artists": [
+   "Bruno Brero",
+   "CALLUSH",
+   "L.S.RAW"
+  ],
+  "listen": {
+   "Bruno Brero": "https://www.youtube.com/watch?v=X7RK9-9WORM",
+   "CALLUSH": "https://www.youtube.com/watch?v=XZvG-T0I4b0",
+   "L.S.RAW": "https://www.youtube.com/watch?v=26p-M26aJ7g"
+  }
+ },
+ {
+  "key": "https://gotogotec.ticket.io/IxmsqRUz/",
+  "title": "HARD NIGHT",
+  "venue": "GOTEC",
+  "address": "Gablonzer Straße 11, 76185 Karlsruhe",
+  "center": [
+   49.01,
+   8.36
+  ],
+  "start": "2027-02-13T22:00:00+01:00",
+  "url": "https://gotogotec.ticket.io/IxmsqRUz/",
+  "genre": "Electronic",
+  "exception": true,
+  "info": "Mit SLVL, Penelope und weiteren Acts.",
+  "ticket": "https://gotogotec.ticket.io/IxmsqRUz/",
+  "price": 22,
+  "artists": [
+   "SLVL"
+  ],
+  "listen": {
+   "SLVL": "https://www.youtube.com/watch?v=VK5_9gmG1-I"
+  }
+ },
+ {
+  "key": "https://gotogotec.ticket.io/cP1kU4g4/",
+  "title": "TEKK NIGHT",
+  "venue": "GOTEC",
+  "address": "Gablonzer Straße 11, 76185 Karlsruhe",
+  "center": [
+   49.01,
+   8.36
+  ],
+  "start": "2027-02-19T22:00:00+01:00",
+  "url": "https://gotogotec.ticket.io/cP1kU4g4/",
+  "genre": "Electronic",
+  "exception": true,
+  "info": "DJ Törke b2b Lokimitdermaske und weitere Acts.",
+  "ticket": "https://gotogotec.ticket.io/cP1kU4g4/",
+  "tags": "Tekk",
+  "price": 30,
+  "artists": [
+   "DJ Törke",
+   "Lokimitdermaske"
+  ],
+  "listen": {
+   "DJ Törke": "https://www.youtube.com/watch?v=L8cFDPv9YHE",
+   "Lokimitdermaske": "https://www.youtube.com/watch?v=-cQA0R5nZAg"
+  }
+ },
+ {
+  "title": "MARLON HOFFSTADT and more... DAYTIME!",
   "key": "https://gotogotec.ticket.io/RaTOObia/",
-  "supplement": true,
+  "url": "https://gotogotec.ticket.io/RaTOObia/",
+  "start": "2027-02-27T14:00:00+01:00",
+  "venue": "GOTEC",
+  "address": "Karlsruhe",
+  "center": [
+   49.01,
+   8.36
+  ],
+  "genre": "Electronic",
+  "price": 34.9,
+  "cancelled": false,
+  "mainAct": "Marlon Hoffstadt",
+  "exception": true,
   "listen": {
    "Marlon Hoffstadt": "https://music.apple.com/de/album/call-me/1684584570?i=1684584572&uo=4"
   }
+ },
+ {
+  "title": "BCCO x GOTEC",
+  "key": "https://gotogotec.ticket.io/jfsY294R/",
+  "url": "https://gotogotec.ticket.io/jfsY294R/",
+  "start": "2027-03-13T22:00:00+01:00",
+  "venue": "GOTEC",
+  "address": "Karlsruhe",
+  "center": [
+   49.01,
+   8.36
+  ],
+  "genre": "Electronic",
+  "price": 19,
+  "cancelled": false,
+  "mainAct": null,
+  "exception": true
+ },
+ {
+  "title": "UNREAL x GOTEC",
+  "key": "https://gotogotec.ticket.io/hBionNLO/",
+  "url": "https://gotogotec.ticket.io/hBionNLO/",
+  "start": "2027-03-20T22:00:00+01:00",
+  "venue": "GOTEC",
+  "address": "Karlsruhe",
+  "center": [
+   49.01,
+   8.36
+  ],
+  "genre": "Electronic",
+  "price": 35,
+  "cancelled": false,
+  "mainAct": null,
+  "exception": true
+ },
+ {
+  "key": "https://www.mtwclub.de/we-are-one-x-mtw-nye/2026-12-31",
+  "title": "WE ARE ONE x MTW – NYE",
+  "venue": "MTW",
+  "address": "Nordring 131, 63067 Offenbach am Main",
+  "center": [
+   50.116,
+   8.74
+  ],
+  "start": "2026-12-31T22:00:00+01:00",
+  "url": "https://www.weareonekollektiv.de/events/2026/new-year/",
+  "genre": "Electronic",
+  "info": "Matthias Olck und Karamustan auf dem Mainfloor. Zwei Floors von 22 bis 08 Uhr, ab 18 Jahren.",
+  "ticket": "https://shop.weeztix.com/c0ca6d25-60f2-11ed-aa54-6a57c78572ab/tickets?shop_code=urq3zmyg&event=92ec2457-884f-4f1b-8651-da84603183e0",
+  "artists": [
+   "Matthias Olck",
+   "Karamustan"
+  ],
+  "listen": {
+   "Matthias Olck": "https://www.youtube.com/watch?v=5Hehva_R6_M",
+   "Karamustan": "https://www.youtube.com/watch?v=5AkCnaYqGoU"
+  }
+ },
+ {
+  "title": "Batschkapp Silvester Party",
+  "start": "2026-12-31T22:00:00+01:00",
+  "venue": "Batschkapp",
+  "address": "Gwinnerstrasse 5 60388 Frankfurt",
+  "url": "https://batschkapp.net/events/batschkapp-silvester-party-frankfurt-batschkapp-2026-12-31-220000",
+  "info": "mit Buffalo&Wallace",
+  "tags": "Party",
+  "genre": "Club & Party",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "cancelled": false,
+  "key": "9062986c-beb3-4609-a4d2-6d621575c4b5"
+ },
+ {
+  "title": "2000er Silvester Party",
+  "start": "2026-12-31T22:00:00+01:00",
+  "venue": "Nachtleben",
+  "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+  "url": "https://batschkapp.net/events/2000er-silvester-party-frankfurt-nachtleben-2026-12-31-220000",
+  "info": "Mitten in Frankfurt",
+  "tags": "Party",
+  "genre": "Club & Party",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "cancelled": false,
+  "key": "9a994113-91be-40d2-9df6-7c9aecc447db"
+ },
+ {
+  "title": "BAROCK - the AC/DC Tribute Show",
+  "start": "2027-01-08T20:00:00+01:00",
+  "venue": "Batschkapp",
+  "address": "Gwinnerstrasse 5 60388 Frankfurt",
+  "url": "https://batschkapp.net/events/barock-the-acdc-tribute-show-frankfurt-batschkapp-2027-01-08-200000",
+  "info": "Power Surge Tour",
+  "tags": "Konzert",
+  "genre": "Rock",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "cancelled": false,
+  "key": "5ee15d37-1aea-4ee8-9e9b-54d89d16e33f",
+  "artists": [
+   "BAROCK"
+  ]
+ },
+ {
+  "title": "DJ DAG",
+  "start": "2027-01-09T23:00:00+01:00",
+  "venue": "Nachtleben",
+  "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+  "url": "https://batschkapp.net/events/dj-dag-frankfurt-nachtleben-2026-12-30-1011",
+  "info": "All Night Long",
+  "tags": "Trance",
+  "genre": "Electronic",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "cancelled": false,
+  "key": "3056192f-7458-419c-838d-b22f89fa9a75",
+  "artists": [
+   "DJ DAG"
+  ]
+ },
+ {
+  "title": "U.D.O.",
+  "start": "2027-01-12T20:00:00+01:00",
+  "venue": "Batschkapp",
+  "address": "Gwinnerstrasse 5 60388 Frankfurt",
+  "url": "https://batschkapp.net/events/udo-frankfurt-batschkapp-2027-01-12-200000",
+  "info": "TRIPLE ANNIVERSARY TOUR 2027",
+  "tags": "Konzert",
+  "genre": "Metal",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "cancelled": false,
+  "key": "55696bd8-694f-4dad-bb6a-bfaa73cf76b9",
+  "artists": [
+   "U.D.O."
+  ]
+ },
+ {
+  "title": "THE BLACK DAHLIA MURDER",
+  "start": "2027-01-14T20:00:00+01:00",
+  "venue": "Batschkapp",
+  "address": "Gwinnerstrasse 5 60388 Frankfurt",
+  "url": "https://batschkapp.net/events/the-black-dahlia-murder-frankfurt-batschkapp-2027-01-14-200000",
+  "info": "Two Decades Of Nocturnal - Europe 2027",
+  "tags": "Konzert",
+  "genre": "Metal",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "cancelled": false,
+  "key": "ceb661e9-dfad-4e6a-b308-62a1299b1203",
+  "artists": [
+   "THE BLACK DAHLIA MURDER"
+  ]
+ },
+ {
+  "title": "Enslaved & Solstafir",
+  "start": "2027-02-08T18:45:00+01:00",
+  "venue": "Batschkapp",
+  "address": "Gwinnerstrasse 5 60388 Frankfurt",
+  "url": "https://batschkapp.net/events/enslaved-und-solstafir-frankfurt-batschkapp-2027-02-08-184500",
+  "info": "SOL MIDGARDIAE EUROPA 2027",
+  "tags": "Konzert",
+  "genre": "Metal",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "cancelled": false,
+  "key": "e6668ca8-6be4-44e6-aaeb-0390221ca9be",
+  "artists": [
+   "Enslaved",
+   "Sólstafir"
+  ]
+ },
+ {
+  "title": "JAILL",
+  "start": "2027-02-20T19:00:00+01:00",
+  "venue": "Batschkapp",
+  "address": "Gwinnerstrasse 5 60388 Frankfurt",
+  "url": "https://batschkapp.net/events/jaill-frankfurt-batschkapp-2027-02-20-190000",
+  "info": "",
+  "tags": "Konzert",
+  "genre": "Hip-Hop",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "cancelled": false,
+  "key": "eb14904f-13c0-415a-9308-70e7edafde58",
+  "artists": [
+   "JAILL"
+  ]
+ },
+ {
+  "title": "PA Sports",
+  "start": "2027-03-12T20:00:00+01:00",
+  "venue": "Batschkapp",
+  "address": "Gwinnerstrasse 5 60388 Frankfurt",
+  "url": "https://batschkapp.net/events/pa-sports-frankfurt-batschkapp-2027-03-12-200000",
+  "info": "VOM GLÜCK ZURÜCK TOUR 2027",
+  "tags": "Konzert",
+  "genre": "Hip-Hop",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "cancelled": false,
+  "key": "d05615eb-8dcc-466b-8c39-0698d6a4e71d",
+  "artists": [
+   "PA Sports"
+  ]
+ },
+ {
+  "title": "Schandmaul",
+  "start": "2027-03-19T20:00:00+01:00",
+  "venue": "Batschkapp",
+  "address": "Gwinnerstrasse 5 60388 Frankfurt",
+  "url": "https://batschkapp.net/events/schandmaul-frankfurt-batschkapp-2027-03-19-200000",
+  "info": "Sternensegler Tour 2027",
+  "tags": "Konzert",
+  "genre": "Rock",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "cancelled": false,
+  "key": "0f54bf38-2b39-4765-bfcd-5187bb915bff",
+  "artists": [
+   "Schandmaul"
+  ]
+ },
+ {
+  "title": "GIBSON Silvester Party – New Year. Bad Decisions.",
+  "start": "2026-12-31T22:00:00+01:00",
+  "venue": "Gibson",
+  "address": "Frankfurt am Main",
+  "url": "https://gibson-club.de/events/silvester-party-frankfurt/",
+  "info": "Line Up: Oli Roventa, Le Alen, E-Roll, Flowdown in the Box, NADIIA at the Entrance",
+  "tags": "Club",
+  "genre": "Club & Party",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "cancelled": false,
+  "key": "https://gibson-club.de/events/silvester-party-frankfurt/2026-12-31",
+  "artists": [
+   "Oli Roventa",
+   "Le Alen",
+   "E-Roll",
+   "Flowdown",
+   "NADIIA"
+  ]
+ },
+ {
+  "title": "GIBSON LOVES SATURDAYS",
+  "start": "2027-01-02T23:00:00+01:00",
+  "venue": "Gibson",
+  "address": "Frankfurt am Main",
+  "url": "https://gibson-club.de/events/gibson-loves-saturdays/",
+  "info": "Line Up: Oli Roventa, Le Alen",
+  "tags": "Club",
+  "genre": "Club & Party",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "cancelled": false,
+  "key": "https://gibson-club.de/events/gibson-loves-saturdays/2027-01-02",
+  "artists": [
+   "Oli Roventa",
+   "Le Alen"
+  ]
+ },
+ {
+  "title": "Urban Club Band",
+  "start": "2027-01-07T21:00:00+01:00",
+  "venue": "Gibson",
+  "address": "Frankfurt am Main",
+  "url": "https://gibson-club.de/events/urban-club-band-2/",
+  "info": "Line Up: Urban Club Band, DJ E-Roll",
+  "tags": "Club",
+  "genre": "Club & Party",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "cancelled": false,
+  "key": "https://gibson-club.de/events/urban-club-band-2/2027-01-07",
+  "artists": [
+   "Urban Club Band",
+   "DJ E-Roll"
+  ]
+ },
+ {
+  "title": "Boujee",
+  "start": "2027-01-15T23:00:00+01:00",
+  "venue": "Gibson",
+  "address": "Frankfurt am Main",
+  "url": "https://gibson-club.de/events/boujee/",
+  "info": "Line Up: Juizzed, Le Alen, Dancing Queens",
+  "tags": "Club",
+  "genre": "Club & Party",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "cancelled": false,
+  "key": "https://gibson-club.de/events/boujee/2027-01-15",
+  "artists": [
+   "Juizzed",
+   "Le Alen",
+   "Dancing Queens"
+  ]
+ },
+ {
+  "title": "ICY",
+  "start": "2027-01-22T23:00:00+01:00",
+  "venue": "Gibson",
+  "address": "Frankfurt am Main",
+  "url": "https://gibson-club.de/events/icy/",
+  "info": "Line Up: Frizzo, Le Alen, Ema Koof",
+  "tags": "Club",
+  "genre": "Club & Party",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "cancelled": false,
+  "key": "https://gibson-club.de/events/icy/2027-01-22",
+  "artists": [
+   "Frizzo",
+   "Le Alen",
+   "Ema Koof"
+  ]
+ },
+ {
+  "title": "DIVISIONS x TO.SECTION - NYE 2027",
+  "url": "https://xceed.me/de/frankfurt/event/divisions-x-tosection-nye-2027/248458",
+  "start": "2026-12-31T22:00:00+01:00",
+  "dateOnly": false,
+  "venue": "Shuka Bar",
+  "address": "58 Niddastraße, Frankfurt",
+  "geo": [
+   50.1097035,
+   8.6631356
+  ],
+  "center": [
+   50.1097035,
+   8.6631356
+  ],
+  "genre": "Electronic",
+  "info": "",
+  "tags": "",
+  "artists": [
+   "MAIDATOUCH",
+   "VENTI",
+   "Helina",
+   "DOLCE CITA",
+   "CUANTO",
+   "Hao",
+   "Thaobsy"
+  ],
+  "listen": {
+   "MAIDATOUCH": "https://soundcloud.com/maidatouch",
+   "VENTI": "https://soundcloud.com/ventiventi",
+   "DOLCE CITA": "https://soundcloud.com/dolcecita",
+   "CUANTO": "https://soundcloud.com/cuanto"
+  },
+  "price": 25.0,
+  "cancelled": false,
+  "region": "Frankfurt am Main",
+  "key": "https://xceed.me/de/frankfurt/event/divisions-x-tosection-nye-2027/248458"
+ },
+ {
+  "title": "(NYE) – CIRCLE: Final Cut",
+  "url": "https://xceed.me/de/frankfurt/event/nye-circle-final-cut-1/244439",
+  "start": "2027-01-01T01:00:00+01:00",
+  "dateOnly": false,
+  "venue": "Tokonoma",
+  "address": "Gutleutstraße 320, 60327, Frankfurt",
+  "geo": [
+   50.0966171,
+   8.6432205
+  ],
+  "center": [
+   50.0966171,
+   8.6432205
+  ],
+  "genre": "Electronic",
+  "info": "Für den Morgen nach Mitternacht. Demuja und Lorenzo Lacchesi stehen mit fünf weiteren Acts im Line-up.",
+  "tags": "deep house, disco house, float house, lo-fi house, romanian electronic, rominimal",
+  "artists": [
+   "Demuja",
+   "Lorenzo Lacchesi",
+   "Tom Ries",
+   "CRYPTOFAUNA",
+   "Cristi Cons",
+   "Barbara Preisinger",
+   "Nizar Sarakbi"
+  ],
+  "listen": {
+   "Demuja": "https://soundcloud.com/demuja",
+   "Lorenzo Lacchesi": "https://soundcloud.com/lorenzolacchesi",
+   "Tom Ries": "https://soundcloud.com/tomries",
+   "CRYPTOFAUNA": "https://soundcloud.com/cryptofauna",
+   "Cristi Cons": "https://soundcloud.com/cristi-cons",
+   "Nizar Sarakbi": "https://open.spotify.com/artist/4WzYUAMYLTbunT0Cmkboex"
+  },
+  "price": 10.0,
+  "cancelled": false,
+  "region": "Frankfurt am Main",
+  "key": "https://xceed.me/de/frankfurt/event/nye-circle-final-cut-1/244439"
+ },
+ {
+  "title": "KINKY GALORE by jan.ehret Frankfurt Fr.",
+  "url": "https://xceed.me/de/frankfurt/event/kinky-galore-by-janehret-frankfurt-fr/244108",
+  "start": "2027-01-29T22:00:00+01:00",
+  "dateOnly": false,
+  "venue": "K39",
+  "address": "Kaiserstraße 39, 60329 Frankfurt am Main, Germany, Frankfurt",
+  "geo": [
+   50.1087391,
+   8.670599
+  ],
+  "center": [
+   50.1087391,
+   8.670599
+  ],
+  "genre": "Club & Party",
+  "info": "",
+  "tags": "",
+  "artists": [
+   "Jan Ehret"
+  ],
+  "listen": {
+   "Jan Ehret": "https://open.spotify.com/artist/4TINfYTZ90vmOojwEa4wN2"
+  },
+  "price": 45.0,
+  "cancelled": false,
+  "region": "Frankfurt am Main",
+  "key": "https://xceed.me/de/frankfurt/event/kinky-galore-by-janehret-frankfurt-fr/244108"
+ },
+ {
+  "title": "Musical Rave • Zoom • Frankfurt",
+  "url": "https://www.eventbrite.de/e/musical-rave-zoom-frankfurt-tickets-2002995621824",
+  "start": "2027-01-29T23:00:00+01:00",
+  "dateOnly": false,
+  "venue": "ZOOM Frankfurt",
+  "address": "Carl-Benz-Straße 21, Frankfurt am Main",
+  "geo": [
+   50.1214604,
+   8.7506186
+  ],
+  "center": [
+   50.1214604,
+   8.7506186
+  ],
+  "genre": "Musical",
+  "info": "Musical-Hits zum Mitsingen und Tanzen.",
+  "tags": "Pop, Music, Party or Social Gathering, Musical, Disney, Singalong, Hamilton, Broadway, Frankfurt, Wicked, frankfurt_events, musical_event, musical_rave",
+  "artists": [],
+  "listen": {},
+  "price": null,
+  "cancelled": false,
+  "region": "Frankfurt am Main",
+  "key": "https://www.eventbrite.de/e/musical-rave-zoom-frankfurt-tickets-2002995621824"
  },
  {
   "key": "https://bootshaus.tv/events/311226-bootshaus-loonyland-pres-nye-2026/",
@@ -64,29 +747,6 @@
   }
  },
  {
-  "key": "https://www.mtwclub.de/we-are-one-x-mtw-nye/2026-12-31",
-  "title": "WE ARE ONE x MTW – NYE",
-  "venue": "MTW",
-  "address": "Nordring 131, 63067 Offenbach am Main",
-  "center": [
-   50.116,
-   8.74
-  ],
-  "start": "2026-12-31T22:00:00+01:00",
-  "url": "https://www.weareonekollektiv.de/events/2026/new-year/",
-  "genre": "Electronic",
-  "info": "Matthias Olck und Karamustan auf dem Mainfloor. Zwei Floors von 22 bis 08 Uhr, ab 18 Jahren.",
-  "ticket": "https://shop.weeztix.com/c0ca6d25-60f2-11ed-aa54-6a57c78572ab/tickets?shop_code=urq3zmyg&event=92ec2457-884f-4f1b-8651-da84603183e0",
-  "artists": [
-   "Matthias Olck",
-   "Karamustan"
-  ],
-  "listen": {
-   "Matthias Olck": "https://www.youtube.com/watch?v=5Hehva_R6_M",
-   "Karamustan": "https://www.youtube.com/watch?v=5AkCnaYqGoU"
-  }
- },
- {
   "key": "https://tanzhaus-west.de/veranstaltungen/tanzhaus-silwester-2/",
   "title": "Tanzhaus silWESTer",
   "venue": "Tanzhaus West",
@@ -111,39 +771,6 @@
    "Klaps": "https://www.youtube.com/watch?v=Vqtkc2205bw",
    "Lola Palmer": "https://www.youtube.com/watch?v=-mExWYnSYII",
    "Peter Schumann": "https://www.youtube.com/watch?v=5Zock--hXJg"
-  }
- },
- {
-  "key": "https://gotogotec.ticket.io/QTxCwxny/",
-  "title": "NYE - GOTEC",
-  "venue": "GOTEC",
-  "address": "Gablonzer Straße 11, 76185 Karlsruhe",
-  "center": [
-   49.01,
-   8.36
-  ],
-  "start": "2026-12-31T23:59:00+01:00",
-  "url": "https://gotogotec.ticket.io/QTxCwxny/",
-  "genre": "Electronic",
-  "exception": true,
-  "info": "Dasstudach b2b Gustav Ørgano, DJ Sportschuh all night long und Svetec b2b Golpe. Auch In Furcht, NYRA und Trancy sind angekündigt.",
-  "ticket": "https://gotogotec.ticket.io/QTxCwxny/",
-  "price": 34.9,
-  "artists": [
-   "Dasstudach",
-   "Gustav Ørgano",
-   "DJ Sportschuh",
-   "Noise Not War",
-   "Obscure Shape",
-   "Svetec"
-  ],
-  "listen": {
-   "Dasstudach": "https://www.youtube.com/watch?v=JqwFCbAC2Rk",
-   "Gustav Ørgano": "https://www.youtube.com/watch?v=yUL83NMrGrs",
-   "DJ Sportschuh": "https://www.youtube.com/watch?v=nScoTagZePI",
-   "Noise Not War": "https://www.youtube.com/watch?v=I88seIxZUKs",
-   "Obscure Shape": "https://www.youtube.com/watch?v=JkyoYGqaR84",
-   "Svetec": "https://www.youtube.com/watch?v=UTT8sDmyHg4"
   }
  },
  {
@@ -375,35 +1002,6 @@
   }
  },
  {
-  "key": "https://gotogotec.ticket.io/XRPZRMLR/",
-  "title": "GOTEC OPENING 2027",
-  "venue": "GOTEC",
-  "address": "Gablonzer Straße 11, 76185 Karlsruhe",
-  "center": [
-   49.01,
-   8.36
-  ],
-  "start": "2027-01-23T22:00:00+01:00",
-  "url": "https://gotogotec.ticket.io/XRPZRMLR/",
-  "genre": "Electronic",
-  "exception": true,
-  "info": "Zum Auftakt spielen unter anderem Alex Farell, DYEN und Gustav Ørgano b2b Dasstudach.",
-  "ticket": "https://gotogotec.ticket.io/XRPZRMLR/",
-  "price": 21,
-  "artists": [
-   "Alex Farell",
-   "DYEN",
-   "Gustav Ørgano",
-   "Dasstudach"
-  ],
-  "listen": {
-   "Alex Farell": "https://www.youtube.com/watch?v=T4cvhXnhJUM",
-   "DYEN": "https://www.youtube.com/watch?v=dogc20LI1Hs",
-   "Gustav Ørgano": "https://www.youtube.com/watch?v=yUL83NMrGrs",
-   "Dasstudach": "https://www.youtube.com/watch?v=JqwFCbAC2Rk"
-  }
- },
- {
   "key": "https://www.daszimmer.com/programm/event898/",
   "title": "Mika Heggemann",
   "venue": "Das Zimmer",
@@ -421,33 +1019,6 @@
   ],
   "listen": {
    "Mika Heggemann": "https://www.youtube.com/watch?v=CIuxYDo_MGM"
-  }
- },
- {
-  "key": "https://gotogotec.ticket.io/huJeBnFi/",
-  "title": "SCHRANZ TILL DIE",
-  "venue": "GOTEC",
-  "address": "Gablonzer Straße 11, 76185 Karlsruhe",
-  "center": [
-   49.01,
-   8.36
-  ],
-  "start": "2027-01-29T22:00:00+01:00",
-  "url": "https://gotogotec.ticket.io/huJeBnFi/",
-  "genre": "Electronic",
-  "exception": true,
-  "info": "Schranz mit Felix Kröcher, DRAKK, Per Pleks und weiteren Acts.",
-  "ticket": "https://gotogotec.ticket.io/huJeBnFi/",
-  "price": 18,
-  "artists": [
-   "DRAKK",
-   "Felix Kröcher",
-   "Per Pleks"
-  ],
-  "listen": {
-   "DRAKK": "https://www.youtube.com/watch?v=aUexDG1PwGE",
-   "Felix Kröcher": "https://www.youtube.com/watch?v=x65gs0bWt70",
-   "Per Pleks": "https://www.youtube.com/watch?v=t8M9NalLsmQ"
   }
  },
  {
@@ -533,33 +1104,6 @@
   }
  },
  {
-  "key": "https://gotogotec.ticket.io/2jQkJ9hp/",
-  "title": "VERKNIPT x GOTEC",
-  "venue": "GOTEC",
-  "address": "Gablonzer Straße 11, 76185 Karlsruhe",
-  "center": [
-   49.01,
-   8.36
-  ],
-  "start": "2027-02-06T22:00:00+01:00",
-  "url": "https://gotogotec.ticket.io/2jQkJ9hp/",
-  "genre": "Electronic",
-  "exception": true,
-  "info": "Mit Bruno Brero, CALLUSH, L.S.RAW und weiteren Acts.",
-  "ticket": "https://gotogotec.ticket.io/2jQkJ9hp/",
-  "price": 25,
-  "artists": [
-   "Bruno Brero",
-   "CALLUSH",
-   "L.S.RAW"
-  ],
-  "listen": {
-   "Bruno Brero": "https://www.youtube.com/watch?v=X7RK9-9WORM",
-   "CALLUSH": "https://www.youtube.com/watch?v=XZvG-T0I4b0",
-   "L.S.RAW": "https://www.youtube.com/watch?v=26p-M26aJ7g"
-  }
- },
- {
   "key": "https://robertjohnson.ticket.io/0Vw19jGt/?lang=de",
   "title": "Lifesaver Saturday – Cecilia Tosh, FJAAK, Vincent Neumann",
   "venue": "Robert Johnson",
@@ -581,55 +1125,6 @@
    "Cecilia Tosh": "https://www.youtube.com/watch?v=yeu8MxTw9dA",
    "FJAAK": "https://www.youtube.com/watch?v=JdAboqblhxQ",
    "Vincent Neumann": "https://www.youtube.com/watch?v=siafMsSpCqE"
-  }
- },
- {
-  "key": "https://gotogotec.ticket.io/IxmsqRUz/",
-  "title": "HARD NIGHT",
-  "venue": "GOTEC",
-  "address": "Gablonzer Straße 11, 76185 Karlsruhe",
-  "center": [
-   49.01,
-   8.36
-  ],
-  "start": "2027-02-13T22:00:00+01:00",
-  "url": "https://gotogotec.ticket.io/IxmsqRUz/",
-  "genre": "Electronic",
-  "exception": true,
-  "info": "Mit SLVL, Penelope und weiteren Acts.",
-  "ticket": "https://gotogotec.ticket.io/IxmsqRUz/",
-  "price": 22,
-  "artists": [
-   "SLVL"
-  ],
-  "listen": {
-   "SLVL": "https://www.youtube.com/watch?v=VK5_9gmG1-I"
-  }
- },
- {
-  "key": "https://gotogotec.ticket.io/cP1kU4g4/",
-  "title": "TEKK NIGHT",
-  "venue": "GOTEC",
-  "address": "Gablonzer Straße 11, 76185 Karlsruhe",
-  "center": [
-   49.01,
-   8.36
-  ],
-  "start": "2027-02-19T22:00:00+01:00",
-  "url": "https://gotogotec.ticket.io/cP1kU4g4/",
-  "genre": "Electronic",
-  "exception": true,
-  "info": "DJ Törke b2b Lokimitdermaske und weitere Acts.",
-  "ticket": "https://gotogotec.ticket.io/cP1kU4g4/",
-  "tags": "Tekk",
-  "price": 30,
-  "artists": [
-   "DJ Törke",
-   "Lokimitdermaske"
-  ],
-  "listen": {
-   "DJ Törke": "https://www.youtube.com/watch?v=L8cFDPv9YHE",
-   "Lokimitdermaske": "https://www.youtube.com/watch?v=-cQA0R5nZAg"
   }
  },
  {

@@ -47,7 +47,6 @@ type Item = {
   ai?: { rank?: number; genre?: string; description?: string; lineup?: string };
 };
 type Feed = {
-  platforms: string[];
   events: Item[];
   updated: string;
   failed: string[];
@@ -75,39 +74,40 @@ const time = (e: Item) =>
     ? "Uhrzeit offen"
     : (e.doors ? "Einlass " : "") + e.start.slice(11, 16);
 const colors = [
-  "#c0abff",
-  "#ff9976",
-  "#cbf85e",
-  "#ffadda",
-  "#81ddd5",
-  "#ffcf69",
+  "#bcafff",
+  "#ff916a",
+  "#ccf667",
+  "#ffaed7",
+  "#7ce3d6",
+  "#ffcd77",
 ];
 function Art({ e }: { e: Item }) {
-  const n = parseInt(e.id.slice(0, 4), 16);
+  const seed = parseInt(e.id.slice(1, 6), 16);
   return (
-    <div className="art mb-4 p-4" style={{ background: colors[n % 6] }}>
-      {Array.from({ length: 14 }, (_, i) => (
-        <i
-          key={i}
-          style={{
-            transform:
-              "translateX(" +
-              -i * 4 +
-              "px) rotate(" +
-              i * ((n % 9) + 2) +
-              "deg) scale(" +
-              (1 - i * 0.061) +
-              ")",
-            borderRadius: (n % 3) * 20 + "%",
-          }}
-        />
-      ))}
-      <b className="text-sm uppercase">
-        {fmt(day(e), { weekday: "short", month: "short" })}
-      </b>
-      <div className="text-6xl font-black tracking-tighter">
-        {day(e).slice(-2)}
-      </div>
+    <div className="poster" style={{ background: colors[seed % 6] }}>
+      <svg aria-hidden="true" viewBox="0 0 320 110" preserveAspectRatio="none">
+        {Array.from({ length: 31 }, (_, i) => (
+          <path
+            key={i}
+            d={Array.from({ length: 91 }, (_, j) => {
+              const x = 80 + j * 3,
+                t = i / 30;
+              const y =
+                15 +
+                92 * t +
+                (25 + 16 * Math.sin(t * 3)) *
+                  Math.sin(x / (23 + (seed % 18)) + t * 2 + seed) *
+                  Math.min(1, j / 29);
+              return (j ? "L" : "M") + x + "," + y.toFixed(1);
+            }).join(" ")}
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.45"
+          />
+        ))}
+      </svg>
+      <span>{fmt(day(e), { weekday: "short", month: "short" })}</span>
+      <strong>{day(e).slice(-2)}</strong>
     </div>
   );
 }
@@ -219,10 +219,12 @@ function Berlin({ items, pick }: { items: Item[]; pick: (v: string) => void }) {
     </section>
   );
 }
-const period = (a: Item) => a.dateOnly ? "Zeit offen" :
-  +a.start.slice(11, 13) >= 6 && +a.start.slice(11, 13) < 18
-    ? "Daytime"
-    : "Night";
+const period = (a: Item) =>
+  a.dateOnly
+    ? "Zeit offen"
+    : +a.start.slice(11, 13) >= 6 && +a.start.slice(11, 13) < 18
+      ? "Daytime"
+      : "Night";
 const normalize = (s: string) =>
   s
     .toLowerCase()
@@ -244,8 +246,6 @@ const places = (placesText as string)
   .filter((x) => !x.startsWith("Agentur für Arbeit "));
 
 function App() {
-  const [platform, setPlatform] = state("");
-
   const [place, selectPlace] = state(
       (localStorage.place?.replace(/^Agentur für Arbeit /, "") ||
         (localStorage.allPlaces ? "" : undefined)) ??
@@ -299,8 +299,15 @@ function App() {
       fetch("./events.json", { cache: "no-store" })
         .then((r) => r.json())
         .then((f) => {
-          if (!f.events?.length) throw Error();
-          load(f);
+          if (!Array.isArray(f.events)) throw Error();
+          load({
+            ...f,
+            events: f.events.filter(
+              (x: Item) =>
+                x.source === "GPT" &&
+                Date.parse(x.start) + 21600000 > Date.now(),
+            ),
+          });
           fail(false);
         })
         .catch(() => fail(true));
@@ -333,7 +340,6 @@ function App() {
     localStorage.fav = JSON.stringify(next);
   }
   function reset() {
-    setPlatform("");
     searchDJ("");
     when("");
     order("Datum");
@@ -362,12 +368,14 @@ function App() {
       city;
   }, [city, mode]);
   const local = items.filter(
-    (a) => !rad || (a.exception && place.startsWith("Frankfurt am Main") && +rad >= 100) || (a.center ? near(a) : distance(a) <= +rad),
+    (a) =>
+      !rad ||
+      (a.exception && place.startsWith("Frankfurt am Main") && +rad >= 100) ||
+      (a.center ? near(a) : distance(a) <= +rad),
   );
 
   const chosen = local.filter(
     (a) =>
-      (!platform || a.source === platform) &&
       (!slot || slot === period(a)) &&
       matches(a, dj) &&
       (mode !== 3 || fav.includes(a.id)) &&
@@ -444,17 +452,15 @@ function App() {
         </div>
       </header>
 
-      <div className="flex items-center justify-center gap-1 mt-2 text-sm">
+      <button className="location" onClick={() => edit(!editing)}>
         <MapPin size={15} />
-        {place ? place.split("|")[0] : pos && rad ? "GPS" : "Alle Städte"}
-        {" · " +
-          new Set(local.map((a) => a.source)).size +
-          " Quellen"}
-      </div>
+        {place ? city : pos && rad ? "Deine Nähe" : "Alle Städte"}{" "}
+        {rad && " · " + rad + " km"}
+      </button>
       {editing && (
         <section className="p-4 mt-4 grid gap-2">
           <div className="flex justify-between items-center">
-            <b>Stadt & Quellen</b>
+            <b>Dein Standort</b>
             <button onClick={() => edit(false)}>Fertig</button>
           </div>
           <label>
@@ -483,43 +489,38 @@ function App() {
             Ohne genaue Adresse zählt die Stadtmitte. Ortsdaten von{" "}
             <a href="https://www.geonames.org/">GeoNames</a> (CC BY 4.0).
           </small>
-          <label>
-            Quelle
-            <select
-              value={platform}
-              onChange={(v) => setPlatform(v.target.value)}
-            >
-              <option value="">Alle Quellen</option>
-              {feed?.platforms?.map((name) => (
-                <option key={name} value={name}>
-                  {name} · {local.filter((a) => a.source === name).length}
-                </option>
-              ))}
-            </select>
-          </label>
-          <small>
-            Genres aus Programm und Line-up. Bei unklaren Musikstilen hilft die
-            KI.
-          </small>
+
           <button onClick={() => choose("")}>Standort zurücksetzen</button>
+          {place && (
+            <label>
+              Suchradius · ab 100 km inklusive GOTEC bei Frankfurt
+              <select value={rad} onChange={(v) => radius(v.target.value)}>
+                {[1, 3, 5, 10, 25, 50, 100, 250, 500, 1000].map((n) => (
+                  <option key={n} value={n}>
+                    {n} km
+                  </option>
+                ))}
+              </select>
+            </label>
+          )}
         </section>
       )}
-      {place && (
-        <label className="block mt-3">
-          Suchradius · ab 100 km inkl. Gastclubs bei Frankfurt
-          <select value={rad} onChange={(v) => radius(v.target.value)}>
-            {[1, 3, 5, 10, 25, 50, 100, 250, 500, 1000].map((n) => (
-              <option key={n} value={n}>
-                {n} km
-              </option>
-            ))}
-          </select>
-        </label>
-      )}
-      <h1 className="break-words text-[clamp(34px,7vw,64px)] leading-none my-7 font-black tracking-[-.06em]">
-        {["Events", "Kalender", "Veranstaltungsorte", "Favoriten"][mode]}
-        {" in " + city}
+      <div className="edition">TAKT SELECT · VON GPT KURATIERT</div>
+      <h1>
+        {["Deine Nächte", "Kalender", "Spielstätten", "Favoriten"][mode]}
+        <em>.</em>
       </h1>
+      <div className="chips">
+        {["", ...new Set(local.map(type))].map((g) => (
+          <button
+            key={g}
+            className={genre === g ? "active" : ""}
+            onClick={() => setGenre(g)}
+          >
+            {g || "Alle"}
+          </button>
+        ))}
+      </div>
       <div className="flex gap-2 mb-3">
         <div className="grow relative min-w-0">
           <Search className="absolute left-3 top-3" size={20} />
@@ -539,33 +540,35 @@ function App() {
           Filter
         </button>
       </div>
-      <div className="grid grid-cols-2 gap-2 mb-4">
-        <label className="col-span-2">
-          Act oder Line-up
-          <input
-            placeholder="DJ-Name eingeben"
-            value={dj}
-            onChange={(v) => searchDJ(v.target.value)}
-          />
-        </label>
-        <label>
-          Sortieren nach
-          <select value={sort} onChange={(v) => order(v.target.value)}>
-            <option>Datum</option>
-            <option>Genre</option>
-            <option value="Daytime">Daytime zuerst</option>
-            <option value="Night">Night zuerst</option>
-          </select>
-        </label>
-        <label>
-          Tageszeit
-          <select value={slot} onChange={(v) => when(v.target.value)}>
-            <option value="">Alle Zeiten</option>
-            <option value="Daytime">Daytime · 06–18</option>
-            <option value="Night">Night · 18–06</option>
-          </select>
-        </label>
-      </div>
+      {filters && (
+        <div className="grid grid-cols-2 gap-2 mb-4">
+          <label className="col-span-2">
+            Act oder Line-up
+            <input
+              placeholder="DJ-Name eingeben"
+              value={dj}
+              onChange={(v) => searchDJ(v.target.value)}
+            />
+          </label>
+          <label>
+            Sortieren nach
+            <select value={sort} onChange={(v) => order(v.target.value)}>
+              <option>Datum</option>
+              <option>Genre</option>
+              <option value="Daytime">Daytime zuerst</option>
+              <option value="Night">Night zuerst</option>
+            </select>
+          </label>
+          <label>
+            Tageszeit
+            <select value={slot} onChange={(v) => when(v.target.value)}>
+              <option value="">Alle Zeiten</option>
+              <option value="Daytime">Daytime · 06–18</option>
+              <option value="Night">Night · 18–06</option>
+            </select>
+          </label>
+        </div>
+      )}
       {filters && (
         <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 mb-4">
           <label>
@@ -689,7 +692,6 @@ function App() {
           venue ||
           genre ||
           price ||
-          platform ||
           (rad && !place) ||
           q ||
           dj ||
@@ -714,7 +716,7 @@ function App() {
             <p>
               {mode === 3
                 ? "Markiere Events über das Herz oder prüfe deine Filter."
-                : "Keine Treffer. Prüfe Stadt, Radius und Plattform."}
+                : "Keine Treffer. Prüfe Standort und Filter."}
             </p>
           )}
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -723,13 +725,22 @@ function App() {
             <button onClick={() => (location.hash = a.id)}>
               <Art e={a} />
               <div className="px-4">
-                <small>
-                  {fmt(day(a), { dateStyle: "medium" })} · {a.dateOnly ? "" : period(a)}
-                  <br />
-                  {a.source} · {status(a)} {time(a)} · {type(a)}
-                  {a.ai?.genre ? " (KI)" : ""}
-                </small>
+                <div className="meta">
+                  <span>{type(a)}</span>
+                  <b>
+                    {status(a)} {time(a)}
+                  </b>
+                </div>
+
                 <h2 className="my-2">{a.title}</h2>
+                {a.artists?.length &&
+                a.artists.join(" · ").toLowerCase() !==
+                  a.title.toLowerCase() ? (
+                  <p className="lineup">
+                    {a.artists.slice(0, 3).join(" · ")}
+                    {a.artists.length > 3 ? " +" + (a.artists.length - 3) : ""}
+                  </p>
+                ) : null}
                 {dj && (
                   <p className="mb-2 text-sm">
                     {[
@@ -748,7 +759,8 @@ function App() {
                 )}
                 <div className="flex items-center gap-1 muted">
                   <MapPin size={14} />
-                  {a.venue} · {money(a)}
+                  {a.venue}
+                  {a.price != null ? " · " + money(a) : ""}
                 </div>
               </div>
             </button>
@@ -758,8 +770,7 @@ function App() {
       </div>
       <footer className="mt-7 muted">
         Datenstand {feed && new Date(feed.updated).toLocaleString("de-DE")} ·
-        {feed?.platforms?.join(" · ")} · Ortszeit ·{" "}
-        <a href="./events.json">JSON</a>
+        GPT-Auswahl · Ortszeit · <a href="./events.json">JSON</a>
       </footer>
       <nav>
         {[Radio, CalendarDays, Map, Heart].map((Icon, i) => (
@@ -872,7 +883,7 @@ function App() {
             )}
             <div className="flex flex-wrap gap-2 my-4">
               <a className="btn" href={e.url} target="_blank" rel="noreferrer">
-                Zu {e.source}
+                Originalseite
                 <ArrowUpRight size={18} />
               </a>
               {e.ticket && !e.cancelled && (

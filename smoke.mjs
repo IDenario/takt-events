@@ -23,6 +23,7 @@ try {
   const count = await cards.count();
   assert(count > 0);
   console.log(count, "events");
+  await p.screenshot({path:"__pycache__/ui.png"});
   assert(
     await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth),
   );
@@ -58,12 +59,9 @@ try {
   await p.getByLabel("Bis €").fill("20");
   assert((await cards.count()) < count);
   await click("Zurücksetzen");
-  await click("Einstellungen");
-  await p.getByLabel("Quelle").selectOption("Xceed");
-  await click("Fertig");
+  await click("Electronic");
   assert(await cards.count()>0);
-  assert.equal(await cards.filter({hasNotText:"Xceed"}).count(),0);
-  await click("Zurücksetzen");
+  assert.equal(await cards.filter({hasNotText:"Electronic"}).count(),0);
   const sample=await p.evaluate(async()=> (await (await fetch("./events.json")).json()).events.find(e=>Object.keys(e.listen||{}).length));
   if(sample){
     await p.evaluate(id=>location.hash=id,sample.id);

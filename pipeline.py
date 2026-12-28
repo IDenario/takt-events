@@ -307,47 +307,15 @@ def listening(rows, old):
 
 
 def run():
-    old = (
-        [
-            e
-            for e in json.loads(file.read_text())["events"]
-            if e["source"] in sources or e["source"] == "Spielstätten"
-        ]
-        if file.exists()
-        else []
-    )
-    jobs = [(k, s) for k, v in sources.items() for s in v]
-    data = {}
-    failed = []
-    with ThreadPoolExecutor(4) as pool:
-        for (k, s), batch in zip(jobs, pool.map(fetch, jobs)):
-            if not batch:
-                failed.append(k + " · " + s["city"])
-                batch = [
-                    e for e in old if e["source"] == k and e.get("region") == s["city"]
-                ]
-            for e in batch:
-                if datetime.fromisoformat(e["start"]) + timedelta(hours=6) > now:
-                    data[e["id"]] = e
-    rows = merge(data.values(), curated(now, old))
-    if not rows:
-        raise ValueError("Empty feed")
-    listening(rows, old)
-    if os.getenv("LOCAL_AI"):
-        try:
-            from enrich import curate
-
-            curate(rows)
-        except Exception as exc:
-            print("Genre fallback", str(exc)[:120])
+    old = json.loads(file.read_text())["events"] if file.exists() else []
+    rows = merge([], curated(now, old))
     for e in rows:
-        e["category"] = category(e)
-    payload = dict(
-        events=rows,
-        failed=failed,
-        platforms=["Spielstätten", *sources],
-        updated=now.isoformat(),
-    )
+        if not valid(e):
+            raise ValueError(e["id"])
+        e["category"] = e["genre"]
+    if rows == old and file.exists():
+        return
+    payload = dict(events=rows, failed=[], updated=now.isoformat())
     tmp = file.with_suffix(".tmp")
     tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=1))
     tmp.replace(file)

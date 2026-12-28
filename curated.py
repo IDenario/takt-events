@@ -1,4 +1,4 @@
-"""Validate the editor's JSON and reconcile it with the platform feed."""
+"""Validate GPT selections and preserve event identities."""
 
 import re, json
 from pathlib import Path
@@ -10,15 +10,8 @@ from hashlib import sha256
 def curated(now, old):
     previous = {e["id"]: e for e in old}
     seen = set()
-    auto = json.loads(Path("automatic.json").read_text())
     manual = json.loads(Path("curated.json").read_text())
-    metadata = {e["key"]: e for e in manual if e.get("supplement")}
-    for e in auto:
-        if e["key"] in metadata:
-            e["verifiedLinks"] = metadata[e["key"]].get("listen", {})
-    manual = [e for e in manual if not e.get("supplement")]
-    overrides = {x["key"] for x in manual}
-    for x in manual + [a for a in auto if a["key"] not in overrides]:
+    for x in manual:
         uid = "v" + sha256(x["key"].encode()).hexdigest()[:16]
         if uid in seen:
             raise ValueError("Repeated key")
@@ -52,7 +45,7 @@ def curated(now, old):
                 raise ValueError("Invalid listening link")
         e.update(
             id=uid,
-            source="Spielstätten",
+            source="GPT",
             exception=bool(x.get("exception")),
             ticket=(
                 x.get("ticket") if str(x.get("ticket")).startswith("https://") else None

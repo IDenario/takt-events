@@ -154,3 +154,25 @@ article > button:first-child {
 .art {
   flex-shrink: 0;
 }
+:root{--bg:#101017;--panel:#1b1b26;--accent:#c8f76c}
+body{background:radial-gradient(ellipse at 92% 0%,#9570ff20,transparent 380px),var(--bg)}
+header{padding-bottom:12px;border-bottom:1px solid #9891ac30}
+.location{background:none;color:var(--dim);font-size:13px;padding:0}
+.edition{font-size:10px;font-weight:800;letter-spacing:.18em;color:#a994f4;margin-top:12px}
+.light .edition{color:#6947ab}
+h1{font-size:clamp(38px,9vw,66px);font-weight:850;letter-spacing:-.065em;line-height:1.04;margin:6px 0 18px}
+h1 em{color:#9974fa}
+.chips{display:flex;gap:7px;overflow:auto;scrollbar-width:none;padding-bottom:15px}
+.chips button{border-radius:60px;white-space:nowrap;min-height:36px;font-size:13px;padding:7px 15px;flex-shrink:0}
+article,nav,dialog{border:1px solid #ada6cd28;box-shadow:0 12px 30px #0404111a}
+.poster{position:relative;overflow:hidden;height:108px;flex:none;color:#181624;padding:15px 18px;margin-bottom:16px;text-transform:uppercase}
+.poster svg{position:absolute;inset:0;width:100%;height:100%}
+.poster span{font-size:12px;letter-spacing:.08em;font-weight:850}
+.poster strong{display:block;font-size:60px;letter-spacing:-.07em;line-height:.98;font-variant-numeric:tabular-nums}
+article>div.absolute button{border-radius:50%;background:#14121fdf;color:white}
+.meta{display:flex;justify-content:space-between;align-items:center;font-size:13px;gap:6px}
+.meta span{padding:4px 10px;background:#a897ed21;border-radius:20px;font-size:12px;font-weight:700}
+.lineup{font-size:14px;line-height:1.45;margin:6px 0 12px}
+article h2{font-size:24px;letter-spacing:-.04em}
+nav{backdrop-filter:blur(16px);background:color-mix(in srgb,var(--panel) 90%,transparent);bottom:calc(10px + env(safe-area-inset-bottom))}
+nav button:not(.active){background:none}
