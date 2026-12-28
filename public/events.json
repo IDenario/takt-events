@@ -66,7 +66,6 @@
    "address": "Dortmund · Region",
    "geo": null,
    "hash": "d6a6c340543a796df630",
-   "ticket": null,
    "ai": {
     "rank": 0.115
    }
@@ -90,7 +89,6 @@
    "address": "Dortmund · Region",
    "geo": null,
    "hash": "6a6b9b2b689f935e9ab4",
-   "ticket": null,
    "ai": {
     "rank": 0.32
    }
@@ -848,7 +846,6 @@
    "address": "Dortmund · Region",
    "geo": null,
    "hash": "5fb1449ffe7c513474ab",
-   "ticket": null,
    "ai": {
     "rank": 0.083
    }
@@ -1033,7 +1030,6 @@
    "address": "Dortmund · Region",
    "geo": null,
    "hash": "20eff74cc678cca774fc",
-   "ticket": null,
    "ai": {
     "rank": 0.196
    }
@@ -1307,7 +1303,6 @@
    "address": "Dortmund · Region",
    "geo": null,
    "hash": "cfa06c2bc03a69a3bd8b",
-   "ticket": null,
    "ai": {
     "rank": 0.188
    }
@@ -1994,7 +1989,6 @@
    "address": "Dortmund · Region",
    "geo": null,
    "hash": "3b4c771675c4dd3c56fd",
-   "ticket": null,
    "ai": {
     "rank": 0.161
    }
@@ -3706,7 +3700,6 @@
    "address": "Dortmund · Region",
    "geo": null,
    "hash": "a3aa87f6583aeafc32f8",
-   "ticket": null,
    "ai": {
     "rank": 0.16
    }
@@ -4372,7 +4365,6 @@
    "address": "Dortmund · Region",
    "geo": null,
    "hash": "4bcf59837cb1f616f45b",
-   "ticket": null,
    "ai": {
     "rank": 0.155
    }
@@ -5202,7 +5194,6 @@
    "address": "Dortmund · Region",
    "geo": null,
    "hash": "432d47816b6b74c30b2e",
-   "ticket": null,
    "ai": {
     "rank": 0.052
    }
@@ -5595,7 +5586,6 @@
    "address": "Dortmund · Region",
    "geo": null,
    "hash": "889ce149356b998f9fc6",
-   "ticket": null,
    "ai": {
     "rank": 0.371
    }
@@ -6057,7 +6047,6 @@
    "address": "Hamm (Westfalen) · Region",
    "geo": null,
    "hash": "15005c7a6652e31b729c",
-   "ticket": null,
    "ai": {
     "rank": 0.227
    }
@@ -7075,7 +7064,6 @@
    "address": "Dortmund · Region",
    "geo": null,
    "hash": "2a779708dd062eba01cc",
-   "ticket": null,
    "ai": {
     "rank": 0.17
    }
@@ -9270,7 +9258,6 @@
    "address": "Dortmund · Region",
    "geo": null,
    "hash": "bd18cab3736405cddc0d",
-   "ticket": null,
    "ai": {
     "rank": 0.204
    }
@@ -12663,7 +12650,6 @@
    "address": "Dortmund · Region",
    "geo": null,
    "hash": "f33ac71fe3e784e0f520",
-   "ticket": null,
    "ai": {
     "rank": 0.118
    }
@@ -12894,7 +12880,6 @@
    "address": "Dortmund · Region",
    "geo": null,
    "hash": "3af947faa95870ed1dad",
-   "ticket": null,
    "ai": {
     "rank": 0.176
    }
@@ -13840,6 +13825,29 @@
    "hash": "c96ec955aaab8dc8ec6f",
    "ai": {
     "rank": 0.402
+   }
+  },
+  {
+   "title": "A Musical Christmas",
+   "start": "2026-12-29T19:30:00+01:00",
+   "venue": "AMO",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45303934&date=2026-12-29",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "ab 41,30 €",
+   "channel": "3651",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "03ade7c9786fddff4c58",
+   "source": "venue3651",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "2d24ccd5d3add9f49f22",
+   "ai": {
+    "rank": 0.458
    }
   },
   {
@@ -15018,6 +15026,29 @@
    }
   },
   {
+   "title": "Oh mein Gott! - Komödie von Anat Gov",
+   "start": "2026-12-30T20:00:00+01:00",
+   "venue": "Kulturhaus / Katakombe",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47048766&date=2026-12-30",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "Eine Produktion von Kulturhaus Frankfurt, ab 25,40 €",
+   "channel": "6349",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "8d810f630d583cb6b2ee",
+   "source": "venue6349",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "ffaafacce212d940c870",
+   "ai": {
+    "rank": 0.4
+   }
+  },
+  {
    "title": "I Love Havanna",
    "start": "2026-12-30T21:30:00+01:00",
    "venue": "Havana",
@@ -15038,6 +15069,30 @@
    "hash": "e6674e3eff513fd41a51",
    "ai": {
     "rank": 0.196
+   }
+  },
+  {
+   "title": "Liquid Lipstick",
+   "start": "2026-12-30T23:00:00+01:00",
+   "venue": "Chinaski Club",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=34249498&date=2026-12-30",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "tags house",
+   "channel": "73788",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "cac2ea710c52f61e8fab",
+   "source": "venue73788",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "bd12d97327d60b0b8dac",
+   "ai": {
+    "rank": 0.363,
+    "genre": "House"
    }
   },
   {
@@ -15832,6 +15887,29 @@
    }
   },
   {
+   "title": "Silvesterkomödie im Kulturhaus Frankfurt",
+   "start": "2026-12-31T20:00:00+01:00",
+   "venue": "Kulturhaus / Katakombe",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47911793&date=2026-12-31",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "",
+   "channel": "6349",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "70e23f41843bf36026b3",
+   "source": "venue6349",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "697696462bafcb02547c",
+   "ai": {
+    "rank": 0.376
+   }
+  },
+  {
    "title": "Gina & Glinda - Die prickelnde Jahresabschluss-Show - Travestie-Show mit Gina Colada u. Glinda Glanz",
    "start": "2026-12-31T20:30:00+01:00",
    "venue": "Grenzlandtheater",
@@ -15965,7 +16043,6 @@
    "address": "Dortmund · Region",
    "geo": null,
    "hash": "a92551f88f0bc8bcbb45",
-   "ticket": null,
    "ai": {
     "rank": 0.549
    }
@@ -16179,6 +16256,30 @@
    }
   },
   {
+   "title": "▬ NYE RAVE FCK ▬ LIMITIERTE ▬ TICKETS Ab P16",
+   "start": "2026-12-31T21:00:00+01:00",
+   "venue": "ELLEN NOIR",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47725804&date=2026-12-31",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "tags techno , goa",
+   "channel": "34015",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "65ff3a577c6c6295a00e",
+   "source": "venue34015",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "0ad69232e36f01c3e64b",
+   "ai": {
+    "rank": 0.349,
+    "genre": "Techno"
+   }
+  },
+  {
    "title": "WELCOME 2027 I KASSELS GRÖSSTE SILVESTERPARTY",
    "start": "2026-12-31T21:30:00+01:00",
    "venue": "Musikpark A7",
@@ -16311,11 +16412,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "09d8a085142d64cec8ce",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Frankfurt feiert Silvester dort, wo Legenden entstehen!"
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "2000er Silvester Party",
@@ -16335,11 +16436,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "2f7467307967f19436c5",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Mitten in Frankfurt feiern wir gemeinsam ins neue Jahr – laut, wild und mit den Songs, die einfach jeder kennt."
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "GIBSON Silvester Party – New Year. Bad Decisions.",
@@ -16755,6 +16856,29 @@
    }
   },
   {
+   "title": "Oh mein Gott!",
+   "start": "2027-01-01T20:00:00+01:00",
+   "venue": "Kulturhaus / Katakombe",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47048801&date=2027-01-01",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "Komödie von Anat Gov, ab 25,40 €",
+   "channel": "6349",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "60579b889b56c55d13cc",
+   "source": "venue6349",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "ae58f62c118eac5bf028",
+   "ai": {
+    "rank": 0.427
+   }
+  },
+  {
    "title": "Flohmarkt Hamm an den Zentralhallen",
    "start": "2027-01-02T06:00:00+01:00",
    "venue": "Zentralhallen",
@@ -16822,6 +16946,52 @@
    "hash": "6de4f39cd6dadd8f8ba5",
    "ai": {
     "rank": 0.363
+   }
+  },
+  {
+   "title": "Mare Balticum - Rund um die Ostsee",
+   "start": "2027-01-02T11:00:00+01:00",
+   "venue": "AMO",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48294242&date=2027-01-02",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "",
+   "channel": "3651",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "f72f754a1990104dff12",
+   "source": "venue3651",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "bf1865888840a3beea58",
+   "ai": {
+    "rank": 0.056
+   }
+  },
+  {
+   "title": "Georgien, Armenien & Aserbaidschan - Durch den wilden Kaukasus",
+   "start": "2027-01-02T14:00:00+01:00",
+   "venue": "AMO",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48294243&date=2027-01-02",
+   "genre": "Vortrag",
+   "tags": "vortrag",
+   "info": "",
+   "channel": "3651",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "828a0caa257876087140",
+   "source": "venue3651",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "306fca606eacc5d57e3c",
+   "ai": {
+    "rank": 0.071
    }
   },
   {
@@ -16894,6 +17064,29 @@
    }
   },
   {
+   "title": "Afrika Highlights-Marokko, Uganda, Äthiopien, Namibia, Botswana, Simbabwe, Sansibar, Südafrika",
+   "start": "2027-01-02T17:00:00+01:00",
+   "venue": "AMO",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48294244&date=2027-01-02",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "",
+   "channel": "3651",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "5e0fe96e55b4568c3da9",
+   "source": "venue3651",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "e3d4aa115df142834af5",
+   "ai": {
+    "rank": 0.006
+   }
+  },
+  {
    "title": "27. Int. Jump & Race Masters",
    "start": "2027-01-02T18:00:00+01:00",
    "venue": "Merkur Ostseehalle",
@@ -16937,6 +17130,29 @@
    "hash": "09089c53feccce161ef3",
    "ai": {
     "rank": 0.301
+   }
+  },
+  {
+   "title": "Neujahrskonzert: Johann-Strauss-Orchester Frankfurt - Puszta-Zauber trifft Broadway Glamour",
+   "start": "2027-01-02T19:00:00+01:00",
+   "venue": "Forum",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45697080&date=2027-01-02",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "Johann-Strauß-Orchester Frankfurt mit Sopranistin Maryna Zubko, ab 24,10 €",
+   "channel": "14882",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "8c1a81799268e00994f7",
+   "source": "venue14882",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "479926e561ead3919338",
+   "ai": {
+    "rank": 0.393
    }
   },
   {
@@ -17051,6 +17267,52 @@
    "hash": "41af0b274a3a8d19adeb",
    "ai": {
     "rank": 0.22
+   }
+  },
+  {
+   "title": "Oh mein Gott!",
+   "start": "2027-01-02T20:00:00+01:00",
+   "venue": "Kulturhaus / Katakombe",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47048812&date=2027-01-02",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "Komödie von Anat Gov, ab 25,40 €",
+   "channel": "6349",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "d3910867715096ecc699",
+   "source": "venue6349",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "4bd98df2c474b2ab3855",
+   "ai": {
+    "rank": 0.427
+   }
+  },
+  {
+   "title": "Jakobsweg – 800 km zu Fuß auf dem alten Pilgerweg nach Santiago de Compostela",
+   "start": "2027-01-02T20:00:00+01:00",
+   "venue": "AMO",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48294245&date=2027-01-02",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "",
+   "channel": "3651",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "d79fc0e7879b5d3dd896",
+   "source": "venue3651",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "1c7c2f5e29a4863c9a02",
+   "ai": {
+    "rank": 0.073
    }
   },
   {
@@ -17193,6 +17455,30 @@
    ]
   },
   {
+   "title": "SIGNATURE HOUSE",
+   "start": "2027-01-02T23:00:00+01:00",
+   "venue": "Chinaski Club",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=34249499&date=2027-01-02",
+   "genre": "Elektronik",
+   "tags": "disco",
+   "info": "tags house",
+   "channel": "73788",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "8891ffa376eaa572c7fe",
+   "source": "venue73788",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "e334c4f7cb5b478b4c64",
+   "ai": {
+    "rank": 0.537,
+    "genre": "House"
+   }
+  },
+  {
    "title": "Der kleine Wassermann",
    "start": "2027-01-03T11:00:00+01:00",
    "venue": "Saarländisches Staatstheater",
@@ -17259,6 +17545,29 @@
    "hash": "fc84f5b4a4731e3f9d6f",
    "ai": {
     "rank": 0.456
+   }
+  },
+  {
+   "title": "Oh mein Gott!",
+   "start": "2027-01-03T15:30:00+01:00",
+   "venue": "Kulturhaus / Katakombe",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47048818&date=2027-01-03",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "Komödie von Anat Gov, ab 25,40 €",
+   "channel": "6349",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "9faea01280dcb7d7b2fd",
+   "source": "venue6349",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "037ea290a9e8e10b4f2e",
+   "ai": {
+    "rank": 0.423
    }
   },
   {
@@ -17395,11 +17704,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "05f9282fb4bacd75530b",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Eine charmante Verbeugung vor den Heldinnen des Alltags in vielen bezaubernden Geschichten über Mütter, Töchter, Großmütter und Schwiegermütter!"
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "Karaoke Night w/ KJ Der Käpt'n",
@@ -17422,6 +17731,29 @@
    ],
    "hash": "e064650f5b8e2232ce90",
    "ai": {}
+  },
+  {
+   "title": "Das total verrückte Klavierkonzert",
+   "start": "2027-01-03T20:00:00+01:00",
+   "venue": "Kulturhaus / Katakombe",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48111675&date=2027-01-03",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "",
+   "channel": "6349",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "3a08aeb414564d95bd69",
+   "source": "venue6349",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "fe0230c99f52b5fa8e49",
+   "ai": {
+    "rank": 0.472
+   }
   },
   {
    "title": "Ein Schaf fürs Leben (ab 5 Jahren)",
@@ -17559,6 +17891,29 @@
    "hash": "fce20684ee3549091554",
    "ai": {
     "rank": 0.184
+   }
+  },
+  {
+   "title": "Der kleine Drache Kokosnuss - reist um die Welt - Live Hörbuch",
+   "start": "2027-01-05T16:00:00+01:00",
+   "venue": "AMO",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47454075&date=2027-01-05",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "Der kleine Drache Kokosnuss - reist um die Welt - Live Hörbuch",
+   "channel": "3651",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "16d4b7e05c737341a7d3",
+   "source": "venue3651",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "a6699da5fc34cdc44574",
+   "ai": {
+    "rank": 0.39
    }
   },
   {
@@ -17741,7 +18096,6 @@
    "address": "Dortmund · Region",
    "geo": null,
    "hash": "45512f7ab702109157cc",
-   "ticket": null,
    "ai": {
     "rank": 0.231
    }
@@ -17976,6 +18330,52 @@
    }
   },
   {
+   "title": "NACHTREVUE",
+   "start": "2027-01-06T20:00:00+01:00",
+   "venue": "Jazzclub",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45958059&date=2027-01-06",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "",
+   "channel": "33732",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "8d99d669299e43f45e9a",
+   "source": "venue33732",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "1ab0eea06fd3decb6d08",
+   "ai": {
+    "rank": 0.537
+   }
+  },
+  {
+   "title": "Das Schlager Musical - Ab in den Süden 2027",
+   "start": "2027-01-06T20:00:00+01:00",
+   "venue": "AMO",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45468783&date=2027-01-06",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "Espen Nowacki präsentiert Ab in den Süden, ab 35,00 €",
+   "channel": "3651",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "4e45630c4ea2314c783c",
+   "source": "venue3651",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "dcb7499d2ef3609bc67a",
+   "ai": {
+    "rank": 0.437
+   }
+  },
+  {
    "title": "WILD WEDNESDAY! DISCOVER NEWCOMER BANDS FOR FREE",
    "start": "2027-01-06T21:00:00+01:00",
    "venue": "Wild At Heart",
@@ -18042,6 +18442,99 @@
    "hash": "b95a31a509dda519fc10",
    "ai": {
     "rank": 0.382
+   }
+  },
+  {
+   "title": "Liquid Lipstick",
+   "start": "2027-01-06T23:00:00+01:00",
+   "venue": "Chinaski Club",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=34249498&date=2027-01-06",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "tags house",
+   "channel": "73788",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "09103855fcbed837b157",
+   "source": "venue73788",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "26ade0b7955b5b0422a4",
+   "ai": {
+    "rank": 0.363,
+    "genre": "House"
+   }
+  },
+  {
+   "title": "Spielezeit in der Bibliothek",
+   "start": "2027-01-07T10:30:00+01:00",
+   "venue": "KulturFabrik",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48198120&date=2027-01-07",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "Treffpunkt für Spielbegeisterte tags (teilw.) eintritt frei",
+   "channel": "25686",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "d88df79ec38334cf2f89",
+   "source": "venue25686",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "92f442a53a5b7bf54246",
+   "ai": {
+    "rank": 0.345
+   }
+  },
+  {
+   "title": "Spielenachmittag in der Bibliothek",
+   "start": "2027-01-07T14:30:00+01:00",
+   "venue": "KulturFabrik",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48198121&date=2027-01-07",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "Treffpunkt für Spielbegeisterte tags (teilw.) eintritt frei",
+   "channel": "25686",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "1d34a0da15e95cd45c31",
+   "source": "venue25686",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "dc6367ca8da263f83719",
+   "ai": {
+    "rank": 0.328
+   }
+  },
+  {
+   "title": "Blutspende - schenke Leben, spende Blut!",
+   "start": "2027-01-07T16:00:00+01:00",
+   "venue": "KulturFabrik",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48198109&date=2027-01-07",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "Blutspende Blutspendedienst des Deutschen Roten Kreuzes / NSTOB Schenke Leben,..",
+   "channel": "25686",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "33ca8653df0beb115f37",
+   "source": "venue25686",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "098194a371c9d37ef40e",
+   "ai": {
+    "rank": 0.217
    }
   },
   {
@@ -18296,6 +18789,30 @@
     "Urban Club Band",
     "DJ E-Roll"
    ]
+  },
+  {
+   "title": "Wild at heart",
+   "start": "2027-01-07T23:00:00+01:00",
+   "venue": "Chinaski Club",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=34249497&date=2027-01-07",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "tags house",
+   "channel": "73788",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "083a76d076c4c3e42af5",
+   "source": "venue73788",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "e8b9e804fc3f38f99a64",
+   "ai": {
+    "rank": 0.485,
+    "genre": "House"
+   }
   },
   {
    "title": "\"Aschenbrödel packt aus\" - Die schonungslose Wahrheit! Der Komödien -Erfolgsklassiker",
@@ -18708,12 +19225,12 @@
    "source": "batsch",
    "geo": null,
    "hash": "e54fb5c01fd1d958d5f1",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "BAROCK steht seit Jahren für eine kompromisslose Classic-Rock-Show mit hoher Intensität, kraftvollem Sound und jener Direktheit, für die AC/DC weltweit bekannt geworden sind.",
     "genre": "Rock"
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "ABBA GOLD – THE CONCERT SHOW",
@@ -18736,6 +19253,29 @@
    "hash": "e8aca732e7289f612003",
    "ai": {
     "rank": 0.5
+   }
+  },
+  {
+   "title": "Oh mein Gott!",
+   "start": "2027-01-08T20:00:00+01:00",
+   "venue": "Kulturhaus / Katakombe",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47048859&date=2027-01-08",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "Komödie von Anat Gov, ab 25,40 €",
+   "channel": "6349",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "df2867e33919a39dc144",
+   "source": "venue6349",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "d03bd8bed2c99dc30c36",
+   "ai": {
+    "rank": 0.423
    }
   },
   {
@@ -18806,6 +19346,29 @@
    "hash": "d20fe2dae610177fcce9",
    "ai": {
     "rank": 0.373
+   }
+  },
+  {
+   "title": "▬ DECLINE B-DAY RAVE / 2 TAGE / 2 FLOORS / 27 ACTS / Tekk / Hardtekk / Uptempo / Hardtechno AB P16 ▬",
+   "start": "2027-01-08T22:00:00+01:00",
+   "venue": "ELLEN NOIR",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48104333&date=2027-01-08",
+   "genre": "Elektronik",
+   "tags": "disco",
+   "info": "",
+   "channel": "34015",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "e72d9c130cab7f92aa7f",
+   "source": "venue34015",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "e95a914b3d293299e70b",
+   "ai": {
+    "rank": 0.259
    }
   },
   {
@@ -18889,6 +19452,30 @@
     "description": "Januar wird das Tanzhaus West zum Treffpunkt für kompromisslosen Techno und treibende Beats.",
     "genre": "Techno",
     "lineup": "BRUCHRILLE · JD DEEW · HÜBNOTICA · ARIX · F.A.B.I(RNO) · HELSKI · DER TONTECHNIKER"
+   }
+  },
+  {
+   "title": "Clubhouse",
+   "start": "2027-01-08T23:00:00+01:00",
+   "venue": "Chinaski Club",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=34249496&date=2027-01-08",
+   "genre": "Elektronik",
+   "tags": "disco",
+   "info": "tags electro , house",
+   "channel": "73788",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "1ff524a068714de96afd",
+   "source": "venue73788",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "cb072f1119fdcfd6e10a",
+   "ai": {
+    "rank": 0.614,
+    "genre": "House"
    }
   },
   {
@@ -19096,11 +19683,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "3e0ec8457093ce076407",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "*Card subject to change - Ankündigungen können sich ändern!"
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "Possehl-Musikpreis-Konzert 2027",
@@ -19171,6 +19758,52 @@
    "hash": "318f195c8c7509252bbb",
    "ai": {
     "rank": 0.489
+   }
+  },
+  {
+   "title": "Komm Liebling, wir killen deine Frau",
+   "start": "2027-01-09T19:30:00+01:00",
+   "venue": "Kulturhaus / Katakombe",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47107196&date=2027-01-09",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "",
+   "channel": "6349",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "34b159d5994793d54314",
+   "source": "venue6349",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "6c034ae8f11339e89985",
+   "ai": {
+    "rank": 0.404
+   }
+  },
+  {
+   "title": "Ballett \"Nussknacker\" | Klassisches Etoile Ballett",
+   "start": "2027-01-09T19:30:00+01:00",
+   "venue": "AMO",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45380265&date=2027-01-09",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "Klassisches Etoile Ballett, ab 41,90 €",
+   "channel": "3651",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "e32046f5b14f7de1b341",
+   "source": "venue3651",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "d2389b0c0bcadfb3145a",
+   "ai": {
+    "rank": 0.244
    }
   },
   {
@@ -19372,12 +20005,12 @@
    "source": "batsch",
    "geo": null,
    "hash": "d1acb1fcd9fa4825ba86",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "DJ DAG – The Legend from OMEN and DORIAN GRAY live!",
     "genre": "Techno"
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "OHRWÜRMER PARTY",
@@ -19397,11 +20030,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "7272e66751e2051ba2f1",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "wird die Batschkapp Frankfurt zur Zeitmaschine 🚀 Wir feiern die besten Hits der 80er, 90er & 00er – alle Genres, keine Gnade für Stimmbänder und Tanzflächen!"
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "GIBSON LOVES SATURDAYS",
@@ -19450,6 +20083,30 @@
    }
   },
   {
+   "title": "SIGNATURE HOUSE",
+   "start": "2027-01-09T23:00:00+01:00",
+   "venue": "Chinaski Club",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=34249499&date=2027-01-09",
+   "genre": "Elektronik",
+   "tags": "disco",
+   "info": "tags house",
+   "channel": "73788",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "ba9e4895fda8f7a93a73",
+   "source": "venue73788",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "0c389c043e8ce64b5a52",
+   "ai": {
+    "rank": 0.537,
+    "genre": "House"
+   }
+  },
+  {
    "title": "Mädchen Klamotte",
    "start": "2027-01-10T11:00:00+01:00",
    "venue": "Jahrhunderthalle",
@@ -19491,10 +20148,10 @@
    "address": "Dortmund · Region",
    "geo": null,
    "hash": "a7200ff1519a827c7b4d",
-   "ticket": null,
    "ai": {
     "rank": 0.406
-   }
+   },
+   "ticket": null
   },
   {
    "title": "MAGIE live & hautnah 2",
@@ -19540,6 +20197,29 @@
    "hash": "469d9d94dcff50cd7b60",
    "ai": {
     "rank": 0.111
+   }
+  },
+  {
+   "title": "Oh mein Gott!",
+   "start": "2027-01-10T15:30:00+01:00",
+   "venue": "Kulturhaus / Katakombe",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47048880&date=2027-01-10",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "Komödie von Anat Gov, ab 25,40 €",
+   "channel": "6349",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "5309738f5373c3422d01",
+   "source": "venue6349",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "20a4a4833cb9669ce1c4",
+   "ai": {
+    "rank": 0.423
    }
   },
   {
@@ -19611,6 +20291,29 @@
    "hash": "a99fa3c78eb3fc62364b",
    "ai": {
     "rank": 0.129
+   }
+  },
+  {
+   "title": "Your Finest Second Cheapest Wine Please • Standup Comedy in English",
+   "start": "2027-01-10T19:00:00+01:00",
+   "venue": "Kulturhaus / Katakombe",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47814337&date=2027-01-10",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "ab 12 EUR tags comedy , standup , english , frankfurt",
+   "channel": "6349",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "ad8f708c93ba2ce5630e",
+   "source": "venue6349",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "0d22a1b4ccd1d1be0589",
+   "ai": {
+    "rank": 0.237
    }
   },
   {
@@ -19794,7 +20497,6 @@
    "address": "Dortmund · Region",
    "geo": null,
    "hash": "c2b847bb387c20456197",
-   "ticket": null,
    "ai": {
     "rank": 0.363
    }
@@ -19847,6 +20549,29 @@
    }
   },
   {
+   "title": "Sasha Dolgopolov - Саша Долгополов",
+   "start": "2027-01-11T20:00:00+01:00",
+   "venue": "Kulturhaus / Katakombe",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47545929&date=2027-01-11",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "новый стендап 2027",
+   "channel": "6349",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "9632018ff1294e9279c8",
+   "source": "venue6349",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "801909952d4f3a075842",
+   "ai": {
+    "rank": 0.358
+   }
+  },
+  {
    "title": "Musizierstunde Violoncello",
    "start": "2027-01-12T17:00:00+01:00",
    "venue": "Musikhochschule",
@@ -19887,12 +20612,12 @@
    "source": "batsch",
    "geo": null,
    "hash": "1902cb3d076c4529633e",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Geburtstag von Udo Dirkschneider, 40 Jahre U.D.O.",
     "genre": "Metal"
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "Musik für Violine",
@@ -19915,6 +20640,29 @@
    "hash": "574cfe5f1fb49cab68d3",
    "ai": {
     "rank": 0.362
+   }
+  },
+  {
+   "title": "Der zerbrochne Krug",
+   "start": "2027-01-13T10:30:00+01:00",
+   "venue": "Kulturhaus / Katakombe",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47107197&date=2027-01-13",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "Ein Lustspiel von Heinrich von Kleist, ab 25,40 €",
+   "channel": "6349",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "3d76948120b2f1acba1d",
+   "source": "venue6349",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "fc379036b63728de3399",
+   "ai": {
+    "rank": 0.378
    }
   },
   {
@@ -19965,6 +20713,29 @@
    }
   },
   {
+   "title": "Der zerbrochne Krug",
+   "start": "2027-01-13T19:00:00+01:00",
+   "venue": "Kulturhaus / Katakombe",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45901468&date=2027-01-13",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "Ein Lustspiel von Heinrich von Kleist, ab 25,40 €",
+   "channel": "6349",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "dd3665def0fcc2504d57",
+   "source": "venue6349",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "7c7c8fa2776658f0b267",
+   "ai": {
+    "rank": 0.378
+   }
+  },
+  {
    "title": "VON WELT",
    "start": "2027-01-13T20:00:00+01:00",
    "venue": "Nachtleben",
@@ -19982,12 +20753,12 @@
    "source": "batsch",
    "geo": null,
    "hash": "d6617c2cedd53edbabdd",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Seit 2015 zieht die Band aus dem Schwarzwald ihr eigenes Ding durch und hat dabei einen Sound entwickelt, der druckvollen Alternative Rock mit elektronischer Tiefe, cineastischer Weite und rohem Gefühl verbindet.",
     "genre": "Rock"
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "Musik für Klavier",
@@ -20027,6 +20798,76 @@
    "hash": "760ee5c9cffd7f767a57"
   },
   {
+   "title": "Liquid Lipstick",
+   "start": "2027-01-13T23:00:00+01:00",
+   "venue": "Chinaski Club",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=34249498&date=2027-01-13",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "tags house",
+   "channel": "73788",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "262e0c91c43c6a37e732",
+   "source": "venue73788",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "1deac1f97eaa4140fd8d",
+   "ai": {
+    "rank": 0.363,
+    "genre": "House"
+   }
+  },
+  {
+   "title": "Der Process",
+   "start": "2027-01-14T10:30:00+01:00",
+   "venue": "Kulturhaus / Katakombe",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45901469&date=2027-01-14",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "nach dem Roman von Franz Kafka, ab 25,40 €",
+   "channel": "6349",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "5bb25e2120433259e0e1",
+   "source": "venue6349",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "32c6112c599011efa650",
+   "ai": {
+    "rank": 0.447
+   }
+  },
+  {
+   "title": "Spielezeit in der Bibliothek",
+   "start": "2027-01-14T10:30:00+01:00",
+   "venue": "KulturFabrik",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48198122&date=2027-01-14",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "Treffpunkt für Spielbegeisterte tags (teilw.) eintritt frei",
+   "channel": "25686",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "b3cbab422722f8a86fc5",
+   "source": "venue25686",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "9114de57c254e8c1adf2",
+   "ai": {
+    "rank": 0.345
+   }
+  },
+  {
    "title": "»Open Space«",
    "start": "2027-01-14T11:30:00+01:00",
    "venue": "Musikhochschule",
@@ -20050,6 +20891,52 @@
    }
   },
   {
+   "title": "Spielenachmittag in der Bibliothek",
+   "start": "2027-01-14T14:30:00+01:00",
+   "venue": "KulturFabrik",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48198123&date=2027-01-14",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "Treffpunkt für Spielbegeisterte tags (teilw.) eintritt frei",
+   "channel": "25686",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "204b1fc93dfde1e2dffd",
+   "source": "venue25686",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "9cafca6cdade039c48e7",
+   "ai": {
+    "rank": 0.343
+   }
+  },
+  {
+   "title": "Blutspende - schenke Leben, spende Blut!",
+   "start": "2027-01-14T16:00:00+01:00",
+   "venue": "KulturFabrik",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48198110&date=2027-01-14",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "Blutspende Blutspendedienst des Deutschen Roten Kreuzes / NSTOB Schenke Leben,..",
+   "channel": "25686",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "73fc7588fd8facc37d4a",
+   "source": "venue25686",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "b1dd2bf0a485832f9333",
+   "ai": {
+    "rank": 0.203
+   }
+  },
+  {
    "title": "THE BLACK DAHLIA MURDER",
    "start": "2027-01-14T20:00:00+01:00",
    "venue": "Batschkapp",
@@ -20067,12 +20954,12 @@
    "source": "batsch",
    "geo": null,
    "hash": "dbc7786774094db8e6b3",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Die 2001 in Waterford, Michigan, gegründete Band The Black Dahlia Murder zählt zu den von Kritikern am meisten gefeierten und beständigsten Vertretern des amerikanischen Extreme Metal.",
     "genre": "Metal"
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "Falco meets Amadeus",
@@ -20096,6 +20983,52 @@
    "ai": {
     "rank": 0.146,
     "genre": "Rock"
+   }
+  },
+  {
+   "title": "Nordic AF",
+   "start": "2027-01-14T20:00:00+01:00",
+   "venue": "Kulturhaus / Katakombe",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47919295&date=2027-01-14",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "Pernille Haaland tags drama",
+   "channel": "6349",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "cda88687170730158718",
+   "source": "venue6349",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "bee9643b5006571f2361",
+   "ai": {
+    "rank": 0.399
+   }
+  },
+  {
+   "title": "ABBA GOLD - the concert show 2027",
+   "start": "2027-01-14T20:00:00+01:00",
+   "venue": "AMO",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=43755505&date=2027-01-14",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "",
+   "channel": "3651",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "fafbb4b22e9999cec20f",
+   "source": "venue3651",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "1addef1d73c4cc8ff0a4",
+   "ai": {
+    "rank": 0.448
    }
   },
   {
@@ -20144,6 +21077,30 @@
    ]
   },
   {
+   "title": "Wild at heart",
+   "start": "2027-01-14T23:00:00+01:00",
+   "venue": "Chinaski Club",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=34249497&date=2027-01-14",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "tags house",
+   "channel": "73788",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "b67ecf7403ab4ec6714f",
+   "source": "venue73788",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "31dbbf084cb23a13fe00",
+   "ai": {
+    "rank": 0.485,
+    "genre": "House"
+   }
+  },
+  {
    "title": "»Open Space«",
    "start": "2027-01-15T11:30:00+01:00",
    "venue": "Musikhochschule",
@@ -20167,6 +21124,26 @@
    }
   },
   {
+   "title": "Köpfe by Andrea Ludwig  &#038; Charlotte Schröner",
+   "start": "2027-01-15T18:00:00+01:00",
+   "url": "https://kvfm.de/events/koepfe-by-andrea-ludwig-charlotte-schroener/",
+   "genre": "Weitere",
+   "tags": "Programm",
+   "info": "",
+   "artists": [],
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "source": "opene9b127db9ff838",
+   "id": "7370965f8ccc876780f2",
+   "address": "Frankfurt am Main · Region",
+   "origin": "https://kvfm.de/",
+   "venue": "Kunstverein Familie Montez",
+   "hash": "69ceed8ce8014d4bb484"
+  },
+  {
    "title": "Die Hommage an Udo Jürgens - Das Konzert mit Alex Parker",
    "start": "2027-01-15T19:30:00+01:00",
    "venue": "Kolosseum zu Lübeck",
@@ -20188,6 +21165,29 @@
    "ai": {
     "rank": 0.351,
     "genre": "Klassik"
+   }
+  },
+  {
+   "title": "Anne Clark [&] Band - Edge Of Silence Tour 2027",
+   "start": "2027-01-15T19:30:00+01:00",
+   "venue": "AMO",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45697242&date=2027-01-15",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "Anne Clark & Band, ab 57,35 € tags electro",
+   "channel": "3651",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "6172f6995afb3f2a1c32",
+   "source": "venue3651",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "bbe6787c9a244eab4994",
+   "ai": {
+    "rank": 0.385
    }
   },
   {
@@ -20257,6 +21257,52 @@
    "hash": "230c2c21672b3f38a9b4",
    "ai": {
     "rank": 0.43
+   }
+  },
+  {
+   "title": "Die Bibliothek des Zufalls - Improtheater - Für Garderobe keine Haftung",
+   "start": "2027-01-15T20:00:00+01:00",
+   "venue": "Kulturhaus / Katakombe",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48290941&date=2027-01-15",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "Für Garderobe keine Haftung, ab 21,20 €",
+   "channel": "6349",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "cff70a4bed89ebe69c96",
+   "source": "venue6349",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "5cd7926ab9d2eb09cf5d",
+   "ai": {
+    "rank": 0.357
+   }
+  },
+  {
+   "title": "Blackhouse Blues Band",
+   "start": "2027-01-15T20:30:00+01:00",
+   "venue": "Jazzclub",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45546820&date=2027-01-15",
+   "genre": "Elektronik",
+   "tags": "konzert",
+   "info": "tags blues",
+   "channel": "33732",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "ba39838f18e76586114c",
+   "source": "venue33732",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "72f4dfa29f141dd7b247",
+   "ai": {
+    "rank": 0.472
    }
   },
   {
@@ -20348,11 +21394,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "b6122dbd93fe10438dd8",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "DJ Dead Stefan & DJ Evangel präsentieren einen düsteren Abend im Nachtleben Club Eine Party wie ihr sie aus den 90ern & frühen 2000ern in Erinnerung habt?"
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "Boujee",
@@ -20414,6 +21460,30 @@
    "ai": {
     "description": "Tanzhaus West & Dora Brilliant Gutleutstraße 294 60327 Frankfurt Sie sind zurück im neuen Jahr – doch der Bock und der Sound bleiben gleich!",
     "lineup": "Anxhela · DeGuzman · Kacy · Niikita · Sodabass · Tanja Miju · Belgii · Charnaux · Josh Yob. · Nina:W · Paranormila · Juneberry b2b Trendy Andy · DJ Clumsy b2b Kass · Eddytude"
+   }
+  },
+  {
+   "title": "Clubhouse",
+   "start": "2027-01-15T23:00:00+01:00",
+   "venue": "Chinaski Club",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=34249496&date=2027-01-15",
+   "genre": "Elektronik",
+   "tags": "disco",
+   "info": "tags electro , house",
+   "channel": "73788",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "c7733cd0474588cad20e",
+   "source": "venue73788",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "27bd791642be369ea9d5",
+   "ai": {
+    "rank": 0.614,
+    "genre": "House"
    }
   },
   {
@@ -20532,6 +21602,49 @@
    }
   },
   {
+   "title": "Waterline and Portholes by Lothar Osterburg",
+   "start": "2027-01-16T19:00:00+01:00",
+   "url": "https://kvfm.de/events/waterline-and-portholes-by-lothar-osterburg/",
+   "genre": "Weitere",
+   "tags": "Programm",
+   "info": "",
+   "artists": [],
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "source": "opene9b127db9ff838",
+   "id": "10ac2e6b800333d53566",
+   "address": "Frankfurt am Main · Region",
+   "origin": "https://kvfm.de/",
+   "venue": "Kunstverein Familie Montez",
+   "hash": "e9fc7f32398dfcf1e65f"
+  },
+  {
+   "title": "STAND-UP COMEDY „KASHTANY“",
+   "start": "2027-01-16T19:00:00+01:00",
+   "venue": "Kulturhaus / Katakombe",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47545931&date=2027-01-16",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "Benefizkonzert",
+   "channel": "6349",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "193d03640aa9259685e5",
+   "source": "venue6349",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "e44fb4cb5b98df01d5f7",
+   "ai": {
+    "rank": 0.384
+   }
+  },
+  {
    "title": "Die Unfassbaren – Magic Comedy & Hypnose",
    "start": "2027-01-16T20:00:00+01:00",
    "venue": "Jahrhunderthalle",
@@ -20619,11 +21732,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "a169b1380573f1ac946c",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Settka's Tanzclub - Eine ausgelassen tanzfreudige Party."
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "Ü40 Party",
@@ -20643,10 +21756,34 @@
    "source": "batsch",
    "geo": null,
    "hash": "2f02c0f3a10ad9a00cb6",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Samstag, 16.01.2027 | Batschkapp Frankfurt | ab 21 Uhr Auch 2027 wird weitergefeiert!"
+   },
+   "listen": {},
+   "checked": true
+  },
+  {
+   "title": "CRASH OUT / DIE STUDENTENPARTY 2K / BLACK / HIP-HOP / R&B / MAINSTREAM / TRANCE / HARDBOUNCE Ab P16",
+   "start": "2027-01-16T21:00:00+01:00",
+   "venue": "ELLEN NOIR",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48104334&date=2027-01-16",
+   "genre": "Hip-Hop",
+   "tags": "disco",
+   "info": "tags hip-hop , trance , black , 2000er",
+   "channel": "34015",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "257ec78744528c6bbf54",
+   "source": "venue34015",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "5d57024bb8b700c0cb9f",
+   "ai": {
+    "rank": 0.408,
+    "genre": "Hip-Hop"
    }
   },
   {
@@ -20759,6 +21896,30 @@
    "ai": {
     "description": "Januar feiert die Frankfurter Veranstaltungsreihe COLOURS ihren Geburtstag im Tanzhaus West.",
     "lineup": "Klanglos · OLEA · Alex D-Part · Animée · CALITA · Flo Circus · Franksen · LWYR · Mano Lorenzo · Monsieur Vide · Paul Brtschitsch · Randandi · Tom Schön · Yannick Möbius"
+   }
+  },
+  {
+   "title": "SIGNATURE HOUSE",
+   "start": "2027-01-16T23:00:00+01:00",
+   "venue": "Chinaski Club",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=34249499&date=2027-01-16",
+   "genre": "Elektronik",
+   "tags": "disco",
+   "info": "tags house",
+   "channel": "73788",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "67dfde4aa937cd211046",
+   "source": "venue73788",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "2c2813f5ba05188b3b94",
+   "ai": {
+    "rank": 0.537,
+    "genre": "House"
    }
   },
   {
@@ -20901,6 +22062,52 @@
    }
   },
   {
+   "title": "Schneewittchen...",
+   "start": "2027-01-17T15:00:00+01:00",
+   "venue": "Kulturhaus / Katakombe",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47545933&date=2027-01-17",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "... und die sieben Zwerge - ab 4 Jahren, ab 6,70 € tags kinder",
+   "channel": "6349",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "19158ac0a158b86cec89",
+   "source": "venue6349",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "9f13f14cd6a97e59e431",
+   "ai": {
+    "rank": 0.401
+   }
+  },
+  {
+   "title": "Sven und das große Eisabenteuer",
+   "start": "2027-01-17T16:00:00+01:00",
+   "venue": "AMO",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47909766&date=2027-01-17",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "Die Eiskönigin ¦ 16:00 Uhr tags kinder",
+   "channel": "3651",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "c39794422a9ceb273a4b",
+   "source": "venue3651",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "53019847c3400691dd35",
+   "ai": {
+    "rank": 0.053
+   }
+  },
+  {
    "title": "Musizierstunde Trompete",
    "start": "2027-01-17T17:00:00+01:00",
    "venue": "Musikhochschule",
@@ -20921,6 +22128,52 @@
    "hash": "e743ef0b9ff8d2b4568b",
    "ai": {
     "rank": 0.426
+   }
+  },
+  {
+   "title": "Kabarett HengstmannBrüder »Der satirische Jahresrückblick 2026«",
+   "start": "2027-01-17T17:30:00+01:00",
+   "venue": "KulturFabrik",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=46879678&date=2027-01-17",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "Kabarett HengstmannBrüder „Der satirische Jahresrückblick 2026“ „Wir zeigen nu..",
+   "channel": "25686",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "54292d9603b5bfaeacaf",
+   "source": "venue25686",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "1df7e5bb9fe56dc9ea24",
+   "ai": {
+    "rank": 0.299
+   }
+  },
+  {
+   "title": "THE AMERICAN APOLOGY TOUR",
+   "start": "2027-01-17T18:30:00+01:00",
+   "venue": "Kulturhaus / Katakombe",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47545935&date=2027-01-17",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "English Standup Comedy in Frankfurt",
+   "channel": "6349",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "df5d3f7bdeee38d0f3f4",
+   "source": "venue6349",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "df7c3c2042f2b6ad18a8",
+   "ai": {
+    "rank": 0.337
    }
   },
   {
@@ -20993,6 +22246,29 @@
    }
   },
   {
+   "title": "Der Zauberer von Oz",
+   "start": "2027-01-18T10:00:00+01:00",
+   "venue": "Kulturhaus / Katakombe",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47919296&date=2027-01-18",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "nach dem Buch von Lyman Frank Baum - ab 5 Jahren, ab 12,20 €",
+   "channel": "6349",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "115fa51467158448e9f7",
+   "source": "venue6349",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "3e250a4d26f5f8c52ea0",
+   "ai": {
+    "rank": 0.354
+   }
+  },
+  {
    "title": "Musik für Kontrabass",
    "start": "2027-01-18T16:00:00+01:00",
    "venue": "Musikhochschule",
@@ -21039,6 +22315,29 @@
    }
   },
   {
+   "title": "Der zerbrochne Krug",
+   "start": "2027-01-19T10:30:00+01:00",
+   "venue": "Kulturhaus / Katakombe",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45901470&date=2027-01-19",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "Ein Lustspiel von Heinrich von Kleist, ab 25,40 €",
+   "channel": "6349",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "ec0375ac7288e2f7f56e",
+   "source": "venue6349",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "86aa3c9bb044415fcc7d",
+   "ai": {
+    "rank": 0.378
+   }
+  },
+  {
    "title": "Musik für Violine",
    "start": "2027-01-19T18:00:00+01:00",
    "venue": "Musikhochschule",
@@ -21059,6 +22358,52 @@
    "hash": "592f6c2a9f1778eb70c0",
    "ai": {
     "rank": 0.362
+   }
+  },
+  {
+   "title": "Der zerbrochne Krug",
+   "start": "2027-01-19T19:00:00+01:00",
+   "venue": "Kulturhaus / Katakombe",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47107198&date=2027-01-19",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "Ein Lustspiel von Heinrich von Kleist, ab 25,40 €",
+   "channel": "6349",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "b32b6a2b428d46b4bc3f",
+   "source": "venue6349",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "ac1ff5ccf4abbc8dbcb7",
+   "ai": {
+    "rank": 0.378
+   }
+  },
+  {
+   "title": "Der Process",
+   "start": "2027-01-20T10:30:00+01:00",
+   "venue": "Kulturhaus / Katakombe",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45901471&date=2027-01-20",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "nach dem Roman von Franz Kafka, ab 25,40 €",
+   "channel": "6349",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "fad1e04a6caa33e7b25d",
+   "source": "venue6349",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "d4f2b15583fa723285dd",
+   "ai": {
+    "rank": 0.447
    }
   },
   {
@@ -21085,6 +22430,29 @@
    }
   },
   {
+   "title": "Der Process",
+   "start": "2027-01-20T19:00:00+01:00",
+   "venue": "Kulturhaus / Katakombe",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45901472&date=2027-01-20",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "nach dem Roman von Franz Kafka, ab 25,40 €",
+   "channel": "6349",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "7aa547b1a0c58355c610",
+   "source": "venue6349",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "cc2a6b824f418e62cd00",
+   "ai": {
+    "rank": 0.447
+   }
+  },
+  {
    "title": "XFEST presents: AUTUMN! — Midnight Club Tour 2027",
    "start": "2027-01-20T20:00:00+01:00",
    "doors": false,
@@ -21107,6 +22475,100 @@
    "ai": {}
   },
   {
+   "title": "Game of Thrones [&] House of the Dragon",
+   "start": "2027-01-20T20:00:00+01:00",
+   "venue": "AMO",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=44936643&date=2027-01-20",
+   "genre": "Elektronik",
+   "tags": "konzert",
+   "info": "Das Konzert",
+   "channel": "3651",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "3b6acde62e0d528eb9bb",
+   "source": "venue3651",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "a7e40dda8dc1b1ac54ad",
+   "ai": {
+    "rank": 0.239,
+    "genre": "House"
+   }
+  },
+  {
+   "title": "Liquid Lipstick",
+   "start": "2027-01-20T23:00:00+01:00",
+   "venue": "Chinaski Club",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=34249498&date=2027-01-20",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "tags house",
+   "channel": "73788",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "176da2239d1e79e9e3cd",
+   "source": "venue73788",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "69ac6ec054956d11fc25",
+   "ai": {
+    "rank": 0.363,
+    "genre": "House"
+   }
+  },
+  {
+   "title": "Spielezeit in der Bibliothek",
+   "start": "2027-01-21T10:30:00+01:00",
+   "venue": "KulturFabrik",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48198124&date=2027-01-21",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "Treffpunkt für Spielbegeisterte tags (teilw.) eintritt frei",
+   "channel": "25686",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "6c5f1db6260371e38b25",
+   "source": "venue25686",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "0650c7e2637e80dba1d0",
+   "ai": {
+    "rank": 0.319
+   }
+  },
+  {
+   "title": "Spielenachmittag in der Bibliothek",
+   "start": "2027-01-21T14:30:00+01:00",
+   "venue": "KulturFabrik",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48198125&date=2027-01-21",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "Treffpunkt für Spielbegeisterte tags (teilw.) eintritt frei",
+   "channel": "25686",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "af9c2a66d4a899d533f6",
+   "source": "venue25686",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "1b2ada725019016f708c",
+   "ai": {
+    "rank": 0.343
+   }
+  },
+  {
    "title": "Musizierstunde Fagott",
    "start": "2027-01-21T17:00:00+01:00",
    "venue": "Musikhochschule",
@@ -21127,6 +22589,29 @@
    "hash": "c3fd15c96f3600ab15e7",
    "ai": {
     "rank": 0.424
+   }
+  },
+  {
+   "title": "Der Herr der Ringe [&] Der Hobbit",
+   "start": "2027-01-21T17:00:00+01:00",
+   "venue": "AMO",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=46255299&date=2027-01-21",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "ab 36,99 €",
+   "channel": "3651",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "00651fe36bfa0e36ecd8",
+   "source": "venue3651",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "c7dd24dcf0a66b1edb7f",
+   "ai": {
+    "rank": 0.2
    }
   },
   {
@@ -21195,11 +22680,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "d705017378b3155e3637",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Levin Liam ist eine der markantesten Stimmen der deutschen Musikszene."
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "Musik für Fagott",
@@ -21271,6 +22756,76 @@
    ]
   },
   {
+   "title": "PINK FLOYD'S THE DARK SIDE OF THE MOON",
+   "start": "2027-01-21T21:00:00+01:00",
+   "venue": "AMO",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=46332854&date=2027-01-21",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "Live in Concert, ab 36,99 €",
+   "channel": "3651",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "a8cdf3e89eb9672d7caa",
+   "source": "venue3651",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "4f4147256568673889fe",
+   "ai": {
+    "rank": 0.093
+   }
+  },
+  {
+   "title": "Wild at heart",
+   "start": "2027-01-21T23:00:00+01:00",
+   "venue": "Chinaski Club",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=34249497&date=2027-01-21",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "tags house",
+   "channel": "73788",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "fe35f35cb33fdcceb1ea",
+   "source": "venue73788",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "9a20ac6c8142e030d46e",
+   "ai": {
+    "rank": 0.485,
+    "genre": "House"
+   }
+  },
+  {
+   "title": "Interaktive Kochshow \"Leicht & lecker ins neue Jahr\" - wärmende Wohlfühlgerichte mit Dajana Jasper und den Thermomix",
+   "start": "2027-01-22T16:00:00+01:00",
+   "venue": "KulturFabrik",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48198111&date=2027-01-22",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "„Weihnachtliche Geschenke aus der Küche“ – Gemeinsames Kochen mit dem ...",
+   "channel": "25686",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "cc6a59fb787961dcfe40",
+   "source": "venue25686",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "c357a1e64a29180831ae",
+   "ai": {
+    "rank": 0.407
+   }
+  },
+  {
    "title": "Gesangsabend",
    "start": "2027-01-22T18:00:00+01:00",
    "venue": "Musikhochschule",
@@ -21340,12 +22895,12 @@
    "source": "batsch",
    "geo": null,
    "hash": "63a7953c7a13e3f67fe0",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Catch Your Breath ist eine frische, aufstrebende Hard-Rock-Formation aus Austin, Texas.",
     "genre": "Rock"
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "Stand-up Comedy cu Micutzu, Geo Adrian si George",
@@ -21394,6 +22949,29 @@
    }
   },
   {
+   "title": "Ralf Bauer live: »Das Lächeln am Ende der Leiter«",
+   "start": "2027-01-22T19:00:00+01:00",
+   "venue": "KulturFabrik",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45984816&date=2027-01-22",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "Ein Spektakel mit Musik, Akrobatik und Schauspiel nach Henry Miller ...",
+   "channel": "25686",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "cc80f2b7970441176a5d",
+   "source": "venue25686",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "14b2cc18e4bb35bca25d",
+   "ai": {
+    "rank": 0.32
+   }
+  },
+  {
    "title": "Shen Yun",
    "start": "2027-01-22T19:30:00+01:00",
    "venue": "Jahrhunderthalle",
@@ -21437,6 +23015,29 @@
    ],
    "hash": "793d9f1144101bb7397e",
    "ai": {}
+  },
+  {
+   "title": "Theatro Artistico: Viva Varieté 2027",
+   "start": "2027-01-22T20:00:00+01:00",
+   "venue": "Forum",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47048989&date=2027-01-22",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "Theatro Artistico, ab 25,20 €",
+   "channel": "14882",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "af6f36718e55911581c8",
+   "source": "venue14882",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "8f4e959455656b7b3173",
+   "ai": {
+    "rank": 0.318
+   }
   },
   {
    "title": "RasgaRasga - XX - Jubiläumstour 2027",
@@ -21507,11 +23108,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "1d8ef76fd81078a18f03",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Batcave, PostPunk, Minimal, 80s, GothRock, DeathRock und vieles mehr..."
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "ICY",
@@ -21557,6 +23158,30 @@
    "hash": "2c981f0b31ef2983a008",
    "ai": {
     "description": "Tanzhaus West & Dora Brilliant Gutleutstraße 294 60327 Frankfurt"
+   }
+  },
+  {
+   "title": "Clubhouse",
+   "start": "2027-01-22T23:00:00+01:00",
+   "venue": "Chinaski Club",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=34249496&date=2027-01-22",
+   "genre": "Elektronik",
+   "tags": "disco",
+   "info": "tags electro , house",
+   "channel": "73788",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "633a65a4299c54cab8dc",
+   "source": "venue73788",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "49d74cac0dd16e386ecf",
+   "ai": {
+    "rank": 0.614,
+    "genre": "House"
    }
   },
   {
@@ -21624,11 +23249,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "e2a775a8b5febfe58ec7",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Whitechapel started writing for the new album at Householder’s studio in June of 2023, following the band’s headlining tour for The Valley."
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "Frühtanzparty",
@@ -21648,11 +23273,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "5657291be4d0356d5f59",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "90er, 2000er, Charts, All-Time-Favorites – alles, was knallt und direkt ins Herz geht (DJ Mr."
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "Shen Yun",
@@ -21701,6 +23326,52 @@
    }
   },
   {
+   "title": "Theatro Artistico: Viva Varieté 2027",
+   "start": "2027-01-23T20:00:00+01:00",
+   "venue": "Forum",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47049004&date=2027-01-23",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "Theatro Artistico, ab 25,20 €",
+   "channel": "14882",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "3963db9926a759d22188",
+   "source": "venue14882",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "ef1ab8724828ceb883cd",
+   "ai": {
+    "rank": 0.318
+   }
+  },
+  {
+   "title": "73. Ottojaner Karneval",
+   "start": "2027-01-23T20:11:00+01:00",
+   "venue": "AMO",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47454086&date=2027-01-23",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "",
+   "channel": "3651",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "ce7dbe7421acced6e242",
+   "source": "venue3651",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "f4a07b1ecea0ff569428",
+   "ai": {
+    "rank": 0.484
+   }
+  },
+  {
    "title": "3000Grad on Tour",
    "start": "2027-01-23T20:30:00+01:00",
    "venue": "Treibsand",
@@ -21722,6 +23393,30 @@
    "ai": {
     "rank": 0.425,
     "genre": "Techno"
+   }
+  },
+  {
+   "title": "Sean Athens Band",
+   "start": "2027-01-23T20:30:00+01:00",
+   "venue": "Jazzclub",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45546821&date=2027-01-23",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "tags rock , blues , gitarre",
+   "channel": "33732",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "d0cb324cfb6dbc0e5eee",
+   "source": "venue33732",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "5c7f8adc700d975c9510",
+   "ai": {
+    "rank": 0.513,
+    "genre": "Rock"
    }
   },
   {
@@ -21789,11 +23484,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "6bac3d976788051b52aa",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Dort gibt es eine große Auswahl an Imbissen und Restaurants in der näheren Umgebung."
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "GIBSON LOVES SATURDAYS",
@@ -21839,6 +23534,30 @@
    "hash": "1f5867410a7ca5b3ebee",
    "ai": {
     "description": "Tanzhaus West & Dora Brilliant Gutleutstraße 294 60327 Frankfurt"
+   }
+  },
+  {
+   "title": "SIGNATURE HOUSE",
+   "start": "2027-01-23T23:00:00+01:00",
+   "venue": "Chinaski Club",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=34249499&date=2027-01-23",
+   "genre": "Elektronik",
+   "tags": "disco",
+   "info": "tags house",
+   "channel": "73788",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "57578b05c5a3ff29848b",
+   "source": "venue73788",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "a1251081cff7b268f671",
+   "ai": {
+    "rank": 0.537,
+    "genre": "House"
    }
   },
   {
@@ -21910,6 +23629,29 @@
    }
   },
   {
+   "title": "Theatro Artistico: Viva Varieté 2027",
+   "start": "2027-01-24T18:00:00+01:00",
+   "venue": "Forum",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47049020&date=2027-01-24",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "Theatro Artistico, ab 25,20 € tags kinder",
+   "channel": "14882",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "11b438131d4ff2d7db06",
+   "source": "venue14882",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "b0f1e7cea4c5a27e018c",
+   "ai": {
+    "rank": 0.318
+   }
+  },
+  {
    "title": "STEVE NORMAN (SPANDAU BALLET) & THE SLEEVZ",
    "start": "2027-01-24T19:00:00+01:00",
    "doors": true,
@@ -21955,11 +23697,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "bb2937e66fd4aba99a0b",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "AUTOTUNE – Die neue Tour von Daniel Luis ab September 2026 Nach dem großen Erfolg seiner ersten Tour legt Daniel Luis nach – und dreht ab Herbst 2026 den Regler noch weiter auf: AUTOTUNE."
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "CrimeNight",
@@ -21982,6 +23724,29 @@
    "hash": "717a22e61611272f5079",
    "ai": {
     "rank": 0.308
+   }
+  },
+  {
+   "title": "DIE SCHÖNE UND DAS BIEST",
+   "start": "2027-01-25T19:00:00+01:00",
+   "venue": "AMO",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45380260&date=2027-01-25",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "DAS NEUE MUSICAL ¦ 25.01.2027",
+   "channel": "3651",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "1fb0af4330eb658747ee",
+   "source": "venue3651",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "c9b88d36248b9ead7fbc",
+   "ai": {
+    "rank": 0.31
    }
   },
   {
@@ -22051,7 +23816,57 @@
    "source": "batsch",
    "geo": null,
    "hash": "2f1faff6ac14580dd4bb",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Floor Jansen schlägt mit der Veröffentlichung ihrer neuen Single „Bring Me Silence“ über REVAMP Music / Warner Music ein härteres und direkteres Kapitel ihrer Solokarriereauf."
+   }
+  },
+  {
+   "title": "FabrikKino: »Vaterland« mit Sandra Hüller - Eine Reise in die verwundete deutsche Seele",
+   "start": "2027-01-26T19:00:00+01:00",
+   "venue": "KulturFabrik",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48198113&date=2027-01-26",
+   "genre": "Medien",
+   "tags": "medien",
+   "info": "Nach dem Ende des Zweiten Weltkriegs begeben sich Literaturnobelpreisträger Th..",
+   "channel": "25686",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "3234e4b53607fb6e15ad",
+   "source": "venue25686",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "59a69a731524e2d6eaa5",
+   "ai": {
+    "rank": 0.326
+   }
+  },
+  {
+   "title": "DIE SCHÖNE UND DAS BIEST",
+   "start": "2027-01-26T19:00:00+01:00",
+   "venue": "AMO",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47274261&date=2027-01-26",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "DAS NEUE MUSICAL ¦ 26.01.2027",
+   "channel": "3651",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "a793c59e2af436c77f1c",
+   "source": "venue3651",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "8b7bf92aad73b5b86d7e",
+   "ai": {
+    "rank": 0.31
+   }
   },
   {
    "title": "Alliteration am Arsch",
@@ -22071,7 +23886,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "f598ba5dea2f5deb8ac8",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Am Di., 26.01.2027 tritt Alliteration am Arsch mit dem Programm \"Bastian Bielendorfer & Reinhard Remfort LIVE\" im Batschkapp in Frankfurt auf."
+   }
   },
   {
    "title": "Der Norden Singt",
@@ -22097,6 +23916,29 @@
    }
   },
   {
+   "title": "Kabarett: Sydow & Miedreich - Männer von Welt",
+   "start": "2027-01-26T20:00:00+01:00",
+   "venue": "Forum",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47449987&date=2027-01-26",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "René Sydow und Christian Miedreich, ab 25,20 € tags kabarett",
+   "channel": "14882",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "bc97313fd5c69550ffd1",
+   "source": "venue14882",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "631b911c0ccac583d22b",
+   "ai": {
+    "rank": 0.329
+   }
+  },
+  {
    "title": "Der Norden Singt",
    "start": "2027-01-27T20:00:00+01:00",
    "venue": "Kolosseum zu Lübeck",
@@ -22117,6 +23959,99 @@
    "hash": "4f7b71237421d061598d",
    "ai": {
     "rank": 0.353
+   }
+  },
+  {
+   "title": "Dr. Mark Benecke 2027",
+   "start": "2027-01-27T20:00:00+01:00",
+   "venue": "AMO",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45290511&date=2027-01-27",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "ab 38,95€",
+   "channel": "3651",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "a309cacf4296fe2618a6",
+   "source": "venue3651",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "925add65f3a0946a7cd6",
+   "ai": {
+    "rank": 0.168
+   }
+  },
+  {
+   "title": "Liquid Lipstick",
+   "start": "2027-01-27T23:00:00+01:00",
+   "venue": "Chinaski Club",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=34249498&date=2027-01-27",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "tags house",
+   "channel": "73788",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "04d1d8c4eaf67e8149e5",
+   "source": "venue73788",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "3b02ce0520eef0c9c3e4",
+   "ai": {
+    "rank": 0.363,
+    "genre": "House"
+   }
+  },
+  {
+   "title": "Spielezeit in der Bibliothek",
+   "start": "2027-01-28T10:30:00+01:00",
+   "venue": "KulturFabrik",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48198126&date=2027-01-28",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "Treffpunkt für Spielbegeisterte tags (teilw.) eintritt frei",
+   "channel": "25686",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "11d900835dcb99bd2fd2",
+   "source": "venue25686",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "cd222463382ca4d4d22c",
+   "ai": {
+    "rank": 0.319
+   }
+  },
+  {
+   "title": "Spielenachmittag in der Bibliothek",
+   "start": "2027-01-28T14:30:00+01:00",
+   "venue": "KulturFabrik",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48198127&date=2027-01-28",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "Treffpunkt für Spielbegeisterte tags (teilw.) eintritt frei",
+   "channel": "25686",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "78031c17cfb5ec15032f",
+   "source": "venue25686",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "1cdfe7cdd9c58d2b74a6",
+   "ai": {
+    "rank": 0.343
    }
   },
   {
@@ -22200,6 +24135,29 @@
    }
   },
   {
+   "title": "ALAIN FREI - -JETZT!",
+   "start": "2027-01-28T20:00:00+01:00",
+   "venue": "AMO",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=43979193&date=2027-01-28",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "Jetzt! (Neues Programm), ab 34,95 €",
+   "channel": "3651",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "40f3f4b57c0b77d77697",
+   "source": "venue3651",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "c6891c4b9a895018251d",
+   "ai": {
+    "rank": 0.245
+   }
+  },
+  {
    "title": "TOURING",
    "start": "2027-01-28T20:30:00+01:00",
    "doors": false,
@@ -22241,6 +24199,30 @@
    "hash": "1e37e71659134a0cf60e"
   },
   {
+   "title": "Wild at heart",
+   "start": "2027-01-28T23:00:00+01:00",
+   "venue": "Chinaski Club",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=34249497&date=2027-01-28",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "tags house",
+   "channel": "73788",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "592ef79dc3367e601ec0",
+   "source": "venue73788",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "0da6d2ed4d3a70e83ade",
+   "ai": {
+    "rank": 0.485,
+    "genre": "House"
+   }
+  },
+  {
    "title": "Barry White Tribute Show by Tony Davis and Orchestra",
    "start": "2027-01-29T16:00:00+01:00",
    "venue": "Kolosseum zu Lübeck",
@@ -22262,6 +24244,30 @@
    "ai": {
     "rank": 0.366,
     "genre": "Soul"
+   }
+  },
+  {
+   "title": "Pullover, Pop & Punsch: »Die drei P's« - Kleidertausch mal anders!",
+   "start": "2027-01-29T18:00:00+01:00",
+   "venue": "KulturFabrik",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48197593&date=2027-01-29",
+   "genre": "Pop",
+   "tags": "sonstige",
+   "info": "Pullover, Pop & Punsch: „Die drei P´s“ - Kleidertausch mal anders! ...",
+   "channel": "25686",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "ce84e533af083e2d3d28",
+   "source": "venue25686",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "1871f3322b0def77bfc1",
+   "ai": {
+    "rank": 0.294,
+    "genre": "Pop"
    }
   },
   {
@@ -22311,7 +24317,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "da138e3f9987f21a1520",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Die anstehenden Shows versprechen intensive Momente, die von einer Dringlichkeit getragen werden, die Dave Hause und seine Band seit jeher auszeichnet und die auch live nichts an Kraft verliert."
+   }
   },
   {
    "title": "2LADE",
@@ -22331,7 +24341,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "70354215409902a0fd10",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Ultimatives Live-Workout für den Deutschrap-Underground Der Hamburger Rapper 2LADE gehört mit seiner tiefen, rauen Stimme zu den markantesten Erscheinungen im Deutschrap."
+   }
   },
   {
    "title": "Toxic Frogs",
@@ -22354,6 +24368,29 @@
    "hash": "f5deacd881e5889e99c4",
    "ai": {
     "rank": 0.081
+   }
+  },
+  {
+   "title": "\"One Night Of Dire Straits\" • Tribute Show",
+   "start": "2027-01-29T20:00:00+01:00",
+   "venue": "AMO",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=44257167&date=2027-01-29",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "tags gitarre",
+   "channel": "3651",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "72cb9e688ad5a37bfb3f",
+   "source": "venue3651",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "3bf8f90fcd4429007cf6",
+   "ai": {
+    "rank": 0.36
    }
   },
   {
@@ -22446,7 +24483,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "c6faee98b882583ccce8",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "genre": "Metal"
+   }
   },
   {
    "title": "F*** L´ Amour",
@@ -22513,6 +24554,30 @@
    "hash": "7e002c6be083eea2be8c"
   },
   {
+   "title": "Clubhouse",
+   "start": "2027-01-29T23:00:00+01:00",
+   "venue": "Chinaski Club",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=34249496&date=2027-01-29",
+   "genre": "Elektronik",
+   "tags": "disco",
+   "info": "tags electro , house",
+   "channel": "73788",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "e28121a995ac1dd5fadb",
+   "source": "venue73788",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "f930f13ed98f8067fb91",
+   "ai": {
+    "rank": 0.614,
+    "genre": "House"
+   }
+  },
+  {
    "title": "GIMME GIMME PARTY",
    "start": "2027-01-30T19:00:00+01:00",
    "venue": "Batschkapp",
@@ -22530,7 +24595,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "0cc4481c81034d31b1bb",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Die GIMME GIMME PARTY geht auf Europatournee und kommt nach Frankfurt (Batschkapp Frankfurt) – mit einem mitreißenden Musik- und Showerlebnis voller Energie, Emotionen und den größten Hits von ABBA!"
+   }
   },
   {
    "title": "Trinity presents: SPANISH LOVE SONGS",
@@ -22578,6 +24647,29 @@
    }
   },
   {
+   "title": "KOKUBU",
+   "start": "2027-01-30T20:00:00+01:00",
+   "venue": "AMO",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=44258073&date=2027-01-30",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "THE DRUMS OF JAPAN präsentieren ihr neues Programm -INFINITY\" 2027",
+   "channel": "3651",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "5cbf9994a170b4c6fd90",
+   "source": "venue3651",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "f475461c176108f820b2",
+   "ai": {
+    "rank": 0.34
+   }
+  },
+  {
    "title": "WE ARE TOGETHER: HEAT X DJ TÖRKE, LOKIMITDERMASKE & HARDWICK",
    "start": "2027-01-30T23:00:00+01:00",
    "doors": true,
@@ -22620,7 +24712,12 @@
    "source": "batsch",
    "geo": null,
    "hash": "b008f47bd3bd7c2751b8",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Masma und Nevermore legen wieder Perlen aus Metalcore, Hardcore, NuMetal, Alternative und artverwandtem auf.",
+    "genre": "House"
+   }
   },
   {
    "title": "GIBSON LOVES OLEN",
@@ -22682,6 +24779,30 @@
    }
   },
   {
+   "title": "SIGNATURE HOUSE",
+   "start": "2027-01-30T23:00:00+01:00",
+   "venue": "Chinaski Club",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=34249499&date=2027-01-30",
+   "genre": "Elektronik",
+   "tags": "disco",
+   "info": "tags house",
+   "channel": "73788",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "8bb53926e6d6257f1365",
+   "source": "venue73788",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "681c231d5bdd3164ada7",
+   "ai": {
+    "rank": 0.537,
+    "genre": "House"
+   }
+  },
+  {
    "title": "Recycle: CLASSIX",
    "start": "2027-01-30T23:59:00+01:00",
    "doors": true,
@@ -22721,7 +24842,34 @@
    "source": "batsch",
    "geo": null,
    "hash": "2cd11409652b18a77de1",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Die Kids.Doc Show – 2027 wieder live auf Tour Nach 16 Shows geht der KidsDoc 2027 mit einem komplett neuen Programm wieder auf Tour."
+   }
+  },
+  {
+   "title": "Vernissage: Diana Höding »Sichtbar unerwartet« - Collagen, Skulpturen",
+   "start": "2027-01-31T15:00:00+01:00",
+   "venue": "KulturFabrik",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48198114&date=2027-01-31",
+   "genre": "Kunst",
+   "tags": "kunst",
+   "info": "Vernissage: Diana Höding „Sichtbar unerwartet“ – Collagen, Skulpturen Die Küns..",
+   "channel": "25686",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "bde625d9d55187633af4",
+   "source": "venue25686",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "efaff8a195b5ed0e6efc",
+   "ai": {
+    "rank": 0.055
+   }
   },
   {
    "title": "1. FC Union Berlin – Bayer 04 Leverkusen",
@@ -22853,6 +25001,30 @@
    }
   },
   {
+   "title": "Sebastian Knauer [&] Johannes Strate",
+   "start": "2027-02-01T20:00:00+01:00",
+   "venue": "AMO",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=44936644&date=2027-02-01",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "Klassik meets Pop Tour 2027 tags pop , klassik , gitarre , klavier",
+   "channel": "3651",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "d43ad7977b184ea0f371",
+   "source": "venue3651",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "4c0d7e6de972c7435404",
+   "ai": {
+    "rank": 0.293,
+    "genre": "Klassik"
+   }
+  },
+  {
    "title": "CAROLINA DESLANDES",
    "start": "2027-02-02T20:00:00+01:00",
    "doors": true,
@@ -22881,6 +25053,29 @@
    "checked": true
   },
   {
+   "title": "Doppelpass on Tour 2027",
+   "start": "2027-02-02T20:00:00+01:00",
+   "venue": "AMO",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=46341063&date=2027-02-02",
+   "genre": "Sport",
+   "tags": "sport",
+   "info": "Live on Tour",
+   "channel": "3651",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "c4d5b21fd8e44088032d",
+   "source": "venue3651",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "125cd6d146223257981e",
+   "ai": {
+    "rank": 0.173
+   }
+  },
+  {
    "title": "SYSTEM OLYMPIA",
    "start": "2027-02-02T20:30:00+01:00",
    "doors": false,
@@ -22902,6 +25097,52 @@
    "hash": "9ce1dbc3f305d98673ac",
    "ai": {
     "lineup": "Paty Vapor DJ-Set (Slow Motion / Wrong Era/BR/D)"
+   }
+  },
+  {
+   "title": "Winterrallye mit Robotern",
+   "start": "2027-02-03T10:00:00+01:00",
+   "venue": "KulturFabrik",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48198128&date=2027-02-03",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "Für Kinder ab Klasse 2 tags (teilw.) eintritt frei , kinder",
+   "channel": "25686",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "6e1401f3cff7b19a3dbb",
+   "source": "venue25686",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "c32cccfdfac399099168",
+   "ai": {
+    "rank": 0.164
+   }
+  },
+  {
+   "title": "Schwanensee - Classico Ballet Napoli",
+   "start": "2027-02-03T19:00:00+01:00",
+   "venue": "AMO",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45887707&date=2027-02-03",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "Classico Ballet Napoli, ab 46,50 €",
+   "channel": "3651",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "f7a51cd22a3cd896934a",
+   "source": "venue3651",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "d9215765f725a9a83a69",
+   "ai": {
+    "rank": 0.238
    }
   },
   {
@@ -22950,7 +25191,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "820aeeb6908ac0748bfe",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Dieses Mal kommen Catapults aber nicht als alleiniger Headliner, sondern teilen sich die Ehre im Emo-Tag-Team mit Still Talk aus Köln."
+   }
   },
   {
    "title": "BORA - AUF NACH BORA BORA - ALL INCLUSIVE (Das neue Programm)",
@@ -22973,6 +25218,75 @@
    "hash": "8c39c48f67cf0a32ceb4",
    "ai": {
     "rank": 0.266
+   }
+  },
+  {
+   "title": "NACHTREVUE",
+   "start": "2027-02-03T20:00:00+01:00",
+   "venue": "Jazzclub",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45958060&date=2027-02-03",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "",
+   "channel": "33732",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "da40c9cc0c6517adc73d",
+   "source": "venue33732",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "e015b5cdbb664384363a",
+   "ai": {
+    "rank": 0.537
+   }
+  },
+  {
+   "title": "Spielezeit in der Bibliothek",
+   "start": "2027-02-04T10:30:00+01:00",
+   "venue": "KulturFabrik",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48198129&date=2027-02-04",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "Treffpunkt für Spielbegeisterte tags (teilw.) eintritt frei",
+   "channel": "25686",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "908840f255c043d2fae8",
+   "source": "venue25686",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "08b64c99686b1fe5d2e2",
+   "ai": {
+    "rank": 0.319
+   }
+  },
+  {
+   "title": "Spielenachmittag in der Bibliothek",
+   "start": "2027-02-04T14:30:00+01:00",
+   "venue": "KulturFabrik",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48198130&date=2027-02-04",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "Treffpunkt für Spielbegeisterte tags (teilw.) eintritt frei",
+   "channel": "25686",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "3e9ce6031586a8376a33",
+   "source": "venue25686",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "5e8cb153c70ca755b5c5",
+   "ai": {
+    "rank": 0.343
    }
   },
   {
@@ -23016,7 +25330,12 @@
    "source": "batsch",
    "geo": null,
    "hash": "e3e66ed4f1c1dd4f8565",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "YU steht für deutschsprachigen Indie-Pop mit klarer Haltung und emotionaler Tiefe.",
+    "genre": "Indie"
+   }
   },
   {
    "title": "CELO & ABDI",
@@ -23059,7 +25378,12 @@
    "source": "batsch",
    "geo": null,
    "hash": "1091b470a93e5ba11569",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Lemony Rug schreibt Songs für die wunderbar Unbeirrbaren, für alle, die stolpern, wieder aufstehen und weitermachen.",
+    "genre": "Indie"
+   }
   },
   {
    "title": "G SESSIONS - 360 ° (Live) Show ft. RAY LOZANO, JSPHYNX, LISA BUCHHOLZ & NIKO ZEIDLER",
@@ -23136,6 +25460,30 @@
    ]
   },
   {
+   "title": "Wild at heart",
+   "start": "2027-02-04T23:00:00+01:00",
+   "venue": "Chinaski Club",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=34249497&date=2027-02-04",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "tags house",
+   "channel": "73788",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "6951d7226ff7cad766a1",
+   "source": "venue73788",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "6658f2e8975c0b5cd0f3",
+   "ai": {
+    "rank": 0.485,
+    "genre": "House"
+   }
+  },
+  {
    "title": "Marġot Erkner + Trigger Kid & The Ending Man",
    "start": "2027-02-05T20:00:00+01:00",
    "venue": "Treibsand",
@@ -23198,13 +25546,13 @@
     8.75173
    ],
    "hash": "9e44e4a7ecd00b266972",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "FLUID – A NEW ELECTRONIC EXPERIENCE AT ZOOM FRANKFURT Mit FLUID bekommt das ZOOM Frankfurt eine neue elektronische Partyreihe.",
     "genre": "Techno"
-   }
+   },
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {},
+   "checked": true
   },
   {
    "title": "A NIGHT LIKE THIS",
@@ -23224,12 +25572,12 @@
     8.75173
    ],
    "hash": "390b0deb7a55da6e05b3",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "A night filled with wave and synth classics - dark, danceable, timeless!"
-   }
+   },
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {},
+   "checked": true
   },
   {
    "title": "Narrenkapp - Frankfurts grösste Faschingsparty!",
@@ -23249,7 +25597,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "4204e1f4c0adbd936247",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "🎶 Musikalisch gibt's alles, was Spaß macht und zum Eskalieren einlädt: Partyhits, Schlager, Malle-Hits und jede Menge Faschingsklassiker!"
+   }
   },
   {
    "title": "ALL STAR NIGHT",
@@ -23298,6 +25650,30 @@
    }
   },
   {
+   "title": "Clubhouse",
+   "start": "2027-02-05T23:00:00+01:00",
+   "venue": "Chinaski Club",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=34249496&date=2027-02-05",
+   "genre": "Elektronik",
+   "tags": "disco",
+   "info": "tags electro , house",
+   "channel": "73788",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "df3aba210cd3a39c3984",
+   "source": "venue73788",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "5ae5f635c51e42873b3d",
+   "ai": {
+    "rank": 0.614,
+    "genre": "House"
+   }
+  },
+  {
    "title": "YONAKA",
    "start": "2027-02-06T20:00:00+01:00",
    "venue": "Nachtleben",
@@ -23315,7 +25691,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "f0105d9755873fa155fa",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Yonaka im Frühjahr 2027 für sechs Konzerte in Deutschland Das Nachtleben befindet sich direkt in der Frankfurter Innenstadt."
+   }
   },
   {
    "title": "CAROLINA DESLANDES",
@@ -23380,7 +25760,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "b4a5ce2733a71ecd018d",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "🥳 Freut euch auf eine wilde Partynacht mit den größten Hits der 90er & 2000er, den besten Karnevalshits und jeder Menge Malle-Krachern!"
+   }
   },
   {
    "title": "GIBSON LOVES SATURDAYS",
@@ -23471,7 +25855,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "812cb83d77e5aaa8276b",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Japanische Genre-Vagabunden auf erster Headline-Welttournee Anfang 2027 fünf Konzerte in Deutschland SiM sind nicht bloß eine Band – SiM sind ein Phänomen geworden, das seit 2022 weltweit begeistert."
+   }
   },
   {
    "title": "Monday Shorts",
@@ -23514,7 +25902,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "f182ff4b197283ded549",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "ENSLAVED & SÓLSTAFIR CO-HEADLINE UK AND EUROPEAN TOUR Norway’s progressive metallers Enslaved have announced a co-headline with Iceland's Sólstafir, with support coming from Norway's Gaahls Wyrd."
+   }
   },
   {
    "title": "Delain",
@@ -23534,7 +25926,12 @@
    "source": "batsch",
    "geo": null,
    "hash": "a45eb70139b54c3a3554",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "For this special tour, DELAIN will present a special format fea",
+    "genre": "Metal"
+   }
   },
   {
    "title": "Samuel Sibilski",
@@ -23554,7 +25951,57 @@
    "source": "batsch",
    "geo": null,
    "hash": "ba8dc53e45086fc069a4",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Nach dem erfolgreichen Abschluss seiner zweiten Solo-Tour „Reicht langsam!“, die er vor ausverkauften Sälen spielte, geht Samuel mit „Platzhirsch“ auf seine dritte und bislang größte Tour."
+   }
+  },
+  {
+   "title": "Spielezeit in der Bibliothek",
+   "start": "2027-02-11T10:30:00+01:00",
+   "venue": "KulturFabrik",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48198131&date=2027-02-11",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "Treffpunkt für Spielbegeisterte tags (teilw.) eintritt frei",
+   "channel": "25686",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "a184d3c3673d427f459f",
+   "source": "venue25686",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "1c41cc00938167f3128f",
+   "ai": {
+    "rank": 0.319
+   }
+  },
+  {
+   "title": "Spielenachmittag in der Bibliothek",
+   "start": "2027-02-11T14:30:00+01:00",
+   "venue": "KulturFabrik",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48198132&date=2027-02-11",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "Treffpunkt für Spielbegeisterte tags (teilw.) eintritt frei",
+   "channel": "25686",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "f120b9b0dc7db829182f",
+   "source": "venue25686",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "9a2e5485cc56079fedb5",
+   "ai": {
+    "rank": 0.343
+   }
   },
   {
    "title": "Shacke One",
@@ -23574,7 +26021,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "adfe430d0d9741c5317d",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "17 Anspielstationen, starke Gäste und zwei Protagonisten in Topform."
+   }
   },
   {
    "title": "ARTEFUCKT",
@@ -23594,7 +26045,34 @@
    "source": "batsch",
    "geo": null,
    "hash": "9e733d3447572fa1a643",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Ein Abend voller Kraft, voller Spaß und voller Emotionen wartet nach Erscheinen des fünften Studioalbums „Alchemie“ auf euch."
+   }
+  },
+  {
+   "title": "Musikkabarett: Schöne Mannheims - Glanzstücke - Beschd of 2.0",
+   "start": "2027-02-11T20:00:00+01:00",
+   "venue": "Forum",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47450150&date=2027-02-11",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "Schöne Mannheims, ab 26,30 € tags comedy",
+   "channel": "14882",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "2bdd89b2183e97ae00c8",
+   "source": "venue14882",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "44bb1d191780064353ed",
+   "ai": {
+    "rank": 0.362
+   }
   },
   {
    "title": "RICHARD SPAVEN - 360 ° Show",
@@ -23618,6 +26096,29 @@
    "hash": "eed315e1e6b58ba9c62b",
    "ai": {
     "lineup": "Opening DJ-Set by Sean Steinfeger"
+   }
+  },
+  {
+   "title": "Power-Comedy mit Patrizia Moresco »Außer Kontrolle - wer ist hier verrückt?«",
+   "start": "2027-02-12T19:00:00+01:00",
+   "venue": "KulturFabrik",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45984818&date=2027-02-12",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "Wer ist hier verrückt? - Die Frage stellt sich in Morescos ... tags comedy",
+   "channel": "25686",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "bbfbd0de68f9d09a0e09",
+   "source": "venue25686",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "bdd0a7eacb5fb9ee0897",
+   "ai": {
+    "rank": 0.238
    }
   },
   {
@@ -23662,7 +26163,14 @@
    "source": "batsch",
    "geo": null,
    "hash": "5e43e8c6a0877dbf49ff",
-   "ai": {}
+   "listen": {
+    "Spotify": "https://open.spotify.com/artist/354NaNKVwFQMQjwnx14AeR"
+   },
+   "checked": true,
+   "ai": {
+    "description": "Butterwegge Solo konnte man auch eine „musikalische LaberLesung“ nennen.",
+    "genre": "Klassik"
+   }
   },
   {
    "title": "Vanja Sky",
@@ -23689,6 +26197,30 @@
    }
   },
   {
+   "title": "Paul Millns",
+   "start": "2027-02-12T20:30:00+01:00",
+   "venue": "Jazzclub",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45802406&date=2027-02-12",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "tags rock , funk , soul , blues , klavier",
+   "channel": "33732",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "6b3c7234cecc08036886",
+   "source": "venue33732",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "4570cad8d6a7dc7c2e05",
+   "ai": {
+    "rank": 0.468,
+    "genre": "Soul"
+   }
+  },
+  {
    "title": "Old but Gold Ü30 Hip Hop Party",
    "start": "2027-02-12T22:00:00+01:00",
    "venue": "Batschkapp",
@@ -23706,8 +26238,10 @@
    "source": "batsch",
    "geo": null,
    "hash": "78cd6759898a40159eed",
+   "listen": {},
+   "checked": true,
    "ai": {
-    "lineup": "w/ Denyo (DJ Set + Live)"
+    "description": "Am 12.2 feiern wir die erste Old but Gold Ü30 Hip Hop Party mit Ausweispflicht in Frankfurt in der Batschkapp dieses Jahr mit Special Guest Denyo Live am Mic & an den Turntables!"
    }
   },
   {
@@ -23916,6 +26450,29 @@
    }
   },
   {
+   "title": "Kaffeenachmittag der \"Freunde der Stadt- und Kreisbibliothek Haldensleben e.V.\"",
+   "start": "2027-02-16T15:00:00+01:00",
+   "venue": "KulturFabrik",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48198133&date=2027-02-16",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "Treffpunkt für Bibliotheksfreunde",
+   "channel": "25686",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "d918a5cc48ef4f0e5bae",
+   "source": "venue25686",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "913562e640769eb70c72",
+   "ai": {
+    "rank": 0.284
+   }
+  },
+  {
    "title": "Mick Flannery",
    "start": "2027-02-16T20:00:00+01:00",
    "venue": "Nachtleben",
@@ -23934,6 +26491,29 @@
    "geo": null,
    "hash": "cf69e01523c0a8e2c7df",
    "ai": {}
+  },
+  {
+   "title": "Kabarett: Henni Nachtsheim - Null Null Sibbe",
+   "start": "2027-02-16T20:00:00+01:00",
+   "venue": "Forum",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47450213&date=2027-02-16",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "Henni Nachtsheim, ab 30,70 € tags kabarett",
+   "channel": "14882",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "cc1e47cbff91afa6b019",
+   "source": "venue14882",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "55120c98bcec33be2be8",
+   "ai": {
+    "rank": 0.287
+   }
   },
   {
    "title": "The Zac Schulze Gang",
@@ -23974,6 +26554,29 @@
    "geo": null,
    "hash": "5947ed54ddd318ac44c6",
    "ai": {}
+  },
+  {
+   "title": "Spielezeit in der Bibliothek",
+   "start": "2027-02-18T10:30:00+01:00",
+   "venue": "KulturFabrik",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48198134&date=2027-02-18",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "Treffpunkt für Spielbegeisterte tags (teilw.) eintritt frei",
+   "channel": "25686",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "f5543c4e2941e890e2e7",
+   "source": "venue25686",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "4ca15981ddb018e6daec",
+   "ai": {
+    "rank": 0.319
+   }
   },
   {
    "title": "Jugo Ürdens",
@@ -24277,6 +26880,29 @@
    }
   },
   {
+   "title": "Live-Multivision: Reiner Harscher - Südliches Afrika",
+   "start": "2027-02-21T17:00:00+01:00",
+   "venue": "Forum",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=46876991&date=2027-02-21",
+   "genre": "Vortrag",
+   "tags": "vortrag",
+   "info": "Reiner Harscher, ab 17,50 €",
+   "channel": "14882",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "313c936eb8de0e848ff3",
+   "source": "venue14882",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "9c3203614eb02ee1b73a",
+   "ai": {
+    "rank": 0.271
+   }
+  },
+  {
    "title": "Lost Society & HOKKA",
    "start": "2027-02-21T18:40:00+01:00",
    "venue": "Nachtleben",
@@ -24444,6 +27070,29 @@
    "ai": {}
   },
   {
+   "title": "Urban Priol - Im Fluss. Täglich quellfrisch, immer aktuell",
+   "start": "2027-02-24T20:00:00+01:00",
+   "venue": "Forum",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=46073957&date=2027-02-24",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "Urban Priol, ab 30,70 €",
+   "channel": "14882",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "bb3277825946fc9529df",
+   "source": "venue14882",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "af33de624227192f6bd5",
+   "ai": {
+    "rank": 0.224
+   }
+  },
+  {
    "title": "error",
    "start": "2027-02-25T20:00:00+01:00",
    "venue": "Nachtleben",
@@ -24529,6 +27178,29 @@
    }
   },
   {
+   "title": "Bei Auftritt Mord - Burgspielschar Burgholzhausen",
+   "start": "2027-02-26T20:00:00+01:00",
+   "venue": "Forum",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48295176&date=2027-02-26",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "Abendkasse: 16,00 €",
+   "channel": "14882",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "4cef8746aa6e18619449",
+   "source": "venue14882",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "1a81f91f0754e30cc0e4",
+   "ai": {
+    "rank": 0.423
+   }
+  },
+  {
    "title": "DRAMA",
    "start": "2027-02-26T20:30:00+01:00",
    "doors": false,
@@ -24551,6 +27223,30 @@
    "ai": {}
   },
   {
+   "title": "Sönke Meinen",
+   "start": "2027-02-26T20:30:00+01:00",
+   "venue": "Jazzclub",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45544520&date=2027-02-26",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "tags pop , folk , klassik , jazz , gitarre",
+   "channel": "33732",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "3be527916d0b041202f2",
+   "source": "venue33732",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "052fdf94fe97cf33d882",
+   "ai": {
+    "rank": 0.531,
+    "genre": "Pop"
+   }
+  },
+  {
    "title": "FRÜHTANZPARTY",
    "start": "2027-02-27T19:00:00+01:00",
    "venue": "Nachtleben",
@@ -24570,6 +27266,29 @@
    "hash": "c0b501d2244087210c07",
    "ai": {
     "description": "Tanzen und Feiern am frühen Abend"
+   }
+  },
+  {
+   "title": "Bei Auftritt Mord - Burgspielschar Burgholzhausen",
+   "start": "2027-02-27T20:00:00+01:00",
+   "venue": "Forum",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48197711&date=2027-02-27",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "Abendkasse: 16,00 €",
+   "channel": "14882",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "5d495c4415bb50985f72",
+   "source": "venue14882",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "47c7d92c196da58b80a8",
+   "ai": {
+    "rank": 0.423
    }
   },
   {
@@ -24754,6 +27473,29 @@
    "ai": {}
   },
   {
+   "title": "NACHTREVUE",
+   "start": "2027-03-03T20:00:00+01:00",
+   "venue": "Jazzclub",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45958061&date=2027-03-03",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "",
+   "channel": "33732",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "9d12eb78e6c18bc5b7e5",
+   "source": "venue33732",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "d2ae1ae7558bc0ba4f8e",
+   "ai": {
+    "rank": 0.539
+   }
+  },
+  {
    "title": "THE NEXT MOVEMENT",
    "start": "2027-03-03T20:30:00+01:00",
    "doors": false,
@@ -24862,6 +27604,29 @@
    "ai": {}
   },
   {
+   "title": "Gregor Hilden & Richie Arndt",
+   "start": "2027-03-05T20:30:00+01:00",
+   "venue": "Jazzclub",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45387370&date=2027-03-05",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "tags gitarre",
+   "channel": "33732",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "b3960a409cfbe618b9e1",
+   "source": "venue33732",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "9c20b42cf382bcd23bc5",
+   "ai": {
+    "rank": 0.447
+   }
+  },
+  {
    "title": "ATTIC109",
    "start": "2027-03-06T19:00:00+01:00",
    "venue": "Nachtleben",
@@ -24947,6 +27712,53 @@
    "ai": {
     "rank": 0.265,
     "genre": "Punk"
+   }
+  },
+  {
+   "title": "† Vampirball † Dark / Romantic / ELLEN NOIR",
+   "start": "2027-03-06T22:00:00+01:00",
+   "venue": "ELLEN NOIR",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48104332&date=2027-03-06",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "tags punk , barock , gothic",
+   "channel": "34015",
+   "center": [
+    52.132,
+    11.6266
+   ],
+   "cancelled": false,
+   "id": "d3754599fa8be99cd594",
+   "source": "venue34015",
+   "address": "Magdeburg · Region",
+   "geo": null,
+   "hash": "710ae26f585a5b0b93ad",
+   "ai": {
+    "rank": 0.362,
+    "genre": "Punk"
+   }
+  },
+  {
+   "title": "Lesung: Dennenesch Zoudé liest \"Josefine Baker\"",
+   "start": "2027-03-07T18:00:00+01:00",
+   "venue": "Forum",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47450463&date=2027-03-07",
+   "genre": "Literatur",
+   "tags": "literatur",
+   "info": "Dennenesch Zoudé, ab 26,30 € tags lesung",
+   "channel": "14882",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "d57a661ef081e341b4ce",
+   "source": "venue14882",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "ceb20a5bcc3f1f5fd906",
+   "ai": {
+    "rank": 0.176
    }
   },
   {
@@ -25182,6 +27994,29 @@
    "ai": {}
   },
   {
+   "title": "4. Friedrichsdorfer Lachnacht",
+   "start": "2027-03-11T20:00:00+01:00",
+   "venue": "Forum",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47252544&date=2027-03-11",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "ab 29,60 € tags kabarett , comedy",
+   "channel": "14882",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "a0cd4e859136ac0a0514",
+   "source": "venue14882",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "0524903f7db7518ae0ac",
+   "ai": {
+    "rank": 0.292
+   }
+  },
+  {
    "title": "CAMILLA GEORGE",
    "start": "2027-03-11T20:30:00+01:00",
    "doors": false,
@@ -25290,6 +28125,30 @@
    "ai": {}
   },
   {
+   "title": "Don Ross & Julie Malía",
+   "start": "2027-03-12T20:30:00+01:00",
+   "venue": "Jazzclub",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45890637&date=2027-03-12",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "tags jazz , gitarre",
+   "channel": "33732",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "034ce24a1c2ca3991e90",
+   "source": "venue33732",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "3591d49c9b4c128970e9",
+   "ai": {
+    "rank": 0.426,
+    "genre": "Jazz"
+   }
+  },
+  {
    "title": "1. FC Union Berlin – SC Freiburg",
    "start": "2027-03-13T15:30:00+01:00",
    "genre": "Sport",
@@ -25301,6 +28160,29 @@
    "address": "Berlin",
    "geo": null,
    "hash": "6878b5ae3468e6fce90e"
+  },
+  {
+   "title": "Zeitlos im Takt",
+   "start": "2027-03-14T15:00:00+01:00",
+   "venue": "Jazzclub",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47143961&date=2027-03-14",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "",
+   "channel": "33732",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "430478b8f8240f8e8d9f",
+   "source": "venue33732",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "49107fae8194cd9d6908",
+   "ai": {
+    "rank": 0.565
+   }
   },
   {
    "title": "die feisten",
@@ -25510,6 +28392,29 @@
    "hash": "16bca98114041f0ab8e5",
    "ai": {
     "description": "MORGAN WALLEN TRIBUTE UK EUROPEAN TOUR 2027"
+   }
+  },
+  {
+   "title": "Show zum Buch: Jakob Schwerdtfeger - Punkt Punkt Komma Strich. Fertig ist die Kunstgeschicht",
+   "start": "2027-03-18T20:00:00+01:00",
+   "venue": "Forum",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47450590&date=2027-03-18",
+   "genre": "Punk",
+   "tags": "comedy",
+   "info": "Jakob Schwerdtfeger, ab 23,00 €",
+   "channel": "14882",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "7396d18044b694015adb",
+   "source": "venue14882",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "5bc8d16afb4a0addeb93",
+   "ai": {
+    "rank": 0.319
    }
   },
   {
@@ -26146,6 +29051,30 @@
    "ai": {}
   },
   {
+   "title": "„SIR“ OLIVER MALLY",
+   "start": "2027-04-02T21:30:00+02:00",
+   "venue": "Jazzclub",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45387379&date=2027-04-02",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "tags rock , blues , gitarre , singer-songwriter",
+   "channel": "33732",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "8704153b0fc57752c017",
+   "source": "venue33732",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "567213fb52dd9523a6eb",
+   "ai": {
+    "rank": 0.521,
+    "genre": "Rock"
+   }
+  },
+  {
    "title": "1. FC Union Berlin – 1. FSV Mainz 05",
    "start": "2027-04-03T15:30:00+02:00",
    "genre": "Sport",
@@ -26305,6 +29234,52 @@
    "geo": null,
    "hash": "19ad4054db1ddfd37e83",
    "ai": {}
+  },
+  {
+   "title": "SCHLONGONGES",
+   "start": "2027-04-07T20:00:00+02:00",
+   "venue": "Forum",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45289992&date=2027-04-07",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "Venushügel, ab 31,80 € tags comedy",
+   "channel": "14882",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "d11e86d0d58f0b88f14f",
+   "source": "venue14882",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "65fa32af762fb11dfdf9",
+   "ai": {
+    "rank": 0.255
+   }
+  },
+  {
+   "title": "NACHTREVUE",
+   "start": "2027-04-07T21:00:00+02:00",
+   "venue": "Jazzclub",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45958062&date=2027-04-07",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "",
+   "channel": "33732",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "e550797d708562b685aa",
+   "source": "venue33732",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "9e6fb1568a1a45a1ad3b",
+   "ai": {
+    "rank": 0.539
+   }
   },
   {
    "title": "Konvent",
@@ -26731,6 +29706,29 @@
    }
   },
   {
+   "title": "Welthits auf Hessisch - Mir schon widder",
+   "start": "2027-04-16T20:00:00+02:00",
+   "venue": "Forum",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47730277&date=2027-04-16",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "Elis C. Bihn und Tilman Birr, ab 28,50 € tags gitarre",
+   "channel": "14882",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "45defb855587e9897914",
+   "source": "venue14882",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "8165ba74ce8995032621",
+   "ai": {
+    "rank": 0.353
+   }
+  },
+  {
    "title": "JEMBAA GROOVE // Postponed to 20.05.2027",
    "start": "2027-04-16T20:30:00+02:00",
    "doors": false,
@@ -26752,6 +29750,30 @@
    "hash": "a580995cdb76ba1588fe",
    "ai": {
     "lineup": "Jembaa Groove (agogo records/D/GH)"
+   }
+  },
+  {
+   "title": "ANNE HAIGIS mit special guest SUSANNE BACK",
+   "start": "2027-04-16T21:30:00+02:00",
+   "venue": "Jazzclub",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45387385&date=2027-04-16",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "tags rock , gospel , folk , blues",
+   "channel": "33732",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "201f5f733ae2ba4ec7cc",
+   "source": "venue33732",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "655aebe4499719dbd78e",
+   "ai": {
+    "rank": 0.442,
+    "genre": "Rock"
    }
   },
   {
@@ -26829,6 +29851,29 @@
    "geo": null,
    "hash": "bb748eca85ad65e3216a",
    "ai": {}
+  },
+  {
+   "title": "Zauberkunst: Pit Hartling ... wirkt Wunder",
+   "start": "2027-04-18T19:00:00+02:00",
+   "venue": "Forum",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47730332&date=2027-04-18",
+   "genre": "Theater",
+   "tags": "theater",
+   "info": "Pit Hartling, ab 24,10 €",
+   "channel": "14882",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "abab3423efb76306b895",
+   "source": "venue14882",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "700c925041b01590326b",
+   "ai": {
+    "rank": 0.362
+   }
   },
   {
    "title": "DUST IN MIND + ALCHEMISTS",
@@ -27056,6 +30101,30 @@
    "hash": "ecc23f7fd256b6e509cb",
    "ai": {
     "description": "Serum 114 20 Jahre - Wir machen zwei Kreuze – Jubiläumstour"
+   }
+  },
+  {
+   "title": "Rockklassiker und Progressiver Rock: frisch gepresst",
+   "start": "2027-04-23T20:00:00+02:00",
+   "venue": "Forum",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47730377&date=2027-04-23",
+   "genre": "Rock",
+   "tags": "konzert",
+   "info": "Band frisch gepresst, ab 17,00 € tags rock",
+   "channel": "14882",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "640c719074a4a9ca95ee",
+   "source": "venue14882",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "e95b7516538a5fdc67c4",
+   "ai": {
+    "rank": 0.451,
+    "genre": "Rock"
    }
   },
   {
@@ -27317,6 +30386,29 @@
    "ai": {}
   },
   {
+   "title": "Kabarett: Reiner Kröhnert - ER - Jetzt wird's MERZ-würdig",
+   "start": "2027-04-29T20:00:00+02:00",
+   "venue": "Forum",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47730437&date=2027-04-29",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "Reiner Kröhnert, ab 25,20 € tags kabarett , satire",
+   "channel": "14882",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "90dfec06c2bfe3e20765",
+   "source": "venue14882",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "2c966705f4205f2cd334",
+   "ai": {
+    "rank": 0.314
+   }
+  },
+  {
    "title": "ROY HAMMER & DIE PRALINÉES",
    "start": "2027-04-30T19:30:00+02:00",
    "venue": "Batschkapp",
@@ -27359,6 +30451,29 @@
    "ai": {
     "description": "Madhouse Flowers / Tanz in den Mai Madhouse Flowers (live) & Rock Into The 80s Party (DJ) ab ca 00 Uhr",
     "genre": "Rock"
+   }
+  },
+  {
+   "title": "John Doyle & Mick McAuley",
+   "start": "2027-04-30T21:30:00+02:00",
+   "venue": "Jazzclub",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47143962&date=2027-04-30",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "tags gitarre , akkordeon",
+   "channel": "33732",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "51e3167b5130f15a338b",
+   "source": "venue33732",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "41ab89caea24d7ad0b05",
+   "ai": {
+    "rank": 0.529
    }
   },
   {
@@ -27551,6 +30666,29 @@
    "hash": "daa72621d5b52cf07c1e",
    "ai": {
     "genre": "Punk"
+   }
+  },
+  {
+   "title": "NACHTREVUE",
+   "start": "2027-05-05T21:00:00+02:00",
+   "venue": "Jazzclub",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45958063&date=2027-05-05",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "tags kabarett , comedy",
+   "channel": "33732",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "9cac7e95c17a7da69d4e",
+   "source": "venue33732",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "a44225e868fa095b628d",
+   "ai": {
+    "rank": 0.49
    }
   },
   {
@@ -27815,6 +30953,29 @@
    }
   },
   {
+   "title": "Ü30 - Party",
+   "start": "2027-05-15T23:00:00+02:00",
+   "venue": "Jazzclub",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45546822&date=2027-05-15",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "tags charts",
+   "channel": "33732",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "e47bf9b069aa0d6b174f",
+   "source": "venue33732",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "bf7555c042b6600ce27c",
+   "ai": {
+    "rank": 0.733
+   }
+  },
+  {
    "title": "DIE ÄRZTE",
    "start": "2027-05-16T19:00:00+02:00",
    "venue": "Festhalle",
@@ -28045,6 +31206,30 @@
    "ai": {
     "rank": 0.298,
     "genre": "Punk"
+   }
+  },
+  {
+   "title": "NOIZEBOX",
+   "start": "2027-05-22T21:30:00+02:00",
+   "venue": "Jazzclub",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45460984&date=2027-05-22",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "tags pop , funk , soul , jazz",
+   "channel": "33732",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "515a6b180da3a33b55a0",
+   "source": "venue33732",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "d48d669844007e78d4fc",
+   "ai": {
+    "rank": 0.592,
+    "genre": "Soul"
    }
   },
   {
@@ -28327,6 +31512,29 @@
    "ai": {}
   },
   {
+   "title": "NACHTREVUE",
+   "start": "2027-06-02T21:00:00+02:00",
+   "venue": "Jazzclub",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45958064&date=2027-06-02",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "",
+   "channel": "33732",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "4cc84a8e745218e21305",
+   "source": "venue33732",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "902424dda4c5147ddceb",
+   "ai": {
+    "rank": 0.542
+   }
+  },
+  {
    "title": "STATIC-X",
    "start": "2027-06-04T20:00:00+02:00",
    "venue": "Batschkapp",
@@ -28343,7 +31551,31 @@
    "id": "2545b1e7d6e3253ec2a4",
    "source": "batsch",
    "geo": null,
-   "hash": "2c9838c40d1fe8baee63"
+   "hash": "2c9838c40d1fe8baee63",
+   "ai": {}
+  },
+  {
+   "title": "ELTON JOEL",
+   "start": "2027-06-05T21:30:00+02:00",
+   "venue": "Jazzclub",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45624478&date=2027-06-05",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "tags klavier",
+   "channel": "33732",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "0a8f1e582766166bf266",
+   "source": "venue33732",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "55f91cd6c51c8c0fbd68",
+   "ai": {
+    "rank": 0.488
+   }
   },
   {
    "title": "DAINE",
@@ -28384,7 +31616,10 @@
    "id": "a62c1440b1244a9d973c",
    "source": "batsch",
    "geo": null,
-   "hash": "190aa6cccfeb78ccc48c"
+   "hash": "190aa6cccfeb78ccc48c",
+   "ai": {
+    "description": "THE TOY DOLLS The ‘ONLY 48 YEARS OLD!’ tour"
+   }
   },
   {
    "title": "Delil & Avie",
@@ -28403,7 +31638,8 @@
    "id": "56686132edc6066bc48a",
    "source": "batsch",
    "geo": null,
-   "hash": "abd082397641fad791f3"
+   "hash": "abd082397641fad791f3",
+   "ai": {}
   },
   {
    "title": "BIA SOULL",
@@ -28430,6 +31666,29 @@
    }
   },
   {
+   "title": "Old Men’s Velvet",
+   "start": "2027-06-11T21:30:00+02:00",
+   "venue": "Jazzclub",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45958065&date=2027-06-11",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "",
+   "channel": "33732",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "e7a69d6fcd68deab8b50",
+   "source": "venue33732",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "1e92f22205ae0d38c310",
+   "ai": {
+    "rank": 0.486
+   }
+  },
+  {
    "title": "Semmel Concerts presents: MARC SCIBILIA",
    "start": "2027-06-19T20:00:00+02:00",
    "doors": false,
@@ -28452,6 +31711,54 @@
    "ai": {}
   },
   {
+   "title": "Van de Forst feat. Michael Voss",
+   "start": "2027-06-19T20:30:00+02:00",
+   "venue": "Jazzclub",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48012690&date=2027-06-19",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "tags pop , rock , metal , country , gitarre",
+   "channel": "33732",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "d7d63e47c00c842307f1",
+   "source": "venue33732",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "aeb8f17c4109413693c8",
+   "ai": {
+    "rank": 0.407,
+    "genre": "Metal"
+   }
+  },
+  {
+   "title": "Circle Of Hands - A Tribut To The Golden Years of Uriah Heep",
+   "start": "2027-06-26T20:30:00+02:00",
+   "venue": "Jazzclub",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48197942&date=2027-06-26",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "tags rock",
+   "channel": "33732",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "d7362361a4635ee87c46",
+   "source": "venue33732",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "cc0a45bb6bcd1299bc70",
+   "ai": {
+    "rank": 0.455,
+    "genre": "Rock"
+   }
+  },
+  {
    "title": "Donavon Frankenreiter",
    "start": "2027-07-09T19:00:00+02:00",
    "venue": "Batschkapp Sommergarten",
@@ -28468,7 +31775,8 @@
    "id": "84952b809c0a3bc4d7a1",
    "source": "batsch",
    "geo": null,
-   "hash": "8ed213ee3f5824fc57e7"
+   "hash": "8ed213ee3f5824fc57e7",
+   "ai": {}
   },
   {
    "title": "MAIN INDIE CRUISE 2027",
@@ -28487,7 +31795,10 @@
    "id": "59f3308af40870e54a72",
    "source": "batsch",
    "geo": null,
-   "hash": "2096aee7515fd696b772"
+   "hash": "2096aee7515fd696b772",
+   "ai": {
+    "genre": "Indie"
+   }
   },
   {
    "title": "MAIN INDIE CRUISE AFTER-CRUISE-PARTY",
@@ -28506,7 +31817,11 @@
    "id": "a28e990c5508af0ec9d1",
    "source": "batsch",
    "geo": null,
-   "hash": "b7178b85514b59f0929b"
+   "hash": "b7178b85514b59f0929b",
+   "ai": {
+    "description": "MAIN INDIE CRUISE AFTER-CRUISE-PARTY 2027",
+    "genre": "Indie"
+   }
   },
   {
    "title": "GIMME GIMME PARTY - OPEN AIR",
@@ -28525,7 +31840,10 @@
    "id": "49c3ee0bd284186e60f2",
    "source": "batsch",
    "geo": null,
-   "hash": "f9972171f8452a489d18"
+   "hash": "f9972171f8452a489d18",
+   "ai": {
+    "description": "GIMME GIMME PARTY - OPEN AIR DIE MITSING-SHOW MIT DEN GRÖSSTEN HITS VON ABBA"
+   }
   },
   {
    "title": "Old but Gold Ü30 Hip Hop Party",
@@ -28544,7 +31862,10 @@
    "id": "9f7e34059f338a75e0e3",
    "source": "batsch",
    "geo": null,
-   "hash": "5e37d9419fa0e946c433"
+   "hash": "5e37d9419fa0e946c433",
+   "ai": {
+    "description": "Old but Gold Ü30 Hip Hop Party OPEN AIR mit After Show Party"
+   }
   },
   {
    "title": "Der Fluch",
@@ -28563,7 +31884,31 @@
    "id": "81429dacf4b9efe5a224",
    "source": "batsch",
    "geo": null,
-   "hash": "dc63df5a9811aba5b745"
+   "hash": "dc63df5a9811aba5b745",
+   "ai": {}
+  },
+  {
+   "title": "NACHTREVUE",
+   "start": "2027-09-01T21:00:00+02:00",
+   "venue": "Jazzclub",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=46707334&date=2027-09-01",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "",
+   "channel": "33732",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "64778fc60de44bc308d2",
+   "source": "venue33732",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "606531722bd0203ba77d",
+   "ai": {
+    "rank": 0.542
+   }
   },
   {
    "title": "VEGA",
@@ -28582,7 +31927,8 @@
    "id": "cfe14bc7d8ac6814d22b",
    "source": "batsch",
    "geo": null,
-   "hash": "1825436618777bd83a4a"
+   "hash": "1825436618777bd83a4a",
+   "ai": {}
   },
   {
    "title": "Clemens Brock",
@@ -28601,7 +31947,10 @@
    "id": "2421d63ec64d1d1adb2d",
    "source": "batsch",
    "geo": null,
-   "hash": "940f8744858253f7cb8c"
+   "hash": "940f8744858253f7cb8c",
+   "ai": {
+    "description": "Clemens Brock Der Vadda - Früher war alles besser, oder?"
+   }
   },
   {
    "title": "KOLJA GOLDSTEIN",
@@ -28620,7 +31969,8 @@
    "id": "8570b5f8566461d6e0e7",
    "source": "batsch",
    "geo": null,
-   "hash": "309d0cd4340724b51e37"
+   "hash": "309d0cd4340724b51e37",
+   "ai": {}
   },
   {
    "title": "Ziggy Alberts",
@@ -28639,7 +31989,10 @@
    "id": "c2476ae1db1a0fb87baa",
    "source": "batsch",
    "geo": null,
-   "hash": "b7986613d0e1434b1efe"
+   "hash": "b7986613d0e1434b1efe",
+   "ai": {
+    "description": "Ziggy Alberts Twin Flames - Europe & UK Tour 2027"
+   }
   },
   {
    "title": "absent",
@@ -28658,7 +32011,31 @@
    "id": "bd538af5b55d52ffb1c6",
    "source": "batsch",
    "geo": null,
-   "hash": "b2cd27f57b433ae79b0e"
+   "hash": "b2cd27f57b433ae79b0e",
+   "ai": {}
+  },
+  {
+   "title": "Chris Kramer & Beatbox’n’Blues",
+   "start": "2027-09-10T21:30:00+02:00",
+   "venue": "Jazzclub",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47143963&date=2027-09-10",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "tags blues",
+   "channel": "33732",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "9f0991a4535adf6fe79f",
+   "source": "venue33732",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "4bcf4abb7cf235faaf6b",
+   "ai": {
+    "rank": 0.446
+   }
   },
   {
    "title": "Anne West",
@@ -28677,7 +32054,8 @@
    "id": "6d963a300061a3e80322",
    "source": "batsch",
    "geo": null,
-   "hash": "34be86db9df43886abe5"
+   "hash": "34be86db9df43886abe5",
+   "ai": {}
   },
   {
    "title": "MY`TALLICA",
@@ -28696,7 +32074,8 @@
    "id": "d04021247fab6c5cbe76",
    "source": "batsch",
    "geo": null,
-   "hash": "f0f48f493f1d4d06b8c9"
+   "hash": "f0f48f493f1d4d06b8c9",
+   "ai": {}
   },
   {
    "title": "Linella",
@@ -28715,7 +32094,8 @@
    "id": "5ac3d14346c6f2d5e174",
    "source": "batsch",
    "geo": null,
-   "hash": "15627af901398878a364"
+   "hash": "15627af901398878a364",
+   "ai": {}
   },
   {
    "title": "ELIF",
@@ -28734,7 +32114,8 @@
    "id": "fe8f4002c7da5a2faaef",
    "source": "batsch",
    "geo": null,
-   "hash": "3080ebd0ab1c65ba092c"
+   "hash": "3080ebd0ab1c65ba092c",
+   "ai": {}
   },
   {
    "title": "Sivert Høyem",
@@ -28753,7 +32134,8 @@
    "id": "864fbad4d8082d57ff17",
    "source": "batsch",
    "geo": null,
-   "hash": "482118948a5b0fd3049b"
+   "hash": "482118948a5b0fd3049b",
+   "ai": {}
   },
   {
    "title": "Rebecca Pap",
@@ -28772,7 +32154,8 @@
    "id": "b5d6e52d81617375e2fb",
    "source": "batsch",
    "geo": null,
-   "hash": "ff63280739343ea551d6"
+   "hash": "ff63280739343ea551d6",
+   "ai": {}
   },
   {
    "title": "Ramonns - Ramones Tribute",
@@ -28791,7 +32174,11 @@
    "id": "29624f8bf91d2036955b",
    "source": "batsch",
    "geo": null,
-   "hash": "bbc37298fb066aadb989"
+   "hash": "bbc37298fb066aadb989",
+   "ai": {
+    "description": "Ramonns - Ramones Tribute Rock’n’Roll Radio-Tour",
+    "genre": "Rock"
+   }
   },
   {
    "title": "GIMME GIMME PARTY",
@@ -28810,7 +32197,10 @@
    "id": "28c9bcf9e6aac5f193f5",
    "source": "batsch",
    "geo": null,
-   "hash": "5fe8f6fd5979d54f5a80"
+   "hash": "5fe8f6fd5979d54f5a80",
+   "ai": {
+    "description": "GIMME GIMME PARTY DIE MITSING-SHOW MIT DEN GRÖSSTEN HITS VON ABBA"
+   }
   },
   {
    "title": "D/TROIT (DK)",
@@ -28875,7 +32265,10 @@
    "id": "d40c1cd6df63283683d5",
    "source": "batsch",
    "geo": null,
-   "hash": "1f434c1315171af62d45"
+   "hash": "1f434c1315171af62d45",
+   "ai": {
+    "description": "Frankfurter Rudelsingen mit Jörg Siewert und Steffen Walter"
+   }
   },
   {
    "title": "Brings",
@@ -28894,7 +32287,8 @@
    "id": "3e10b576f20a511095e0",
    "source": "batsch",
    "geo": null,
-   "hash": "7b2c31133b919b4bb10a"
+   "hash": "7b2c31133b919b4bb10a",
+   "ai": {}
   },
   {
    "title": "Tom Twers",
@@ -28913,7 +32307,10 @@
    "id": "1608f94bb070f7a63850",
    "source": "batsch",
    "geo": null,
-   "hash": "678829355212c654a99e"
+   "hash": "678829355212c654a99e",
+   "ai": {
+    "description": "Tom Twers Mein Herz Kriegst Du Nicht - Tour 2027"
+   }
   },
   {
    "title": "LYCHEE LASSI",
@@ -28954,7 +32351,10 @@
    "id": "bd7c48df82b952f63344",
    "source": "batsch",
    "geo": null,
-   "hash": "3b98cb1ac9802cec7c4a"
+   "hash": "3b98cb1ac9802cec7c4a",
+   "ai": {
+    "description": "Stereoact Ich liebe das Leben: Party 2027"
+   }
   },
   {
    "title": "Hollywood Tramp: SLAYYYTER AFTER SHOW PARTY",
@@ -28995,7 +32395,8 @@
    "id": "fe565846b4226852670d",
    "source": "batsch",
    "geo": null,
-   "hash": "9b02f9dfd30c3b52fa76"
+   "hash": "9b02f9dfd30c3b52fa76",
+   "ai": {}
   },
   {
    "title": "The Mission",
@@ -29014,7 +32415,8 @@
    "id": "4aa0ebf22bc78e203cd8",
    "source": "batsch",
    "geo": null,
-   "hash": "202333e21717c3a54901"
+   "hash": "202333e21717c3a54901",
+   "ai": {}
   },
   {
    "title": "Drogu",
@@ -29033,7 +32435,8 @@
    "id": "d367439a7f778f8cf926",
    "source": "batsch",
    "geo": null,
-   "hash": "8d24285b6c64bcda334a"
+   "hash": "8d24285b6c64bcda334a",
+   "ai": {}
   },
   {
    "title": "One Step Closer – A Tribute to Linkin Park",
@@ -29052,7 +32455,10 @@
    "id": "05637c3a9362be4022ce",
    "source": "batsch",
    "geo": null,
-   "hash": "58c30c72f2427adb84f7"
+   "hash": "58c30c72f2427adb84f7",
+   "ai": {
+    "description": "One Step Closer – A Tribute to Linkin Park"
+   }
   },
   {
    "title": "Spider Murphy Gang",
@@ -29071,7 +32477,10 @@
    "id": "4f8fa4bf23e02b3c8d19",
    "source": "batsch",
    "geo": null,
-   "hash": "0d5eec6539d3eaf013df"
+   "hash": "0d5eec6539d3eaf013df",
+   "ai": {
+    "description": "Spider Murphy Gang 50 Jahre Spider Murphy Gang"
+   }
   },
   {
    "title": "Any Given Day",
@@ -29090,7 +32499,8 @@
    "id": "7c5cc89890e221cc4f71",
    "source": "batsch",
    "geo": null,
-   "hash": "b3470ebae4067b0fd789"
+   "hash": "b3470ebae4067b0fd789",
+   "ai": {}
   },
   {
    "title": "Matterz",
@@ -29109,7 +32519,8 @@
    "id": "8b1da7a449744233b080",
    "source": "batsch",
    "geo": null,
-   "hash": "358349ab163e66e1550d"
+   "hash": "358349ab163e66e1550d",
+   "ai": {}
   },
   {
    "title": "Symba",
@@ -29128,7 +32539,8 @@
    "id": "501e0b79539205ee2f64",
    "source": "batsch",
    "geo": null,
-   "hash": "19c376a7cd2cce4178db"
+   "hash": "19c376a7cd2cce4178db",
+   "ai": {}
   },
   {
    "title": "ENO",
@@ -29147,7 +32559,8 @@
    "id": "c0a85bf2412633b3e791",
    "source": "batsch",
    "geo": null,
-   "hash": "ce5a6561b70bfe5b2640"
+   "hash": "ce5a6561b70bfe5b2640",
+   "ai": {}
   },
   {
    "title": "Spilif",
@@ -29166,7 +32579,8 @@
    "id": "dba3c41fc1f6e9e06bd2",
    "source": "batsch",
    "geo": null,
-   "hash": "b6c3c2c7f205b77e28ae"
+   "hash": "b6c3c2c7f205b77e28ae",
+   "ai": {}
   },
   {
    "title": "KAYEF",
@@ -29185,7 +32599,8 @@
    "id": "0c108b6eaa4702507b29",
    "source": "batsch",
    "geo": null,
-   "hash": "3cdae9446ff4ec513ad8"
+   "hash": "3cdae9446ff4ec513ad8",
+   "ai": {}
   },
   {
    "title": "SK8PRK",
@@ -29204,7 +32619,10 @@
    "id": "32f2e1c738c28ce346fd",
    "source": "batsch",
    "geo": null,
-   "hash": "eb73fd8c4fc7f2c792ab"
+   "hash": "eb73fd8c4fc7f2c792ab",
+   "ai": {
+    "description": "SK8PRK …blink-182 & Green Day & Sum41 &&& Tribute Show"
+   }
   },
   {
    "title": "ISEO & DODOSOUND – Many Cities Tour 2027",
@@ -29245,7 +32663,8 @@
    "id": "dfb337fca48fff46a45e",
    "source": "batsch",
    "geo": null,
-   "hash": "02f94dfbae4c086acf1f"
+   "hash": "02f94dfbae4c086acf1f",
+   "ai": {}
   },
   {
    "title": "GlenGang 030",
@@ -29264,7 +32683,8 @@
    "id": "c018d1dae19b4c479398",
    "source": "batsch",
    "geo": null,
-   "hash": "373d2b27c3f6ca91cf75"
+   "hash": "373d2b27c3f6ca91cf75",
+   "ai": {}
   },
   {
    "title": "As Everything Unfolds",
@@ -29283,7 +32703,10 @@
    "id": "bb37d355685145019329",
    "source": "batsch",
    "geo": null,
-   "hash": "442495d021b040ee025d"
+   "hash": "442495d021b040ee025d",
+   "ai": {
+    "description": "As Everything Unfolds Did You Ask To Be Set Free EU Tour 2027"
+   }
   },
   {
    "title": "ASSEMBLAGE 23",
@@ -29302,7 +32725,10 @@
    "id": "7026659aa8915c53c044",
    "source": "batsch",
    "geo": null,
-   "hash": "572517b8a9ddcbb434be"
+   "hash": "572517b8a9ddcbb434be",
+   "ai": {
+    "genre": "Klassik"
+   }
   },
   {
    "title": "Katerfahrt",
@@ -29321,7 +32747,8 @@
    "id": "957768e0c411529780dd",
    "source": "batsch",
    "geo": null,
-   "hash": "4d887e9fa556339a24b3"
+   "hash": "4d887e9fa556339a24b3",
+   "ai": {}
   },
   {
    "title": "Alenna Rose",
@@ -29340,7 +32767,10 @@
    "id": "f3ea67491df7ea12ce0c",
    "source": "batsch",
    "geo": null,
-   "hash": "632dae657ec2b64ca372"
+   "hash": "632dae657ec2b64ca372",
+   "ai": {
+    "description": "Alenna Rose Schlechte Zeiten, Gute Musik - Tour 2027"
+   }
   },
   {
    "title": "Kim Wilde",
@@ -29359,7 +32789,8 @@
    "id": "41d457a9183ab1ae5b1c",
    "source": "batsch",
    "geo": null,
-   "hash": "1a5143970c3037d2e219"
+   "hash": "1a5143970c3037d2e219",
+   "ai": {}
   },
   {
    "title": "Gregor Hägele",
@@ -29378,7 +32809,10 @@
    "id": "2b73fb7656dd62f3276d",
    "source": "batsch",
    "geo": null,
-   "hash": "afb72ae98c39e7bde7c2"
+   "hash": "afb72ae98c39e7bde7c2",
+   "ai": {
+    "description": "Gregor Hägele \"hauptsache mit liebe\" - tour 2027"
+   }
   },
   {
    "title": "CONIC ROSE",
@@ -29419,7 +32853,10 @@
    "id": "10c6cb1893f9735d2c9a",
    "source": "batsch",
    "geo": null,
-   "hash": "3d7b5783fd8c887f9f66"
+   "hash": "3d7b5783fd8c887f9f66",
+   "ai": {
+    "description": "Lara Hulo Meine Liebe ist heilig - Tour 27"
+   }
   },
   {
    "title": "Kovacs",
@@ -29438,7 +32875,8 @@
    "id": "719d6f6585aedb9de0d0",
    "source": "batsch",
    "geo": null,
-   "hash": "9f387d10f00f6fb3b5b1"
+   "hash": "9f387d10f00f6fb3b5b1",
+   "ai": {}
   },
   {
    "title": "Trinity presents: DUB FX",
@@ -29479,7 +32917,8 @@
    "id": "c676179e141b3d27cd46",
    "source": "batsch",
    "geo": null,
-   "hash": "bc433958a0f970582da9"
+   "hash": "bc433958a0f970582da9",
+   "ai": {}
   },
   {
    "title": "Gimme Gimme Party",
@@ -29498,7 +32937,10 @@
    "id": "e14be9f59935ce95e388",
    "source": "batsch",
    "geo": null,
-   "hash": "e5ac98ad9d213b00930e"
+   "hash": "e5ac98ad9d213b00930e",
+   "ai": {
+    "description": "Gimme Gimme Party DIE MITSING-SHOW MIT DEN GRÖSSTEN HITS VON ABBA"
+   }
   },
   {
    "title": "Hang Massive",
@@ -29517,7 +32959,8 @@
    "id": "bdff159194af6b253886",
    "source": "batsch",
    "geo": null,
-   "hash": "70930b14d741d76bb02d"
+   "hash": "70930b14d741d76bb02d",
+   "ai": {}
   },
   {
    "title": "Mythemia",
@@ -29536,7 +32979,8 @@
    "id": "3a64bd04746486e851ba",
    "source": "batsch",
    "geo": null,
-   "hash": "29b117b51d2b2a254507"
+   "hash": "29b117b51d2b2a254507",
+   "ai": {}
   },
   {
    "title": "Heilung",
@@ -29555,7 +32999,33 @@
    "id": "d7f687fd220d7f1f39cc",
    "source": "batsch",
    "geo": null,
-   "hash": "f9f09598a5e8074089a3"
+   "hash": "f9f09598a5e8074089a3",
+   "ai": {
+    "description": "Heilung \"Eld Geit Fardha\" European Tour 2027"
+   }
+  },
+  {
+   "title": "BODO BACH",
+   "start": "2027-11-24T19:30:00+01:00",
+   "venue": "Forum",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47924290&date=2027-11-24",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "Heiß un fertisch - Programm-Mix aus neu und alt",
+   "channel": "14882",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "fe031ea819f832abc888",
+   "source": "venue14882",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "95b523b276d06b41dbd3",
+   "ai": {
+    "rank": 0.395
+   }
   },
   {
    "title": "Diary Of Dreams",
@@ -29574,7 +33044,8 @@
    "id": "2c7a6d0b3513bd90f86a",
    "source": "batsch",
    "geo": null,
-   "hash": "6e52fa6f7700c829f79d"
+   "hash": "6e52fa6f7700c829f79d",
+   "ai": {}
   },
   {
    "title": "WYLHEM",
@@ -29593,7 +33064,10 @@
    "id": "5f17c83f8276837c003b",
    "source": "batsch",
    "geo": null,
-   "hash": "379fd2cc8631c72b9d70"
+   "hash": "379fd2cc8631c72b9d70",
+   "ai": {
+    "description": "WYLHEM Sag mir nicht was ich nicht träumen darf!"
+   }
   },
   {
    "title": "Within Temptation",
@@ -29612,7 +33086,10 @@
    "id": "2120890f3f057edd8fb1",
    "source": "batsch",
    "geo": null,
-   "hash": "e2b77c85634e1c153c2d"
+   "hash": "e2b77c85634e1c153c2d",
+   "ai": {
+    "description": "Within Temptation Through Fire & Ashes Tour 2027"
+   }
   },
   {
    "title": "HÄNSEL",
@@ -29631,7 +33108,10 @@
    "id": "cf746c291b11d3af0a43",
    "source": "batsch",
    "geo": null,
-   "hash": "436094815433c767cd4a"
+   "hash": "436094815433c767cd4a",
+   "ai": {
+    "description": "HÄNSEL Er hat sich voll verändert Tour 2027"
+   }
   },
   {
    "title": "VEGA - Weihnachtsshow",
@@ -29650,7 +33130,10 @@
    "id": "3226caf820ac7e038f81",
    "source": "batsch",
    "geo": null,
-   "hash": "f4d81783fc7bbffb096b"
+   "hash": "f4d81783fc7bbffb096b",
+   "ai": {
+    "description": "VEGA - Weihnachtsshow Weihnachtsshow 2027"
+   }
   },
   {
    "title": "drei90 LIVE",
@@ -29669,7 +33152,10 @@
    "id": "16ac88c67ad1dc7a69d3",
    "source": "batsch",
    "geo": null,
-   "hash": "8bfed1afa4dbb7ef29a6"
+   "hash": "8bfed1afa4dbb7ef29a6",
+   "ai": {
+    "description": "drei90 LIVE Selbstbräuner und Benzin - Tour 2027"
+   }
   },
   {
    "title": "JULI",
@@ -29688,7 +33174,8 @@
    "id": "c3c116097ee9b0d295f7",
    "source": "batsch",
    "geo": null,
-   "hash": "6bc906256f7fca3cabc0"
+   "hash": "6bc906256f7fca3cabc0",
+   "ai": {}
   },
   {
    "title": "Everlong - The Foo Fighters Tribute",
@@ -29707,7 +33194,8 @@
    "id": "9aa60aeabf226b9d3b25",
    "source": "batsch",
    "geo": null,
-   "hash": "945096f6c33b8e7d3f94"
+   "hash": "945096f6c33b8e7d3f94",
+   "ai": {}
   },
   {
    "title": "Genetikk",
@@ -29726,7 +33214,8 @@
    "id": "883997cab2f7ba777a3c",
    "source": "batsch",
    "geo": null,
-   "hash": "b225afd943d857155fc9"
+   "hash": "b225afd943d857155fc9",
+   "ai": {}
   },
   {
    "title": "32. Frankfurter Rudelsingen - Weihnachtsspecial",
@@ -29745,7 +33234,10 @@
    "id": "0c1637adde8101a62599",
    "source": "batsch",
    "geo": null,
-   "hash": "c95fca860ad975fa83fc"
+   "hash": "c95fca860ad975fa83fc",
+   "ai": {
+    "description": "Frankfurter Rudelsingen - Weihnachtsspecial mit Jörg Siewert und Steffen Walter"
+   }
   },
   {
    "title": "LILITH",
@@ -29764,7 +33256,8 @@
    "id": "3adaa1beeec0779280cb",
    "source": "batsch",
    "geo": null,
-   "hash": "1635b2ba555279898ae4"
+   "hash": "1635b2ba555279898ae4",
+   "ai": {}
   },
   {
    "title": "BOSSTIME - THE BRUCE SPRINGSTEEN TRIBUTE SHOW",
@@ -29783,7 +33276,10 @@
    "id": "86b9a29e22bf9fbc8ff2",
    "source": "batsch",
    "geo": null,
-   "hash": "8453bcfc1c0ea6fc7e7c"
+   "hash": "8453bcfc1c0ea6fc7e7c",
+   "ai": {
+    "description": "BOSSTIME - THE BRUCE SPRINGSTEEN TRIBUTE SHOW THE STORY OF BRUCE SPRINGSTEEN"
+   }
   },
   {
    "title": "Henni Nachtsheim & Rick Kavanian",
@@ -29802,7 +33298,10 @@
    "id": "19dd98875e95304c4338",
    "source": "batsch",
    "geo": null,
-   "hash": "ef875a57f6a87ca20a20"
+   "hash": "ef875a57f6a87ca20a20",
+   "ai": {
+    "description": "Henni Nachtsheim & Rick Kavanian präsentieren DOLLBOHRER"
+   }
   },
   {
    "title": "Harry G",
@@ -30166,9 +33665,6 @@
    "hash": "f37f56736968a0ccf8d6"
   }
  ],
- "failed": [],
- "credit": "Quellenverzeichnis: © OpenStreetMap contributors (ODbL), Wikidata (CC0). Sport: OpenLigaDB (www.openligadb.de), ODbL 1.0",
- "updated": "2026-12-28T08:28:38.859498+01:00",
  "directory": {
   "Frankfurt am Main": {
    "center": [
@@ -30182,7 +33678,8 @@
       {
        "name": "Volksbühne im Großen Hirschgraben",
        "url": "https://volksbuehne.net/",
-       "tag": "theatre"
+       "tag": "theatre",
+       "score": 0.479
       },
       {
        "name": "Stalburg Theater",
@@ -30192,62 +33689,74 @@
       {
        "name": "Capitol",
        "url": "https://www.capitol-online.de/",
-       "tag": "theatre"
+       "tag": "theatre",
+       "score": 0.254
       },
       {
        "name": "MTW",
        "url": "https://mtwclub.de/",
-       "tag": "nightclub"
+       "tag": "nightclub",
+       "score": 0.525
       },
       {
        "name": "Die KäS",
        "url": "https://www.die-kaes.com/",
-       "tag": "theatre"
+       "tag": "theatre",
+       "score": 0.372
       },
       {
        "name": "Mousonturm",
        "url": "https://www.mousonturm.de/",
-       "tag": "theatre"
+       "tag": "theatre",
+       "score": 0.331
       },
       {
        "name": "Kulturprojekt 21 e.V.",
        "url": "https://www.brotfabrik.de/",
-       "tag": "arts_centre"
+       "tag": "arts_centre",
+       "score": 0.402
       },
       {
        "name": "Die Schmiere",
        "url": "https://www.die-schmiere.de/",
-       "tag": "theatre"
+       "tag": "theatre",
+       "score": 0.386
       },
       {
        "name": "Ka Eins",
        "url": "https://www.ka-eins.de/",
-       "tag": "events_venue"
+       "tag": "events_venue",
+       "score": 0.339
       },
       {
        "name": "Neues Theater",
        "url": "https://www.neues-theater.de/",
-       "tag": "arts_centre"
+       "tag": "arts_centre",
+       "score": 0.402
       },
       {
        "name": "Theateratelier 14H",
        "url": "https://www.theateratelier.info/",
-       "tag": "theatre"
+       "tag": "theatre",
+       "score": 0.435
       },
       {
        "name": "Waggon am Kulturgleis",
        "url": "https://waggon.blogsport.de/",
-       "tag": "arts_centre"
+       "tag": "arts_centre",
+       "score": 0.453
       },
       {
        "name": "RUK",
        "url": "https://www.ruk-ev.de/",
-       "tag": "theatre"
+       "tag": "theatre",
+       "score": 0.39
       },
       {
        "name": "Theater t-raum",
        "url": "https://www.of-t-raum.de/",
-       "tag": "theatre"
+       "tag": "theatre",
+       "score": 0.367
       },
       {
        "name": "Frankfurter Autoren Theater",
@@ -30257,122 +33766,146 @@
       {
        "name": "Theater Willy Praml",
        "url": "https://www.theater-willypraml.de/",
-       "tag": "theatre"
+       "tag": "theatre",
+       "score": 0.381
       },
       {
        "name": "Ensemble Modern",
        "url": "https://www.ensemble-modern.com/",
-       "tag": "theatre"
+       "tag": "theatre",
+       "score": 0.454
       },
       {
        "name": "Tigerpalast",
        "url": "https://www.tigerpalast.de/",
-       "tag": "theatre"
+       "tag": "theatre",
+       "score": 0.303
       },
       {
        "name": "Hafen 2",
        "url": "https://www.hafen2.net/",
-       "tag": "arts_centre"
+       "tag": "arts_centre",
+       "score": 0.34
       },
       {
        "name": "Das Bett",
        "url": "https://bett-club.de/",
-       "tag": "nightclub"
+       "tag": "nightclub",
+       "score": 0.523
       },
       {
        "name": "AdLib",
        "url": "https://www.adlib-ffm.de/",
-       "tag": "nightclub"
+       "tag": "nightclub",
+       "score": 0.507
       },
       {
        "name": "Salin Event Palace",
        "url": "https://www.salin-event-palace.de/",
-       "tag": "events_venue"
+       "tag": "events_venue",
+       "score": 0.248
       },
       {
        "name": "Batschkapp Frankfurter Kulturzentrum e.V.",
        "url": "https://batschkapp.net/",
-       "tag": "nightclub"
+       "tag": "nightclub",
+       "score": 0.641
       },
       {
        "name": "English Theatre Frankfurt",
        "url": "https://www.english-theatre.de/",
-       "tag": "theatre"
+       "tag": "theatre",
+       "score": 0.357
       },
       {
        "name": "PRACHT",
        "url": "https://pracht.club/",
-       "tag": "nightclub"
+       "tag": "nightclub",
+       "score": 0.553
       },
       {
        "name": "Zollamt Studios",
        "url": "https://www.zollamtstudios.de/",
-       "tag": "arts_centre"
+       "tag": "arts_centre",
+       "score": 0.449
       },
       {
        "name": "Kunstverein Familie Montez",
        "url": "https://kvfm.de/",
-       "tag": "arts_centre"
+       "tag": "arts_centre",
+       "score": 0.403
       },
       {
        "name": "The Cave",
        "url": "https://the-cave.rocks/",
-       "tag": "nightclub"
+       "tag": "nightclub",
+       "score": 0.443
       },
       {
        "name": "Belluga",
        "url": "https://www.belluga.de/",
-       "tag": "nightclub"
+       "tag": "nightclub",
+       "score": 0.434
       },
       {
        "name": "Zoulou",
        "url": "https://www.zoulou-bar.de/zoulou/home",
-       "tag": "events_venue"
+       "tag": "events_venue",
+       "score": 0.244
       },
       {
        "name": "zwanzignachvier",
        "url": "https://www.zwanzignachvier.de/",
-       "tag": "events_venue"
+       "tag": "events_venue",
+       "score": 0.328
       },
       {
        "name": "Gibson",
        "url": "https://www.gibson-club.de/",
-       "tag": "nightclub"
+       "tag": "nightclub",
+       "score": 0.55
       },
       {
        "name": "studioNAXOS",
        "url": "https://www.studionaxos.de/",
-       "tag": "theatre"
+       "tag": "theatre",
+       "score": 0.474
       },
       {
        "name": "Orange Peel",
        "url": "https://www.orange-peel.de/",
-       "tag": "nightclub"
+       "tag": "nightclub",
+       "score": 0.36
       },
       {
        "name": "Ponyhof",
        "url": "https://ponyhof-club.de/",
-       "tag": "nightclub"
+       "tag": "nightclub",
+       "score": 0.452
       },
       {
        "name": "Landungsbrücken Frankfurt",
        "url": "https://www.landungsbruecken.org/",
-       "tag": "theatre"
+       "tag": "theatre",
+       "score": 0.387
       },
       {
        "name": "Kunstbühne Neu-Isenburg",
        "url": "https://kb-ni.de/",
-       "tag": "theatre"
+       "tag": "theatre",
+       "score": 0.462
       },
       {
        "name": "Pik Dame",
        "url": "https://www.pikdamefrankfurt.com/pik",
-       "tag": "nightclub"
+       "tag": "nightclub",
+       "score": 0.493
       },
       {
        "name": "Escape Events Frankfurt",
        "url": "https://www.escape-events.de/",
-       "tag": "events_venue"
+       "tag": "events_venue",
+       "score": 0.291
       },
       {
        "name": "Gallus Theater",
@@ -30382,37 +33915,44 @@
       {
        "name": "Mantis Roofgarden",
        "url": "https://www.mantis-ffm.de/",
-       "tag": "nightclub"
+       "tag": "nightclub",
+       "score": 0.441
       },
       {
        "name": "zur Petra",
        "url": "https://www.dein-platz-zum-feiern.de/salon_zur_petra.html",
-       "tag": "events_venue"
+       "tag": "events_venue",
+       "score": 0.272
       },
       {
        "name": "Internationales Theater Frankfurt",
        "url": "https://www.internationales-theater.de/",
-       "tag": "theatre"
+       "tag": "theatre",
+       "score": 0.399
       },
       {
        "name": "Theaterhaus",
        "url": "https://www.theaterhaus-frankfurt.de/",
-       "tag": "theatre"
+       "tag": "theatre",
+       "score": 0.339
       },
       {
        "name": "Le Panther",
        "url": "https://lepanther.de/",
-       "tag": "events_venue"
+       "tag": "events_venue",
+       "score": 0.162
       },
       {
        "name": "Schlosskeller Höchst",
        "url": "https://www.schlosskellerhoechst.de/",
-       "tag": "theatre"
+       "tag": "theatre",
+       "score": 0.383
       },
       {
        "name": "Parkside Studios",
        "url": "https://www.parksidestudios.de/",
-       "tag": "arts_centre"
+       "tag": "arts_centre",
+       "score": 0.306
       },
       {
        "name": "Theater Alte Brücke",
@@ -30422,167 +33962,200 @@
       {
        "name": "Zoom",
        "url": "https://www.zoomfrankfurt.com/",
-       "tag": "nightclub"
+       "tag": "nightclub",
+       "score": 0.479
       },
       {
        "name": "Romanfabrik",
        "url": "https://www.romanfabrik.de/",
-       "tag": "arts_centre"
+       "tag": "arts_centre",
+       "score": 0.351
       },
       {
        "name": "Burgfestspiele",
        "url": "https://www.kultur-bad-vilbel.de/burgfestspiele/",
-       "tag": "theatre"
+       "tag": "theatre",
+       "score": 0.442
       },
       {
        "name": "Elferclub",
        "url": "https://elferclub.de/",
-       "tag": "nightclub"
+       "tag": "nightclub",
+       "score": 0.515
       },
       {
        "name": "FREUD",
        "url": "https://freud.zone/",
-       "tag": "nightclub"
+       "tag": "nightclub",
+       "score": 0.533
       },
       {
        "name": "Fortuna Irgendwo",
        "url": "https://fortuna-irgendwo.de/",
-       "tag": "nightclub"
+       "tag": "nightclub",
+       "score": 0.533
       },
       {
        "name": "Milchsackfabrik",
        "url": "https://milchsackfabrik.de/",
-       "tag": "arts_centre"
+       "tag": "arts_centre",
+       "score": 0.406
       },
       {
        "name": "Black Rabbit Theatre",
        "url": "https://www.blackrabbittheatre.de/",
-       "tag": "theatre"
+       "tag": "theatre",
+       "score": 0.246
       },
       {
        "name": "Deutsch-Italienische Vereinigung e.V. - Italienstiftung - Frankfurter Westend Galerie",
        "url": "https://www.div-web.de/",
-       "tag": "events_venue"
+       "tag": "events_venue",
+       "score": 0.364
       },
       {
        "name": "ATELIERFRANKFURT e.V.",
        "url": "https://www.atelierfrankfurt.de/de/",
-       "tag": "arts_centre"
+       "tag": "arts_centre",
+       "score": 0.359
       },
       {
        "name": "TOKONOMA",
        "url": "https://www.tokonoma.club/",
-       "tag": "nightclub"
+       "tag": "nightclub",
+       "score": 0.568
       },
       {
        "name": "Junge Theaterwerkstatt am Zoo",
        "url": "https://www.mousonturm.de/de/programm/projekte/12900/junge-theaterwerkstatt",
-       "tag": "theatre"
+       "tag": "theatre",
+       "score": 0.422
       },
       {
        "name": "Kommune2010",
        "url": "https://kommune2010.com/",
-       "tag": "arts_centre"
+       "tag": "arts_centre",
+       "score": 0.399
       },
       {
        "name": "Agentur des städtischen Wandels",
        "url": "https://frankfurt.de/mittefrankfurt/ueber-das-projekt/raeume",
-       "tag": "events_venue"
+       "tag": "events_venue",
+       "score": 0.283
       },
       {
        "name": "RAUM 25",
        "url": "https://www.raum25-frankfurt.de/",
-       "tag": "events_venue"
+       "tag": "events_venue",
+       "score": 0.262
       },
       {
        "name": "Memox",
        "url": "https://memox.com/",
-       "tag": "events_venue"
+       "tag": "events_venue",
+       "score": 0.307
       },
       {
        "name": "meetinn - Konferenzzentrum",
        "url": "https://www.meetinn.de/",
-       "tag": "events_venue"
+       "tag": "events_venue",
+       "score": 0.424
       },
       {
        "name": "Galli Theater",
        "url": "https://www.galli-frankfurt.de/",
-       "tag": "theatre"
+       "tag": "theatre",
+       "score": 0.171
       },
       {
        "name": "Le Petite Noir",
        "url": "https://www.zoulou-bar.de/le-petite-noir/home",
-       "tag": "events_venue"
+       "tag": "events_venue",
+       "score": 0.247
       },
       {
        "name": "Ono2",
        "url": "https://ono2.de/",
-       "tag": "events_venue"
+       "tag": "events_venue",
+       "score": 0.261
       },
       {
        "name": "Frankfurt Comedy Club",
        "url": "https://comedyclubfrankfurt.de/",
-       "tag": "theatre"
+       "tag": "theatre",
+       "score": 0.423
       },
       {
        "name": "Flinch Club",
        "url": "https://flinsch-club.de/",
-       "tag": "nightclub"
+       "tag": "nightclub",
+       "score": 0.46
       },
       {
        "name": "Bash Rooms Frankfurt",
        "url": "https://www.bash-rooms.de/frankfurt",
-       "tag": "events_venue"
+       "tag": "events_venue",
+       "score": 0.476
       },
       {
        "name": "Tanzbar",
        "url": "https://www.tanzbar-frankfurt.de/",
-       "tag": "nightclub"
+       "tag": "nightclub",
+       "score": 0.523
       },
       {
        "name": "Frankfurt.LAB",
        "url": "https://frankfurt-lab.de/",
-       "tag": "events_venue"
+       "tag": "events_venue",
+       "score": 0.404
       },
       {
        "name": "Bürgerhaus Sprendlingen",
        "url": "https://www.buergerhaeuser-dreieich.de/",
-       "tag": "events_venue"
+       "tag": "events_venue",
+       "score": 0.382
       },
       {
        "name": "Haus der Chöre",
        "url": "https://www.hausderchoere.de/",
-       "tag": "theatre"
+       "tag": "theatre",
+       "score": 0.392
       },
       {
        "name": "Portikus",
        "url": "https://www.portikus.de/",
-       "tag": "arts_centre"
+       "tag": "arts_centre",
+       "score": 0.372
       },
       {
        "name": "Antagon",
        "url": "https://www.antagon.de/",
-       "tag": "theatre"
+       "tag": "theatre",
+       "score": 0.3
       },
       {
        "name": "Papageno-Theater",
        "url": "https://papageno-theater.de/",
-       "tag": "theatre"
+       "tag": "theatre",
+       "score": 0.384
       },
       {
        "name": "DIE AU - autonomes Wohn- und Kulturzentrum",
        "url": "https://www.au-frankfurt.org/",
-       "tag": "arts_centre"
+       "tag": "arts_centre",
+       "score": 0.329
       },
       {
        "name": "Art/OF",
        "url": "https://art-offenbach.com/",
-       "tag": "arts_centre"
+       "tag": "arts_centre",
+       "score": 0.275
       },
       {
        "name": "Die Fabrik",
        "url": "https://www.die-fabrik-frankfurt.de/",
-       "tag": "arts_centre"
+       "tag": "arts_centre",
+       "score": 0.424
       },
       {
        "name": "Alte Oper",
@@ -30592,12 +34165,14 @@
       {
        "name": "Vespergärtchen",
        "url": "https://walch-catering.de/vespergaertchen/",
-       "tag": "events_venue"
+       "tag": "events_venue",
+       "score": 0.287
       },
       {
        "name": "Gateway Gardens Ocean Club",
        "url": "https://ocean-club-ffm.de/",
-       "tag": "events_venue"
+       "tag": "events_venue",
+       "score": 0.316
       }
      ]
     },
@@ -30607,7 +34182,8 @@
       {
        "name": "Jahrhunderthalle",
        "url": "https://www.jahrhunderthalle.de/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.5
       },
       {
        "name": "Oper Frankfurt",
@@ -30617,52 +34193,62 @@
       {
        "name": "Städtische Bühnen Frankfurt",
        "url": "https://www.buehnen-frankfurt.de/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.476
       },
       {
        "name": "Theater Alte Brücke",
        "url": "https://www.theater-alte-bruecke.de/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.465
       },
       {
        "name": "Oper Frankfurt",
        "url": "https://www.oper-frankfurt.de/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.504
       },
       {
        "name": "Holiday Inn Frankfurt - Alte Oper, an Ihg Hotel",
        "url": "https://www.ihg.com/holidayinn/hotels/gb/en/frankfurt/fraao/hoteldetail",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.394
       },
       {
        "name": "Holiday Inn Frankfurt - Alte Oper, an Ihg Hotel",
        "url": "https://alteoperstay.com/de/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.394
       },
       {
        "name": "Die Dramatische Bühne",
        "url": "https://www.diedramatischebuehne.de/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.356
       },
       {
        "name": "Festhalle Frankfurt",
        "url": "https://festhalle.messefrankfurt.com/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.507
       },
       {
        "name": "Gallus Theater",
        "url": "https://www.gallustheater.de/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.308
       },
       {
        "name": "Archiv Frau und Musik",
        "url": "https://www.archiv-frau-musik.de/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.599
       },
       {
        "name": "Eissporthalle Frankfurt",
        "url": "https://www.eissporthalle-ffm.de/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.422
       },
       {
        "name": "Weltkulturen Museum",
@@ -30672,141 +34258,1196 @@
       {
        "name": "Kellertheater Frankfurt",
        "url": "https://www.kellertheater-frankfurt.de/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.446
       },
       {
        "name": "Schirn Kunsthalle Frankfurt",
        "url": "https://www.schirn.de/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.485
       },
       {
        "name": "Weltkulturen Museum, Bibliothek",
        "url": "https://www.weltkulturenmuseum.de/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.421
       },
       {
        "name": "Grüne Soße Festival",
        "url": "https://www.gruene-sosse-festival.de/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.32
       },
       {
        "name": "Lesbisch-Schwules Kulturhaus Frankfurt am Main",
        "url": "https://www.lskh.de/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.438
       },
       {
        "name": "OpernTurm",
        "url": "https://www.opernturm.com/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.499
       },
       {
        "name": "Sofitel Frankfurt Opera",
        "url": "https://www.sofitel-frankfurt.com/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.495
       },
       {
        "name": "Deutsches Museum für Kochkunst und Tafelkultur",
        "url": "https://www.tafelkultur.com/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.401
       },
       {
        "name": "Stadtbibliothek Neu-Isenburg, Forum für Medien- und Lesekultur",
        "url": "https://neu-isenburg.de/kultur-und-freizeit/stadtbibliothek/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.513
       },
       {
        "name": "BigCityBeats World Club Dome",
        "url": "https://www.worldclubdome.com/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.437
       },
       {
        "name": "Hochschule für Musik und Darstellende Kunst, Bibliothek",
        "url": "https://www.hfmdk-frankfurt.info/hochschule/bibliothek/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.575
       },
       {
        "name": "Gesellschaft für Theaterwissenschaft e.V.",
        "url": "https://www.theater-wissenschaft.de/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.475
       },
       {
        "name": "Opernplatzfest",
        "url": "https://www.opernplatzfest.eu/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.539
       },
       {
        "name": "Frankfurter Autoren Theater",
        "url": "https://www.fat-web.de/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.449
       },
       {
        "name": "Hochschule für Musik und Darstellende Kunst Frankfurt am Main",
        "url": "https://www.hfmdk-frankfurt.info/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.534
       },
       {
        "name": "Alte Oper",
        "url": "https://www.alteoper.de/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.546
       },
       {
        "name": "Föderale IT-Kooperation",
        "url": "https://www.fitko.de/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.212
       },
       {
        "name": "Osthafen-Festival",
        "url": "https://www.osthafenfestival.de/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.433
       },
       {
        "name": "Stalburg Theater",
        "url": "https://stalburg.de/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.463
       },
       {
        "name": "Kulturhaus Frankfurt (Die Katakombe)",
        "url": "https://www.katakombe.de/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.448
       },
       {
        "name": "Theater Willy Praml",
        "url": "https://theaterwillypraml.de/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.493
       },
       {
        "name": "Fritz Rémond Theater",
        "url": "https://www.fritzremond.de/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.486
       },
       {
        "name": "Kulturhaus Frankfurt (Die Katakombe)",
        "url": "https://www.kulturhaus-frankfurt.de/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.448
       },
       {
        "name": "Internationales Theater",
        "url": "https://internationales-theater.de/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.469
       },
       {
        "name": "Stadthalle Offenbach",
        "url": "https://www.stadthalle-offenbach.de/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.469
       },
       {
        "name": "Digital Retro Park Museum für digitale Kultur",
        "url": "https://www.digitalretropark.net/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.448
       },
       {
        "name": "FMW Frankfurter Musikwerkstatt",
        "url": "https://www.fmw.de/",
-       "tag": "Kultur"
+       "tag": "Kultur",
+       "score": 0.725
+      }
+     ]
+    }
+   }
+  },
+  "Hamburg": {
+   "center": [
+    53.5544,
+    9.99458
+   ],
+   "feeds": {
+    "OpenStreetMap": {
+     "day": "2026-12-28",
+     "entries": [
+      {
+       "name": "Schmidts TIVOLI",
+       "url": "https://www.tivoli.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Ohnsorg Theater",
+       "url": "https://www.ohnsorg.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Schmidt Theater",
+       "url": "https://www.tivoli.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Hansatheater",
+       "url": "https://www.hansa-theater.de/besucherinformationen/",
+       "tag": "theatre",
+       "score": 0.374
+      },
+      {
+       "name": "Die MOTTE",
+       "url": "https://www.diemotte.de/",
+       "tag": "arts_centre",
+       "score": 0.378
+      },
+      {
+       "name": "Theater für Kinder",
+       "url": "https://www.theater-fuer-kinder.de/",
+       "tag": "theatre",
+       "score": 0.291
+      },
+      {
+       "name": "Kellertheater Hamburg",
+       "url": "https://www.kellertheater.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Einfache Bühne",
+       "url": "https://www.einfache-buehne.de/",
+       "tag": "theatre",
+       "score": 0.342
+      },
+      {
+       "name": "The English Theatre of Hamburg",
+       "url": "https://www.englishtheatre.de/",
+       "tag": "theatre",
+       "score": 0.366
+      },
+      {
+       "name": "K3 - Zentrum für Choreographie / Tanzplan Hamburg",
+       "url": "https://www.k3-hamburg.de/",
+       "tag": "theatre",
+       "score": 0.502
+      },
+      {
+       "name": "GWA St.Pauli",
+       "url": "https://gwa-stpauli.de/",
+       "tag": "arts_centre",
+       "score": 0.267
+      },
+      {
+       "name": "Kulturhaus III&70",
+       "url": "https://www.dreiundsiebzig.de/",
+       "tag": "theatre",
+       "score": 0.478
+      },
+      {
+       "name": "LICHTHOF Theater",
+       "url": "https://www.lichthof-theater.de/",
+       "tag": "theatre",
+       "score": 0.352
+      },
+      {
+       "name": "Mut!Theater",
+       "url": "https://muttheater.de/",
+       "tag": "theatre",
+       "score": 0.439
+      },
+      {
+       "name": "Markthalle Hamburg",
+       "url": "https://www.markthalle-hamburg.de/",
+       "tag": "arts_centre",
+       "score": 0.382
+      },
+      {
+       "name": "Centralkomitee",
+       "url": "https://www.centralkomitee.de/",
+       "tag": "theatre",
+       "score": 0.359
+      },
+      {
+       "name": "St. Pauli Theater",
+       "url": "https://www.st-pauli-theater.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Theater an der Marschnerstraße",
+       "url": "https://www.theater-marschnerstrasse.de/",
+       "tag": "theatre",
+       "score": 0.391
+      },
+      {
+       "name": "Theater das Zimmer",
+       "url": "https://www.theater-das-zimmer.de/",
+       "tag": "theatre",
+       "score": 0.379
+      },
+      {
+       "name": "Pulverfass Travestie Cabaret",
+       "url": "https://www.pulverfasscabaret.de/",
+       "tag": "theatre",
+       "score": 0.452
+      },
+      {
+       "name": "SternChance e.V.",
+       "url": "https://www.sternchance.de/",
+       "tag": "arts_centre",
+       "score": 0.4
+      },
+      {
+       "name": "Hamburger Puppentheater",
+       "url": "https://hamburgerpuppentheater.de/",
+       "tag": "theatre",
+       "score": 0.392
+      },
+      {
+       "name": "Stage Operettenhaus",
+       "url": "https://www.stage-entertainment.de/unternehmen/theater-vermietung/stage-operettenhaus.html",
+       "tag": "theatre",
+       "score": 0.4
+      },
+      {
+       "name": "Atelier der Schlumper",
+       "url": "https://www.schlumper.de/atelier.html",
+       "tag": "arts_centre",
+       "score": 0.42
+      },
+      {
+       "name": "Royal Theater",
+       "url": "https://www.royal-theater.de/",
+       "tag": "theatre",
+       "score": 0.232
+      },
+      {
+       "name": "Starlight",
+       "url": "https://starlight-hamburg.de/",
+       "tag": "nightclub",
+       "score": 0.437
+      },
+      {
+       "name": "KulturWerkstatt Harburg e.V.",
+       "url": "https://kulturwerkstatt-harburg.de/",
+       "tag": "arts_centre",
+       "score": 0.462
+      },
+      {
+       "name": "Die Bucht",
+       "url": "https://die-bucht-hamburg.de/",
+       "tag": "events_venue",
+       "score": 0.306
+      },
+      {
+       "name": "Frieda B.",
+       "url": "https://www.friedab.de/",
+       "tag": "nightclub",
+       "score": 0.417
+      },
+      {
+       "name": "FRISE",
+       "url": "https://www.frise.de/",
+       "tag": "arts_centre",
+       "score": 0.323
+      },
+      {
+       "name": "Marias Ballroom",
+       "url": "https://www.mariasballroom.de/",
+       "tag": "events_venue",
+       "score": 0.32
+      },
+      {
+       "name": "DOCKS",
+       "url": "https://www.docks.de/",
+       "tag": "nightclub",
+       "score": 0.556
+      },
+      {
+       "name": "Knust",
+       "url": "https://www.knusthamburg.de/",
+       "tag": "nightclub",
+       "score": 0.533
+      },
+      {
+       "name": "Geschichtswerkstatt St. Georg",
+       "url": "https://gw-stgeorg.de/",
+       "tag": "arts_centre",
+       "score": 0.299
+      },
+      {
+       "name": "Fabrik der Künste",
+       "url": "https://www.fabrikderkuenste.de/",
+       "tag": "arts_centre",
+       "score": 0.377
+      },
+      {
+       "name": "Stellwerk",
+       "url": "https://www.stellwerk-hamburg.de/",
+       "tag": "nightclub"
+      },
+      {
+       "name": "weissraumhamburg",
+       "url": "https://www.weissraumhamburg.de/",
+       "tag": "events_venue",
+       "score": 0.315
+      },
+      {
+       "name": "Kow2",
+       "url": "https://www.kow2.de/",
+       "tag": "nightclub",
+       "score": 0.561
+      },
+      {
+       "name": "Monkeys Music Club",
+       "url": "https://monkeys-hamburg.de/",
+       "tag": "nightclub",
+       "score": 0.542
+      },
+      {
+       "name": "LustundSpass",
+       "url": "https://www.lustundspass.com/",
+       "tag": "nightclub",
+       "score": 0.497
+      },
+      {
+       "name": "Allee Theater",
+       "url": "https://www.hamburger-kammeroper.de/",
+       "tag": "theatre",
+       "score": 0.284
+      },
+      {
+       "name": "Oberfett",
+       "url": "https://www.oberfett.de/",
+       "tag": "arts_centre",
+       "score": 0.29
+      },
+      {
+       "name": "street art school",
+       "url": "https://www.street-art-school.de/",
+       "tag": "arts_centre",
+       "score": 0.126
+      },
+      {
+       "name": "BETTY",
+       "url": "https://betty.hamburg/",
+       "tag": "nightclub",
+       "score": 0.443
+      },
+      {
+       "name": "Noho",
+       "url": "https://noho-club.de/",
+       "tag": "nightclub",
+       "score": 0.58
+      },
+      {
+       "name": "Yu Garden",
+       "url": "https://www.yu-garden.de/de",
+       "tag": "events_venue",
+       "score": 0.254
+      },
+      {
+       "name": "Hamburger Sprechwerk",
+       "url": "https://www.hamburgersprechwerk.de/",
+       "tag": "theatre",
+       "score": 0.476
+      },
+      {
+       "name": "P36",
+       "url": "https://p36-hamburg.de/",
+       "tag": "arts_centre",
+       "score": 0.335
+      },
+      {
+       "name": "Schmidtchen",
+       "url": "https://www.tivoli.de/kontakt/ueber-uns/schmidtchen.html",
+       "tag": "theatre",
+       "score": 0.392
+      },
+      {
+       "name": "Cascadas",
+       "url": "https://www.cascadas.club/",
+       "tag": "nightclub",
+       "score": 0.485
+      },
+      {
+       "name": "Club!Heim",
+       "url": "https://www.clubheim-schanze.de/",
+       "tag": "events_venue",
+       "score": 0.456
+      },
+      {
+       "name": "Nochtspeicher",
+       "url": "https://www.nochtspeicher.de/",
+       "tag": "nightclub",
+       "score": 0.5
+      },
+      {
+       "name": "Juice Club",
+       "url": "https://www.juice-club.net/",
+       "tag": "nightclub",
+       "score": 0.451
+      },
+      {
+       "name": "Kulturmix",
+       "url": "https://www.kulturmix-in-langenhorn.de/",
+       "tag": "theatre",
+       "score": 0.452
+      },
+      {
+       "name": "Wilde Hilde",
+       "url": "https://www.partylocation-hamburg.de/wilde-hilde/",
+       "tag": "events_venue",
+       "score": 0.231
+      },
+      {
+       "name": "UWE",
+       "url": "https://uwereeperbahn.de/",
+       "tag": "nightclub",
+       "score": 0.441
+      },
+      {
+       "name": "Bahnhof Pauli",
+       "url": "https://bahnhofpauli.de/",
+       "tag": "nightclub",
+       "score": 0.508
+      },
+      {
+       "name": "Sommersalon",
+       "url": "https://sommersalon.de/",
+       "tag": "nightclub",
+       "score": 0.462
+      },
+      {
+       "name": "Schmidtchen´s Alte Liebe",
+       "url": "https://klubhaus-stpauli.de/",
+       "tag": "nightclub",
+       "score": 0.511
+      },
+      {
+       "name": "Gaga",
+       "url": "https://ga-ga.de/",
+       "tag": "nightclub",
+       "score": 0.421
+      },
+      {
+       "name": "Nachtasyl",
+       "url": "https://www.thalia-theater.de/de/spielplan/nachtasyl/",
+       "tag": "nightclub",
+       "score": 0.574
+      },
+      {
+       "name": "Kleiner Saal",
+       "url": "https://www.elbphilharmonie.de/de/",
+       "tag": "theatre",
+       "score": 0.392
+      },
+      {
+       "name": "Birdland",
+       "url": "https://www.birdlandhamburg.de/",
+       "tag": "events_venue",
+       "score": 0.185
+      },
+      {
+       "name": "Geschichtswerkstatt Harburg e.V.",
+       "url": "https://www.geschichtswerkstatt-harburg.de/",
+       "tag": "arts_centre",
+       "score": 0.369
+      },
+      {
+       "name": "BASEMENT XXV",
+       "url": "https://www.basementxxv.de/",
+       "tag": "nightclub",
+       "score": 0.575
+      },
+      {
+       "name": "Hühnerposten",
+       "url": "https://www.huehner-posten.de/",
+       "tag": "nightclub",
+       "score": 0.572
+      },
+      {
+       "name": "vor-land",
+       "url": "https://vor-land.de/",
+       "tag": "nightclub",
+       "score": 0.566
+      },
+      {
+       "name": "Kleines SchanzenForum",
+       "url": "https://schanzenforum.de/",
+       "tag": "events_venue",
+       "score": 0.396
+      },
+      {
+       "name": "Kunstklinik",
+       "url": "https://kunstklinik.hamburg/",
+       "tag": "arts_centre",
+       "score": 0.349
+      },
+      {
+       "name": "Bucerius Kunst Forum",
+       "url": "https://www.buceriuskunstforum.de/",
+       "tag": "arts_centre",
+       "score": 0.39
+      },
+      {
+       "name": "Molotow",
+       "url": "https://www.molotowclub.com/",
+       "tag": "nightclub",
+       "score": 0.485
+      },
+      {
+       "name": "Kulturzentrum Heidbarghof",
+       "url": "https://www.heidbarghof.de/",
+       "tag": "events_venue",
+       "score": 0.458
+      },
+      {
+       "name": "Haus der Geschichte",
+       "url": "https://www.archiv-und-kunst.de/",
+       "tag": "events_venue",
+       "score": 0.323
+      },
+      {
+       "name": "Hafenbühne",
+       "url": "https://www.pierdrei-hotel.de/erleben/hafenbuehne",
+       "tag": "theatre",
+       "score": 0.431
+      },
+      {
+       "name": "Halle 424",
+       "url": "https://www.halle424.de/",
+       "tag": "arts_centre",
+       "score": 0.245
+      },
+      {
+       "name": "Atrium im New Living Home",
+       "url": "https://www.hamburg.de/tickets/l/13818/newlivinghome-atrium.html",
+       "tag": "events_venue",
+       "score": 0.316
+      },
+      {
+       "name": "Colibri",
+       "url": "https://www.colibri-club.de/",
+       "tag": "nightclub",
+       "score": 0.597
+      },
+      {
+       "name": "DrunkenLama",
+       "url": "https://www.drunkenlama.de/",
+       "tag": "nightclub",
+       "score": 0.516
+      },
+      {
+       "name": "Feierei",
+       "url": "https://www.feierei-hamburg.de/",
+       "tag": "events_venue",
+       "score": 0.281
+      },
+      {
+       "name": "Goldmarie",
+       "url": "https://www.partylocation-hamburg.de/goldmarie/",
+       "tag": "events_venue",
+       "score": 0.167
+      },
+      {
+       "name": "INDRA Musikclub",
+       "url": "https://www.indramusikclub.com/",
+       "tag": "nightclub",
+       "score": 0.645
+      },
+      {
+       "name": "Kunstverein Süptitzvilla",
+       "url": "https://sueptitz.tumblr.com/",
+       "tag": "arts_centre",
+       "score": 0.433
+      },
+      {
+       "name": "Fundus-Theater",
+       "url": "https://fundus-theater.de/",
+       "tag": "theatre",
+       "score": 0.33
+      },
+      {
+       "name": "Kulturhaus Eidelstedt",
+       "url": "https://kulturhaus-eidelstedt.de/",
+       "tag": "arts_centre",
+       "score": 0.429
+      },
+      {
+       "name": "Atlantic Festsäle",
+       "url": "https://brhhh.com/atlantic-hamburg/meet/",
+       "tag": "events_venue",
+       "score": 0.303
+      },
+      {
+       "name": "Hebebühne",
+       "url": "https://die-hebebuehne.com/",
+       "tag": "nightclub",
+       "score": 0.534
+      },
+      {
+       "name": "Gerresheim Dressurhalle",
+       "url": "https://gerresheim-serviert.de/location/hagenbeck/",
+       "tag": "events_venue",
+       "score": 0.37
+      },
+      {
+       "name": "TBA // To be announced",
+       "url": "https://tba.hamburg/",
+       "tag": "events_venue",
+       "score": 0.147
+      },
+      {
+       "name": "Ernst Deutsch Theater",
+       "url": "https://www.ernst-deutsch-theater.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Elterncafé",
+       "url": "https://www.bildungshaus-thadenstrasse.de/",
+       "tag": "events_venue",
+       "score": 0.385
+      },
+      {
+       "name": "Hafenstudio Hamburg",
+       "url": "https://hafenstudio.com/",
+       "tag": "events_venue",
+       "score": 0.448
+      },
+      {
+       "name": "MashUp - Music Bar",
+       "url": "https://mashupbar.de/",
+       "tag": "nightclub",
+       "score": 0.623
+      },
+      {
+       "name": "BKI: Kiezinternat",
+       "url": "https://www.blankenesekiezinternat.de/",
+       "tag": "nightclub",
+       "score": 0.626
+      },
+      {
+       "name": "Große Freiheit 36",
+       "url": "https://docksfreiheit36.de/grosse-freiheit/",
+       "tag": "music_venue",
+       "score": 0.608
+      },
+      {
+       "name": "Haus Horst Eggerstedt",
+       "url": "https://komet-blankenese.org/das-clubhaus/",
+       "tag": "events_venue",
+       "score": 0.364
+      },
+      {
+       "name": "PHOENIX - Eventlocation",
+       "url": "https://phoenix-altona.de/",
+       "tag": "events_venue",
+       "score": 0.239
+      },
+      {
+       "name": "Faktor",
+       "url": "https://faktor.hamburg/",
+       "tag": "arts_centre",
+       "score": 0.293
+      },
+      {
+       "name": "Nikki Tiger",
+       "url": "https://www.nikki-tiger.com/",
+       "tag": "nightclub",
+       "score": 0.418
+      },
+      {
+       "name": "REST 2 RENT Koch & Event Fabrik | Eventlocation Hamburg",
+       "url": "https://rest2rent.de/",
+       "tag": "events_venue",
+       "score": 0.369
+      },
+      {
+       "name": "prismeo LAB | EVENTS | STUDIO",
+       "url": "https://prismeo.de/",
+       "tag": "events_venue",
+       "score": 0.358
+      },
+      {
+       "name": "Mozartsäle",
+       "url": "https://mozart-saele.de/",
+       "tag": "events_venue",
+       "score": 0.457
+      },
+      {
+       "name": "Tanzschule Tango Chocolate",
+       "url": "https://tango-chocolate.de/",
+       "tag": "nightclub",
+       "score": 0.398
+      },
+      {
+       "name": "Georg Elser Halle",
+       "url": "https://georgelserhalle.de/",
+       "tag": "music_venue",
+       "score": 0.481
+      },
+      {
+       "name": "GERRESHEIM Schuppen 52",
+       "url": "https://www.gerresheim-serviert.de/locations/schuppen-52/",
+       "tag": "events_venue",
+       "score": 0.35
+      },
+      {
+       "name": "JazzHall",
+       "url": "https://jazzhall.hfmt-hamburg.de/",
+       "tag": "theatre",
+       "score": 0.45
+      },
+      {
+       "name": "resonanzraum",
+       "url": "https://www.resonanzraum.club/",
+       "tag": "events_venue",
+       "score": 0.264
+      },
+      {
+       "name": "Schule der Schlumper",
+       "url": "https://www.schlumper.de/schule.html",
+       "tag": "arts_centre",
+       "score": 0.399
+      },
+      {
+       "name": "Nica Jazz Club",
+       "url": "https://www.nica-jazzclub.de/de",
+       "tag": "events_venue",
+       "score": 0.535
+      },
+      {
+       "name": "CreativeLoft",
+       "url": "https://www.creativeloft.de/",
+       "tag": "events_venue",
+       "score": 0.261
+      },
+      {
+       "name": "Seminarraum in der Fabrique",
+       "url": "https://das-gaengeviertel.info/gaengeviertel/portraets-der-haeuser/fabrique.html",
+       "tag": "events_venue",
+       "score": 0.38
+      },
+      {
+       "name": "die 2te Heimat Theatersalon",
+       "url": "https://die2teheimat.de/",
+       "tag": "theatre",
+       "score": 0.416
+      },
+      {
+       "name": "Große Freiheit Nr.7",
+       "url": "https://www.grossefreiheit-nr7.de/",
+       "tag": "nightclub",
+       "score": 0.604
+      },
+      {
+       "name": "raum Ottensen",
+       "url": "https://www.raum-ottensen.de/",
+       "tag": "events_venue",
+       "score": 0.332
+      },
+      {
+       "name": "SHD/ Studio Hammer Deich",
+       "url": "https://www.studiohammerdeich.org/",
+       "tag": "theatre",
+       "score": 0.429
+      },
+      {
+       "name": "Die Esche - Jugendkunsthaus",
+       "url": "https://esche.eu/",
+       "tag": "arts_centre",
+       "score": 0.37
+      },
+      {
+       "name": "monsun.theater",
+       "url": "https://monsun.theater/",
+       "tag": "theatre",
+       "score": 0.382
+      },
+      {
+       "name": "Viertelzimmer",
+       "url": "https://www.viertelzimmer.net/",
+       "tag": "events_venue",
+       "score": 0.367
+      },
+      {
+       "name": "MOUZ HQ",
+       "url": "https://mousesports.com/mouz-hq/",
+       "tag": "events_venue",
+       "score": 0.328
+      }
+     ]
+    },
+    "Wikidata": {
+     "day": "2026-12-28",
+     "entries": [
+      {
+       "name": "Elbe-Filmtheater",
+       "url": "https://www.elbe-kino.de/",
+       "tag": "Kultur",
+       "score": 0.371
+      },
+      {
+       "name": "Sporthalle Kerschensteinerstraße",
+       "url": "https://www.hamburg.de/tickets/l/16435/sporthalle-kerschensteinerstrasse.html",
+       "tag": "Kultur",
+       "score": 0.495
+      },
+      {
+       "name": "Jazzclub im Stellwerk",
+       "url": "https://www.stellwerk-hamburg.de/",
+       "tag": "Kultur",
+       "score": 0.639
+      },
+      {
+       "name": "Altonaer Theater",
+       "url": "https://www.altonaer-theater.de/",
+       "tag": "Kultur",
+       "score": 0.453
+      },
+      {
+       "name": "Fischauktionshalle",
+       "url": "https://www.fischauktionshalle.com/",
+       "tag": "Kultur",
+       "score": 0.415
+      },
+      {
+       "name": "Barclays Arena",
+       "url": "https://www.barclays-arena.de/",
+       "tag": "Kultur",
+       "score": 0.385
+      },
+      {
+       "name": "Friedrich-Ebert-Halle",
+       "url": "https://friedricheberthalle.de/",
+       "tag": "Kultur",
+       "score": 0.256
+      },
+      {
+       "name": "Bücherhalle Altona",
+       "url": "https://www.buecherhallen.de/altona.html",
+       "tag": "Kultur",
+       "score": 0.387
+      },
+      {
+       "name": "Mojo Club",
+       "url": "https://www.mojo.de/",
+       "tag": "Kultur",
+       "score": 0.579
+      },
+      {
+       "name": "Club de Sade",
+       "url": "https://www.club-de-sade.org/",
+       "tag": "Kultur",
+       "score": 0.438
+      },
+      {
+       "name": "Imperial Theater",
+       "url": "https://www.imperial-theater.de/",
+       "tag": "Kultur",
+       "score": 0.3
+      },
+      {
+       "name": "Theater im Hafen Hamburg",
+       "url": "https://www.stage-entertainment.de/unternehmen/theater-vermietung/stage-theater-im-hafen.html",
+       "tag": "Kultur",
+       "score": 0.474
+      },
+      {
+       "name": "Le Club",
+       "url": "https://leclub.hair/",
+       "tag": "Kultur",
+       "score": 0.499
+      },
+      {
+       "name": "Schmidt Theater",
+       "url": "https://www.tivoli.de/",
+       "tag": "Kultur",
+       "score": 0.41
+      },
+      {
+       "name": "St. Pauli Theater",
+       "url": "https://www.st-pauli-theater.de/",
+       "tag": "Kultur",
+       "score": 0.321
+      },
+      {
+       "name": "Golden Pudel Club",
+       "url": "https://pudel.com/",
+       "tag": "Kultur",
+       "score": 0.357
+      },
+      {
+       "name": "Theater an der Elbe",
+       "url": "https://www.stage-entertainment.de/unternehmen/theater-vermietung/stage-theater-an-der-elbe.html",
+       "tag": "Kultur",
+       "score": 0.385
+      },
+      {
+       "name": "Hamburger Öffentliche Bücherhallen",
+       "url": "https://www.buecherhallen.de/",
+       "tag": "Kultur",
+       "score": 0.294
+      },
+      {
+       "name": "Allee-Theater",
+       "url": "https://alleetheater.de/",
+       "tag": "Kultur",
+       "score": 0.427
+      },
+      {
+       "name": "Kulturpalast Hamburg",
+       "url": "https://www.kph-hamburg.de/",
+       "tag": "Kultur",
+       "score": 0.399
+      },
+      {
+       "name": "Thalia Theater",
+       "url": "https://www.thalia-theater.de/",
+       "tag": "Kultur",
+       "score": 0.388
+      },
+      {
+       "name": "Inselpark Arena",
+       "url": "https://inselparkarena.de/",
+       "tag": "Kultur",
+       "score": 0.417
+      },
+      {
+       "name": "Deichtorhallen",
+       "url": "https://www.deichtorhallen.de/",
+       "tag": "Kultur",
+       "score": 0.519
+      },
+      {
+       "name": "Theater Kehrwieder",
+       "url": "https://www.stage-entertainment.de/theatervermietung/kehrwieder-theater-hamburg",
+       "tag": "Kultur",
+       "score": 0.425
+      },
+      {
+       "name": "Nordwandhalle",
+       "url": "https://nordwandhalle.de/",
+       "tag": "Kultur",
+       "score": 0.416
+      },
+      {
+       "name": "Kellertheater Hamburg",
+       "url": "https://www.kellertheater.de/",
+       "tag": "Kultur",
+       "score": 0.438
+      },
+      {
+       "name": "Der Hamburger und Germania Ruder Club",
+       "url": "https://der-club.de/",
+       "tag": "Kultur",
+       "score": 0.408
+      },
+      {
+       "name": "Hamburgische Staatsoper",
+       "url": "https://staatsoper-hamburg.de/",
+       "tag": "Kultur",
+       "score": 0.43
+      },
+      {
+       "name": "Ruder-Club Favorite Hammonia",
+       "url": "https://www.favorite-hammonia.de/",
+       "tag": "Kultur",
+       "score": 0.403
+      },
+      {
+       "name": "Museum am Rothenbaum – Kulturen und Künste der Welt",
+       "url": "https://markk-hamburg.de/",
+       "tag": "Kultur",
+       "score": 0.394
+      },
+      {
+       "name": "Katholische Schule Hochallee",
+       "url": "https://ksh9.de/",
+       "tag": "Kultur",
+       "score": 0.19
+      },
+      {
+       "name": "Staatliche Jugendmusikschule Hamburg",
+       "url": "https://www.hamburg.de/jugendmusikschule/",
+       "tag": "Kultur",
+       "score": 0.604
+      },
+      {
+       "name": "Anglo-German Club",
+       "url": "https://anglogermanclub.de/",
+       "tag": "Kultur",
+       "score": 0.49
+      },
+      {
+       "name": "Hamburger Ruderinnen-Club von 1925",
+       "url": "https://hamburger-ruderinnen.de/",
+       "tag": "Kultur",
+       "score": 0.418
+      },
+      {
+       "name": "NDR Kultur",
+       "url": "https://www.ndrkultur.de/",
+       "tag": "Kultur",
+       "score": 0.509
+      },
+      {
+       "name": "Hochschule für Musik und Theater Hamburg",
+       "url": "https://www.hfmt-hamburg.de/",
+       "tag": "Kultur",
+       "score": 0.592
+      },
+      {
+       "name": "Alte Dressurhalle",
+       "url": "https://gerresheim-serviert.de/location/hagenbeck",
+       "tag": "Kultur",
+       "score": 0.511
+      },
+      {
+       "name": "Hamburger Kunsthalle",
+       "url": "https://www.hamburger-kunsthalle.de/",
+       "tag": "Kultur",
+       "score": 0.451
+      },
+      {
+       "name": "Hansa-Theater",
+       "url": "https://www.hansa-theater.com/",
+       "tag": "Kultur",
+       "score": 0.455
+      },
+      {
+       "name": "Hamburger Kunsthalle (Bibliothek)",
+       "url": "https://www.hamburger-kunsthalle.de/de/kupferstichkabinett-bibliothek-archiv",
+       "tag": "Kultur",
+       "score": 0.434
+      },
+      {
+       "name": "Savoy Filmtheater",
+       "url": "https://savoy.premiumkino.de/",
+       "tag": "Kultur",
+       "score": 0.377
+      },
+      {
+       "name": "Savoy Filmtheater",
+       "url": "https://savoy.premiumkino.de/de",
+       "tag": "Kultur",
+       "score": 0.377
+      },
+      {
+       "name": "Ruder-Club „Allemannia von 1866“",
+       "url": "https://www.rc-allemannia.de/",
+       "tag": "Kultur",
+       "score": 0.428
+      },
+      {
+       "name": "Ohnsorg-Theater",
+       "url": "https://www.ohnsorg.de/",
+       "tag": "Kultur",
+       "score": 0.472
+      },
+      {
+       "name": "Hamburger Volksbühne e.V.",
+       "url": "https://www.inkultur.de/",
+       "tag": "Kultur",
+       "score": 0.377
+      },
+      {
+       "name": "Ernst Deutsch Theater",
+       "url": "https://www.ernst-deutsch-theater.de/",
+       "tag": "Kultur",
+       "score": 0.446
+      },
+      {
+       "name": "Sporthalle Hamburg",
+       "url": "https://www.alsterdorfer-sporthalle.de/",
+       "tag": "Kultur",
+       "score": 0.467
+      },
+      {
+       "name": "Bücherhalle Farmsen",
+       "url": "https://www.buecherhallen.de/farmsen.html",
+       "tag": "Kultur",
+       "score": 0.267
+      },
+      {
+       "name": "Bücherhalle Bramfeld",
+       "url": "https://www.buecherhallen.de/bramfeld.html",
+       "tag": "Kultur",
+       "score": 0.426
+      },
+      {
+       "name": "Kooperationsstelle Hamburg",
+       "url": "https://www.kooperationsstelle-hh.de/",
+       "tag": "Kultur",
+       "score": 0.471
+      },
+      {
+       "name": "Klabauter Theater",
+       "url": "https://klabauter-theater.de/",
+       "tag": "Kultur",
+       "score": 0.494
       }
      ]
     }
    }
   }
- }
+ },
+ "failed": [],
+ "credit": "Quellenverzeichnis: © OpenStreetMap contributors (ODbL), Wikidata (CC0). Sport: OpenLigaDB (www.openligadb.de), ODbL 1.0",
+ "updated": "2026-12-28T09:01:08.713276+01:00"
 }
