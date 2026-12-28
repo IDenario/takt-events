@@ -245,6 +245,11 @@ const portals = [
 ];
 
 function App() {
+  const [web, setWeb] = state("Clubs Konzerte Partys");
+  const [ebOnly, setEbOnly] = state(false);
+  const isEB = (a: Item) =>
+    a.source === "eventbrite" || !!a.ticket?.includes("eventbrite.");
+
   const [place, selectPlace] = state(
       (localStorage.place?.replace(/^Agentur für Arbeit /, "") ||
         (localStorage.allPlaces ? "" : undefined)) ??
@@ -361,6 +366,7 @@ function App() {
     localStorage.fav = JSON.stringify(next);
   }
   function reset() {
+    setEbOnly(false);
     searchDJ("");
     when("");
     order("Datum");
@@ -393,6 +399,7 @@ function App() {
   );
   const chosen = local.filter(
     (a) =>
+      (!ebOnly || isEB(a)) &&
       (!slot || slot === period(a)) &&
       matches(a, dj) &&
       (mode !== 3 || fav.includes(a.id)) &&
@@ -518,6 +525,43 @@ function App() {
           </small>
           {place && (
             <>
+              <h2>Freie Websuche</h2>
+              <label>
+                Suchbegriffe
+                <input value={web} onChange={(v) => setWeb(v.target.value)} />
+              </label>
+              <a
+                className="btn"
+                target="_blank"
+                rel="noreferrer"
+                href={
+                  "https://www.google.com/search?q=" +
+                  encodeURIComponent(city + " " + web)
+                }
+              >
+                Auf Google suchen ↗
+              </a>
+              <small>
+                Google öffnet sich separat. Die automatische Websuche läuft
+                stündlich mit Tavily für Frankfurt und wechselnde Städte, soweit
+                das Gratislimit reicht. Die Eingabe oben gilt nur für Google.
+              </small>
+              <button
+                className={ebOnly ? "active" : ""}
+                onClick={() => {
+                  reset();
+                  setEbOnly(!ebOnly);
+                  view(0);
+                  edit(false);
+                }}
+              >
+                {ebOnly ? "Alle Quellen anzeigen" : "Nur Eventbrite zeigen"} ·{" "}
+                {local.filter(isEB).length}
+              </button>
+              <small>
+                Eventbrite über datierte Suchtreffer. Bitte Uhrzeit und
+                Verfügbarkeit beim Anbieter prüfen.
+              </small>
               {frankfurt && (
                 <>
                   <h2>Automatische Quellensuche</h2>
@@ -826,6 +870,7 @@ function App() {
           venue ||
           genre ||
           price ||
+          ebOnly ||
           (rad && !place) ||
           q ||
           dj ||
@@ -859,6 +904,7 @@ function App() {
                 <small>
                   {fmt(day(a), { dateStyle: "medium" })} · {period(a)}
                   <br />
+                  {isEB(a) ? "Eventbrite · " : ""}
                   {status(a)} {time(a)} · {type(a)}
                   {a.ai?.genre ? " (KI)" : ""}
                 </small>
@@ -1014,7 +1060,7 @@ function App() {
                   rel="noreferrer"
                   target="_blank"
                 >
-                  Tickets
+                  {isEB(e) ? "Eventbrite ↗" : "Tickets"}
                 </a>
               )}
               <button onClick={() => share(e)}>

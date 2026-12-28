@@ -311,6 +311,25 @@ def run():
             print("Source unavailable", s["name"], ex)
             if not s.get("channel"):
                 failed.append(s["kind"])
+    if os.getenv("LOCAL_AI"):
+        from websearch import collect
+
+        try:
+            for e in collect(sources, now, TZ, genre):
+                raw = e.pop("_raw", e["title"])
+                if not valid(e) or datetime.fromisoformat(e["start"]) < now - timedelta(
+                    hours=6
+                ):
+                    continue
+                previous = data.get(e["id"], {})
+                e["hash"] = digest(json.dumps(e, sort_keys=True) + raw)
+                if e["hash"] == previous.get("hash") and "ai" in previous:
+                    e["ai"] = previous["ai"]
+                else:
+                    pending.append((e, raw))
+                fresh[e["id"]] = e
+        except Exception as exc:
+            print("Web fallback", str(exc)[:120])
     if not fresh:
         raise RuntimeError("No valid feeds")
     pending.extend(

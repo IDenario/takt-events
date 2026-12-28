@@ -346,7 +346,17 @@ def schema_events(src, tz, genre):
                 raw = text(BeautifulSoup(str(x.get("description", "")), "html.parser"))[
                     :900
                 ]
+                location = x.get("location") or {}
+                attrs = {}
+                if src.get("searchCity"):
+                    town = location.get("address", {}).get("addressLocality", "")
+                    if town.casefold() != src[
+                        "searchCity"
+                    ].casefold() or not location.get("name"):
+                        continue
+                    attrs["venue"] = str(location["name"])[:120]
                 yield dict(
+                    **attrs,
                     title=str(x["name"])[:180],
                     start=start.astimezone(tz).isoformat(),
                     url=link,

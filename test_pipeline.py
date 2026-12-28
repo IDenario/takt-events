@@ -58,13 +58,43 @@ class Tests(unittest.TestCase):
 
     def test_audio_metadata(self):
         from scout import audio_links
-        html=BeautifulSoup('<a href="https://soundcloud.com/example/sample"></a><iframe src="https://www.youtube.com/embed/abcdefghijk"></iframe><a href="https://open.spotify.com.fake/artist/123"></a>','html.parser')
-        self.assertEqual(set(audio_links(html)),{'YouTube','SoundCloud'})
+
+        html = BeautifulSoup(
+            '<a href="https://soundcloud.com/example/sample"></a><iframe src="https://www.youtube.com/embed/abcdefghijk"></iframe><a href="https://open.spotify.com.fake/artist/123"></a>',
+            "html.parser",
+        )
+        self.assertEqual(set(audio_links(html)), {"YouTube", "SoundCloud"})
 
     def test_discovered_source(self):
         from unittest.mock import patch
         from scout import schema_events
-        doc=BeautifulSoup('<script type="application/ld+json">{"@type":"MusicEvent","name":"Live","startDate":"2027-01-03T22:00:00","performer":{"name":"Sample DJ"}}</script>',"html.parser")
+
+        doc = BeautifulSoup(
+            '<script type="application/ld+json">{"@type":"MusicEvent","name":"Live","startDate":"2027-01-03T22:00:00","performer":{"name":"Sample DJ"}}</script>',
+            "html.parser",
+        )
         with patch("scout.external", return_value=doc):
-            row=next(schema_events(dict(homepage="https://example.org/",center=[50,8],channel="1"),TZ,genre))
-            self.assertEqual(row["artists"],["Sample DJ"])
+            row = next(
+                schema_events(
+                    dict(homepage="https://example.org/", center=[50, 8], channel="1"),
+                    TZ,
+                    genre,
+                )
+            )
+            self.assertEqual(row["artists"], ["Sample DJ"])
+
+    def test_eventbrite_index(self):
+        from websearch import parse_hit
+
+        city = dict(name="Frankfurt am Main", center=[50.1167, 8.68333])
+        hits = json.loads(Path("search_seed.json").read_text())
+        rows = [parse_hit(h, city, TZ, genre) for h in hits]
+        self.assertTrue(all(valid(e) for e in rows))
+        self.assertEqual(rows[1]["start"], "2027-01-09T22:00:00+01:00")
+        self.assertIsNone(
+            parse_hit(dict(hits[0], title="Party ohne Datum"), city, TZ, genre)
+        )
+        self.assertIsNone(
+            parse_hit(dict(hits[0], url="https://example.com/"), city, TZ, genre)
+        )
+        self.assertIsNone(parse_hit(hits[0], dict(city, name="Hamburg"), TZ, genre))
