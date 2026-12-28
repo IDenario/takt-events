@@ -31,6 +31,7 @@ type Item = {
   title: string;
   start: string;
   genre: string;
+  category?: string;
   venue: string;
   address: string;
   geo?: Point;
@@ -60,7 +61,7 @@ type Feed = {
   failed: string[];
 };
 const day = (e: Item) => e.start.slice(0, 10),
-  type = (e: Item) => e.ai?.genre || e.genre;
+  type = (e: Item) => e.category || e.ai?.genre || e.genre;
 const fmt = (s: string, opts: Intl.DateTimeFormatOptions) =>
   new Date(s + "T12:00").toLocaleDateString("de-DE", opts);
 const money = (e: Item) =>
@@ -440,6 +441,8 @@ function App() {
       [
         a.title,
         a.artists?.join(" "),
+        a.ai?.genre,
+        a.genre,
         a.ai?.description,
         a.venue,
         a.info,

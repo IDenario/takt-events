@@ -1,3 +1,4 @@
+from genres import genre, category
 import hashlib, json, re, time, os
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -23,27 +24,11 @@ def digest(s):
     return hashlib.sha256(s.encode()).hexdigest()[:20]
 
 
-def genre(s):
-    for k, p in [
-        ("Punk", "punk"),
-        ("Jazz", "jazz"),
-        ("Hip-Hop", "hip.?hop|rap\\b"),
-        ("Elektronik", "techno|electro|elektroni|house|bass|dancehall"),
-        ("Rock", "rock|metal"),
-        ("Indie", "indie"),
-        ("Pop", "pop"),
-        ("Soul", "soul|funk"),
-        ("Literatur", "lesung|literatur"),
-    ]:
-        if re.search(p, s, re.I):
-            return k
-    return "Weitere"
-
-
 def parse(src, r):
     k = src["kind"]
     if k == "mtw":
         from venues import mtw
+
         yield from mtw(src, BeautifulSoup(r.text, "html.parser"), now, txt)
         return
     if k in ("batsch", "gibson"):
@@ -382,6 +367,7 @@ def run():
         if datetime.fromisoformat(e["start"]) + timedelta(hours=6) < now:
             past[e["id"]] = e
         else:
+            e["category"] = category(e)
             events.append(e)
     if not events or not all(map(valid, events)):
         raise ValueError("Invalid output")

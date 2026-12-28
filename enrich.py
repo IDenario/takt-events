@@ -54,6 +54,7 @@ def enrich(batch):
                 event["ai"] = {"rank": round(float(score), 3)}
     labels = [
         "Techno",
+        "EDM",
         "House",
         "Trance",
         "Drum and Bass",
