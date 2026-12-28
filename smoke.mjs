@@ -51,7 +51,7 @@ try {
   assert((await cards.count()) < count);
   await click("Zurücksetzen");
   await click("Filter");
-  await p.getByLabel("Genre").selectOption({ index: 1 });
+  await p.getByLabel(/^Genre/).selectOption({ index: 1 });
   assert((await cards.count()) > 0);
   await click("Zurücksetzen");
   await p.getByLabel("Bis €").fill("20");
