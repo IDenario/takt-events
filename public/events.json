@@ -9550,7 +9550,8 @@
    "hash": "8da27091474db14e401a",
    "ai": {
     "rank": 0.4
-   }
+   },
+   "ticket": null
   },
   {
    "title": "Lise Cristiani – Mit dem Cello nach Sibirien",
@@ -9619,7 +9620,8 @@
    "hash": "511f70d894fdc220cc29",
    "ai": {
     "rank": 0.211
-   }
+   },
+   "ticket": null
   },
   {
    "title": "CAVEWOMAN",
@@ -13257,8 +13259,8 @@
     8.75173
    ],
    "hash": "56f976dc4710597053da",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
-   "ai": {}
+   "ai": {},
+   "changed": "2026-12-28T07:55:12.373160+01:00"
   },
   {
    "title": "Grand Classic Ballet - Der Nussknacker",
@@ -15791,10 +15793,10 @@
     8.75173
    ],
    "hash": "e47baf1bf2fa4e1d9be6",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
    "ai": {
     "description": "SILVESTER PARTY"
-   }
+   },
+   "changed": "2026-12-28T07:55:12.373160+01:00"
   },
   {
    "title": "Hippie New Year",
@@ -15864,6 +15866,65 @@
    "ai": {
     "rank": 0.419
    }
+  },
+  {
+   "title": "Batschkapp Silvester Party",
+   "start": "2026-12-31T22:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/batschkapp-silvester-party-frankfurt-batschkapp-2026-12-31-220000",
+   "info": "mit Buffalo&Wallace",
+   "tags": "Party",
+   "genre": "Party",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "1d4a4d49a9023c3fe55c",
+   "source": "batsch",
+   "geo": null,
+   "hash": "09d8a085142d64cec8ce",
+   "ai": {}
+  },
+  {
+   "title": "2000er Silvester Party",
+   "start": "2026-12-31T22:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/2000er-silvester-party-frankfurt-nachtleben-2026-12-31-220000",
+   "info": "Mitten in Frankfurt",
+   "tags": "Party",
+   "genre": "Party",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "c1c44464256bf8b3c4b5",
+   "source": "batsch",
+   "geo": null,
+   "hash": "2f7467307967f19436c5",
+   "ai": {}
+  },
+  {
+   "title": "GIBSON Silvester Party – New Year. Bad Decisions.",
+   "start": "2026-12-31T22:00:00+01:00",
+   "venue": "Gibson Club",
+   "address": "Zeil 85, Frankfurt",
+   "url": "https://gibson-club.de/events/silvester-party-frankfurt/",
+   "info": "Line Up: Oli Roventa, Le Alen, E-Roll, Flowdown in the Box, NADIIA at the Entrance",
+   "tags": "Club",
+   "genre": "Club",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "0047001fc8af74af9eb6",
+   "source": "gibson",
+   "geo": null,
+   "hash": "ed939bc71565dab9ae3b"
   },
   {
    "title": "MEHR SCHEIN ALS SEIN Silvester",
@@ -16534,6 +16595,25 @@
    }
   },
   {
+   "title": "GIBSON LOVES SATURDAYS",
+   "start": "2027-01-02T23:00:00+01:00",
+   "venue": "Gibson Club",
+   "address": "Zeil 85, Frankfurt",
+   "url": "https://gibson-club.de/events/gibson-loves-saturdays/",
+   "info": "Line Up: Oli Roventa, Le Alen",
+   "tags": "Club",
+   "genre": "Club",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "4633a8d75a744e6aec54",
+   "source": "gibson",
+   "geo": null,
+   "hash": "ee71a953467c7d48d008"
+  },
+  {
    "title": "Der kleine Wassermann",
    "start": "2027-01-03T11:00:00+01:00",
    "venue": "Saarländisches Staatstheater",
@@ -16717,6 +16797,26 @@
    "ai": {
     "rank": 0.319
    }
+  },
+  {
+   "title": "Wladimir Kaminer",
+   "start": "2027-01-03T19:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/wladimir-kaminer-frankfurt-batschkapp-2027-01-03-190000",
+   "info": "Müttertage",
+   "tags": "Lesung",
+   "genre": "Lesung",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "a708b4ed037aed9fc474",
+   "source": "batsch",
+   "geo": null,
+   "hash": "05f9282fb4bacd75530b",
+   "ai": {}
   },
   {
    "title": "Karaoke Night w/ KJ Der Käpt'n",
@@ -17546,6 +17646,25 @@
    }
   },
   {
+   "title": "Urban Club Band",
+   "start": "2027-01-07T21:00:00+01:00",
+   "venue": "Gibson Club",
+   "address": "Zeil 85, Frankfurt",
+   "url": "https://gibson-club.de/events/urban-club-band-2/",
+   "info": "Line Up: Urban Club Band, DJ E-Roll",
+   "tags": "Club",
+   "genre": "Club",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "bbf65c33805b1e47d49d",
+   "source": "gibson",
+   "geo": null,
+   "hash": "0df5d3ac790ba318f316"
+  },
+  {
    "title": "\"Aschenbrödel packt aus\" - Die schonungslose Wahrheit! Der Komödien -Erfolgsklassiker",
    "start": "2027-01-08T17:00:00+01:00",
    "venue": "Kleines-WELT-Theater, Radebeul",
@@ -17892,6 +18011,26 @@
    }
   },
   {
+   "title": "BAROCK - the AC/DC Tribute Show",
+   "start": "2027-01-08T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/barock-the-acdc-tribute-show-frankfurt-batschkapp-2027-01-08-200000",
+   "info": "Power Surge Tour",
+   "tags": "Konzert",
+   "genre": "Rock",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "358aa26da3fe75307d1e",
+   "source": "batsch",
+   "geo": null,
+   "hash": "e54fb5c01fd1d958d5f1",
+   "ai": {}
+  },
+  {
    "title": "Live Podcast #ausgelesen mit Sarah Grund und Josi Wismar",
    "start": "2027-01-08T20:15:00+01:00",
    "venue": "Thalia Frankfurt",
@@ -17956,8 +18095,27 @@
     8.75173
    ],
    "hash": "b1ff4ca75991ac658da9",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
-   "ai": {}
+   "ai": {},
+   "changed": "2026-12-28T07:55:12.373160+01:00"
+  },
+  {
+   "title": "ALL STAR NIGHT",
+   "start": "2027-01-08T23:00:00+01:00",
+   "venue": "Gibson Club",
+   "address": "Zeil 85, Frankfurt",
+   "url": "https://gibson-club.de/events/all-star-night/",
+   "info": "Line Up: O´Nit, Le Alen, Ema Koof",
+   "tags": "Club",
+   "genre": "Club",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "986565cb543a066e4465",
+   "source": "gibson",
+   "geo": null,
+   "hash": "e4cd2b1d0fefe5bc38bb"
   },
   {
    "title": "Magic Globe – Das Geheimnis der Jahreszeiten",
@@ -18115,11 +18273,31 @@
     8.75173
    ],
    "hash": "82c22357cffe490db4d5",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
    "ai": {
     "lineup": "ANIME LEGENDS CONCERT",
     "description": "ANIME LEGENDS CONCERT"
-   }
+   },
+   "changed": "2026-12-28T07:55:12.373160+01:00"
+  },
+  {
+   "title": "wXw WE LOVE WRESTLING 81",
+   "start": "2027-01-09T18:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/wxw-we-love-wrestling-81-frankfurt-batschkapp-2027-01-09-180000",
+   "info": "",
+   "tags": "Andere",
+   "genre": "Andere",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "a81444cd96af19b9c0eb",
+   "source": "batsch",
+   "geo": null,
+   "hash": "3e0ec8457093ce076407",
+   "ai": {}
   },
   {
    "title": "fluxus 18 - Dark Music Theater",
@@ -18285,6 +18463,65 @@
    }
   },
   {
+   "title": "DJ DAG",
+   "start": "2027-01-09T23:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/dj-dag-frankfurt-nachtleben-2026-12-30-1011",
+   "info": "All Night Long",
+   "tags": "Party",
+   "genre": "Party",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "8c75dbb6a54063a4a40f",
+   "source": "batsch",
+   "geo": null,
+   "hash": "d1acb1fcd9fa4825ba86",
+   "ai": {}
+  },
+  {
+   "title": "OHRWÜRMER PARTY",
+   "start": "2027-01-09T23:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/ohrwuermer-party-frankfurt-batschkapp-2027-01-09-230000",
+   "info": "Die besten Hits der 80er, 90er & 00er",
+   "tags": "Party",
+   "genre": "Party",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "97be2c84e935fb487929",
+   "source": "batsch",
+   "geo": null,
+   "hash": "7272e66751e2051ba2f1",
+   "ai": {}
+  },
+  {
+   "title": "GIBSON LOVES SATURDAYS",
+   "start": "2027-01-09T23:00:00+01:00",
+   "venue": "Gibson Club",
+   "address": "Zeil 85, Frankfurt",
+   "url": "https://gibson-club.de/events/gibson-loves-saturdays-6/",
+   "info": "Line Up: Keey, Le Alen, Dawit in The Box",
+   "tags": "Club",
+   "genre": "Club",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "37b7f484bb48d986d3a7",
+   "source": "gibson",
+   "geo": null,
+   "hash": "75c335e05708c144464a"
+  },
+  {
    "title": "Das Ruhrgebiet ist meins! - Ein Kindermusiktheater für die ganze Familie",
    "start": "2027-01-10T15:00:00+01:00",
    "venue": "Konzertaula, Kamen",
@@ -18349,8 +18586,8 @@
     8.75173
    ],
    "hash": "a68ee7fd2ce0bb28af44",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
-   "ai": {}
+   "ai": {},
+   "changed": "2026-12-28T07:55:12.373160+01:00"
   },
   {
    "title": "Wiener Johann Strauß Konzert-Gala",
@@ -18446,6 +18683,46 @@
    }
   },
   {
+   "title": "U.D.O.",
+   "start": "2027-01-12T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/udo-frankfurt-batschkapp-2027-01-12-200000",
+   "info": "TRIPLE ANNIVERSARY TOUR 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "3e7f15461eb657aba4fb",
+   "source": "batsch",
+   "geo": null,
+   "hash": "1902cb3d076c4529633e",
+   "ai": {}
+  },
+  {
+   "title": "VON WELT",
+   "start": "2027-01-13T20:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/von-welt-frankfurt-nachtleben-2027-01-13-200000",
+   "info": "ADRENALIN TOUR 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "f40261a60e22779ea8db",
+   "source": "batsch",
+   "geo": null,
+   "hash": "d6617c2cedd53edbabdd",
+   "ai": {}
+  },
+  {
    "title": "1. FC Union Berlin – SC Paderborn 07",
    "start": "2027-01-13T20:30:00+01:00",
    "genre": "Sport",
@@ -18457,6 +18734,26 @@
    "address": "Berlin",
    "geo": null,
    "hash": "760ee5c9cffd7f767a57"
+  },
+  {
+   "title": "THE BLACK DAHLIA MURDER",
+   "start": "2027-01-14T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/the-black-dahlia-murder-frankfurt-batschkapp-2027-01-14-200000",
+   "info": "Two Decades Of Nocturnal - Europe 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "ef49869e0dfc235075b1",
+   "source": "batsch",
+   "geo": null,
+   "hash": "dbc7786774094db8e6b3",
+   "ai": {}
   },
   {
    "title": "G SESSIONS - 360 ° (Live) Show ft. NOVINE & ASTAN KA & TUNDE ALIBABA",
@@ -18479,6 +18776,25 @@
    ],
    "hash": "0dc959d3e31e6df0664f",
    "ai": {}
+  },
+  {
+   "title": "Urban Club Band",
+   "start": "2027-01-14T21:00:00+01:00",
+   "venue": "Gibson Club",
+   "address": "Zeil 85, Frankfurt",
+   "url": "https://gibson-club.de/events/urban-club-band-4-2/",
+   "info": "Line Up: Urban Club Band, DJ E-Roll",
+   "tags": "Club",
+   "genre": "Club",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "a937f08574666a69eaa5",
+   "source": "gibson",
+   "geo": null,
+   "hash": "b85b41b46d46585bb106"
   },
   {
    "title": "DUBBLE THE BASS - Reggae Dub Soundsystem Conference",
@@ -18520,8 +18836,47 @@
     8.75173
    ],
    "hash": "6466cf0d19728e12ce4c",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "ai": {},
+   "changed": "2026-12-28T07:55:12.373160+01:00"
+  },
+  {
+   "title": "MONDSCHEINBALL",
+   "start": "2027-01-15T23:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/mondscheinball-frankfurt-nachtleben-2027-01-15-2300",
+   "info": "90er Darkwave Special",
+   "tags": "Party",
+   "genre": "Party",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "948fb9a28b3f9f8d4ba5",
+   "source": "batsch",
+   "geo": null,
+   "hash": "b6122dbd93fe10438dd8",
    "ai": {}
+  },
+  {
+   "title": "Boujee",
+   "start": "2027-01-15T23:00:00+01:00",
+   "venue": "Gibson Club",
+   "address": "Zeil 85, Frankfurt",
+   "url": "https://gibson-club.de/events/boujee/",
+   "info": "Line Up: Juizzed, Le Alen, Dancing Queens",
+   "tags": "Club",
+   "genre": "Club",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "8257bce161476de44356",
+   "source": "gibson",
+   "geo": null,
+   "hash": "59931b0149a96b8c1832"
   },
   {
    "title": "POIZI",
@@ -18541,7 +18896,47 @@
     8.75173
    ],
    "hash": "5bc6b0df7d9423d414b4",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "ai": {},
+   "changed": "2026-12-28T07:55:12.373160+01:00"
+  },
+  {
+   "title": "Settka's Tanzclub",
+   "start": "2027-01-16T21:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/settkas-tanzclub-frankfurt-nachtleben-2027-01-16-2100",
+   "info": "Classics bis Charts",
+   "tags": "Party",
+   "genre": "Party",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "81f4ea86158206e8b821",
+   "source": "batsch",
+   "geo": null,
+   "hash": "a169b1380573f1ac946c",
+   "ai": {}
+  },
+  {
+   "title": "Ü40 Party",
+   "start": "2027-01-16T21:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/ue40-party-frankfurt-batschkapp-2027-01-16-210000",
+   "info": "Winteredition",
+   "tags": "Party",
+   "genre": "Party",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "afa9e43d1e1f4cd0fe65",
+   "source": "batsch",
+   "geo": null,
+   "hash": "2f02c0f3a10ad9a00cb6",
    "ai": {}
   },
   {
@@ -18562,8 +18957,27 @@
     8.75173
    ],
    "hash": "c8ce02292ae6b1a4a538",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
-   "ai": {}
+   "ai": {},
+   "changed": "2026-12-28T07:55:12.373160+01:00"
+  },
+  {
+   "title": "GIBSON LOVES SATURDAYS",
+   "start": "2027-01-16T23:00:00+01:00",
+   "venue": "Gibson Club",
+   "address": "Zeil 85, Frankfurt",
+   "url": "https://gibson-club.de/events/gibson-loves-saturdays-1/",
+   "info": "Line Up: Barry Fair, Oli Roventa, Trick-E in The Box",
+   "tags": "Club",
+   "genre": "Club",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "d0e1ba6a8915e1b0cfbc",
+   "source": "gibson",
+   "geo": null,
+   "hash": "d6e4363f69c370569542"
   },
   {
    "title": "Recycle: METALHEADZ Blue Note Sessions ft. DJ STORM, J MAJIK & ANT TC1",
@@ -18605,8 +19019,8 @@
     8.75173
    ],
    "hash": "9b8ecd952e29159e4478",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
-   "ai": {}
+   "ai": {},
+   "changed": "2026-12-28T07:55:12.373160+01:00"
   },
   {
    "title": "XFEST presents: AUTUMN! — Midnight Club Tour 2027",
@@ -18670,8 +19084,47 @@
     8.75173
    ],
    "hash": "9488fbe403172eba8e8f",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "ai": {},
+   "changed": "2026-12-28T07:55:12.373160+01:00"
+  },
+  {
+   "title": "Levin Liam",
+   "start": "2027-01-21T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/levin-liam-frankfurt-batschkapp-2027-01-21-200000",
+   "info": "PECH TOUR 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "fa417bf4dcafcdabe5fb",
+   "source": "batsch",
+   "geo": null,
+   "hash": "d705017378b3155e3637",
    "ai": {}
+  },
+  {
+   "title": "Urban Club Band",
+   "start": "2027-01-21T21:00:00+01:00",
+   "venue": "Gibson Club",
+   "address": "Zeil 85, Frankfurt",
+   "url": "https://gibson-club.de/events/urban-club-band/",
+   "info": "Line Up: Urban Club Band, DJ Le Alen",
+   "tags": "Club",
+   "genre": "Club",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "22c584be344f17a541d2",
+   "source": "gibson",
+   "geo": null,
+   "hash": "4c3a0426a326d0e25dee"
   },
   {
    "title": "1VERSE",
@@ -18691,7 +19144,27 @@
     8.75173
    ],
    "hash": "91481f362bdea5e909bb",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "ai": {},
+   "changed": "2026-12-28T07:55:12.373160+01:00"
+  },
+  {
+   "title": "Catch Your Breath",
+   "start": "2027-01-22T19:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/catch-your-breath-frankfurt-batschkapp-2027-01-22-190000",
+   "info": "NOT BROKEN ENOUGH TOUR 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "7047b05062f73a146da4",
+   "source": "batsch",
+   "geo": null,
+   "hash": "63a7953c7a13e3f67fe0",
    "ai": {}
   },
   {
@@ -18734,10 +19207,51 @@
     8.75173
    ],
    "hash": "2f1f077fe4875f922f3c",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
    "ai": {
     "description": "Ikkimel Party"
+   },
+   "changed": "2026-12-28T07:55:12.373160+01:00"
+  },
+  {
+   "title": "The Dead Kennys Party",
+   "start": "2027-01-22T23:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/the-dead-kennys-party-frankfurt-nachtleben-2027-01-18-1255",
+   "info": "mit DJ Dead-Stefan & DJ Dead-Evangel",
+   "tags": "Party",
+   "genre": "Party",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "c5fd6660dc559a5d9740",
+   "source": "batsch",
+   "geo": null,
+   "hash": "1d8ef76fd81078a18f03",
+   "ai": {
+    "lineup": "mit DJ Dead-Stefan & DJ Dead-Evangel"
    }
+  },
+  {
+   "title": "ICY",
+   "start": "2027-01-22T23:00:00+01:00",
+   "venue": "Gibson Club",
+   "address": "Zeil 85, Frankfurt",
+   "url": "https://gibson-club.de/events/icy/",
+   "info": "Line Up: Frizzo, Le Alen, Ema Koof",
+   "tags": "Club",
+   "genre": "Club",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "9b5906e2a1b708ec81aa",
+   "source": "gibson",
+   "geo": null,
+   "hash": "438fc36e78f43d720b66"
   },
   {
    "title": "BALKANBEATS Berlin meets Paris",
@@ -18761,6 +19275,48 @@
    "hash": "c5d5152cf45c08362fd3",
    "ai": {
     "lineup": "DJ Tagada (BalkanBeats Paris/FR) Robert Soko (BalkanBeats Inc./BA/D)"
+   }
+  },
+  {
+   "title": "Whitechapel",
+   "start": "2027-01-23T19:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/whitechapel-frankfurt-batschkapp-2027-01-23-190000",
+   "info": "Burn Forever Tour",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "488c89cab4b4c05b8bc4",
+   "source": "batsch",
+   "geo": null,
+   "hash": "e2a775a8b5febfe58ec7",
+   "ai": {}
+  },
+  {
+   "title": "Frühtanzparty",
+   "start": "2027-01-23T19:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/fruehtanzparty-frankfurt-nachtleben-2027-01-23-190000",
+   "info": "Tanzen und Feiern am frühen Abend",
+   "tags": "Party",
+   "genre": "Party",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "b3a9983e1d86e919760d",
+   "source": "batsch",
+   "geo": null,
+   "hash": "5657291be4d0356d5f59",
+   "ai": {
+    "description": "Tanzen und Feiern am frühen Abend"
    }
   },
   {
@@ -18803,8 +19359,47 @@
     8.75173
    ],
    "hash": "da5debceab7ff72e5b26",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "ai": {},
+   "changed": "2026-12-28T07:55:12.373160+01:00"
+  },
+  {
+   "title": "2000er Party",
+   "start": "2027-01-23T23:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/2000er-party-frankfurt-nachtleben-2027-01-23-230000",
+   "info": "Die Hits der 2000er",
+   "tags": "Party",
+   "genre": "Party",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "3c22ab72a74822768030",
+   "source": "batsch",
+   "geo": null,
+   "hash": "6bac3d976788051b52aa",
    "ai": {}
+  },
+  {
+   "title": "GIBSON LOVES SATURDAYS",
+   "start": "2027-01-23T23:00:00+01:00",
+   "venue": "Gibson Club",
+   "address": "Zeil 85, Frankfurt",
+   "url": "https://gibson-club.de/events/gibson-loves-saturdays-2/",
+   "info": "Line Up: E-Roll, Le Alen, Lil Monkey in The Box",
+   "tags": "Club",
+   "genre": "Club",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "9074ffd1eb53c77ef8d7",
+   "source": "gibson",
+   "geo": null,
+   "hash": "4ab1116615493f609d99"
   },
   {
    "title": "Berlin DUB CAFE - The Sunday Sessions",
@@ -18846,7 +19441,27 @@
     8.75173
    ],
    "hash": "440f8fbc38727b6948d2",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "ai": {},
+   "changed": "2026-12-28T07:55:12.373160+01:00"
+  },
+  {
+   "title": "Daniel Luis",
+   "start": "2027-01-24T19:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/daniel-luis-frankfurt-batschkapp-2027-01-24-190000",
+   "info": "Autotune",
+   "tags": "Show",
+   "genre": "Show",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "5284fbe145d395e843f9",
+   "source": "batsch",
+   "geo": null,
+   "hash": "bb2937e66fd4aba99a0b",
    "ai": {}
   },
   {
@@ -18867,7 +19482,47 @@
     8.75173
    ],
    "hash": "d5bb5a7db2c6bb7a6ff0",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "ai": {},
+   "changed": "2026-12-28T07:55:12.373160+01:00"
+  },
+  {
+   "title": "Floor Jansen",
+   "start": "2027-01-25T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/floor-jansen-frankfurt-batschkapp-2027-01-25-200000",
+   "info": "HYTRESS TOUR 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "6305947d6001fd798e86",
+   "source": "batsch",
+   "geo": null,
+   "hash": "2f1faff6ac14580dd4bb",
+   "ai": {}
+  },
+  {
+   "title": "Alliteration am Arsch",
+   "start": "2027-01-26T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/alliteration-am-arsch-frankfurt-batschkapp-2027-01-26-200000",
+   "info": "Bastian Bielendorfer & Reinhard Remfort LIVE",
+   "tags": "Comedy",
+   "genre": "Comedy",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "1d77924aff8437f8d627",
+   "source": "batsch",
+   "geo": null,
+   "hash": "f598ba5dea2f5deb8ac8",
    "ai": {}
   },
   {
@@ -18888,8 +19543,8 @@
     8.75173
    ],
    "hash": "227a81f270b2ce74437a",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
-   "ai": {}
+   "ai": {},
+   "changed": "2026-12-28T07:55:12.373160+01:00"
   },
   {
    "title": "CASCADA",
@@ -18909,8 +19564,8 @@
     8.75173
    ],
    "hash": "5b39fda55eba98dce65b",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
-   "ai": {}
+   "ai": {},
+   "changed": "2026-12-28T07:55:12.373160+01:00"
   },
   {
    "title": "TOURING",
@@ -18935,6 +19590,25 @@
    "ai": {}
   },
   {
+   "title": "GESCHLOSSENE GESELLSCHAFT",
+   "start": "2027-01-28T22:00:00+01:00",
+   "venue": "Gibson Club",
+   "address": "Zeil 85, Frankfurt",
+   "url": "https://gibson-club.de/events/geschlossene-gesellschaft-2/",
+   "info": "",
+   "tags": "Club",
+   "genre": "Club",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "5aeb07ccb399a5d307c2",
+   "source": "gibson",
+   "geo": null,
+   "hash": "1e37e71659134a0cf60e"
+  },
+  {
    "title": "TRICKY",
    "start": "2027-01-29T20:00:00+01:00",
    "doors": true,
@@ -18952,7 +19626,47 @@
     8.75173
    ],
    "hash": "5c8dc9bc42205695e705",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "ai": {},
+   "changed": "2026-12-28T07:55:12.373160+01:00"
+  },
+  {
+   "title": "Dave Hause & The Mermaid",
+   "start": "2027-01-29T20:00:00+01:00",
+   "venue": "das Bett",
+   "address": "Schmidtstr. 12 60326 Frankfurt",
+   "url": "https://www.batschkapp.de/events/dave-hause-und-the-mermaid-frankfurt-das-bett-2027-01-29-200000",
+   "info": "Cellmates European Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "9d5ffaf0e370a62ca912",
+   "source": "batsch",
+   "geo": null,
+   "hash": "da138e3f9987f21a1520",
+   "ai": {}
+  },
+  {
+   "title": "2LADE",
+   "start": "2027-01-29T20:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/2lade-frankfurt-nachtleben-2027-01-29-200000",
+   "info": "NEVER 2LADE TOUR",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "ca068293b88609058eb5",
+   "source": "batsch",
+   "geo": null,
+   "hash": "70354215409902a0fd10",
    "ai": {}
   },
   {
@@ -18995,10 +19709,69 @@
     8.75173
    ],
    "hash": "3ba7613818a9f1f88718",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
    "ai": {
     "lineup": "MUSICAL RAVE PARTY"
-   }
+   },
+   "changed": "2026-12-28T07:55:12.373160+01:00"
+  },
+  {
+   "title": "MoreCore",
+   "start": "2027-01-29T23:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/morecore-frankfurt-batschkapp-2027-01-29-230000",
+   "info": "Bring Me The Horizon + Linkin Park Special - auf 2 Floors!",
+   "tags": "Party",
+   "genre": "Party",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "68af1f05d67adf78daf4",
+   "source": "batsch",
+   "geo": null,
+   "hash": "c6faee98b882583ccce8",
+   "ai": {}
+  },
+  {
+   "title": "F*** L´ Amour",
+   "start": "2027-01-29T23:00:00+01:00",
+   "venue": "Gibson Club",
+   "address": "Zeil 85, Frankfurt",
+   "url": "https://gibson-club.de/events/f-l-amour/",
+   "info": "Line Up: Carter, O'Nit, Le Alen",
+   "tags": "Club",
+   "genre": "Club",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "ebc6e1b904babe1a9e2f",
+   "source": "gibson",
+   "geo": null,
+   "hash": "7a1279c90745d046f767"
+  },
+  {
+   "title": "GIMME GIMME PARTY",
+   "start": "2027-01-30T19:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/gimme-gimme-party-frankfurt-batschkapp-2027-01-30-1903",
+   "info": "DIE MITSING-SHOW MIT DEN GRÖSSTEN HITS VON ABBA",
+   "tags": "Party",
+   "genre": "Party",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "a0570707d33680e4aafd",
+   "source": "batsch",
+   "geo": null,
+   "hash": "0cc4481c81034d31b1bb",
+   "ai": {}
   },
   {
    "title": "Trinity presents: SPANISH LOVE SONGS",
@@ -19040,11 +19813,50 @@
     8.75173
    ],
    "hash": "26c3d5f06ac96a32a854",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
    "ai": {
     "genre": "Elektronik",
     "lineup": "WE ARE TOGETHER: HEAT X DJ TÖRKE, LOKIMITDERMASKE & HARDWICK"
-   }
+   },
+   "changed": "2026-12-28T07:55:12.373160+01:00"
+  },
+  {
+   "title": "Just Mainscream",
+   "start": "2027-01-30T23:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/just-mainscream-frankfurt-nachtleben-2027-01-30-230000",
+   "info": "Metalcore, Hardcore, NuMetal, Alternative",
+   "tags": "Party",
+   "genre": "Rock",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "9338691cbd178f237022",
+   "source": "batsch",
+   "geo": null,
+   "hash": "b008f47bd3bd7c2751b8",
+   "ai": {}
+  },
+  {
+   "title": "GIBSON LOVES OLEN",
+   "start": "2027-01-30T23:00:00+01:00",
+   "venue": "Gibson Club",
+   "address": "Zeil 85, Frankfurt",
+   "url": "https://gibson-club.de/events/gibson-loves-olen/",
+   "info": "Line Up: Oli Roventa, Le Alen, Flowdown in The Box",
+   "tags": "Club",
+   "genre": "Club",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "874702d38d8ca407a14b",
+   "source": "gibson",
+   "geo": null,
+   "hash": "ea9ff8e6a3ab4a5ffa24"
   },
   {
    "title": "Recycle: CLASSIX",
@@ -19066,6 +19878,26 @@
     13.388
    ],
    "hash": "0104af2fadb70931f852",
+   "ai": {}
+  },
+  {
+   "title": "Kids.Doc",
+   "start": "2027-01-31T15:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/kidsdoc-frankfurt-batschkapp-2027-01-31-150000",
+   "info": "- Die Show",
+   "tags": "Show",
+   "genre": "Show",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "88d0bed4d6049e8d5659",
+   "source": "batsch",
+   "geo": null,
+   "hash": "2cd11409652b18a77de1",
    "ai": {}
   },
   {
@@ -19121,8 +19953,8 @@
     8.75173
    ],
    "hash": "be5b26734deaba6554d9",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
-   "ai": {}
+   "ai": {},
+   "changed": "2026-12-28T07:55:12.373160+01:00"
   },
   {
    "title": "SYSTEM OLYMPIA",
@@ -19166,7 +19998,47 @@
     8.75173
    ],
    "hash": "b3416be9d8237ea372b0",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "ai": {},
+   "changed": "2026-12-28T07:55:12.373160+01:00"
+  },
+  {
+   "title": "STILL TALK x CATAPULTS",
+   "start": "2027-02-03T20:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/still-talk-x-catapults-frankfurt-nachtleben-2027-02-03-200000",
+   "info": "Co Headliner-Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "8c2ecda070ff0104f0a9",
+   "source": "batsch",
+   "geo": null,
+   "hash": "820aeeb6908ac0748bfe",
+   "ai": {}
+  },
+  {
+   "title": "YU",
+   "start": "2027-02-04T19:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/yu-frankfurt-batschkapp-2027-02-04-190000",
+   "info": "\"Weirdos Welcome\" Tour 2927",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "6c29bdeb8dee0c610e96",
+   "source": "batsch",
+   "geo": null,
+   "hash": "e3e66ed4f1c1dd4f8565",
    "ai": {}
   },
   {
@@ -19187,7 +20059,27 @@
     8.75173
    ],
    "hash": "a87e11210897ba8c66c1",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "ai": {},
+   "changed": "2026-12-28T07:55:12.373160+01:00"
+  },
+  {
+   "title": "Lemony Rug",
+   "start": "2027-02-04T20:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/lemony-rug-frankfurt-nachtleben-2027-02-04-200000",
+   "info": "Uppercut Tour",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "683c25ca38ddbd397459",
+   "source": "batsch",
+   "geo": null,
+   "hash": "1091b470a93e5ba11569",
    "ai": {}
   },
   {
@@ -19232,8 +20124,27 @@
     8.75173
    ],
    "hash": "41052678fcc075feff64",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
-   "ai": {}
+   "ai": {},
+   "changed": "2026-12-28T07:55:12.373160+01:00"
+  },
+  {
+   "title": "Urban Club Band",
+   "start": "2027-02-04T22:00:00+01:00",
+   "venue": "Gibson Club",
+   "address": "Zeil 85, Frankfurt",
+   "url": "https://gibson-club.de/events/urban-club-band-4/",
+   "info": "Line Up: Urban Club Band, DJ E-Roll",
+   "tags": "Club",
+   "genre": "Club",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "66f9411af7ff96e1826f",
+   "source": "gibson",
+   "geo": null,
+   "hash": "2a570e74403d9e81e00b"
   },
   {
    "title": "OMASTA",
@@ -19275,8 +20186,8 @@
     8.75173
    ],
    "hash": "9e44e4a7ecd00b266972",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
-   "ai": {}
+   "ai": {},
+   "changed": "2026-12-28T07:55:12.373160+01:00"
   },
   {
    "title": "A NIGHT LIKE THIS",
@@ -19296,7 +20207,66 @@
     8.75173
    ],
    "hash": "390b0deb7a55da6e05b3",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "ai": {},
+   "changed": "2026-12-28T07:55:12.373160+01:00"
+  },
+  {
+   "title": "Narrenkapp - Frankfurts grösste Faschingsparty!",
+   "start": "2027-02-05T22:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/narrenkapp-frankfurts-groesste-faschingsparty-frankfurt-batschkapp-2027-02-05-220000",
+   "info": "Mit Buffalo&Wallace",
+   "tags": "Party",
+   "genre": "Party",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "83fbaddfd927256737d6",
+   "source": "batsch",
+   "geo": null,
+   "hash": "4204e1f4c0adbd936247",
+   "ai": {}
+  },
+  {
+   "title": "ALL STAR NIGHT",
+   "start": "2027-02-05T23:00:00+01:00",
+   "venue": "Gibson Club",
+   "address": "Zeil 85, Frankfurt",
+   "url": "https://gibson-club.de/events/all-star-night-1/",
+   "info": "Line Up: O´Nit, Le Alen, Ema Koof",
+   "tags": "Club",
+   "genre": "Club",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "68875351dee40a817e38",
+   "source": "gibson",
+   "geo": null,
+   "hash": "1cc570fa5b2250181548"
+  },
+  {
+   "title": "YONAKA",
+   "start": "2027-02-06T20:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/yonaka-frankfurt-nachtleben-2027-02-06-200000",
+   "info": "Europe Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "2a53fd49e89701c39ac0",
+   "source": "batsch",
+   "geo": null,
+   "hash": "f0105d9755873fa155fa",
    "ai": {}
   },
   {
@@ -19322,6 +20292,45 @@
    "ai": {}
   },
   {
+   "title": "Frankfurt Helau!",
+   "start": "2027-02-06T22:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/frankfurt-helau-frankfurt-batschkapp-2027-02-06-220000",
+   "info": "90er & 2000er, die besten Karnevalshits und Malle-Kracher!",
+   "tags": "Party",
+   "genre": "Party",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "8e6b92bd14349e9a8e02",
+   "source": "batsch",
+   "geo": null,
+   "hash": "b4a5ce2733a71ecd018d",
+   "ai": {}
+  },
+  {
+   "title": "GIBSON LOVES SATURDAYS",
+   "start": "2027-02-06T23:00:00+01:00",
+   "venue": "Gibson Club",
+   "address": "Zeil 85, Frankfurt",
+   "url": "https://gibson-club.de/events/gibson-loves-saturdays-3/",
+   "info": "Line Up: DJ Le Alen, DJ E-Roll, The Box: Flowdown",
+   "tags": "Club",
+   "genre": "Club",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "f0753eea067d019e40af",
+   "source": "gibson",
+   "geo": null,
+   "hash": "722ad8383e461770dc86"
+  },
+  {
    "title": "15 YEARS ONE NIGHT FOR DILLA",
    "start": "2027-02-07T17:00:00+01:00",
    "doors": true,
@@ -19344,6 +20353,126 @@
    "ai": {
     "lineup": "backtracked Band ft. NanaBcool (ele.Records/D) – performs The Donuts LP"
    }
+  },
+  {
+   "title": "SiM",
+   "start": "2027-02-07T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/sim-frankfurt-batschkapp-2027-02-07-200000",
+   "info": "Hooman After All World Tour",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "a3202822c072ac0a4ab3",
+   "source": "batsch",
+   "geo": null,
+   "hash": "812cb83d77e5aaa8276b",
+   "ai": {}
+  },
+  {
+   "title": "Enslaved & Solstafir",
+   "start": "2027-02-08T18:45:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/enslaved-und-solstafir-frankfurt-batschkapp-2027-02-08-184500",
+   "info": "SOL MIDGARDIAE EUROPA 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "438135ee55ef16f4d219",
+   "source": "batsch",
+   "geo": null,
+   "hash": "f182ff4b197283ded549",
+   "ai": {}
+  },
+  {
+   "title": "Delain",
+   "start": "2027-02-09T19:30:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/delain-frankfurt-batschkapp-2027-02-09-193000",
+   "info": "",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "5f2c47cf828e8d7929a7",
+   "source": "batsch",
+   "geo": null,
+   "hash": "a45eb70139b54c3a3554",
+   "ai": {}
+  },
+  {
+   "title": "Samuel Sibilski",
+   "start": "2027-02-10T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/samuel-sibilski-frankfurt-batschkapp-2027-02-10-200000",
+   "info": "Platzhirsch!",
+   "tags": "Comedy",
+   "genre": "Comedy",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "aa60e6ea258293486a6e",
+   "source": "batsch",
+   "geo": null,
+   "hash": "ba8dc53e45086fc069a4",
+   "ai": {}
+  },
+  {
+   "title": "Shacke One",
+   "start": "2027-02-11T20:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/shacke-one-frankfurt-nachtleben-2027-02-11-200000",
+   "info": "Sternzeichen Boss - Zusatzshows 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "cb7ab8ab95277127be1e",
+   "source": "batsch",
+   "geo": null,
+   "hash": "adfe430d0d9741c5317d",
+   "ai": {}
+  },
+  {
+   "title": "ARTEFUCKT",
+   "start": "2027-02-11T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/artefuckt-frankfurt-batschkapp-2027-02-11-200000",
+   "info": "Kopfüber In Die Nacht Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "86c694b9017bd26ca2ed",
+   "source": "batsch",
+   "geo": null,
+   "hash": "9e733d3447572fa1a643",
+   "ai": {}
   },
   {
    "title": "RICHARD SPAVEN - 360 ° Show",
@@ -19391,6 +20520,48 @@
    "hash": "eb9bf9e9dc4b3f0df898",
    "ai": {
     "lineup": "Ibibio Sound Machine (Merge Records/UK)"
+   }
+  },
+  {
+   "title": "Solowegge",
+   "start": "2027-02-12T20:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/solowegge-frankfurt-nachtleben-2027-02-12-200000",
+   "info": "Butterwegge Solo feat. Max Kupke",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "888bfabbf626f3ea5153",
+   "source": "batsch",
+   "geo": null,
+   "hash": "5e43e8c6a0877dbf49ff",
+   "ai": {}
+  },
+  {
+   "title": "Old but Gold Ü30 Hip Hop Party",
+   "start": "2027-02-12T22:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/old-but-gold-ue30-hip-hop-party-frankfurt-batschkapp-2027-01-15-1019",
+   "info": "w/ Denyo (DJ Set + Live)",
+   "tags": "Party",
+   "genre": "Hip-Hop",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "6e5a1dd00d9326c312fc",
+   "source": "batsch",
+   "geo": null,
+   "hash": "78cd6759898a40159eed",
+   "ai": {
+    "lineup": "w/ Denyo (DJ Set + Live)"
    }
   },
   {
@@ -19453,6 +20624,206 @@
    "ai": {}
   },
   {
+   "title": "The Hirsch Effekt",
+   "start": "2027-02-13T19:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/the-hirsch-effekt-frankfurt-nachtleben-2027-02-13-190000",
+   "info": "1 Night. 2 Sets.",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "87f0ae7fe825ab0010f4",
+   "source": "batsch",
+   "geo": null,
+   "hash": "39287b8441a976a04368",
+   "ai": {}
+  },
+  {
+   "title": "Mega Single Party",
+   "start": "2027-02-13T22:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/mega-single-party-frankfurt-batschkapp-2027-02-13-220000",
+   "info": "Valentines Special",
+   "tags": "Party",
+   "genre": "Party",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "02aa2e59239e806cce99",
+   "source": "batsch",
+   "geo": null,
+   "hash": "2a5a510fe14b34c3520f",
+   "ai": {}
+  },
+  {
+   "title": "NAFT",
+   "start": "2027-02-14T20:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/naft-frankfurt-nachtleben-2027-02-14-200000",
+   "info": "Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "1b95b364a624103380cb",
+   "source": "batsch",
+   "geo": null,
+   "hash": "a759083842712b33bbec",
+   "ai": {}
+  },
+  {
+   "title": "Westside Gunn",
+   "start": "2027-02-14T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/westside-gunn-frankfurt-batschkapp-2027-02-14-200000",
+   "info": "HEEL THE WORLD EUROPEAN & UK TOUR 2 „STILL HEELING!“",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "ea16da54643f39cf620a",
+   "source": "batsch",
+   "geo": null,
+   "hash": "0b0573ba7401781cb872",
+   "ai": {}
+  },
+  {
+   "title": "The Intersphere",
+   "start": "2027-02-14T20:00:00+01:00",
+   "venue": "das Bett",
+   "address": "Schmidtstr. 12 60326 Frankfurt",
+   "url": "https://www.batschkapp.de/events/the-intersphere-frankfurt-das-bett-2027-02-14-200000",
+   "info": "PEOPLEIZED TOUR 26/27",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "d139dc72c6fd9f054862",
+   "source": "batsch",
+   "geo": null,
+   "hash": "c6e5db3e03888a3e1453",
+   "ai": {}
+  },
+  {
+   "title": "Mick Flannery",
+   "start": "2027-02-16T20:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/mick-flannery-frankfurt-nachtleben-2027-02-16-200000",
+   "info": "Europe Spring 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "cc588ff63e0404540213",
+   "source": "batsch",
+   "geo": null,
+   "hash": "cf69e01523c0a8e2c7df",
+   "ai": {}
+  },
+  {
+   "title": "The Zac Schulze Gang",
+   "start": "2027-02-17T20:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/the-zac-schulze-gang-frankfurt-nachtleben-2027-02-17-200000",
+   "info": "",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "f2858f060aca76450883",
+   "source": "batsch",
+   "geo": null,
+   "hash": "f9b503dc8e7df0fd5d85",
+   "ai": {}
+  },
+  {
+   "title": "OG LU",
+   "start": "2027-02-17T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/og-lu-frankfurt-batschkapp-2027-02-17-200000",
+   "info": "Alle Chayas Alle Bitches Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "3e25a1c153e7cdc7f76e",
+   "source": "batsch",
+   "geo": null,
+   "hash": "5947ed54ddd318ac44c6",
+   "ai": {}
+  },
+  {
+   "title": "Jugo Ürdens",
+   "start": "2027-02-18T20:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/jugo-uerdens-frankfurt-nachtleben-2027-02-18-200000",
+   "info": "Gehst du mit mir DUMM? Tour 27",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "a43983a929b6283ee477",
+   "source": "batsch",
+   "geo": null,
+   "hash": "34be0e8665f8a17ee8b8",
+   "ai": {}
+  },
+  {
+   "title": "fiora",
+   "start": "2027-02-19T19:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/fiora-frankfurt-nachtleben-2027-02-19-190000",
+   "info": "Wer hat dir das beigebracht?",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "e56a664c2fd329490a34",
+   "source": "batsch",
+   "geo": null,
+   "hash": "7444fdd26b54b0cd20eb",
+   "ai": {}
+  },
+  {
    "title": "Greyzone presents: LOS BITCHOS & FRIENDS",
    "start": "2027-02-19T20:00:00+01:00",
    "doors": false,
@@ -19473,6 +20844,28 @@
    ],
    "hash": "c97e1be747393a8e9c97",
    "ai": {}
+  },
+  {
+   "title": "Gestört Aber GeiL",
+   "start": "2027-02-19T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/gestoert-aber-geil-frankfurt-batschkapp-2027-02-19-200000",
+   "info": "„Musik vom und fürs Herz“ Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "5b566e1c77ea4d9cb955",
+   "source": "batsch",
+   "geo": null,
+   "hash": "5b45ba06167e2a1a91d1",
+   "ai": {
+    "lineup": "„Musik vom und fürs Herz“ Tour 2027"
+   }
   },
   {
    "title": "IVY LAB - Farewell Tour",
@@ -19520,6 +20913,66 @@
    }
   },
   {
+   "title": "JAILL",
+   "start": "2027-02-20T19:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/jaill-frankfurt-batschkapp-2027-02-20-190000",
+   "info": "",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "55921e49ea84434f4c31",
+   "source": "batsch",
+   "geo": null,
+   "hash": "ca2a45157be105c266c9",
+   "ai": {}
+  },
+  {
+   "title": "Lost Society & HOKKA",
+   "start": "2027-02-21T18:40:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/lost-society-und-hokka-frankfurt-nachtleben-2027-02-21-184000",
+   "info": "Miseria Is A State Of Mind 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "886ae8a3e70ed4fbca4e",
+   "source": "batsch",
+   "geo": null,
+   "hash": "898622d307efbeaae98b",
+   "ai": {}
+  },
+  {
+   "title": "BLIND CHANNEL",
+   "start": "2027-02-21T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/blind-channel-frankfurt-batschkapp-2027-02-21-200000",
+   "info": "PAINSTREAM TOUR 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "5a9be36fbe149d0623ac",
+   "source": "batsch",
+   "geo": null,
+   "hash": "0b7b1064bc861ca40c11",
+   "ai": {}
+  },
+  {
    "title": "FLEXFAB & MANU KANN",
    "start": "2027-02-21T20:30:00+01:00",
    "doors": false,
@@ -19539,6 +20992,26 @@
     13.388
    ],
    "hash": "20d40747b14cb1e7a332",
+   "ai": {}
+  },
+  {
+   "title": "Keywest",
+   "start": "2027-02-23T19:30:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/keywest-frankfurt-nachtleben-2027-02-23-193000",
+   "info": "Live In Frankfurt",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "498dee220c9f444b28a1",
+   "source": "batsch",
+   "geo": null,
+   "hash": "7894836390180664579b",
    "ai": {}
   },
   {
@@ -19564,6 +21037,66 @@
    "ai": {}
   },
   {
+   "title": "YEAR OF THE GOAT & Tanith",
+   "start": "2027-02-24T20:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/year-of-the-goat-und-tanith-frankfurt-nachtleben-2027-02-24-200000",
+   "info": "European Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "efd40f1d9ee1aad990b8",
+   "source": "batsch",
+   "geo": null,
+   "hash": "2bab0a45eeaa7bdc8b7d",
+   "ai": {}
+  },
+  {
+   "title": "Escape The Internet Tour II - 2027",
+   "start": "2027-02-24T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/escape-the-internet-tour-ii-2027-frankfurt-batschkapp-2027-02-24-200000",
+   "info": "feat. Bernth, Mike Dawes, Charles Berthoud and Ola Englund",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "987b478e4f8d09dd163c",
+   "source": "batsch",
+   "geo": null,
+   "hash": "783d2889d22e3b31da16",
+   "ai": {}
+  },
+  {
+   "title": "error",
+   "start": "2027-02-25T20:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/error-frankfurt-nachtleben-2027-02-25-200000",
+   "info": "\"Das Beste vom Schlechten\" Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "f8f245d20a119284c8f6",
+   "source": "batsch",
+   "geo": null,
+   "hash": "d6ce1a9198babbf8d87f",
+   "ai": {}
+  },
+  {
    "title": "ANA LUA CAIANO",
    "start": "2027-02-25T20:30:00+01:00",
    "doors": false,
@@ -19583,6 +21116,26 @@
     13.388
    ],
    "hash": "6206dcaa210df0a55bcd",
+   "ai": {}
+  },
+  {
+   "title": "Madeline Juno",
+   "start": "2027-02-26T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/madeline-juno-frankfurt-batschkapp-2027-02-26-200000",
+   "info": "Anomalie Pt.2 Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "3676c93f1a58fded303e",
+   "source": "batsch",
+   "geo": null,
+   "hash": "d01649b3c02ca9f89259",
    "ai": {}
   },
   {
@@ -19608,6 +21161,28 @@
    "ai": {}
   },
   {
+   "title": "FRÜHTANZPARTY",
+   "start": "2027-02-27T19:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/fruehtanzparty-frankfurt-nachtleben-2027-01-14-1737",
+   "info": "Tanzen und Feiern am frühen Abend",
+   "tags": "Party",
+   "genre": "Party",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "d4cdd2f27cbd7c2851d1",
+   "source": "batsch",
+   "geo": null,
+   "hash": "c0b501d2244087210c07",
+   "ai": {
+    "description": "Tanzen und Feiern am frühen Abend"
+   }
+  },
+  {
    "title": "TUTTI BOUNCE - 360 ° (Live) Show",
    "start": "2027-02-27T20:30:00+01:00",
    "doors": false,
@@ -19627,6 +21202,26 @@
     13.388
    ],
    "hash": "de71aa5accea9b9e076c",
+   "ai": {}
+  },
+  {
+   "title": "2000er PArty",
+   "start": "2027-02-27T23:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/2000er-party-frankfurt-nachtleben-2027-01-16-1543",
+   "info": "Die Hits der 2000er",
+   "tags": "Party",
+   "genre": "Party",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "457e5236a8307053f8a8",
+   "source": "batsch",
+   "geo": null,
+   "hash": "22af9c23577159740e39",
    "ai": {}
   },
   {
@@ -19652,6 +21247,66 @@
    "ai": {}
   },
   {
+   "title": "TX2",
+   "start": "2027-02-28T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/tx2-frankfurt-batschkapp-2027-02-28-200000",
+   "info": "we're going to hell for this...",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "83b4347a5d543b8dd55d",
+   "source": "batsch",
+   "geo": null,
+   "hash": "62a01460592e7fd58bae",
+   "ai": {}
+  },
+  {
+   "title": "Raum & Zeit",
+   "start": "2027-03-01T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/raum-und-zeit-frankfurt-batschkapp-2027-03-01-200000",
+   "info": "Live Show",
+   "tags": "Andere",
+   "genre": "Andere",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "7a141275d5027f165c87",
+   "source": "batsch",
+   "geo": null,
+   "hash": "37361739d47883de38fe",
+   "ai": {}
+  },
+  {
+   "title": "Levka",
+   "start": "2027-03-02T20:00:00+01:00",
+   "venue": "das Bett",
+   "address": "Schmidtstr. 12 60326 Frankfurt",
+   "url": "https://www.batschkapp.de/events/levka-frankfurt-das-bett-2027-03-02-200000",
+   "info": "Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "54e7cb186fe2978e94fa",
+   "source": "batsch",
+   "geo": null,
+   "hash": "a53923fe8d335ca84b4c",
+   "ai": {}
+  },
+  {
    "title": "1. FC Union Berlin – FC Augsburg",
    "start": "2027-03-02T20:30:00+01:00",
    "genre": "Sport",
@@ -19663,6 +21318,26 @@
    "address": "Berlin",
    "geo": null,
    "hash": "07efc1265d16d4b5eaa1"
+  },
+  {
+   "title": "30. Frankfurter Rudelsingen",
+   "start": "2027-03-03T19:30:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/30-frankfurter-rudelsingen-frankfurt-batschkapp-2027-03-03-193000",
+   "info": "mit Jörg Siewert und Steffen Walter",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "e56620e987a4ed7cf28e",
+   "source": "batsch",
+   "geo": null,
+   "hash": "71beb6037af20a6dc086",
+   "ai": {}
   },
   {
    "title": "THE NEXT MOVEMENT",
@@ -19684,6 +21359,26 @@
     13.388
    ],
    "hash": "f3fa9bc2dfc0a9364b4f",
+   "ai": {}
+  },
+  {
+   "title": "Kula Shaker",
+   "start": "2027-03-04T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/kula-shaker-frankfurt-batschkapp-2027-03-04-200000",
+   "info": "",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "86b011ec6035d5c85915",
+   "source": "batsch",
+   "geo": null,
+   "hash": "f94e04bfa51ab86ee05e",
    "ai": {}
   },
   {
@@ -19733,6 +21428,66 @@
    "ai": {}
   },
   {
+   "title": "Mr. Hurley & die Pulveraffen",
+   "start": "2027-03-05T19:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/mr-hurley-und-die-pulveraffen-frankfurt-batschkapp-2027-03-05-190000",
+   "info": "40 Jahre Mr.Hurley - die Geburtstagstour",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "e1ccfa699fa0ea2af24f",
+   "source": "batsch",
+   "geo": null,
+   "hash": "5abedef422e7b0654921",
+   "ai": {}
+  },
+  {
+   "title": "ATTIC109",
+   "start": "2027-03-06T19:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/attic109-frankfurt-nachtleben-2027-03-06-190000",
+   "info": "Jungs aus MV. Tour - Part 2",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "d6232582e9cf214c3edf",
+   "source": "batsch",
+   "geo": null,
+   "hash": "441b942c41f4cb20bd38",
+   "ai": {}
+  },
+  {
+   "title": "Klangphonics",
+   "start": "2027-03-06T19:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/klangphonics-frankfurt-batschkapp-2027-03-06-190000",
+   "info": "",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "8a9972c808e166f36c73",
+   "source": "batsch",
+   "geo": null,
+   "hash": "a9b46477d11c795cfbe1",
+   "ai": {}
+  },
+  {
    "title": "Whiskeyrap presents: PREZIDENT & JAY BAEZ",
    "start": "2027-03-06T20:00:00+01:00",
    "doors": false,
@@ -19755,6 +21510,26 @@
    "ai": {
     "lineup": "Prezident & Jay Baez (Whiskeyrap/D)"
    }
+  },
+  {
+   "title": "MAIVA",
+   "start": "2027-03-07T19:30:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/maiva-frankfurt-nachtleben-2027-03-07-193000",
+   "info": "dumm von mir tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "271a0ee956a9e5682c59",
+   "source": "batsch",
+   "geo": null,
+   "hash": "c784887e61ca4ad0e752",
+   "ai": {}
   },
   {
    "title": "JENSEITS VON NELKEN UND PRALINEN Festival 2027",
@@ -19781,6 +21556,46 @@
    }
   },
   {
+   "title": "Anna Grey",
+   "start": "2027-03-07T20:00:00+01:00",
+   "venue": "das Bett",
+   "address": "Schmidtstr. 12 60326 Frankfurt",
+   "url": "https://www.batschkapp.de/events/anna-grey-frankfurt-das-bett-2027-03-07-200000",
+   "info": "Ohne Moral Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "d23c17818b7bacceec20",
+   "source": "batsch",
+   "geo": null,
+   "hash": "2ddc6d229b4ed065cd85",
+   "ai": {}
+  },
+  {
+   "title": "Das VPT interpretiert: Die drei ??? und der seltsame Wecker",
+   "start": "2027-03-08T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/das-vpt-interpretiert-die-drei-und-der-seltsame-wecker-frankfurt-batschkapp-2027-03-08-200000",
+   "info": "",
+   "tags": "Theater",
+   "genre": "Theater",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "5085c1ba54713088a12a",
+   "source": "batsch",
+   "geo": null,
+   "hash": "21c63c6830507dd3440d",
+   "ai": {}
+  },
+  {
    "title": "JAZZBOIS",
    "start": "2027-03-08T20:30:00+01:00",
    "doors": false,
@@ -19805,6 +21620,26 @@
    }
   },
   {
+   "title": "Das VPT interpretiert: Die drei ??? und der seltsame Wecker",
+   "start": "2027-03-09T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/das-vpt-interpretiert-die-drei-und-der-seltsame-wecker-frankfurt-batschkapp-2027-03-09-200000",
+   "info": "",
+   "tags": "Theater",
+   "genre": "Theater",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "3ce0958a2d2430a9d1d9",
+   "source": "batsch",
+   "geo": null,
+   "hash": "83e1fa46b1a335b9ef9f",
+   "ai": {}
+  },
+  {
    "title": "RONI KASPI",
    "start": "2027-03-09T20:30:00+01:00",
    "doors": false,
@@ -19827,6 +21662,26 @@
    "ai": {}
   },
   {
+   "title": "Bombus",
+   "start": "2027-03-10T20:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/bombus-frankfurt-nachtleben-2027-03-10-200000",
+   "info": "\"No Magic\" Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "5e1d00aa6d305ce5d5d6",
+   "source": "batsch",
+   "geo": null,
+   "hash": "680d64bb53129eaccd78",
+   "ai": {}
+  },
+  {
    "title": "NAO YOSHIOKA",
    "start": "2027-03-10T20:30:00+01:00",
    "doors": false,
@@ -19846,6 +21701,46 @@
     13.388
    ],
    "hash": "cbda48d6f0fe74acd3f8",
+   "ai": {}
+  },
+  {
+   "title": "Eivør",
+   "start": "2027-03-11T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/eivor-frankfurt-batschkapp-2027-03-11-200000",
+   "info": "European/UK Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "06dd9adc5e947dc53872",
+   "source": "batsch",
+   "geo": null,
+   "hash": "4b2569cc0302d0b02146",
+   "ai": {}
+  },
+  {
+   "title": "Nick & June",
+   "start": "2027-03-11T20:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/nick-und-june-frankfurt-nachtleben-2027-03-11-200000",
+   "info": "",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "e061d75070f17905bffb",
+   "source": "batsch",
+   "geo": null,
+   "hash": "208f8a24525b66b5d1d4",
    "ai": {}
   },
   {
@@ -19873,6 +21768,25 @@
    }
   },
   {
+   "title": "Dea Matrona",
+   "start": "2027-03-12T19:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/dea-matrona-frankfurt-nachtleben-2027-03-12-190000",
+   "info": "Hate That I Care EU Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "81c7b8ff3a7b0b34f6af",
+   "source": "batsch",
+   "geo": null,
+   "hash": "98556a7428f27a861671"
+  },
+  {
    "title": "Trinity presents: JORGE VERCILLO",
    "start": "2027-03-12T20:00:00+01:00",
    "doors": false,
@@ -19895,6 +21809,44 @@
    "ai": {}
   },
   {
+   "title": "Mr. Irish Bastard",
+   "start": "2027-03-12T20:00:00+01:00",
+   "venue": "das Bett",
+   "address": "Schmidtstr. 12 60326 Frankfurt",
+   "url": "https://www.batschkapp.de/events/mr-irish-bastard-frankfurt-das-bett-2027-03-12-200000",
+   "info": "St. Patrick´s Day Bash 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "858ab9109b34736393cb",
+   "source": "batsch",
+   "geo": null,
+   "hash": "ba81b2db22bd6aba0e9b"
+  },
+  {
+   "title": "PA Sports",
+   "start": "2027-03-12T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/pa-sports-frankfurt-batschkapp-2027-03-12-200000",
+   "info": "VOM GLÜCK ZURÜCK TOUR 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "549b4de8d479e1dc4b70",
+   "source": "batsch",
+   "geo": null,
+   "hash": "2985fcfcbb22195510fd"
+  },
+  {
    "title": "1. FC Union Berlin – SC Freiburg",
    "start": "2027-03-13T15:30:00+01:00",
    "genre": "Sport",
@@ -19906,6 +21858,44 @@
    "address": "Berlin",
    "geo": null,
    "hash": "6878b5ae3468e6fce90e"
+  },
+  {
+   "title": "die feisten",
+   "start": "2027-03-14T19:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/die-feisten-frankfurt-batschkapp-2027-03-14-190000",
+   "info": "Familienfest",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "f21043afe1bc161cc471",
+   "source": "batsch",
+   "geo": null,
+   "hash": "19e85891fbae6bfa974a"
+  },
+  {
+   "title": "WYNGS",
+   "start": "2027-03-14T19:30:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/wyngs-frankfurt-nachtleben-2027-03-14-193000",
+   "info": "Fuck It Up Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "e7e90789f93e016108b7",
+   "source": "batsch",
+   "geo": null,
+   "hash": "9598b1c5f0625fcba913"
   },
   {
    "title": "ORCHESTRA BAOBAB",
@@ -19928,6 +21918,44 @@
    ],
    "hash": "699c6981ca2be35bb43e",
    "ai": {}
+  },
+  {
+   "title": "TESSERACT",
+   "start": "2027-03-16T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/tesseract-frankfurt-batschkapp-2027-03-16-200000",
+   "info": "THE DESCENT UK/EU 2026",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "3fb052f484541d5242e3",
+   "source": "batsch",
+   "geo": null,
+   "hash": "75db99f53f0d5b49f075"
+  },
+  {
+   "title": "The Green Goblins",
+   "start": "2027-03-16T20:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/the-green-goblins-frankfurt-nachtleben-2027-03-16-200000",
+   "info": "St. Patrick’s Tour",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "d42203e041bf9dfae74e",
+   "source": "batsch",
+   "geo": null,
+   "hash": "e6fd19612788457d6ffa"
   },
   {
    "title": "KUF invites DAMIAN DALLA TORRE, OH NO NOH & COLLECTIF WOKLONI",
@@ -19954,6 +21982,44 @@
    }
   },
   {
+   "title": "Scorpion Gang",
+   "start": "2027-03-17T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/scorpion-gang-frankfurt-batschkapp-2027-03-17-200000",
+   "info": "",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "5678c034190942c474cf",
+   "source": "batsch",
+   "geo": null,
+   "hash": "8ea098ef3e5ec0ad548d"
+  },
+  {
+   "title": "KAHRAMAN DENIZ",
+   "start": "2027-03-17T20:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/kahraman-deniz-frankfurt-nachtleben-2027-03-17-200000",
+   "info": "Europe Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "e1210618eac76781e95b",
+   "source": "batsch",
+   "geo": null,
+   "hash": "0c2b33343b3ea6a2dcfc"
+  },
+  {
    "title": "SYD MATTERS",
    "start": "2027-03-17T20:30:00+01:00",
    "doors": false,
@@ -19974,6 +22040,25 @@
    ],
    "hash": "a9f08860139173a55113",
    "ai": {}
+  },
+  {
+   "title": "MORGAN WALLEN TRIBUTE UK",
+   "start": "2027-03-18T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/morgan-wallen-tribute-uk-frankfurt-batschkapp-2027-03-18-200000",
+   "info": "EUROPEAN TOUR 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "a0c6e99a9fd6d853f718",
+   "source": "batsch",
+   "geo": null,
+   "hash": "16bca98114041f0ab8e5"
   },
   {
    "title": "G SESSIONS - 360 ° (Live) Show ft. KAGAMI, SEDRIC PERRY & Guests",
@@ -19998,6 +22083,25 @@
    "ai": {}
   },
   {
+   "title": "Hammer King",
+   "start": "2027-03-19T18:45:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/hammer-king-frankfurt-nachtleben-2027-03-19-184500",
+   "info": "We are Kingdom Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "6ba4632077e3c578d5fd",
+   "source": "batsch",
+   "geo": null,
+   "hash": "0304acbc732666d7ef9f"
+  },
+  {
    "title": "MR. SCRUFF + MOE.",
    "start": "2027-03-19T20:00:00+01:00",
    "doors": true,
@@ -20018,6 +22122,177 @@
    ],
    "hash": "4c6a1f9d44645b761700",
    "ai": {}
+  },
+  {
+   "title": "Schandmaul",
+   "start": "2027-03-19T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/schandmaul-frankfurt-batschkapp-2027-03-19-200000",
+   "info": "Sternensegler Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "4c27f2af44c87a8f80d7",
+   "source": "batsch",
+   "geo": null,
+   "hash": "da9fc0e811837e8ee0f8"
+  },
+  {
+   "title": "Flash Forward",
+   "start": "2027-03-20T19:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/flash-forward-frankfurt-nachtleben-2027-03-20-190000",
+   "info": "SPLINTER TOUR 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "496bbc61ca9b56d4df1b",
+   "source": "batsch",
+   "geo": null,
+   "hash": "06b043493b0563bebb57"
+  },
+  {
+   "title": "Bosca",
+   "start": "2027-03-20T19:30:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/bosca-frankfurt-batschkapp-2027-03-20-193000",
+   "info": "Wir gegen den Rest Tour",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "b1f84bab641ccd513cf9",
+   "source": "batsch",
+   "geo": null,
+   "hash": "992e96e518699492fff5"
+  },
+  {
+   "title": "RAP ÜBER HASS - DIE PARTY!",
+   "start": "2027-03-20T23:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/rap-ueber-hass-die-party-frankfurt-nachtleben-2027-01-14-1751",
+   "info": "Deutschrap x Rave Rap",
+   "tags": "Party",
+   "genre": "Hip-Hop",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "69921e47c40c8fb0fbea",
+   "source": "batsch",
+   "geo": null,
+   "hash": "1ab0f00249b4723b48b1"
+  },
+  {
+   "title": "The Dead Daisies featuring Kelly Hansen",
+   "start": "2027-03-21T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/the-dead-daisies-featuring-kelly-hansen-frankfurt-batschkapp-2027-03-21-200000",
+   "info": "Spring EU/UK Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "ae414c33e67fa3ddfaaf",
+   "source": "batsch",
+   "geo": null,
+   "hash": "2d99de1e98dc975615e6"
+  },
+  {
+   "title": "Girls Under Glass",
+   "start": "2027-03-21T20:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/girls-under-glass-frankfurt-nachtleben-2027-03-21-200000",
+   "info": "",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "8608aa40e322aec83b05",
+   "source": "batsch",
+   "geo": null,
+   "hash": "a3d8dc2c9e54441e083a"
+  },
+  {
+   "title": "Mallory Knox",
+   "start": "2027-03-22T20:00:00+01:00",
+   "venue": "das Bett",
+   "address": "Schmidtstr. 12 60326 Frankfurt",
+   "url": "https://www.batschkapp.de/events/mallory-knox-frankfurt-das-bett-2027-03-22-200000",
+   "info": "EU March/April 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "e149015641bbb895efe1",
+   "source": "batsch",
+   "geo": null,
+   "hash": "8626593ccad1a2fef39a"
+  },
+  {
+   "title": "SILICA GEL",
+   "start": "2027-03-22T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/silica-gel-frankfurt-batschkapp-2027-03-22-200000",
+   "info": "Syn.THE.Size: Ballad of You",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "116a0fa342e81004a9a6",
+   "source": "batsch",
+   "geo": null,
+   "hash": "6d547eb05e1e2cffe5fd"
+  },
+  {
+   "title": "Wa22ermann",
+   "start": "2027-03-24T20:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/wa22ermann-frankfurt-nachtleben-2027-03-24-200000",
+   "info": "KNAX Tour 2026",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "c95fa9cf3adfffbc4b67",
+   "source": "batsch",
+   "geo": null,
+   "hash": "260374b6ba34b39883e4"
   },
   {
    "title": "JOHN CARROLL KIRBY - Piano Works Europe Tour 2027",
@@ -20042,6 +22317,63 @@
    "ai": {}
   },
   {
+   "title": "Alex im Westerland",
+   "start": "2027-03-25T20:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/alex-im-westerland-frankfurt-nachtleben-2027-03-25-200000",
+   "info": "Die Toten Hosen / Die Ärzte Tribute",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "ba3ca60e64f1afb15fdc",
+   "source": "batsch",
+   "geo": null,
+   "hash": "537f4b68eb4192c80640"
+  },
+  {
+   "title": "DUMAN",
+   "start": "2027-03-25T20:30:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/duman-frankfurt-batschkapp-2027-03-25-203000",
+   "info": "live in Europe",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "d9858bea9404905657f6",
+   "source": "batsch",
+   "geo": null,
+   "hash": "117ae60970f405626de3"
+  },
+  {
+   "title": "Iluka",
+   "start": "2027-03-26T19:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/iluka-frankfurt-nachtleben-2027-03-26-190000",
+   "info": "The Wings Tour",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "c40354ad625d35c71ff4",
+   "source": "batsch",
+   "geo": null,
+   "hash": "f9367007327665940119"
+  },
+  {
    "title": "TESTOSTERONE",
    "start": "2027-03-26T22:00:00+01:00",
    "doors": true,
@@ -20064,6 +22396,25 @@
    "ai": {}
   },
   {
+   "title": "I AM FFM - Alfred Heinrichs Live",
+   "start": "2027-03-27T22:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/i-am-ffm-alfred-heinrichs-live-frankfurt-batschkapp-2027-03-27-220000",
+   "info": "",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": true,
+   "id": "5d1eb86bfa25c6cb6327",
+   "source": "batsch",
+   "geo": null,
+   "hash": "6f2a2a5eac8c1f068234"
+  },
+  {
    "title": "UNSHAVED - Easter Edition",
    "start": "2027-03-28T22:00:00+02:00",
    "doors": true,
@@ -20084,6 +22435,25 @@
    ],
    "hash": "685c1d0e808dbb4310a9",
    "ai": {}
+  },
+  {
+   "title": "K-Pop Showdown",
+   "start": "2027-03-29T18:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/k-pop-showdown-frankfurt-batschkapp-2027-03-29-180000",
+   "info": "The Ultimate Tribute Show",
+   "tags": "Konzert",
+   "genre": "Pop",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": true,
+   "id": "8fc7836fed9ca72e7628",
+   "source": "batsch",
+   "geo": null,
+   "hash": "fca8ac4c96ee99dfc9a6"
   },
   {
    "title": "Gondwana Records Presents: JACK WYLLIE + PHI-PSONICS",
@@ -20128,6 +22498,101 @@
    ],
    "hash": "f4ed60cce63b579abc8e",
    "ai": {}
+  },
+  {
+   "title": "Ami Warning",
+   "start": "2027-03-31T20:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/ami-warning-frankfurt-nachtleben-2027-03-31-200000",
+   "info": "Wellen Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "9a73288ec49f339eecff",
+   "source": "batsch",
+   "geo": null,
+   "hash": "0f51e376a02ccabad4cd"
+  },
+  {
+   "title": "Liser",
+   "start": "2027-04-01T20:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/liser-frankfurt-nachtleben-2027-04-01-200000",
+   "info": "Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "e4fef57c8168e4cc5c80",
+   "source": "batsch",
+   "geo": null,
+   "hash": "0ec47c2a742b9d2ca363"
+  },
+  {
+   "title": "The Pineapple Thief",
+   "start": "2027-04-01T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/the-pineapple-thief-frankfurt-batschkapp-2027-04-01-200000",
+   "info": "Far and Wide - European Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "12e688fed4f3bb965e5c",
+   "source": "batsch",
+   "geo": null,
+   "hash": "9f9292efb923d35a75a4"
+  },
+  {
+   "title": "SAINT CITY ORCHESTRA",
+   "start": "2027-04-02T19:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/saint-city-orchestra-frankfurt-nachtleben-2027-04-02-190000",
+   "info": "SPRING TOUR 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "f39ebcadb1639059ea0e",
+   "source": "batsch",
+   "geo": null,
+   "hash": "cf15198c1564d040da60"
+  },
+  {
+   "title": "Sarah Engels",
+   "start": "2027-04-02T19:30:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/sarah-engels-frankfurt-batschkapp-2027-04-02-193000",
+   "info": "",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "02289f7fb96ed3ce5b11",
+   "source": "batsch",
+   "geo": null,
+   "hash": "d9535e76024b5d20bbf7"
   },
   {
    "title": "Trinity presents: PARIS JACKSON -Happiest Day of My Life Tour",
@@ -20187,6 +22652,44 @@
    "hash": "d5f591f9535c699583cd"
   },
   {
+   "title": "Betty Ford Boys",
+   "start": "2027-04-03T19:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/betty-ford-boys-frankfurt-nachtleben-2027-04-03-190000",
+   "info": "TRINITY 'TIL INFINITY Tour",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "ab959d9f52837ed61f55",
+   "source": "batsch",
+   "geo": null,
+   "hash": "f36d121170e1f8fd2ce2"
+  },
+  {
+   "title": "Lady Pank",
+   "start": "2027-04-03T19:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/lady-pank-frankfurt-batschkapp-2027-04-03-190000",
+   "info": "",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "2678757e669c6e0088e8",
+   "source": "batsch",
+   "geo": null,
+   "hash": "0a071419a6a649854b93"
+  },
+  {
    "title": "Landstreicher presents: ESKEI83 - \"We Taking It Higher - Club Tour 2027\"",
    "start": "2027-04-04T20:00:00+02:00",
    "doors": false,
@@ -20207,6 +22710,82 @@
    ],
    "hash": "0e246a286611e9666237",
    "ai": {}
+  },
+  {
+   "title": "Carlo5",
+   "start": "2027-04-06T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/carlo5-frankfurt-batschkapp-2027-04-06-200000",
+   "info": "DIE LETZTE TOUR DER WELT",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "15607dedb0a7e136f0a3",
+   "source": "batsch",
+   "geo": null,
+   "hash": "bae9c7dc078e0bc5d970"
+  },
+  {
+   "title": "Ben Felipe",
+   "start": "2027-04-06T20:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/ben-felipe-frankfurt-nachtleben-2027-04-06-200000",
+   "info": "UNENDLICHKEIT",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "73ff97d228d98fe42094",
+   "source": "batsch",
+   "geo": null,
+   "hash": "0fa06302067f15359b5e"
+  },
+  {
+   "title": "TEMMIS",
+   "start": "2027-04-07T20:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/temmis-frankfurt-nachtleben-2027-04-07-200000",
+   "info": "Schön ist anders Tour",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "4f4ec56ed31ecf3b4102",
+   "source": "batsch",
+   "geo": null,
+   "hash": "19ad4054db1ddfd37e83"
+  },
+  {
+   "title": "Konvent",
+   "start": "2027-04-08T20:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/konvent-frankfurt-nachtleben-2027-04-08-200000",
+   "info": "Firesky Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "5cf2f5fec82e5a460b25",
+   "source": "batsch",
+   "geo": null,
+   "hash": "797d5a6bb6b9967b82df"
   },
   {
    "title": "THE CINEMATIC ORCHESTRA: Counting backwards @ HUXLEYS",
@@ -20233,6 +22812,25 @@
    }
   },
   {
+   "title": "Alex Mofa Gang",
+   "start": "2027-04-09T19:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/alex-mofa-gang-frankfurt-nachtleben-2027-04-09-190000",
+   "info": "La Boum! 2026",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "db200a1aae1670b6a5aa",
+   "source": "batsch",
+   "geo": null,
+   "hash": "6bcbad8aba49aed8fd31"
+  },
+  {
    "title": "KAZDOURA",
    "start": "2027-04-09T20:30:00+02:00",
    "doors": false,
@@ -20253,6 +22851,101 @@
    ],
    "hash": "0705136ab0629df7a081",
    "ai": {}
+  },
+  {
+   "title": "Old but Gold Ü30 Hip Hop Party",
+   "start": "2027-04-09T22:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/old-but-gold-ue30-hip-hop-party-frankfurt-batschkapp-2027-01-15-1301",
+   "info": "w/ Secret Act (Live)",
+   "tags": "Party",
+   "genre": "Hip-Hop",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "70248e4e862afb7620a9",
+   "source": "batsch",
+   "geo": null,
+   "hash": "b87c245fb3c628631517"
+  },
+  {
+   "title": "Carla Ahad",
+   "start": "2027-04-10T19:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/carla-ahad-frankfurt-nachtleben-2027-04-10-190000",
+   "info": "Einfach Tanzen - Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "45d8d96742c3497f91da",
+   "source": "batsch",
+   "geo": null,
+   "hash": "59e2285fe7bcd155b352"
+  },
+  {
+   "title": "Blackout Problems",
+   "start": "2027-04-10T19:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/blackout-problems-frankfurt-batschkapp-2027-04-10-190000",
+   "info": "HEAL TOUR 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "c80a46c186cb9c7b31da",
+   "source": "batsch",
+   "geo": null,
+   "hash": "24f663ddf405a6c4b626"
+  },
+  {
+   "title": "THE KOLORS",
+   "start": "2027-04-11T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/the-kolors-frankfurt-batschkapp-2027-04-11-200000",
+   "info": "Europe, USA & Canada Tour",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "efc46f3ac5a96cf0261c",
+   "source": "batsch",
+   "geo": null,
+   "hash": "099c725eb0f7ba019d54"
+  },
+  {
+   "title": "Noah Derksen",
+   "start": "2027-04-11T20:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/noah-derksen-frankfurt-nachtleben-2027-04-11-200000",
+   "info": "",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "6a509466c5897129b79e",
+   "source": "batsch",
+   "geo": null,
+   "hash": "361f00f35bb2eccbc4b5"
   },
   {
    "title": "ISLANDMAN",
@@ -20301,6 +22994,63 @@
    "ai": {}
   },
   {
+   "title": "Kati K",
+   "start": "2027-04-12T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/kati-k-frankfurt-batschkapp-2027-04-12-200000",
+   "info": "AUF DIE LIEBE TOUR 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "0c50e75bc619bc1f5107",
+   "source": "batsch",
+   "geo": null,
+   "hash": "0eb19a186cd0ce112d4b"
+  },
+  {
+   "title": "LILLI",
+   "start": "2027-04-12T20:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/lilli-frankfurt-nachtleben-2027-04-12-200000",
+   "info": "Kein Schlaf Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "6fdd775982f902c0fad5",
+   "source": "batsch",
+   "geo": null,
+   "hash": "af17912ebe5b9bce1e23"
+  },
+  {
+   "title": "World News",
+   "start": "2027-04-13T20:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/world-news-frankfurt-nachtleben-2027-04-13-200000",
+   "info": "Germany 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "5fce19fa5c519f82fd52",
+   "source": "batsch",
+   "geo": null,
+   "hash": "51ad559aa2a8ef26cf5a"
+  },
+  {
    "title": "SALIN - Tuk Tuk Tour",
    "start": "2027-04-13T20:30:00+02:00",
    "doors": false,
@@ -20321,6 +23071,63 @@
    ],
    "hash": "46bb90ef9793b194b41d",
    "ai": {}
+  },
+  {
+   "title": "katlix",
+   "start": "2027-04-14T20:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/katlix-frankfurt-nachtleben-2027-04-14-200000",
+   "info": "9 2 5 (tour)",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "34a96b56353e2be727dc",
+   "source": "batsch",
+   "geo": null,
+   "hash": "b459b2077969109d37ea"
+  },
+  {
+   "title": "Mieze",
+   "start": "2027-04-15T20:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/mieze-frankfurt-nachtleben-2027-04-15-200000",
+   "info": "Katertage Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "c4e7a66686d3d68988d4",
+   "source": "batsch",
+   "geo": null,
+   "hash": "57c244bcdfe85d349c40"
+  },
+  {
+   "title": "Crashdiet",
+   "start": "2027-04-16T19:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/crashdiet-frankfurt-nachtleben-2027-04-16-190000",
+   "info": "ART OF CHAOS TOUR 2026-2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "f76d4e2e2229ba3e2b8d",
+   "source": "batsch",
+   "geo": null,
+   "hash": "d8ff7bbdbdd12e89e165"
   },
   {
    "title": "JEMBAA GROOVE // Postponed to 20.05.2027",
@@ -20360,6 +23167,101 @@
    "hash": "cc535b77fab26fe354d0"
   },
   {
+   "title": "Rogers",
+   "start": "2027-04-17T19:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/rogers-frankfurt-batschkapp-2027-04-17-190000",
+   "info": "Live in Frankfurt",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "ba1fc1b4c6237e233470",
+   "source": "batsch",
+   "geo": null,
+   "hash": "1df73f11809a6cf19611"
+  },
+  {
+   "title": "CAVE",
+   "start": "2027-04-18T19:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/cave-frankfurt-batschkapp-2027-04-18-190000",
+   "info": "TOUR DE PORZ",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "3411c1bc8a5ba015a876",
+   "source": "batsch",
+   "geo": null,
+   "hash": "bb748eca85ad65e3216a"
+  },
+  {
+   "title": "DUST IN MIND + ALCHEMISTS",
+   "start": "2027-04-18T20:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/dust-in-mind-alchemists-frankfurt-nachtleben-2027-04-18-200000",
+   "info": "",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "a13b31445c50473b1128",
+   "source": "batsch",
+   "geo": null,
+   "hash": "35f215bcdda2cf7375c6"
+  },
+  {
+   "title": "Diana Arbenina",
+   "start": "2027-04-19T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/diana-arbenina-frankfurt-batschkapp-2027-04-19-200000",
+   "info": "",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "0c1eff97eb93717865cb",
+   "source": "batsch",
+   "geo": null,
+   "hash": "0cdefa9c4ef541bdd869"
+  },
+  {
+   "title": "Tiffany Aris",
+   "start": "2027-04-19T20:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/tiffany-aris-frankfurt-nachtleben-2027-04-19-200000",
+   "info": "HEALING OUT LOUD TOUR",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "b1246cb585084096d45e",
+   "source": "batsch",
+   "geo": null,
+   "hash": "9ddc2bfc0eaa4ec7b4a7"
+  },
+  {
    "title": "TILAR",
    "start": "2027-04-19T20:30:00+02:00",
    "doors": false,
@@ -20380,6 +23282,82 @@
    ],
    "hash": "64f4eca9a35a7c9dcb1b",
    "ai": {}
+  },
+  {
+   "title": "Yasi Hofer",
+   "start": "2027-04-20T20:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/yasi-hofer-frankfurt-nachtleben-2027-04-20-200000",
+   "info": "",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "3b0d68d7ce51e89c0fb2",
+   "source": "batsch",
+   "geo": null,
+   "hash": "567742a56415740ee078"
+  },
+  {
+   "title": "Ghost61",
+   "start": "2027-04-21T20:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/ghost61-frankfurt-nachtleben-2027-04-21-200000",
+   "info": "„Wie Mach Ich Para Klar“-Tour",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "43646fab0a2e89c948e9",
+   "source": "batsch",
+   "geo": null,
+   "hash": "a3d39e265661e3bc77a1"
+  },
+  {
+   "title": "Teluxe",
+   "start": "2027-04-22T20:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/teluxe-frankfurt-nachtleben-2027-04-22-200000",
+   "info": "",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "22dda77fe384e1b8e792",
+   "source": "batsch",
+   "geo": null,
+   "hash": "cff1943abdfafd8b7ee3"
+  },
+  {
+   "title": "Tulpe",
+   "start": "2027-04-22T20:00:00+02:00",
+   "venue": "das Bett",
+   "address": "Schmidtstr. 12 60326 Frankfurt",
+   "url": "https://www.batschkapp.de/events/tulpe-frankfurt-das-bett-2027-04-22-200000",
+   "info": "SPRENGT DIE TOUR!",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "9f416aab9f1be2f16ae0",
+   "source": "batsch",
+   "geo": null,
+   "hash": "c8910cc12bf981c0a91c"
   },
   {
    "title": "SKINSHAPE",
@@ -20404,6 +23382,44 @@
    "ai": {}
   },
   {
+   "title": "The Jeremy Days",
+   "start": "2027-04-23T19:30:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/the-jeremy-days-frankfurt-nachtleben-2027-04-23-193000",
+   "info": "Work In Progress Tour 27",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "e01181852a9e9fe2b2ec",
+   "source": "batsch",
+   "geo": null,
+   "hash": "658c9593319264e525fc"
+  },
+  {
+   "title": "Serum 114",
+   "start": "2027-04-23T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/serum-114-frankfurt-batschkapp-2027-04-23-200000",
+   "info": "20 Jahre - Wir machen zwei Kreuze – Jubiläumstour",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "239803e28452da625851",
+   "source": "batsch",
+   "geo": null,
+   "hash": "ecc23f7fd256b6e509cb"
+  },
+  {
    "title": "PIGEON – 360° Show",
    "start": "2027-04-23T20:30:00+02:00",
    "doors": false,
@@ -20424,6 +23440,25 @@
    ],
    "hash": "f269ab9780cf13b6b4b7",
    "ai": {}
+  },
+  {
+   "title": "Ramzey",
+   "start": "2027-04-24T19:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/ramzey-frankfurt-batschkapp-2027-04-24-190000",
+   "info": "JAGDSAISON - LIVE 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "834ececf47ce32d88e8a",
+   "source": "batsch",
+   "geo": null,
+   "hash": "80b1db6652131c8fefbc"
   },
   {
    "title": "Landstreicher presents: XAVI - Sorgenfrei Tour 2027",
@@ -20448,6 +23483,44 @@
    "ai": {}
   },
   {
+   "title": "HEAVYSAURUS",
+   "start": "2027-04-25T14:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/heavysaurus-frankfurt-batschkapp-2027-04-25-140000",
+   "info": "Mission Dino Power Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "8a4a2db2d40bd92fc7c6",
+   "source": "batsch",
+   "geo": null,
+   "hash": "eed39225d2633ff92553"
+  },
+  {
+   "title": "GANS",
+   "start": "2027-04-25T20:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/gans-frankfurt-nachtleben-2027-04-25-200000",
+   "info": "",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "98116d843d3bbd257459",
+   "source": "batsch",
+   "geo": null,
+   "hash": "89940195af0117d72adb"
+  },
+  {
    "title": "TARA LILY",
    "start": "2027-04-25T20:30:00+02:00",
    "doors": false,
@@ -20468,6 +23541,25 @@
    ],
    "hash": "c85dd335a8755ee99976",
    "ai": {}
+  },
+  {
+   "title": "The Cat Empire",
+   "start": "2027-04-26T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/the-cat-empire-frankfurt-batschkapp-2027-04-26-200000",
+   "info": "Bells of Midnight Album Tour",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "42dd0180231cf8ef802c",
+   "source": "batsch",
+   "geo": null,
+   "hash": "c310fe10bab99252b4a5"
   },
   {
    "title": "HOLYBRUNE",
@@ -20492,6 +23584,44 @@
    "ai": {}
   },
   {
+   "title": "Marc Broussard",
+   "start": "2027-04-27T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/marc-broussard-frankfurt-batschkapp-2027-04-27-200000",
+   "info": "And His Band Live - 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "5dfdf4b0e6baaee7ca81",
+   "source": "batsch",
+   "geo": null,
+   "hash": "08f866a466623f668402"
+  },
+  {
+   "title": "Last Hounds",
+   "start": "2027-04-27T20:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/last-hounds-frankfurt-nachtleben-2027-04-27-200000",
+   "info": "",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "154524bc291514d39221",
+   "source": "batsch",
+   "geo": null,
+   "hash": "9f99ae8d6a434f2017bd"
+  },
+  {
    "title": "SHARON MANSUR TRIO",
    "start": "2027-04-27T20:30:00+02:00",
    "doors": false,
@@ -20512,6 +23642,215 @@
    ],
    "hash": "b92ae23f0a4e3f9f5416",
    "ai": {}
+  },
+  {
+   "title": "Oslo Twins",
+   "start": "2027-04-29T20:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/oslo-twins-frankfurt-nachtleben-2027-04-29-200000",
+   "info": "",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "e03a0b2c164be294fa48",
+   "source": "batsch",
+   "geo": null,
+   "hash": "9ff4293c41b19e7b1427"
+  },
+  {
+   "title": "ROY HAMMER & DIE PRALINÉES",
+   "start": "2027-04-30T19:30:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/roy-hammer-und-die-pralinees-frankfurt-batschkapp-2027-04-30-193000",
+   "info": "Tanz in den Mai Spezial",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "75ff44cb90fe6ba4ca6d",
+   "source": "batsch",
+   "geo": null,
+   "hash": "ba09aab208cbb5c8f24a"
+  },
+  {
+   "title": "Madhouse Flowers / Tanz in den Mai",
+   "start": "2027-04-30T20:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/madhouse-flowers-tanz-in-den-mai-frankfurt-nachtleben-2027-04-30-200000",
+   "info": "Madhouse Flowers (live) & Rock Into The 80s Party (DJ) ab ca 00 Uhr",
+   "tags": "Konzert",
+   "genre": "Elektronik",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "af67b34b305c1c91ce03",
+   "source": "batsch",
+   "geo": null,
+   "hash": "e3133bfe1cbd9619d155"
+  },
+  {
+   "title": "Marc Atlas",
+   "start": "2027-05-01T19:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/marc-atlas-frankfurt-nachtleben-2027-05-01-190000",
+   "info": "NOTHING TO LOSE - TOUR 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "aec0d10a62c3c8eac721",
+   "source": "batsch",
+   "geo": null,
+   "hash": "c8786095a9fab5ec9cf7"
+  },
+  {
+   "title": "Nevermore",
+   "start": "2027-05-01T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/nevermore-frankfurt-batschkapp-2027-05-01-200000",
+   "info": "Liminal Spaces European Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "900603e708810bcaed7d",
+   "source": "batsch",
+   "geo": null,
+   "hash": "f0d4d5c9a335fc803f84"
+  },
+  {
+   "title": "Lacrimas Profundere",
+   "start": "2027-05-02T20:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/lacrimas-profundere-frankfurt-nachtleben-2027-05-02-200000",
+   "info": "",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "9f15f584d822083536f5",
+   "source": "batsch",
+   "geo": null,
+   "hash": "e26abbda364f67690545"
+  },
+  {
+   "title": "STINGmeetsGABRIEL",
+   "start": "2027-05-02T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/stingmeetsgabriel-frankfurt-batschkapp-2027-05-02-200000",
+   "info": "Die Tributeshow zur Peter Gabriel und Stings \"RockPaperScissor Tour 2016\"",
+   "tags": "Konzert",
+   "genre": "Rock",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "1ac3b228cb7d50ab2524",
+   "source": "batsch",
+   "geo": null,
+   "hash": "1818e834778837e6c534"
+  },
+  {
+   "title": "ELLICE",
+   "start": "2027-05-03T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/ellice-frankfurt-batschkapp-2027-05-03-200000",
+   "info": "ONE HIT WONDER TOUR 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "2c4430eaaf535c7f19b3",
+   "source": "batsch",
+   "geo": null,
+   "hash": "9f6c702a281993c1fe18"
+  },
+  {
+   "title": "Elvana - Elvis Fronted Nirvana",
+   "start": "2027-05-04T20:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/elvana-elvis-fronted-nirvana-frankfurt-nachtleben-2027-05-04-200000",
+   "info": "European Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "650faa942a431fc7db6a",
+   "source": "batsch",
+   "geo": null,
+   "hash": "67287119dc89257cfd80"
+  },
+  {
+   "title": "MO-TORRES",
+   "start": "2027-05-05T19:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/mo-torres-frankfurt-batschkapp-2027-05-05-190000",
+   "info": "MINDESTENS FÜR IMMER - TOUR 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "5d786c8ae7b12921fb1a",
+   "source": "batsch",
+   "geo": null,
+   "hash": "6288241885b1696f9068"
+  },
+  {
+   "title": "Felipe Baldomir",
+   "start": "2027-05-05T19:30:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/felipe-baldomir-frankfurt-nachtleben-2027-05-05-193000",
+   "info": "Beach Day World Tour",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "9253314d519cd448a022",
+   "source": "batsch",
+   "geo": null,
+   "hash": "95da313c5fe4830f123b"
   },
   {
    "title": "MIND Enterprises GmbH presents: WRESTLEFEST Europa - Opening Night",
@@ -20536,6 +23875,82 @@
    "ai": {
     "genre": "Punk"
    }
+  },
+  {
+   "title": "Philipp Poisel",
+   "start": "2027-05-06T19:00:00+02:00",
+   "venue": "Alte Oper",
+   "address": "Opernplatz 1 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/philipp-poisel-frankfurt-alte-oper-2027-05-06-190000",
+   "info": "Gute Zeiten Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "48bfbcae4dc8060f4ecf",
+   "source": "batsch",
+   "geo": null,
+   "hash": "3115734a7e39aafff685"
+  },
+  {
+   "title": "SUICIDE SILENCE",
+   "start": "2027-05-06T19:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/suicide-silence-frankfurt-batschkapp-2027-05-06-190000",
+   "info": "Cursed Since Birth European Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "688ab9330698af8a3983",
+   "source": "batsch",
+   "geo": null,
+   "hash": "9e8245f9f7f312946b04"
+  },
+  {
+   "title": "beslik",
+   "start": "2027-05-07T19:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/beslik-frankfurt-nachtleben-2027-05-07-190000",
+   "info": "ALLES IST UNMÖGLICH TOUR 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "a0ea20e112bf90f25918",
+   "source": "batsch",
+   "geo": null,
+   "hash": "03ead47aa60f04fa7356"
+  },
+  {
+   "title": "Morpheuz",
+   "start": "2027-05-07T19:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/morpheuz-frankfurt-batschkapp-2027-05-07-190000",
+   "info": "\"Eine Nacht\" Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "c8dc4aec5f29a1472495",
+   "source": "batsch",
+   "geo": null,
+   "hash": "957845c9b0f3a5c07402"
   },
   {
    "title": "1. FC Union Berlin – SV Werder Bremen",
@@ -20573,6 +23988,196 @@
    "ai": {}
   },
   {
+   "title": "Bokassa",
+   "start": "2027-05-11T20:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/bokassa-frankfurt-nachtleben-2027-05-11-200000",
+   "info": "EU TOUR",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "9330f44f6d1f257b784a",
+   "source": "batsch",
+   "geo": null,
+   "hash": "c96a733a946a510fe819"
+  },
+  {
+   "title": "Memphis May Fire & Dead by April",
+   "start": "2027-05-12T19:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/memphis-may-fire-und-dead-by-april-frankfurt-batschkapp-2027-05-12-190000",
+   "info": "EU/UK Co-Headline Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "d893442b4fbf5e60b4af",
+   "source": "batsch",
+   "geo": null,
+   "hash": "dd8d3cad2dcb91bef7a6"
+  },
+  {
+   "title": "NITE",
+   "start": "2027-05-13T20:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/nite-frankfurt-nachtleben-2027-05-13-200000",
+   "info": "“We Are Not Normal” EU Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "39f24a8cd0e11a222645",
+   "source": "batsch",
+   "geo": null,
+   "hash": "ce6e920f43d60d2e9015"
+  },
+  {
+   "title": "Matt Simons",
+   "start": "2027-05-13T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/matt-simons-frankfurt-batschkapp-2027-05-13-200000",
+   "info": "",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "e6eab1452cf620b9a3c7",
+   "source": "batsch",
+   "geo": null,
+   "hash": "1be7f3f311adc2b6c0d6"
+  },
+  {
+   "title": "Mike & The Mechanics",
+   "start": "2027-05-14T20:00:00+02:00",
+   "venue": "Jahrhunderthalle",
+   "address": "Pfaffenwiese 301 65929 Frankfurt",
+   "url": "https://www.batschkapp.de/events/mike-und-the-mechanics-frankfurt-myticket-jahrhunderthalle-2027-05-14-200000",
+   "info": "Back on Track! 2027 Tour",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "6b52074c39c7cf3d978a",
+   "source": "batsch",
+   "geo": null,
+   "hash": "1bfe3169420b2c4e1fdf"
+  },
+  {
+   "title": "NightWash Das Sing Ding",
+   "start": "2027-05-14T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/nightwash-das-sing-ding-frankfurt-batschkapp-2027-05-14-200000",
+   "info": "Tour 2027",
+   "tags": "Comedy",
+   "genre": "Comedy",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "8b774eb7fc88882551df",
+   "source": "batsch",
+   "geo": null,
+   "hash": "1980aacbd31beeccfc91"
+  },
+  {
+   "title": "DIE ÄRZTE",
+   "start": "2027-05-15T20:00:00+02:00",
+   "venue": "Festhalle",
+   "address": "Ludwig-Erhard-Anlage 1 60327 Frankfurt",
+   "url": "https://www.batschkapp.de/events/die-aerzte-frankfurt-festhalle-2027-05-15-200000",
+   "info": "Eine Gänsehaut nach dem andern! – Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "eb86d25441ccfd122fef",
+   "source": "batsch",
+   "geo": null,
+   "hash": "51daad9932b0aae00def"
+  },
+  {
+   "title": "DIE ÄRZTE",
+   "start": "2027-05-16T19:00:00+02:00",
+   "venue": "Festhalle",
+   "address": "Ludwig-Erhard-Anlage 1 60327 Frankfurt",
+   "url": "https://www.batschkapp.de/events/die-aerzte-frankfurt-festhalle-2027-05-16-190000",
+   "info": "Eine Gänsehaut nach dem andern! – Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "e077eca4733ca8f66ab0",
+   "source": "batsch",
+   "geo": null,
+   "hash": "3cc3e897e3077242263d"
+  },
+  {
+   "title": "Chasing Abbey",
+   "start": "2027-05-16T20:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/chasing-abbey-frankfurt-nachtleben-2027-05-16-200000",
+   "info": "IE & Europe May 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "116063a74fd76e985a24",
+   "source": "batsch",
+   "geo": null,
+   "hash": "c1b8ba7a2b73d6749277"
+  },
+  {
+   "title": "Aries Spears",
+   "start": "2027-05-19T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/aries-spears-frankfurt-batschkapp-2027-05-19-200000",
+   "info": "Euro Trip",
+   "tags": "Comedy",
+   "genre": "Comedy",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "aab961af5fdc62afbbc6",
+   "source": "batsch",
+   "geo": null,
+   "hash": "95ac5307fd9a089510a0"
+  },
+  {
    "title": "ROBINSON KHOURY - MŸA",
    "start": "2027-05-19T20:30:00+02:00",
    "doors": false,
@@ -20595,6 +24200,44 @@
    "ai": {
     "lineup": "Robinson Khoury - MŸA (ACT Music /FR/LB)"
    }
+  },
+  {
+   "title": "Cold Years",
+   "start": "2027-05-20T20:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/cold-years-frankfurt-nachtleben-2027-05-20-200000",
+   "info": "Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "9fe8a42c09cae06695de",
+   "source": "batsch",
+   "geo": null,
+   "hash": "691bf9ec79bbd778757a"
+  },
+  {
+   "title": "Tom Hengst",
+   "start": "2027-05-20T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/tom-hengst-frankfurt-batschkapp-2027-05-20-200000",
+   "info": "ZWEI ZIMMER TOUR – Tom Hengst 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "3ed8d0cea895bbb9fc8f",
+   "source": "batsch",
+   "geo": null,
+   "hash": "e4b93000ee340f7da0e4"
   },
   {
    "title": "JEMBAA GROOVE",
@@ -20621,6 +24264,44 @@
    }
   },
   {
+   "title": "MACE",
+   "start": "2027-05-21T19:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/mace-frankfurt-nachtleben-2027-05-21-190000",
+   "info": "LIVE 2027 - 10 JAHRE SCHUBLADENDENKEN",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "35640721df37cd699095",
+   "source": "batsch",
+   "geo": null,
+   "hash": "2c83e81c8102d5bf2890"
+  },
+  {
+   "title": "KC REBELL & VEYSEL",
+   "start": "2027-05-21T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/kc-rebell-und-veysel-frankfurt-batschkapp-2027-05-21-200000",
+   "info": "MACH KEINE FILME TOUR 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "29c43550158792e81812",
+   "source": "batsch",
+   "geo": null,
+   "hash": "de102b55acd803504154"
+  },
+  {
    "title": "1. FC Union Berlin – Borussia Mönchengladbach",
    "start": "2027-05-22T15:30:00+02:00",
    "genre": "Sport",
@@ -20632,6 +24313,63 @@
    "address": "Berlin",
    "geo": null,
    "hash": "f77094c38cbe8e01f2c0"
+  },
+  {
+   "title": "Simon Stäblein",
+   "start": "2027-05-23T19:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/simon-staeblein-frankfurt-batschkapp-2027-05-23-190000",
+   "info": "Absolute Frechheit",
+   "tags": "Comedy",
+   "genre": "Comedy",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "f5940109c3c9116080a1",
+   "source": "batsch",
+   "geo": null,
+   "hash": "b6961a62c3b38fd67581"
+  },
+  {
+   "title": "11FREUNDE",
+   "start": "2027-05-25T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/11freunde-frankfurt-batschkapp-2027-05-25-200000",
+   "info": "Saisonrückblick 2027",
+   "tags": "Andere",
+   "genre": "Andere",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "0480dc8c50b0ea7dba6e",
+   "source": "batsch",
+   "geo": null,
+   "hash": "84178a03ebc99709026c"
+  },
+  {
+   "title": "OMAR76",
+   "start": "2027-05-26T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/omar76-frankfurt-batschkapp-2027-05-26-200000",
+   "info": "Sommertour 2027 - Vom Zellenblock auf die Bühne",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "ad245dbb11c1432f3094",
+   "source": "batsch",
+   "geo": null,
+   "hash": "c69ccf7808da80af3b0b"
   },
   {
    "title": "SUN ATLAS – 360° Show",
@@ -20656,6 +24394,44 @@
    "ai": {}
   },
   {
+   "title": "Was bisher geschah",
+   "start": "2027-05-27T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/was-bisher-geschah-frankfurt-batschkapp-2027-05-27-200000",
+   "info": "Die große Tour 2027",
+   "tags": "Live Podcast",
+   "genre": "Live Podcast",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "3ad5b0cbc8cdebfb2bc0",
+   "source": "batsch",
+   "geo": null,
+   "hash": "8975facc9a33be99b13d"
+  },
+  {
+   "title": "palebloom",
+   "start": "2027-05-28T19:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/palebloom-frankfurt-nachtleben-2027-05-28-190000",
+   "info": "Maybe I´m Not That Alright",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "eca9fc4918df7b85f3eb",
+   "source": "batsch",
+   "geo": null,
+   "hash": "369b3af3b0e91b5ab182"
+  },
+  {
    "title": "BON ENTENDEUR",
    "start": "2027-05-28T21:00:00+02:00",
    "doors": false,
@@ -20676,6 +24452,44 @@
    ],
    "hash": "f79a42da74e9461de40a",
    "ai": {}
+  },
+  {
+   "title": "GIMME GIMME PARTY",
+   "start": "2027-05-29T19:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/gimme-gimme-party-frankfurt-batschkapp-2027-05-29-190000",
+   "info": "DIE MITSING-SHOW MIT DEN GRÖSSTEN HITS VON ABBA",
+   "tags": "Party",
+   "genre": "Party",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "db53af6ef82671004006",
+   "source": "batsch",
+   "geo": null,
+   "hash": "6a4e0946c0dcc3601600"
+  },
+  {
+   "title": "Serdar Somuncu",
+   "start": "2027-05-30T19:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/serdar-somuncu-frankfurt-batschkapp-2027-05-30-190000",
+   "info": "HASSIAS - Er ist wieder da. Und er hasst euch noch immer",
+   "tags": "Comedy",
+   "genre": "Comedy",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "91c447b5b58684a43a7c",
+   "source": "batsch",
+   "geo": null,
+   "hash": "3f37a45e9a26e6074bb4"
   },
   {
    "title": "Landstreicher presents: MANSUR BROWN",
@@ -20700,6 +24514,44 @@
    "ai": {}
   },
   {
+   "title": "The Musical Box",
+   "start": "2027-06-01T20:00:00+02:00",
+   "venue": "Jahrhunderthalle",
+   "address": "Pfaffenwiese 301 65929 Frankfurt",
+   "url": "https://www.batschkapp.de/events/the-musical-box-frankfurt-myticket-jahrhunderthalle-2027-06-01-200000",
+   "info": "... and then there was PHIL ...",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "9628c6ccd5067a0e6ca9",
+   "source": "batsch",
+   "geo": null,
+   "hash": "22b1336f3fb0b62f589a"
+  },
+  {
+   "title": "STATIC-X",
+   "start": "2027-06-04T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/static-x-frankfurt-batschkapp-2027-06-04-200000",
+   "info": "",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "2545b1e7d6e3253ec2a4",
+   "source": "batsch",
+   "geo": null,
+   "hash": "2c9838c40d1fe8baee63"
+  },
+  {
    "title": "DAINE",
    "start": "2027-06-07T20:30:00+02:00",
    "doors": false,
@@ -20720,6 +24572,44 @@
    ],
    "hash": "06376c879d8a66646d3e",
    "ai": {}
+  },
+  {
+   "title": "THE TOY DOLLS",
+   "start": "2027-06-08T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/the-toy-dolls-frankfurt-batschkapp-2027-06-08-200000",
+   "info": "The ‘ONLY 48 YEARS OLD!’ tour",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "a62c1440b1244a9d973c",
+   "source": "batsch",
+   "geo": null,
+   "hash": "190aa6cccfeb78ccc48c"
+  },
+  {
+   "title": "Delil & Avie",
+   "start": "2027-06-09T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/delil-und-avie-frankfurt-batschkapp-2027-06-09-200000",
+   "info": "„2ORTAKS“ Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": true,
+   "id": "56686132edc6066bc48a",
+   "source": "batsch",
+   "geo": null,
+   "hash": "abd082397641fad791f3"
   },
   {
    "title": "BIA SOULL",
@@ -20768,6 +24658,367 @@
    "ai": {}
   },
   {
+   "title": "Donavon Frankenreiter",
+   "start": "2027-07-09T19:00:00+02:00",
+   "venue": "Batschkapp Sommergarten",
+   "address": "Gwinnerstr. 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/donavon-frankenreiter-frankfurt-batschkapp-sommergarten-2027-07-09-190000",
+   "info": "EUROPE TOUR 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "84952b809c0a3bc4d7a1",
+   "source": "batsch",
+   "geo": null,
+   "hash": "8ed213ee3f5824fc57e7"
+  },
+  {
+   "title": "MAIN INDIE CRUISE 2027",
+   "start": "2027-07-31T20:00:00+02:00",
+   "venue": "Schiff \"Wappen von Frankfurt\"",
+   "address": "Mainkai 36 60311 Frankfurt",
+   "url": "https://www.batschkapp.de/events/main-indie-cruise-2027-frankfurt-schiff-wappen-von-frankfurt-2027-07-31-200000",
+   "info": "",
+   "tags": "Party",
+   "genre": "Indie",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "59f3308af40870e54a72",
+   "source": "batsch",
+   "geo": null,
+   "hash": "2096aee7515fd696b772"
+  },
+  {
+   "title": "MAIN INDIE CRUISE AFTER-CRUISE-PARTY",
+   "start": "2027-07-31T23:59:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/main-indie-cruise-after-cruise-party-frankfurt-nachtleben-2027-07-31-235900",
+   "info": "2027",
+   "tags": "Party",
+   "genre": "Indie",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "a28e990c5508af0ec9d1",
+   "source": "batsch",
+   "geo": null,
+   "hash": "b7178b85514b59f0929b"
+  },
+  {
+   "title": "GIMME GIMME PARTY - OPEN AIR",
+   "start": "2027-08-13T19:00:00+02:00",
+   "venue": "Batschkapp Sommergarten",
+   "address": "Gwinnerstr. 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/gimme-gimme-party-open-air-frankfurt-batschkapp-2027-08-13-1912",
+   "info": "DIE MITSING-SHOW MIT DEN GRÖSSTEN HITS VON ABBA",
+   "tags": "Party",
+   "genre": "Party",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "49c3ee0bd284186e60f2",
+   "source": "batsch",
+   "geo": null,
+   "hash": "f9972171f8452a489d18"
+  },
+  {
+   "title": "Old but Gold Ü30 Hip Hop Party",
+   "start": "2027-08-14T15:00:00+02:00",
+   "venue": "Batschkapp Sommergarten",
+   "address": "Gwinnerstr. 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/old-but-gold-ue30-hip-hop-party-frankfurt-batschkapp-sommergarten-2027-01-15-1309",
+   "info": "OPEN AIR mit After Show Party",
+   "tags": "Party",
+   "genre": "Hip-Hop",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "9f7e34059f338a75e0e3",
+   "source": "batsch",
+   "geo": null,
+   "hash": "5e37d9419fa0e946c433"
+  },
+  {
+   "title": "Der Fluch",
+   "start": "2027-08-27T20:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/der-fluch-frankfurt-nachtleben-2027-08-27-200000",
+   "info": "",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "81429dacf4b9efe5a224",
+   "source": "batsch",
+   "geo": null,
+   "hash": "dc63df5a9811aba5b745"
+  },
+  {
+   "title": "VEGA",
+   "start": "2027-09-04T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/vega-frankfurt-batschkapp-2027-09-04-200000",
+   "info": "Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "cfe14bc7d8ac6814d22b",
+   "source": "batsch",
+   "geo": null,
+   "hash": "1825436618777bd83a4a"
+  },
+  {
+   "title": "Clemens Brock",
+   "start": "2027-09-05T19:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/clemens-brock-frankfurt-batschkapp-2027-09-05-190000",
+   "info": "Der Vadda - Früher war alles besser, oder?",
+   "tags": "Comedy",
+   "genre": "Rock",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "2421d63ec64d1d1adb2d",
+   "source": "batsch",
+   "geo": null,
+   "hash": "940f8744858253f7cb8c"
+  },
+  {
+   "title": "KOLJA GOLDSTEIN",
+   "start": "2027-09-07T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/kolja-goldstein-frankfurt-batschkapp-2027-09-07-200000",
+   "info": "BALTIC CAFÉ TOUR",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "8570b5f8566461d6e0e7",
+   "source": "batsch",
+   "geo": null,
+   "hash": "309d0cd4340724b51e37"
+  },
+  {
+   "title": "Ziggy Alberts",
+   "start": "2027-09-08T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/ziggy-alberts-frankfurt-batschkapp-2027-09-08-200000",
+   "info": "Twin Flames - Europe & UK Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "c2476ae1db1a0fb87baa",
+   "source": "batsch",
+   "geo": null,
+   "hash": "b7986613d0e1434b1efe"
+  },
+  {
+   "title": "absent",
+   "start": "2027-09-09T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/absent-frankfurt-batschkapp-2027-09-09-200000",
+   "info": "für immer und nie tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "bd538af5b55d52ffb1c6",
+   "source": "batsch",
+   "geo": null,
+   "hash": "b2cd27f57b433ae79b0e"
+  },
+  {
+   "title": "Anne West",
+   "start": "2027-09-17T18:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/anne-west-frankfurt-nachtleben-2027-09-17-180000",
+   "info": "Ponyhof Tour",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "6d963a300061a3e80322",
+   "source": "batsch",
+   "geo": null,
+   "hash": "34be86db9df43886abe5"
+  },
+  {
+   "title": "MY`TALLICA",
+   "start": "2027-09-17T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/mytallica-frankfurt-batschkapp-2027-09-17-200000",
+   "info": "Tribute to Metallica",
+   "tags": "Konzert",
+   "genre": "Rock",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "d04021247fab6c5cbe76",
+   "source": "batsch",
+   "geo": null,
+   "hash": "f0f48f493f1d4d06b8c9"
+  },
+  {
+   "title": "Linella",
+   "start": "2027-09-20T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/linella-frankfurt-batschkapp-2027-09-20-200000",
+   "info": "Linella LIVE",
+   "tags": "Comedy",
+   "genre": "Comedy",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "5ac3d14346c6f2d5e174",
+   "source": "batsch",
+   "geo": null,
+   "hash": "15627af901398878a364"
+  },
+  {
+   "title": "ELIF",
+   "start": "2027-09-22T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/elif-frankfurt-batschkapp-2027-09-22-200000",
+   "info": "leb wieder tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "fe8f4002c7da5a2faaef",
+   "source": "batsch",
+   "geo": null,
+   "hash": "3080ebd0ab1c65ba092c"
+  },
+  {
+   "title": "Sivert Høyem",
+   "start": "2027-09-22T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/sivert-hoyem-frankfurt-batschkapp-2027-09-22-200000",
+   "info": "Europe 27",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "864fbad4d8082d57ff17",
+   "source": "batsch",
+   "geo": null,
+   "hash": "482118948a5b0fd3049b"
+  },
+  {
+   "title": "Rebecca Pap",
+   "start": "2027-09-23T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/rebecca-pap-frankfurt-batschkapp-2027-09-23-200000",
+   "info": "Azizam",
+   "tags": "Comedy",
+   "genre": "Comedy",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "b5d6e52d81617375e2fb",
+   "source": "batsch",
+   "geo": null,
+   "hash": "ff63280739343ea551d6"
+  },
+  {
+   "title": "Ramonns - Ramones Tribute",
+   "start": "2027-09-24T19:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/ramonns-ramones-tribute-frankfurt-nachtleben-2027-09-24-190000",
+   "info": "Rock’n’Roll Radio-Tour",
+   "tags": "Konzert",
+   "genre": "Rock",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "29624f8bf91d2036955b",
+   "source": "batsch",
+   "geo": null,
+   "hash": "bbc37298fb066aadb989"
+  },
+  {
+   "title": "GIMME GIMME PARTY",
+   "start": "2027-09-24T19:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/gimme-gimme-party-frankfurt-batschkapp-2027-09-24-1820",
+   "info": "DIE MITSING-SHOW MIT DEN GRÖSSTEN HITS VON ABBA",
+   "tags": "Party",
+   "genre": "Party",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "28c9bcf9e6aac5f193f5",
+   "source": "batsch",
+   "geo": null,
+   "hash": "5fe8f6fd5979d54f5a80"
+  },
+  {
    "title": "NSQK",
    "start": "2027-09-27T20:30:00+02:00",
    "doors": false,
@@ -20788,6 +25039,63 @@
    ],
    "hash": "b71c2dbb93d1e5d16b6d",
    "ai": {}
+  },
+  {
+   "title": "31. Frankfurter Rudelsingen",
+   "start": "2027-09-29T19:30:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/31-frankfurter-rudelsingen-frankfurt-batschkapp-2027-09-29-193000",
+   "info": "mit Jörg Siewert und Steffen Walter",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "d40c1cd6df63283683d5",
+   "source": "batsch",
+   "geo": null,
+   "hash": "1f434c1315171af62d45"
+  },
+  {
+   "title": "Brings",
+   "start": "2027-10-01T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/brings-frankfurt-batschkapp-2027-10-01-200000",
+   "info": "",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "3e10b576f20a511095e0",
+   "source": "batsch",
+   "geo": null,
+   "hash": "7b2c31133b919b4bb10a"
+  },
+  {
+   "title": "Tom Twers",
+   "start": "2027-10-02T18:30:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/tom-twers-frankfurt-batschkapp-2027-10-02-183000",
+   "info": "Mein Herz Kriegst Du Nicht - Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "1608f94bb070f7a63850",
+   "source": "batsch",
+   "geo": null,
+   "hash": "678829355212c654a99e"
   },
   {
    "title": "LYCHEE LASSI",
@@ -20812,6 +25120,25 @@
    "ai": {}
   },
   {
+   "title": "Stereoact",
+   "start": "2027-10-03T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/stereoact-frankfurt-batschkapp-2027-10-03-200000",
+   "info": "Ich liebe das Leben: Party 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "bd7c48df82b952f63344",
+   "source": "batsch",
+   "geo": null,
+   "hash": "3b98cb1ac9802cec7c4a"
+  },
+  {
    "title": "Hollywood Tramp: SLAYYYTER AFTER SHOW PARTY",
    "start": "2027-10-04T23:00:00+02:00",
    "doors": true,
@@ -20832,6 +25159,234 @@
    ],
    "hash": "a180f734b3ff668ea28d",
    "ai": {}
+  },
+  {
+   "title": "Lenge",
+   "start": "2027-10-12T20:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/lenge-frankfurt-nachtleben-2027-10-12-200000",
+   "info": "In voller Lenge Tour",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "fe565846b4226852670d",
+   "source": "batsch",
+   "geo": null,
+   "hash": "9b02f9dfd30c3b52fa76"
+  },
+  {
+   "title": "The Mission",
+   "start": "2027-10-12T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/the-mission-frankfurt-batschkapp-2027-10-12-200000",
+   "info": "Europa 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "4aa0ebf22bc78e203cd8",
+   "source": "batsch",
+   "geo": null,
+   "hash": "202333e21717c3a54901"
+  },
+  {
+   "title": "Drogu",
+   "start": "2027-10-15T19:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/drogu-frankfurt-nachtleben-2027-10-15-190000",
+   "info": "BACK TO BUSINESS",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "d367439a7f778f8cf926",
+   "source": "batsch",
+   "geo": null,
+   "hash": "8d24285b6c64bcda334a"
+  },
+  {
+   "title": "One Step Closer – A Tribute to Linkin Park",
+   "start": "2027-10-15T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/one-step-closer-a-tribute-to-linkin-park-frankfurt-batschkapp-2027-10-15-200000",
+   "info": "",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "05637c3a9362be4022ce",
+   "source": "batsch",
+   "geo": null,
+   "hash": "58c30c72f2427adb84f7"
+  },
+  {
+   "title": "Spider Murphy Gang",
+   "start": "2027-10-17T18:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/spider-murphy-gang-frankfurt-batschkapp-2027-10-17-180000",
+   "info": "50 Jahre Spider Murphy Gang",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "4f8fa4bf23e02b3c8d19",
+   "source": "batsch",
+   "geo": null,
+   "hash": "0d5eec6539d3eaf013df"
+  },
+  {
+   "title": "Any Given Day",
+   "start": "2027-10-18T19:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/any-given-day-frankfurt-batschkapp-2027-10-18-190000",
+   "info": "EUROPEAN TOUR 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "7c5cc89890e221cc4f71",
+   "source": "batsch",
+   "geo": null,
+   "hash": "b3470ebae4067b0fd789"
+  },
+  {
+   "title": "Matterz",
+   "start": "2027-10-19T20:00:00+02:00",
+   "venue": "das Bett",
+   "address": "Schmidtstr. 12 60326 Frankfurt",
+   "url": "https://www.batschkapp.de/events/matterz-frankfurt-das-bett-2027-10-19-200000",
+   "info": "STURM VOR DER RUHE TOUR 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "8b1da7a449744233b080",
+   "source": "batsch",
+   "geo": null,
+   "hash": "358349ab163e66e1550d"
+  },
+  {
+   "title": "Symba",
+   "start": "2027-10-20T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/symba-frankfurt-batschkapp-2027-10-20-200000",
+   "info": "SOMMER FÜR IMMER TOUR 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "501e0b79539205ee2f64",
+   "source": "batsch",
+   "geo": null,
+   "hash": "19c376a7cd2cce4178db"
+  },
+  {
+   "title": "ENO",
+   "start": "2027-10-25T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/eno-frankfurt-batschkapp-2027-10-25-200000",
+   "info": "ENO - X TOUR 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "c0a85bf2412633b3e791",
+   "source": "batsch",
+   "geo": null,
+   "hash": "ce5a6561b70bfe5b2640"
+  },
+  {
+   "title": "Spilif",
+   "start": "2027-10-27T20:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/spilif-frankfurt-nachtleben-2027-10-27-200000",
+   "info": "Erntezeit Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "dba3c41fc1f6e9e06bd2",
+   "source": "batsch",
+   "geo": null,
+   "hash": "b6c3c2c7f205b77e28ae"
+  },
+  {
+   "title": "KAYEF",
+   "start": "2027-10-28T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/kayef-frankfurt-batschkapp-2027-10-28-200000",
+   "info": "TOUR 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "0c108b6eaa4702507b29",
+   "source": "batsch",
+   "geo": null,
+   "hash": "3cdae9446ff4ec513ad8"
+  },
+  {
+   "title": "SK8PRK",
+   "start": "2027-10-29T20:00:00+02:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/sk8prk-frankfurt-nachtleben-2027-10-29-200000",
+   "info": "…blink-182 & Green Day & Sum41 &&& Tribute Show",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "32f2e1c738c28ce346fd",
+   "source": "batsch",
+   "geo": null,
+   "hash": "eb73fd8c4fc7f2c792ab"
   },
   {
    "title": "ISEO & DODOSOUND – Many Cities Tour 2027",
@@ -20856,6 +25411,158 @@
    "ai": {}
   },
   {
+   "title": "Overkill",
+   "start": "2027-10-31T19:30:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/overkill-frankfurt-batschkapp-2027-10-31-193000",
+   "info": "Name it later!",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "dfb337fca48fff46a45e",
+   "source": "batsch",
+   "geo": null,
+   "hash": "02f94dfbae4c086acf1f"
+  },
+  {
+   "title": "GlenGang 030",
+   "start": "2027-11-01T20:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/glengang-030-frankfurt-nachtleben-2027-11-01-200000",
+   "info": "Draußen For Life",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "c018d1dae19b4c479398",
+   "source": "batsch",
+   "geo": null,
+   "hash": "373d2b27c3f6ca91cf75"
+  },
+  {
+   "title": "As Everything Unfolds",
+   "start": "2027-11-02T20:00:00+01:00",
+   "venue": "das Bett",
+   "address": "Schmidtstr. 12 60326 Frankfurt",
+   "url": "https://www.batschkapp.de/events/as-everything-unfolds-frankfurt-das-bett-2027-11-02-200000",
+   "info": "Did You Ask To Be Set Free EU Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "bb37d355685145019329",
+   "source": "batsch",
+   "geo": null,
+   "hash": "442495d021b040ee025d"
+  },
+  {
+   "title": "ASSEMBLAGE 23",
+   "start": "2027-11-03T20:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/assemblage-23-frankfurt-nachtleben-2027-11-03-200000",
+   "info": "",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "7026659aa8915c53c044",
+   "source": "batsch",
+   "geo": null,
+   "hash": "572517b8a9ddcbb434be"
+  },
+  {
+   "title": "Katerfahrt",
+   "start": "2027-11-04T20:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/katerfahrt-frankfurt-nachtleben-2027-11-04-200000",
+   "info": "HARRRTE MAßNAHMEN Tour",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "957768e0c411529780dd",
+   "source": "batsch",
+   "geo": null,
+   "hash": "4d887e9fa556339a24b3"
+  },
+  {
+   "title": "Alenna Rose",
+   "start": "2027-11-05T19:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/alenna-rose-frankfurt-nachtleben-2027-11-05-190000",
+   "info": "Schlechte Zeiten, Gute Musik - Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "f3ea67491df7ea12ce0c",
+   "source": "batsch",
+   "geo": null,
+   "hash": "632dae657ec2b64ca372"
+  },
+  {
+   "title": "Kim Wilde",
+   "start": "2027-11-07T19:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/kim-wilde-frankfurt-batschkapp-2027-11-07-190000",
+   "info": "„The Singles Tour“ 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "41d457a9183ab1ae5b1c",
+   "source": "batsch",
+   "geo": null,
+   "hash": "1a5143970c3037d2e219"
+  },
+  {
+   "title": "Gregor Hägele",
+   "start": "2027-11-10T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/gregor-haegele-frankfurt-batschkapp-2027-11-10-200000",
+   "info": "\"hauptsache mit liebe\" - tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "2b73fb7656dd62f3276d",
+   "source": "batsch",
+   "geo": null,
+   "hash": "afb72ae98c39e7bde7c2"
+  },
+  {
    "title": "CONIC ROSE",
    "start": "2027-11-11T20:30:00+01:00",
    "doors": false,
@@ -20878,6 +25585,44 @@
    "ai": {}
   },
   {
+   "title": "Lara Hulo",
+   "start": "2027-11-12T19:20:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/lara-hulo-frankfurt-batschkapp-2027-11-12-192000",
+   "info": "Meine Liebe ist heilig - Tour 27",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "10c6cb1893f9735d2c9a",
+   "source": "batsch",
+   "geo": null,
+   "hash": "3d7b5783fd8c887f9f66"
+  },
+  {
+   "title": "Kovacs",
+   "start": "2027-11-15T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/kovacs-frankfurt-batschkapp-2027-11-15-200000",
+   "info": "Live 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "719d6f6585aedb9de0d0",
+   "source": "batsch",
+   "geo": null,
+   "hash": "9f387d10f00f6fb3b5b1"
+  },
+  {
    "title": "Trinity presents: DUB FX",
    "start": "2027-11-17T20:00:00+01:00",
    "doors": false,
@@ -20898,9 +25643,712 @@
    ],
    "hash": "d429c9281735509843f6",
    "ai": {}
+  },
+  {
+   "title": "Joje",
+   "start": "2027-11-17T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/joje-frankfurt-batschkapp-2027-11-17-200000",
+   "info": "ARATKILO TOUR 27",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "c676179e141b3d27cd46",
+   "source": "batsch",
+   "geo": null,
+   "hash": "bc433958a0f970582da9"
+  },
+  {
+   "title": "Gimme Gimme Party",
+   "start": "2027-11-19T19:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/gimme-gimme-party-frankfurt-batschkapp-2027-11-19-1948",
+   "info": "DIE MITSING-SHOW MIT DEN GRÖSSTEN HITS VON ABBA",
+   "tags": "Party",
+   "genre": "Party",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "e14be9f59935ce95e388",
+   "source": "batsch",
+   "geo": null,
+   "hash": "e5ac98ad9d213b00930e"
+  },
+  {
+   "title": "Hang Massive",
+   "start": "2027-11-20T19:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/hang-massive-frankfurt-batschkapp-2027-11-20-190000",
+   "info": "2027 WORLD TOUR",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "bdff159194af6b253886",
+   "source": "batsch",
+   "geo": null,
+   "hash": "70930b14d741d76bb02d"
+  },
+  {
+   "title": "Mythemia",
+   "start": "2027-11-21T20:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/mythemia-frankfurt-nachtleben-2027-11-21-200000",
+   "info": "Folk & Freiheit Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "3a64bd04746486e851ba",
+   "source": "batsch",
+   "geo": null,
+   "hash": "29b117b51d2b2a254507"
+  },
+  {
+   "title": "Heilung",
+   "start": "2027-11-22T20:00:00+01:00",
+   "venue": "Jahrhunderthalle",
+   "address": "Pfaffenwiese 301 65929 Frankfurt",
+   "url": "https://www.batschkapp.de/events/heilung-frankfurt-myticket-jahrhunderthalle-2027-11-22-200000",
+   "info": "\"Eld Geit Fardha\" European Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "d7f687fd220d7f1f39cc",
+   "source": "batsch",
+   "geo": null,
+   "hash": "f9f09598a5e8074089a3"
+  },
+  {
+   "title": "Diary Of Dreams",
+   "start": "2027-11-25T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/diary-of-dreams-frankfurt-batschkapp-2027-11-25-200000",
+   "info": "Voideology Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "2c7a6d0b3513bd90f86a",
+   "source": "batsch",
+   "geo": null,
+   "hash": "6e52fa6f7700c829f79d"
+  },
+  {
+   "title": "WYLHEM",
+   "start": "2027-11-30T20:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/wylhem-frankfurt-nachtleben-2027-11-30-200000",
+   "info": "Sag mir nicht was ich nicht träumen darf!",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "5f17c83f8276837c003b",
+   "source": "batsch",
+   "geo": null,
+   "hash": "379fd2cc8631c72b9d70"
+  },
+  {
+   "title": "Within Temptation",
+   "start": "2027-12-01T19:15:00+01:00",
+   "venue": "Jahrhunderthalle",
+   "address": "Pfaffenwiese 301 65929 Frankfurt",
+   "url": "https://www.batschkapp.de/events/within-temptation-frankfurt-myticket-jahrhunderthalle-2027-12-01-191500",
+   "info": "Through Fire & Ashes Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "2120890f3f057edd8fb1",
+   "source": "batsch",
+   "geo": null,
+   "hash": "e2b77c85634e1c153c2d"
+  },
+  {
+   "title": "HÄNSEL",
+   "start": "2027-12-02T20:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/haensel-frankfurt-nachtleben-2027-12-02-200000",
+   "info": "Er hat sich voll verändert Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "cf746c291b11d3af0a43",
+   "source": "batsch",
+   "geo": null,
+   "hash": "436094815433c767cd4a"
+  },
+  {
+   "title": "VEGA - Weihnachtsshow",
+   "start": "2027-12-04T19:30:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/vega-weihnachtsshow-frankfurt-batschkapp-2027-12-04-193000",
+   "info": "Weihnachtsshow 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "3226caf820ac7e038f81",
+   "source": "batsch",
+   "geo": null,
+   "hash": "f4d81783fc7bbffb096b"
+  },
+  {
+   "title": "drei90 LIVE",
+   "start": "2027-12-05T20:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/drei90-live-frankfurt-nachtleben-2027-12-05-200000",
+   "info": "Selbstbräuner und Benzin - Tour 2027",
+   "tags": "Andere",
+   "genre": "Andere",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "16ac88c67ad1dc7a69d3",
+   "source": "batsch",
+   "geo": null,
+   "hash": "8bfed1afa4dbb7ef29a6"
+  },
+  {
+   "title": "JULI",
+   "start": "2027-12-06T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/juli-frankfurt-batschkapp-2027-12-06-200000",
+   "info": "Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "c3c116097ee9b0d295f7",
+   "source": "batsch",
+   "geo": null,
+   "hash": "6bc906256f7fca3cabc0"
+  },
+  {
+   "title": "Everlong - The Foo Fighters Tribute",
+   "start": "2027-12-10T19:30:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/everlong-the-foo-fighters-tribute-frankfurt-nachtleben-2027-12-10-193000",
+   "info": "",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "9aa60aeabf226b9d3b25",
+   "source": "batsch",
+   "geo": null,
+   "hash": "945096f6c33b8e7d3f94"
+  },
+  {
+   "title": "Genetikk",
+   "start": "2027-12-12T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/genetikk-frankfurt-batschkapp-2027-12-12-200000",
+   "info": "Genetikk Live Tour 2027",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "883997cab2f7ba777a3c",
+   "source": "batsch",
+   "geo": null,
+   "hash": "b225afd943d857155fc9"
+  },
+  {
+   "title": "32. Frankfurter Rudelsingen - Weihnachtsspecial",
+   "start": "2027-12-13T19:30:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/32-frankfurter-rudelsingen-weihnachtsspecial-frankfurt-batschkapp-2027-12-13-193000",
+   "info": "mit Jörg Siewert und Steffen Walter",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "0c1637adde8101a62599",
+   "source": "batsch",
+   "geo": null,
+   "hash": "c95fca860ad975fa83fc"
+  },
+  {
+   "title": "LILITH",
+   "start": "2027-12-16T20:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/lilith-frankfurt-nachtleben-2027-12-16-200000",
+   "info": "FÜR MICH TOUR",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "3adaa1beeec0779280cb",
+   "source": "batsch",
+   "geo": null,
+   "hash": "1635b2ba555279898ae4"
+  },
+  {
+   "title": "BOSSTIME - THE BRUCE SPRINGSTEEN TRIBUTE SHOW",
+   "start": "2027-12-25T19:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/bosstime-the-bruce-springsteen-tribute-show-frankfurt-batschkapp-2027-12-25-190000",
+   "info": "THE STORY OF BRUCE SPRINGSTEEN",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "86b9a29e22bf9fbc8ff2",
+   "source": "batsch",
+   "geo": null,
+   "hash": "8453bcfc1c0ea6fc7e7c"
+  },
+  {
+   "title": "Henni Nachtsheim & Rick Kavanian",
+   "start": "2027-12-27T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/henni-nachtsheim-und-rick-kavanian-frankfurt-batschkapp-2027-12-27-200000",
+   "info": "präsentieren DOLLBOHRER",
+   "tags": "Comedy",
+   "genre": "Comedy",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "19dd98875e95304c4338",
+   "source": "batsch",
+   "geo": null,
+   "hash": "ef875a57f6a87ca20a20"
+  },
+  {
+   "title": "Harry G",
+   "start": "2028-01-19T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/harry-g-frankfurt-batschkapp-2028-01-19-200000",
+   "info": "",
+   "tags": "Comedy",
+   "genre": "Comedy",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "ed5758ef4f457fef3d17",
+   "source": "batsch",
+   "geo": null,
+   "hash": "2137c2277c4c1596cea7"
+  },
+  {
+   "title": "Atlas",
+   "start": "2028-01-19T20:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/atlas-frankfurt-nachtleben-2028-01-19-200000",
+   "info": "SUNDER Tour",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "daa7a2fcc94f10a69512",
+   "source": "batsch",
+   "geo": null,
+   "hash": "49ea38c97dc6de35fc47"
+  },
+  {
+   "title": "Roger G",
+   "start": "2028-01-23T19:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/roger-g-frankfurt-batschkapp-2028-01-23-190000",
+   "info": "ABGEBLASEN",
+   "tags": "Comedy",
+   "genre": "Comedy",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "ed02f386596bffd189df",
+   "source": "batsch",
+   "geo": null,
+   "hash": "3486c228f32796af419a"
+  },
+  {
+   "title": "Marc Eggers & Rumbombe",
+   "start": "2028-01-28T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/marc-eggers-und-rumbombe-frankfurt-batschkapp-2028-01-28-200000",
+   "info": "Freudentag Tour",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "cb590157fd9efe6fe39e",
+   "source": "batsch",
+   "geo": null,
+   "hash": "1f8a16db48453b0857e1"
+  },
+  {
+   "title": "Eure Mütter",
+   "start": "2028-02-02T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/eure-muetter-frankfurt-batschkapp-2028-02-02-200000",
+   "info": "Oberhalb der Gürteltiere",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "d86cfd7846087965d228",
+   "source": "batsch",
+   "geo": null,
+   "hash": "41d12d9e6350fe3ffa8e"
+  },
+  {
+   "title": "Pawel Popolski",
+   "start": "2028-02-03T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/pawel-popolski-frankfurt-batschkapp-2028-02-03-200000",
+   "info": "PolkaMania!",
+   "tags": "Comedy",
+   "genre": "Pop",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "6561c9b8a39b6ad067ad",
+   "source": "batsch",
+   "geo": null,
+   "hash": "3aea61c14f2b71778c7a"
+  },
+  {
+   "title": "Frida Gold",
+   "start": "2028-02-12T19:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/frida-gold-frankfurt-batschkapp-2028-02-12-190000",
+   "info": "WE ARE SONNENAUFGANG TOUR 2028",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "c0b1b3f2813de68edc71",
+   "source": "batsch",
+   "geo": null,
+   "hash": "afec7170e6b9b348d760"
+  },
+  {
+   "title": "Jerry Vsan",
+   "start": "2028-02-13T19:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/jerry-vsan-frankfurt-batschkapp-2028-02-13-190000",
+   "info": "VENI VIDI VIXI",
+   "tags": "Comedy",
+   "genre": "Comedy",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "3a703b4ca1a8cbadb4b0",
+   "source": "batsch",
+   "geo": null,
+   "hash": "5cb91fbab5c281a4c682"
+  },
+  {
+   "title": "Götz Widmann",
+   "start": "2028-02-16T20:00:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/goetz-widmann-frankfurt-nachtleben-2028-02-16-200000",
+   "info": "",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "b520fd071338159dc466",
+   "source": "batsch",
+   "geo": null,
+   "hash": "95c085a1f15d2961872d"
+  },
+  {
+   "title": "Ron Bianco & die Abrisszati Boys",
+   "start": "2028-02-18T20:30:00+01:00",
+   "venue": "Nachtleben",
+   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/ron-bianco-und-die-abrisszati-boys-frankfurt-nachtleben-2028-02-18-203000",
+   "info": "Roy Bianco & Die Abbrunzati Boys Tributeband",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "db1270eb31e1d818f6d5",
+   "source": "batsch",
+   "geo": null,
+   "hash": "ddc2bcedd816ec3dae36"
+  },
+  {
+   "title": "Deine Lakaien",
+   "start": "2028-02-19T20:00:00+01:00",
+   "venue": "Alte Oper",
+   "address": "Opernplatz 1 60313 Frankfurt",
+   "url": "https://www.batschkapp.de/events/deine-lakaien-frankfurt-alte-oper-2028-02-19-200000",
+   "info": "LOVE TO THE END",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "fcbea4a599ce3a68d513",
+   "source": "batsch",
+   "geo": null,
+   "hash": "613100ffccb05b331051"
+  },
+  {
+   "title": "Julian Sommer",
+   "start": "2028-03-17T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/julian-sommer-frankfurt-batschkapp-2028-03-17-200000",
+   "info": "Endlich wieder Sommer Tour 2028",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "812db81cce9d4a88efaf",
+   "source": "batsch",
+   "geo": null,
+   "hash": "a7208be3349a26ea5bca"
+  },
+  {
+   "title": "The Baseballs",
+   "start": "2028-03-21T20:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/the-baseballs-frankfurt-batschkapp-2028-03-21-200000",
+   "info": "20 YEARS OF ROCK´N´ROLL! TOUR 2028",
+   "tags": "Konzert",
+   "genre": "Rock",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "8a9b915c472e4f5260ab",
+   "source": "batsch",
+   "geo": null,
+   "hash": "6d18ada15d3b249390f4"
+  },
+  {
+   "title": "CAMOUFLAGE",
+   "start": "2028-03-26T19:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/camouflage-frankfurt-batschkapp-2028-03-26-190000",
+   "info": "UNDARK Tour 2028",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "9b69e264d75ab05c7a14",
+   "source": "batsch",
+   "geo": null,
+   "hash": "faaccda507477861be20"
+  },
+  {
+   "title": "Vanessa Mai",
+   "start": "2028-04-22T19:30:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/vanessa-mai-frankfurt-batschkapp-2028-04-22-193000",
+   "info": "",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "e7f4afd9e7153b27c1f1",
+   "source": "batsch",
+   "geo": null,
+   "hash": "5eff4eefdb7af5640040"
+  },
+  {
+   "title": "ELVIS",
+   "start": "2028-05-29T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/elvis-frankfurt-batschkapp-2028-05-29-200000",
+   "info": "THE STORY OF ROCK 'N' ROLL",
+   "tags": "Konzert",
+   "genre": "Rock",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "f5da37a6fcffd789da60",
+   "source": "batsch",
+   "geo": null,
+   "hash": "674c3074957d34c8c57b"
+  },
+  {
+   "title": "Jan Preuß - (V)ERZIEHER",
+   "start": "2028-06-11T19:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/jan-preuss-verzieher-frankfurt-batschkapp-2028-06-11-190000",
+   "info": "JETZT WIRD AUFGERÄUMT",
+   "tags": "Comedy",
+   "genre": "Comedy",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "ca278e104fad91c1f170",
+   "source": "batsch",
+   "geo": null,
+   "hash": "1472d7262d38b4dd2223"
+  },
+  {
+   "title": "Kasalla",
+   "start": "2028-10-24T20:00:00+02:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/kasalla-frankfurt-batschkapp-2028-10-24-200000",
+   "info": "Ich liebe diese Stadt - Tour 2028",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "f0192e43846d5e99366c",
+   "source": "batsch",
+   "geo": null,
+   "hash": "bdb281743f9ad7fbcbb7"
+  },
+  {
+   "title": "Krause kommt",
+   "start": "2028-11-25T19:00:00+01:00",
+   "venue": "Batschkapp",
+   "address": "Gwinnerstrasse 5 60388 Frankfurt",
+   "url": "https://www.batschkapp.de/events/krause-kommt-frankfurt-batschkapp-2028-11-25-190000",
+   "info": "30 Jahre Mickie Krause",
+   "tags": "Konzert",
+   "genre": "Konzert",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "532055fa84bc2adafd4a",
+   "source": "batsch",
+   "geo": null,
+   "hash": "f37f56736968a0ccf8d6"
   }
  ],
  "failed": [],
  "credit": "Sport: OpenLigaDB (www.openligadb.de), ODbL 1.0",
- "updated": "2026-12-28T07:55:12.373160+01:00"
+ "updated": "2026-12-28T08:08:33.464643+01:00"
 }

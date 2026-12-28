@@ -1,1 +1,135 @@
-{}
+{
+ "c7f5d129983c8e9ae9b7": {
+  "title": "Urban Club Band",
+  "start": "2026-12-17T21:00:00+01:00",
+  "venue": "Gibson Club",
+  "address": "Zeil 85, Frankfurt",
+  "url": "https://gibson-club.de/events/urban-club-band-5/",
+  "info": "Line Up: Urban Club Band, DJ Le Alen, DJ E-Roll",
+  "tags": "Club",
+  "genre": "Club",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "cancelled": false,
+  "id": "c7f5d129983c8e9ae9b7",
+  "source": "gibson",
+  "geo": null,
+  "hash": "c08ffb8682ef2be08159"
+ },
+ "8b5b13c4aaad198ea8c9": {
+  "title": "ICY",
+  "start": "2026-12-18T23:00:00+01:00",
+  "venue": "Gibson Club",
+  "address": "Zeil 85, Frankfurt",
+  "url": "https://gibson-club.de/events/icy-1/",
+  "info": "Line Up: DJ Endrixx, DJ Ema Koof, DJ Le Alen",
+  "tags": "Club",
+  "genre": "Club",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "cancelled": false,
+  "id": "8b5b13c4aaad198ea8c9",
+  "source": "gibson",
+  "geo": null,
+  "hash": "5fe68dfdf53e6d2623fc"
+ },
+ "e3a283015d5df4d711dd": {
+  "title": "GIBSON LOVES SATURDAYS",
+  "start": "2026-12-19T23:00:00+01:00",
+  "venue": "Gibson Club",
+  "address": "Zeil 85, Frankfurt",
+  "url": "https://gibson-club.de/events/gibson-loves-saturdays-5/",
+  "info": "Line Up: DJ Le Alen, DJ Oli Roventa, Trick-E in the Box",
+  "tags": "Club",
+  "genre": "Club",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "cancelled": false,
+  "id": "e3a283015d5df4d711dd",
+  "source": "gibson",
+  "geo": null,
+  "hash": "82b29397f17245f2bcf8"
+ },
+ "2fb5293f2e64fd159ec3": {
+  "title": "Frankfurt School x GIBSON",
+  "start": "2026-12-20T22:00:00+01:00",
+  "venue": "Gibson Club",
+  "address": "Zeil 85, Frankfurt",
+  "url": "https://gibson-club.de/events/frankfurt-school-gibson/",
+  "info": "Line Up: Le Alen & Friends",
+  "tags": "Club",
+  "genre": "Club",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "cancelled": false,
+  "id": "2fb5293f2e64fd159ec3",
+  "source": "gibson",
+  "geo": null,
+  "hash": "2484dd1428444f7832f8"
+ },
+ "a97f45ee7bd836f49a46": {
+  "title": "Feiertag",
+  "start": "2026-12-24T22:00:00+01:00",
+  "venue": "Gibson Club",
+  "address": "Zeil 85, Frankfurt",
+  "url": "https://gibson-club.de/events/geschlossene-gesellschaft-2-2/",
+  "info": "",
+  "tags": "Club",
+  "genre": "Club",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "cancelled": false,
+  "id": "a97f45ee7bd836f49a46",
+  "source": "gibson",
+  "geo": null,
+  "hash": "90daf303a6d089648f3d"
+ },
+ "127b89df4e3e09c18129": {
+  "title": "F*** L´ Amour",
+  "start": "2026-12-25T23:00:00+01:00",
+  "venue": "Gibson Club",
+  "address": "Zeil 85, Frankfurt",
+  "url": "https://gibson-club.de/events/f-l-amour-1/",
+  "info": "Line Up: DJ Pit, DJ O´Nit, DJ Le Alen",
+  "tags": "Club",
+  "genre": "Club",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "cancelled": false,
+  "id": "127b89df4e3e09c18129",
+  "source": "gibson",
+  "geo": null,
+  "hash": "aa9c6ddf7a44f134b22f"
+ },
+ "63acc0c3c2609836a3fd": {
+  "title": "GIBSON LOVES OLEN",
+  "start": "2026-12-26T23:00:00+01:00",
+  "venue": "Gibson Club",
+  "address": "Zeil 85, Frankfurt",
+  "url": "https://gibson-club.de/events/gibson-loves-olen-1/",
+  "info": "Line Up: OLEN_Ger, Flowdown in the Box",
+  "tags": "Club",
+  "genre": "Club",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "cancelled": false,
+  "id": "63acc0c3c2609836a3fd",
+  "source": "gibson",
+  "geo": null,
+  "hash": "be3bbba6974d3f037d79"
+ }
+}
