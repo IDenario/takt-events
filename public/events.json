@@ -4788,7 +4788,10 @@
    "source": "WasGehtApp",
    "id": "79a0eef25500010b7cc6",
    "region": "Leipzig",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "fünf minuten stille — in Deutscher Gebärdensprache",
@@ -4864,7 +4867,10 @@
    "source": "WasGehtApp",
    "id": "b7f8368eed63e0a7876f",
    "region": "Mannheim",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "Bach in Space",
@@ -5608,7 +5614,10 @@
    "source": "WasGehtApp",
    "id": "4a53d11671425787f62e",
    "region": "Berlin",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Jazz"
+   },
+   "category": "Jazz"
   },
   {
    "title": "LOKI & DR H. LIVE",
@@ -6463,7 +6472,10 @@
    "source": "WasGehtApp",
    "id": "c653a9658dc13a77d34d",
    "region": "Frankfurt am Main",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "Roy Hammer & die Pralinées & Pfund",
@@ -6843,7 +6855,10 @@
    "source": "WasGehtApp",
    "id": "df8347322b209cff1850",
    "region": "Köln",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "NEW MATERIAL NIGHT",
@@ -9281,19 +9296,24 @@
     52.46439,
     13.43343
    ],
-   "genre": "Konzert",
+   "genre": "Rock",
    "info": "Extrabreit at Hole 44 at 2026-12-29",
    "tags": "",
    "artists": [
     "Extrabreit"
    ],
-   "listen": {},
+   "listen": {
+    "Extrabreit": "https://music.apple.com/de/album/f%C3%BCr-mich-solls-rote-rosen-regnen-mit-hildegard-knef/1605968546?i=1605968550&uo=4"
+   },
    "price": null,
    "cancelled": false,
    "source": "Songkick",
    "id": "4198d980c919d416fa02",
    "region": "Berlin",
-   "category": "Konzert"
+   "artistGenres": {
+    "Extrabreit": "Rock"
+   },
+   "category": "Rock"
   },
   {
    "title": "17 Hippies",
@@ -9316,12 +9336,17 @@
    "artists": [
     "17 Hippies"
    ],
-   "listen": {},
+   "listen": {
+    "17 Hippies": "https://music.apple.com/de/album/saragina-rumba/1080285272?i=1080285646&uo=4"
+   },
    "price": null,
    "cancelled": false,
    "source": "Songkick",
    "id": "13e03bbc1a4e5c8298f2",
    "region": "Berlin",
+   "artistGenres": {
+    "17 Hippies": "Weltweit"
+   },
    "category": "Pop"
   },
   {
@@ -9345,12 +9370,17 @@
    "artists": [
     "Die Liga Der Gewöhnlichen Gentlemen"
    ],
-   "listen": {},
+   "listen": {
+    "Die Liga Der Gewöhnlichen Gentlemen": "https://music.apple.com/de/album/winter-ist-wie-sommer-nur-in-kalt/6812510607?i=6812510610&uo=4"
+   },
    "price": null,
    "cancelled": false,
    "source": "Songkick",
    "id": "6902f65f93a97797195d",
    "region": "Berlin",
+   "artistGenres": {
+    "Die Liga Der Gewöhnlichen Gentlemen": "Alternative"
+   },
    "category": "Konzert"
   },
   {
@@ -9368,19 +9398,24 @@
     52.50093,
     13.42188
    ],
-   "genre": "Konzert",
+   "genre": "Rock",
    "info": "Rummelsnuff at SO36 at 2026-12-29",
    "tags": "",
    "artists": [
     "Rummelsnuff"
    ],
-   "listen": {},
+   "listen": {
+    "Rummelsnuff": "https://music.apple.com/de/album/bratwurstzange/1676024783?i=1676025059&uo=4"
+   },
    "price": null,
    "cancelled": false,
    "source": "Songkick",
    "id": "1351f787e43d09aaeaa8",
    "region": "Berlin",
-   "category": "Konzert"
+   "artistGenres": {
+    "Rummelsnuff": "Rock"
+   },
+   "category": "Rock"
   },
   {
    "title": "Tim Fischer",
@@ -9426,19 +9461,24 @@
     50.2272,
     8.61661
    ],
-   "genre": "Konzert",
+   "genre": "Pop",
    "info": "The 12 Tenors at Kurtheater Bad Homburg v. d. Höhe at 2026-12-29",
    "tags": "",
    "artists": [
     "The 12 Tenors"
    ],
-   "listen": {},
+   "listen": {
+    "The 12 Tenors": "https://music.apple.com/de/album/you-raise-me-up/591245735?i=591246044&uo=4"
+   },
    "price": null,
    "cancelled": false,
    "source": "Songkick",
    "id": "001b55b07d46d0ba3672",
    "region": "Frankfurt am Main",
-   "category": "Konzert"
+   "artistGenres": {
+    "The 12 Tenors": "Pop"
+   },
+   "category": "Pop"
   },
   {
    "title": "Corvus Corax",
@@ -9461,12 +9501,17 @@
    "artists": [
     "Corvus Corax"
    ],
-   "listen": {},
+   "listen": {
+    "Corvus Corax": "https://music.apple.com/de/album/gjallarhorni/1791575820?i=1791575825&uo=4"
+   },
    "price": null,
    "cancelled": false,
    "source": "Songkick",
    "id": "e1081f14a6652b8e65ed",
    "region": "München",
+   "artistGenres": {
+    "Corvus Corax": "Weltweit"
+   },
    "category": "Konzert"
   },
   {
@@ -9484,19 +9529,24 @@
     48.14491,
     11.52166
    ],
-   "genre": "Konzert",
+   "genre": "Electronic",
    "info": "Loisach Marci at Werk, Backstage at 2026-12-29",
    "tags": "",
    "artists": [
     "Loisach Marci"
    ],
-   "listen": {},
+   "listen": {
+    "Loisach Marci": "https://music.apple.com/de/album/alphorntechno/1706491467?i=1706491470&uo=4"
+   },
    "price": null,
    "cancelled": false,
    "source": "Songkick",
    "id": "1c185b29f8bcb287ac00",
    "region": "München",
-   "category": "Konzert"
+   "artistGenres": {
+    "Loisach Marci": "Techno"
+   },
+   "category": "Electronic"
   },
   {
    "title": "Tom Reinbrecht",
@@ -9513,20 +9563,25 @@
     48.13362,
     11.57773
    ],
-   "genre": "Konzert",
+   "genre": "Jazz",
    "info": "Tom Reinbrecht and The Cat's Table at Jazzbar Vogler at 2026-12-29",
    "tags": "",
    "artists": [
     "Tom Reinbrecht",
     "The Cat's Table"
    ],
-   "listen": {},
+   "listen": {
+    "Tom Reinbrecht": "https://music.apple.com/de/album/here-there-and-everywhere/1068472999?i=1068473004&uo=4"
+   },
    "price": null,
    "cancelled": false,
    "source": "Songkick",
    "id": "459bf1b9beecdd3048d2",
    "region": "München",
-   "category": "Konzert"
+   "artistGenres": {
+    "Tom Reinbrecht": "Jazz"
+   },
+   "category": "Jazz"
   },
   {
    "title": "OK OK",
@@ -9620,20 +9675,25 @@
     52.49936,
     13.41937
    ],
-   "genre": "Konzert",
+   "genre": "Metal",
    "info": "rýr and Lazar at MONARCH at 2026-12-30T19:00:00+0100",
    "tags": "",
    "artists": [
     "rýr",
     "Lazar"
    ],
-   "listen": {},
+   "listen": {
+    "rýr": "https://music.apple.com/de/album/flung/1796096233?i=1796096235&uo=4"
+   },
    "price": null,
    "cancelled": false,
    "source": "Songkick",
    "id": "660bd629ac7d381c2b27",
    "region": "Berlin",
-   "category": "Konzert"
+   "artistGenres": {
+    "rýr": "Metal"
+   },
+   "category": "Metal"
   },
   {
    "title": "LaFee",
@@ -9650,19 +9710,24 @@
     52.50519,
     13.44379
    ],
-   "genre": "Konzert",
+   "genre": "Pop",
    "info": "LaFee at Uber Eats Music Hall at 2026-12-30T19:30:00+0100",
    "tags": "",
    "artists": [
     "LaFee"
    ],
-   "listen": {},
+   "listen": {
+    "LaFee": "https://music.apple.com/de/album/heul-doch/714343341?i=714343504&uo=4"
+   },
    "price": null,
    "cancelled": false,
    "source": "Songkick",
    "id": "8f06ceeba670dd9e1d5a",
    "region": "Berlin",
-   "category": "Konzert"
+   "artistGenres": {
+    "LaFee": "Pop"
+   },
+   "category": "Pop"
   },
   {
    "title": "The Gospel People",
@@ -9685,12 +9750,17 @@
    "artists": [
     "The Gospel People"
    ],
-   "listen": {},
+   "listen": {
+    "The Gospel People": "https://music.apple.com/de/album/o-happy-day/1103650142?i=1103650234&uo=4"
+   },
    "price": null,
    "cancelled": false,
    "source": "Songkick",
    "id": "50dddc9c39be85355639",
    "region": "Berlin",
+   "artistGenres": {
+    "The Gospel People": "Religiöse Musik"
+   },
    "category": "Konzert"
   },
   {
@@ -9782,12 +9852,17 @@
     "Club 27",
     "Jim Morrison"
    ],
-   "listen": {},
+   "listen": {
+    "Jim Morrison": "https://music.apple.com/de/album/ghost-song/640047463?i=640047766&uo=4"
+   },
    "price": null,
    "cancelled": false,
    "source": "Songkick",
    "id": "ec7f89b6d53a81f142af",
    "region": "Berlin",
+   "artistGenres": {
+    "Jim Morrison": "Rock"
+   },
    "category": "Konzert"
   },
   {
@@ -9935,12 +10010,17 @@
    "artists": [
     "17 Hippies"
    ],
-   "listen": {},
+   "listen": {
+    "17 Hippies": "https://music.apple.com/de/album/saragina-rumba/1080285272?i=1080285646&uo=4"
+   },
    "price": null,
    "cancelled": false,
    "source": "Songkick",
    "id": "346b9970aca2c543f71c",
    "region": "Berlin",
+   "artistGenres": {
+    "17 Hippies": "Weltweit"
+   },
    "category": "Pop"
   },
   {
@@ -11502,7 +11582,10 @@
    "source": "Songkick",
    "id": "0db485054a89544a4267",
    "region": "München",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "Erobique",
@@ -11679,7 +11762,10 @@
    "source": "Songkick",
    "id": "8dd495e7c00f8d31f7e6",
    "region": "Berlin",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "Orgel",
@@ -11767,7 +11853,10 @@
    "source": "Songkick",
    "id": "e7bc22ed69722f3128eb",
    "region": "München",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "PS2",
@@ -12170,7 +12259,10 @@
    "source": "Songkick",
    "id": "f76e6ec59176a53e9de6",
    "region": "Frankfurt am Main",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "Tim Fischer",
@@ -12257,7 +12349,10 @@
    "source": "Songkick",
    "id": "5f621090035b6b780573",
    "region": "Frankfurt am Main",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "Glamour",
@@ -12411,7 +12506,10 @@
    "source": "Songkick",
    "id": "f66bad678b9552c6aacb",
    "region": "Berlin",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "Bananafishbones",
@@ -12890,7 +12988,10 @@
    "source": "WasGehtApp",
    "id": "78ffa1486f663a59e1f2",
    "region": "Wiesbaden",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "Die Fantastischen Vier",
@@ -13366,19 +13467,24 @@
     48.14491,
     11.52166
    ],
-   "genre": "Konzert",
+   "genre": "Pop",
    "info": "LaFee at Werk, Backstage at 2027-01-08",
    "tags": "",
    "artists": [
     "LaFee"
    ],
-   "listen": {},
+   "listen": {
+    "LaFee": "https://music.apple.com/de/album/heul-doch/714343341?i=714343504&uo=4"
+   },
    "price": null,
    "cancelled": false,
    "source": "Songkick",
    "id": "5c8e569492ff3575a6a2",
    "region": "München",
-   "category": "Konzert"
+   "artistGenres": {
+    "LaFee": "Pop"
+   },
+   "category": "Pop"
   },
   {
    "title": "Zate",
@@ -13520,7 +13626,10 @@
    "source": "WasGehtApp",
    "id": "668a426a6143e9b8caf5",
    "region": "Düsseldorf",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "Sterne zum Verlieben",
@@ -14007,7 +14116,10 @@
    "source": "Songkick",
    "id": "092309110f402d0a82ac",
    "region": "München",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "Grainne Hunt",
@@ -14489,7 +14601,10 @@
    "source": "Songkick",
    "id": "af85172ec122f97d6243",
    "region": "Frankfurt am Main",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "COP AN ATTITUDE",
@@ -14919,7 +15034,10 @@
    "source": "Songkick",
    "id": "409a1e3e5e04a362d21c",
    "region": "Frankfurt am Main",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "Fight From Within",
@@ -16025,5 +16143,5 @@
   "WasGehtApp",
   "Frankfurt-Tipp"
  ],
- "updated": "2026-12-28T17:39:04.459456+01:00"
+ "updated": "2026-12-28T17:42:17.323708+01:00"
 }
