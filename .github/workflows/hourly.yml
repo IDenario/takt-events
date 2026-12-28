@@ -27,7 +27,7 @@ jobs:
       - run: python -m unittest
       - id: data
         run: |
-          git add public/events.json archive.json
+          git add public/events.json
           if ! git diff --cached --quiet; then
             git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m 'Refresh curated events'
             git push

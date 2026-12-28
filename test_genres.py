@@ -39,12 +39,12 @@ class GenreTests(unittest.TestCase):
         for title in [
             "Musik für Kontrabass",
             "House of the Dragon",
-            "Blackhouse Blues Band",
         ]:
             self.assertEqual(genre(title), "Weitere")
             self.assertEqual(
                 category(dict(title=title, genre="Elektronik", tags="konzert")),
                 "Konzert",
             )
+        self.assertEqual(genre("Blackhouse Blues Band"), "Blues")
         self.assertEqual(genre("Dancehall"), "Reggae")
         self.assertEqual(genre("Metalcore"), "Metal")

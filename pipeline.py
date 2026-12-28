@@ -24,123 +24,6 @@ def digest(s):
     return hashlib.sha256(s.encode()).hexdigest()[:20]
 
 
-def parse(src, r):
-    k = src["kind"]
-    if k == "mtw":
-        from venues import mtw
-
-        yield from mtw(src, BeautifulSoup(r.text, "html.parser"), now, txt)
-        return
-    if k in ("batsch", "gibson"):
-        from venues import frankfurt
-
-        yield from frankfurt(src, BeautifulSoup(r.text, "html.parser"), TZ, genre, txt)
-        return
-    if k.startswith("venue") or k == "zoom" or k.startswith("city"):
-        from discovery import parse_calendar
-
-        yield from parse_calendar(
-            src, BeautifulSoup(r.text, "html.parser"), TZ, genre, txt
-        )
-        return
-    if k == "liga":
-        for m in r.json():
-            if m["team1"]["teamId"] == src["team"] and not m["matchIsFinished"]:
-                yield dict(
-                    title=m["team1"]["teamName"] + " – " + m["team2"]["teamName"],
-                    start=datetime.fromisoformat(m["matchDateTimeUTC"])
-                    .astimezone(TZ)
-                    .isoformat(),
-                    genre="Sport",
-                    url="https://www.openligadb.de/match/" + str(m["matchID"]),
-                    info=m["leagueName"]
-                    + " · "
-                    + m["group"]["groupName"]
-                    + " · Termin vorläufig, Spielort prüfen",
-                    ref=str(m["matchID"]),
-                )
-        return
-    soup = BeautifulSoup(r.text, "html.parser")
-    for x in soup.select(".gig" if k == "gretchen" else "[data-event-date]"):
-        ticket = None
-        if k == "gretchen":
-            t = x.select_one(".title h2 a[href]")
-            if not t:
-                continue
-            title = txt(t)
-            tags = txt(t.find_parent(class_="title")).removesuffix(title).strip()
-            url = urljoin(src["url"], t["href"])
-            ref = url
-            line = txt(x.select_one(".date"))
-            d = re.search(r"\d\d\.\d\d\.\d{4}", line)
-            if not d:
-                continue
-            date = datetime.strptime(d[0], "%d.%m.%Y").date().isoformat()
-            line = line[d.end() :]
-            info = (
-                " · ".join(txt(i) for i in x.select(".lineup"))
-                .split("*Vorverkauf")[0]
-                .split("*Abendkasse")[0][:290]
-            )
-            raw = txt(x)
-        else:
-            a = x.find_previous("a", href="#" + x["id"])
-            if not a or not a.h2:
-                continue
-            title = txt(a.h2)
-            tags = txt(a).split(" ")[0]
-            date = x["data-event-date"]
-            url = src["url"] + "#" + x["id"]
-            ref = url
-            b = x.select_one(".ticket-btn[href]")
-            if b:
-                ticket = urljoin(url, b["href"])
-            line = txt(x.select_one(".event-facts p")) + " " + txt(a)
-            info = (
-                txt(x.select_one(".event-facts p"))
-                .split("Links")[0]
-                .removeprefix("Time")
-                .strip()[:100]
-            )
-            raw = txt(a) + " " + txt(x)[:300]
-        show = re.search(
-            r"(?:show|starts?|beginn|concert)\s*:?\s*(\d{1,2})(?:[.:h](\d\d))?",
-            line,
-            re.I,
-        )
-        h = show or re.search(r"(\d{1,2})(?:[.:](\d\d)|h\b)", line)
-        if not h or int(h[1]) > 23:
-            continue
-        start = datetime.fromisoformat(f'{date}T{int(h[1]):02}:{h[2] or "00"}').replace(
-            tzinfo=TZ
-        )
-        price = re.search(
-            r"(?:vorverkauf|abendkasse|vvk)\s*(?:ab\s*)?(\d+(?:[.,]\d+)?)\s*€",
-            raw,
-            re.I,
-        )
-        yield dict(
-            title=title,
-            start=start.isoformat(),
-            doors=not show and "door" in line.lower(),
-            genre=genre(tags + " " + title),
-            tags=tags,
-            url=url,
-            ref=ref,
-            ticket=ticket,
-            info=info,
-            price=(
-                float(price[1].replace(",", "."))
-                if price
-                else 0 if re.search("eintritt frei", raw, re.I) else None
-            ),
-            cancelled=bool(
-                re.search(r"abgesagt|cancelled|canceled|fällt aus", raw, re.I)
-            ),
-            _raw=raw[:600],
-        )
-
-
 def valid(e):
     return bool(
         e["title"].strip()
@@ -157,236 +40,309 @@ def valid(e):
     )
 
 
-def fetch(s):
-    if s["kind"] in ("tip", "west") or s.get("homepage"):
-        from scout import extra, schema_events
+from urllib.parse import parse_qs, urlsplit
+from concurrent.futures import ThreadPoolExecutor
 
-        out = []
-        for e in (
-            schema_events(s, TZ, genre)
-            if s.get("homepage")
-            else extra(s, TZ, genre, now)
-        ):
-            e.update(
-                source=s["kind"],
-                id=digest(s["kind"] + e.pop("ref")),
-                center=s.get("center", [50.1167, 8.68333]),
-                address=s["address"],
-            )
-            if s["kind"].startswith("open"):
-                e.pop("channel", None)
-                e["origin"] = s["homepage"]
-            e.setdefault("venue", s["name"])
-            if valid(e):
-                out.append(e)
-        if not out:
-            raise ValueError("Empty feed")
-        return out
+sources = json.loads(Path("sources.json").read_text())
+BASE = "https://www.wasgehtapp.de/"
 
-    for i in range(1 if s.get("channel") else 3):
+
+def regional(soup, src):
+    seen = set()
+    for x in soup.select(".termin[loc]"):
+        a = x.select_one("a.target[href]")
+        if not a:
+            continue
+        date = parse_qs(urlsplit(a["href"]).query).get("date", [""])[0]
+        t = re.search(r"(\d\d?:\d\d)", txt(x.select_one(".zeit")))
+        venue = txt(x.select_one("a.location")).removeprefix("pin ").strip()
+        if not t or not date or not venue or not x["loc"].isdigit():
+            continue
         try:
-            u = s["url"].format(season=now.year - int(now.month < 7))
-            r = httpx.get(
-                u,
-                follow_redirects=True,
-                timeout=18,
-                headers={
-                    "User-Agent": "TaktEvents/1.0 (+https://github.com/IDenario/takt-events)"
-                },
+            start = datetime.strptime(date + " " + t[1], "%Y-%m-%d %H:%M").replace(
+                tzinfo=TZ
             )
-            r.raise_for_status()
-            rows = []
-            for e in parse(s, r):
-                e.update(
-                    id=digest(s["kind"] + e.pop("ref")),
-                    source=s["kind"],
-                    venue=e.get("venue", s["name"]),
-                    address=e.get("address", s["address"]),
-                    geo=s.get("geo"),
-                )
-                if valid(e):
-                    rows.append(e)
-            if not rows:
-                raise ValueError("empty source")
-            return rows
-        except Exception:
-            if i == 2 or s.get("channel"):
-                raise
-            time.sleep(2**i)
-
-
-def merge(rows):
-    out = {}
-    for e in rows:
-        key = (
-            re.sub(r"\W", "", e["title"].casefold()),
-            e["start"],
-            e["venue"].casefold(),
+        except ValueError:
+            continue
+        title = txt(a)
+        cat = x.get("data-kat", "")
+        if not title or cat == "kino":
+            continue
+        g = genre(title)
+        if g == "Weitere":
+            g = cat.capitalize() or g
+        ref = x["id"] + date
+        if ref in seen:
+            continue
+        seen.add(ref)
+        yield dict(
+            title=title,
+            start=start.isoformat(),
+            venue=venue,
+            url=BASE + "termin_details.php?id=" + x["id"] + "&date=" + date,
+            ref=ref,
+            genre=g,
+            tags=cat,
+            info=txt(x.select_one(".subtitel"))[:120],
+            address=src["city"],
+            center=src["center"],
+            cancelled=bool(re.search("abgesagt|cancelled", title, re.I)),
         )
-        if key in out:
-            a = out[key]
-            a["ticket"] = a.get("ticket") or e.get("ticket")
-            a["cancelled"] = bool(a.get("cancelled") or e.get("cancelled"))
+
+
+def many(v):
+    return v if isinstance(v, list) else [v] if v else []
+
+
+def structured(v):
+    for x in many(v):
+        if not isinstance(x, dict):
+            continue
+        if x.get("startDate") and x.get("name"):
+            yield x
+        for key in ("itemListElement", "item", "@graph", "mainEntity"):
+            yield from structured(x.get(key))
+
+
+def eb_times(html):
+    for m in re.finditer(r'"results":\s*(?=\[\{"id":)', html):
+        try:
+            rows = json.JSONDecoder().raw_decode(html, m.end())[0]
+        except ValueError:
+            continue
+        for r in rows:
+            if r.get("start_time") and not r.get("hide_start_time"):
+                yield str(r["id"]), r
+
+
+def event(x, src, times):
+    url = urljoin(src["url"], x.get("url") or "")
+    if not x.get("url") or urlsplit(url).netloc != urlsplit(src["url"]).netloc:
+        return
+    meta = times.get(url.split("?")[0].split("-")[-1], {})
+    raw = meta["start_date"] + "T" + meta["start_time"] if meta else x["startDate"]
+    date = datetime.fromisoformat(raw)
+    if not date.tzinfo:
+        date = date.replace(tzinfo=TZ)
+    if "T" not in raw:
+        date = date.replace(hour=23, minute=59)
+    loc = x.get("location") or {}
+    addr = loc.get("address") or {}
+    if not isinstance(addr, dict):
+        addr = {"streetAddress": str(addr)}
+    geo = loc.get("geo") or {}
+    point = (
+        [float(geo["latitude"]), float(geo["longitude"])]
+        if geo.get("latitude") and geo.get("longitude")
+        else None
+    )
+    artists = []
+    links = {}
+    styles = list(many(x.get("genre"))) + [
+        t["display_name"] for t in meta.get("tags", []) if t.get("display_name")
+    ]
+    for p in many(x.get("performer") or x.get("headliner") or x.get("mainAct")):
+        if isinstance(p, str):
+            p = {"name": p}
+        name = clean(p.get("name", ""))
+        if not name or name in artists:
+            continue
+        artists.append(name)
+        styles += many(p.get("genre"))
+        for u in many(p.get("sameAs")) + [p.get("url")]:
+            if isinstance(u, str) and re.fullmatch(
+                r"https://(?:open\.spotify\.com/artist/[A-Za-z0-9]{22}|(?:www\.)?soundcloud\.com/[\w-]+(?:/[\w-]+)?)/?",
+                u,
+            ):
+                links[name] = u
+                break
+    title = clean(x["name"].split(" @ ")[0])
+    info = txt(BeautifulSoup(x.get("description") or "", "html.parser"))[:350]
+    if not artists:
+        hit = re.search(
+            r"(?:line[ -]?up|main ?act|headliner)\s*:\s*([^.;|!?]{2,100})", info, re.I
+        )
+        if hit:
+            artists = [
+                n.strip() for n in re.split(r"[,·/]", hit[1]) if 1 < len(n.strip()) < 48
+            ]
+    tags = ", ".join(dict.fromkeys(str(t) for t in styles))
+    g = genre(" ".join([tags, title, info]))
+    offer = next(iter(many(x.get("offers"))), {}) or {}
+    price = offer.get("price") if offer.get("priceCurrency") == "EUR" else None
+    return dict(
+        title=title,
+        url=url,
+        ref=url.split("?")[0] + raw[:10],
+        start=date.astimezone(TZ).isoformat(),
+        dateOnly="T" not in raw,
+        venue=loc.get("name") or src["city"],
+        address=", ".join(
+            filter(
+                None,
+                [addr.get("streetAddress"), addr.get("addressLocality") or src["city"]],
+            )
+        ),
+        geo=point,
+        center=point or src["center"],
+        genre=g if g != "Weitere" else src["fallback"],
+        info=info,
+        tags=tags,
+        artists=artists,
+        listen=links,
+        price=float(price) if re.fullmatch(r"\d+(?:\.\d+)?", str(price)) else None,
+        cancelled=meta.get("is_cancelled", False)
+        or "Cancelled" in str(x.get("eventStatus")),
+    )
+
+
+def parse(k, src, html):
+    soup = BeautifulSoup(html, "html.parser")
+    if k == "WasGehtApp":
+        yield from regional(soup, src)
+        return
+    times = dict(eb_times(html)) if k == "Eventbrite" else {}
+    for node in soup.select('script[type="application/ld+json"]'):
+        try:
+            doc = json.loads(node.text)
+        except ValueError:
+            continue
+        for x in structured(doc):
+            try:
+                e = event(
+                    x,
+                    dict(
+                        src,
+                        fallback={
+                            "Songkick": "Konzert",
+                            "Xceed": "Club",
+                            "Eventbrite": "Musik",
+                        }.get(k, "Sonstige"),
+                    ),
+                    times,
+                )
+                if e:
+                    yield e
+            except (TypeError, KeyError, ValueError, AttributeError):
+                continue
+
+
+def fetch(pair):
+    k, src = pair
+    try:
+        if os.getenv("FIXTURES"):
+            html = Path("__pycache__/" + k + src["city"] + ".html").read_text()
         else:
-            out[key] = e
-    return sorted(out.values(), key=lambda x: x["start"])
+            r = httpx.get(src["url"], timeout=20, follow_redirects=True)
+            r.raise_for_status()
+            if urlsplit(str(r.url)).netloc != urlsplit(src["url"]).netloc:
+                raise ValueError("unexpected host")
+            html = r.text
+        rows = []
+        for e in parse(k, src, html):
+            e.update(source=k, id=digest(k + e.pop("ref")), region=src["city"])
+            if valid(e):
+                rows.append(e)
+        return rows
+    except Exception as exc:
+        print(k, src["city"], str(exc)[:100])
+        return []
+
+
+def track(name):
+    r = httpx.get(
+        "https://itunes.apple.com/search",
+        params=dict(term=name, entity="song", country="DE", limit=6),
+        timeout=7,
+    )
+    for t in r.raise_for_status().json()["results"]:
+        url = t.get("trackViewUrl", "")
+        if t.get("artistName", "").casefold() == name.casefold() and url.startswith(
+            "https://music.apple.com/"
+        ):
+            return url, t.get("primaryGenreName", "")
+
+
+def listening(rows, old):
+    known = {
+        a: (u, e.get("artistGenres", {}).get(a, ""))
+        for e in old
+        for a, u in e.get("listen", {}).items()
+        if u.startswith("https://music.apple.com/")
+    }
+    names = list(
+        dict.fromkeys(
+            a
+            for e in rows
+            for a in e.get("artists", [])
+            if a not in e.get("listen", {}) and a not in known
+        )
+    )
+    if names:
+        offset = int(now.timestamp() / 3600) * 16 % len(names)
+        for a in (names[offset:] + names[:offset])[: int(os.getenv("LOOKUPS", "16"))]:
+            try:
+                known[a] = track(a)
+            except httpx.HTTPError:
+                break
+            except ValueError:
+                continue
+            time.sleep(3.2)
+    for e in rows:
+        for a in e.get("artists", []):
+            if known.get(a):
+                url, style = known[a]
+                e.setdefault("listen", {}).setdefault(a, url)
+                if style:
+                    e.setdefault("artistGenres", {})[a] = style
+                    if a == e["artists"][0] and e["genre"] in (
+                        "Konzert",
+                        "Club",
+                        "Musik",
+                    ):
+                        g = genre(style)
+                        if g != "Weitere":
+                            e["genre"] = g
 
 
 def run():
-    old = json.loads(file.read_text())["events"] if file.exists() else []
-    data = {x["id"]: x for x in old}
+    old = (
+        [e for e in json.loads(file.read_text())["events"] if e["source"] in sources]
+        if file.exists()
+        else []
+    )
+    jobs = [(k, s) for k, v in sources.items() for s in v]
+    data = {}
     failed = []
-    fresh = {}
-    pending = []
-    directory = (
-        json.loads(file.read_text()).get("directory", {}) if file.exists() else {}
-    )
-    cities = []
-    sources = json.loads(Path("sources.json").read_text())
-    if any(s.get("discover") for s in sources):
-        try:
-            from discovery import regions
-
-            cities = list(regions())
-            sources.extend(
-                s
-                for i, s in enumerate(cities)
-                if s["kind"] == "city16601"
-                or i % 12 == now.hour % 12
-                or os.getenv("INITIAL")
-            )
-        except Exception as ex:
-            print("Directory unavailable", ex)
-    from scout import discover, details
-
+    with ThreadPoolExecutor(4) as pool:
+        for (k, s), batch in zip(jobs, pool.map(fetch, jobs)):
+            if not batch:
+                failed.append(k + " · " + s["city"])
+                batch = [
+                    e for e in old if e["source"] == k and e.get("region") == s["city"]
+                ]
+            for e in batch:
+                if datetime.fromisoformat(e["start"]) + timedelta(hours=6) > now:
+                    data[e["id"]] = e
+    if not data:
+        raise ValueError("Empty feed")
+    rows = sorted(data.values(), key=lambda e: e["start"])
+    listening(rows, old)
     if os.getenv("LOCAL_AI"):
-        from openvenues import refresh
-
-        sources.extend(list(refresh(directory, cities, now)))
-        sources.extend(list(discover(sources, now)))
-    remaining = 24
-    for s in sources:
-        if s["kind"].startswith(("city", "venue")):
-            time.sleep(0.7)
         try:
-            rows = fetch(s)
-            print(s["name"], len(rows))
-            for e in rows:
-                raw = e.pop("_raw", "")
-                finger = digest(json.dumps(e, sort_keys=True) + raw)
-                prev = data.get(e["id"], {})
-                e["hash"] = finger
-                if prev.get("hash") == finger:
-                    for field in ("ai", "changed", "listen", "checked"):
-                        if field in prev:
-                            e[field] = prev[field]
-                elif prev:
-                    e["changed"] = now.isoformat()
-                if (
-                    e["source"] in ("batsch", "gibson", "zoom")
-                    and not e.get("checked")
-                    and remaining
-                    and os.getenv("LOCAL_AI")
-                ):
-                    remaining -= 1
-                    try:
-                        description = details(e)
-                        raw = description or raw
-                        e["checked"] = True
-                        e.pop("ai", None)
-                    except Exception as exc:
-                        print("Detail unavailable", str(exc)[:80])
-                if e["source"] == "gibson" and e.get("info"):
-                    e["artists"] = [
-                        v.strip()
-                        for v in re.split(",| · ", e["info"].split(":", 1)[-1])
-                        if v.strip()
-                    ]
-                if e.get("channel") and "ai" not in e and not raw:
-                    pending.append((e, ""))
-                elif raw and "ai" not in e:
-                    pending.append((e, raw))
-                fresh[e["id"]] = e
-        except Exception as ex:
-            print("Source unavailable", s["name"], ex)
-            if not s.get("channel"):
-                failed.append(s["kind"])
-    if os.getenv("LOCAL_AI"):
-        from websearch import collect
+            from enrich import curate
 
-        try:
-            for e in collect(sources, now, TZ, genre):
-                raw = e.pop("_raw", e["title"])
-                if not valid(e) or datetime.fromisoformat(e["start"]) < now - timedelta(
-                    hours=6
-                ):
-                    continue
-                previous = data.get(e["id"], {})
-                e["hash"] = digest(json.dumps(e, sort_keys=True) + raw)
-                if e["hash"] == previous.get("hash") and "ai" in previous:
-                    e["ai"] = previous["ai"]
-                else:
-                    pending.append((e, raw))
-                fresh[e["id"]] = e
+            curate(rows)
         except Exception as exc:
-            print("Web fallback", str(exc)[:120])
-    if not fresh:
-        raise RuntimeError("No valid feeds")
-    pending.extend(
-        (e, "")
-        for key, e in data.items()
-        if key not in fresh and e.get("channel") and "ai" not in e
-    )
-    if pending and os.getenv("LOCAL_AI"):
-        try:
-            from enrich import enrich
-
-            enrich(
-                sorted(
-                    [x for x in pending if x[1]],
-                    key=lambda x: not (
-                        x[0].get("checked") or x[0]["source"] in ("west", "tip")
-                    ),
-                )[:90]
-                + [x for x in pending if not x[1]]
-            )
-        except Exception as ex:
-            print("::warning::AI fallback", ex)
-    for id, e in data.items():
-        if (
-            id not in fresh
-            and e["source"] not in failed
-            and e["source"] in {s["kind"] for s in sources}
-        ):
-            e["unconfirmed"] = True
-    data.update(fresh)
-    archive = Path("archive.json")
-    past = json.loads(archive.read_text()) if archive.exists() else {}
-    events = []
-    for e in merge(data.values()):
-        if datetime.fromisoformat(e["start"]) + timedelta(hours=6) < now:
-            past[e["id"]] = e
-        else:
-            e["category"] = category(e)
-            events.append(e)
-    if not events or not all(map(valid, events)):
-        raise ValueError("Invalid output")
+            print("Genre fallback", str(exc)[:120])
+    for e in rows:
+        e["category"] = category(e)
     payload = dict(
-        events=events,
-        directory=directory,
-        failed=failed,
-        credit="Quellenverzeichnis: © OpenStreetMap contributors (ODbL), Wikidata (CC0). Sport: OpenLigaDB (www.openligadb.de), ODbL 1.0",
+        events=rows, failed=failed, platforms=list(sources), updated=now.isoformat()
     )
-    previous = json.loads(file.read_text()) if file.exists() else {}
-    previous.pop("updated", None)
-    if previous != payload:
-        payload["updated"] = now.isoformat()
-        tmp = file.with_suffix(".tmp")
-        tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=1))
-        tmp.replace(file)
-    archive.write_text(
-        json.dumps(dict(list(past.items())[-3000:]), ensure_ascii=False, indent=1)
-    )
+    tmp = file.with_suffix(".tmp")
+    tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=1))
+    tmp.replace(file)
 
 
 if __name__ == "__main__":

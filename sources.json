@@ -1,70 +1,260 @@
-[
-  {
-    "kind": "tip",
-    "name": "Frankfurt-Tipp",
-    "url": "https://www.frankfurt-tipp.de/veranstaltungen.html",
-    "address": "Region Frankfurt"
-  },
-  {
-    "kind": "west",
-    "name": "Tanzhaus West",
-    "url": "https://tanzhaus-west.de/programm/",
-    "address": "Gutleutstraße 294, Frankfurt"
-  },
-  {
-    "kind": "zoom",
-    "name": "ZOOM Frankfurt",
-    "url": "https://zoomfrankfurt.com/programm",
-    "address": "Carl-Benz-Straße 21, Frankfurt",
-    "geo": [
-      50.1207,
-      8.75173
-    ],
-    "discover": true
-  },
-  {
-    "kind": "schoko",
-    "name": "Schokoladen",
-    "url": "https://www.schokoladen-mitte.de/",
-    "address": "Ackerstraße 169, Mitte",
-    "geo": [
-      52.5294,
-      13.3978
-    ]
-  },
-  {
-    "kind": "gretchen",
-    "name": "Gretchen",
-    "url": "https://www.gretchen-club.de/",
-    "address": "Obentrautstraße 19–21, Kreuzberg",
-    "geo": [
-      52.4958,
-      13.388
-    ]
-  },
-  {
-    "kind": "liga",
-    "name": "Union Berlin · Heimspiel",
-    "url": "https://api.openligadb.de/getmatchdata/bl1/{season}",
-    "address": "Berlin",
-    "team": 80
-  },
-  {
-    "kind": "batsch",
-    "url": "https://www.batschkapp.de/",
-    "name": "Batschkapp",
-    "address": "Frankfurt"
-  },
-  {
-    "kind": "gibson",
-    "url": "https://gibson-club.de/events/",
-    "name": "Gibson Club",
-    "address": "Zeil 85, Frankfurt"
-  },
-  {
-    "kind": "mtw",
-    "name": "MTW",
-    "url": "https://mtwclub.de/",
-    "address": "Nordring 131, Offenbach am Main"
-  }
-]
+{
+  "Xceed": [
+    {
+      "url": "https://xceed.me/de/berlin/events",
+      "city": "Berlin",
+      "center": [
+        52.5247,
+        13.4053
+      ]
+    },
+    {
+      "url": "https://xceed.me/de/frankfurt/events",
+      "city": "Frankfurt am Main",
+      "center": [
+        50.1167,
+        8.68333
+      ]
+    },
+    {
+      "url": "https://xceed.me/de/hamburg/events",
+      "city": "Hamburg",
+      "center": [
+        53.5544,
+        9.99458
+      ]
+    },
+    {
+      "url": "https://xceed.me/de/cologne/events",
+      "city": "Köln",
+      "center": [
+        50.9333,
+        6.95
+      ]
+    }
+  ],
+  "Songkick": [
+    {
+      "url": "https://www.songkick.com/metro-areas/28443-germany-berlin",
+      "city": "Berlin",
+      "center": [
+        52.5247,
+        13.4053
+      ]
+    },
+    {
+      "url": "https://www.songkick.com/metro-areas/28480-germany-frankfurt",
+      "city": "Frankfurt am Main",
+      "center": [
+        50.1167,
+        8.68333
+      ]
+    },
+    {
+      "url": "https://www.songkick.com/metro-areas/28549-germany-munich",
+      "city": "München",
+      "center": [
+        48.1374,
+        11.5755
+      ]
+    }
+  ],
+  "Eventbrite": [
+    {
+      "url": "https://www.eventbrite.de/b/germany--berlin/music/",
+      "city": "Berlin",
+      "center": [
+        52.5247,
+        13.4053
+      ]
+    },
+    {
+      "url": "https://www.eventbrite.de/b/germany--dusseldorf/music/",
+      "city": "Düsseldorf",
+      "center": [
+        51.2205,
+        6.81217
+      ]
+    },
+    {
+      "url": "https://www.eventbrite.de/b/germany--frankfurt-am-main/music/",
+      "city": "Frankfurt am Main",
+      "center": [
+        50.1167,
+        8.68333
+      ]
+    },
+    {
+      "url": "https://www.eventbrite.de/b/germany--hamburg/music/",
+      "city": "Hamburg",
+      "center": [
+        53.5544,
+        9.99458
+      ]
+    },
+    {
+      "url": "https://www.eventbrite.de/b/germany--koln/music/",
+      "city": "Köln",
+      "center": [
+        50.9333,
+        6.95
+      ]
+    },
+    {
+      "url": "https://www.eventbrite.de/b/germany--leipzig/music/",
+      "city": "Leipzig",
+      "center": [
+        51.3396,
+        12.3713
+      ]
+    },
+    {
+      "url": "https://www.eventbrite.de/b/germany--munchen/music/",
+      "city": "München",
+      "center": [
+        48.1374,
+        11.5755
+      ]
+    },
+    {
+      "url": "https://www.eventbrite.de/b/germany--stuttgart/music/",
+      "city": "Stuttgart",
+      "center": [
+        48.7823,
+        9.177
+      ]
+    }
+  ],
+  "WasGehtApp": [
+    {
+      "url": "https://www.wasgehtapp.de/index.php?geo_id=14356&ort=Berlin&x=13.4053&y=52.5247&select_ort=1&radius=10&region=16",
+      "city": "Berlin",
+      "center": [
+        52.5247,
+        13.4053
+      ]
+    },
+    {
+      "url": "https://www.wasgehtapp.de/index.php?geo_id=14937&ort=Bremen&x=8.80777&y=53.0752&select_ort=1&radius=20&region=03",
+      "city": "Bremen",
+      "center": [
+        53.0752,
+        8.80777
+      ]
+    },
+    {
+      "url": "https://www.wasgehtapp.de/index.php?geo_id=15779&ort=Dortmund&x=7.466&y=51.5149&select_ort=1&radius=20&region=07",
+      "city": "Dortmund",
+      "center": [
+        51.5149,
+        7.466
+      ]
+    },
+    {
+      "url": "https://www.wasgehtapp.de/index.php?geo_id=15827&ort=Dresden&x=13.75&y=51.05&select_ort=1&radius=20&region=13",
+      "city": "Dresden",
+      "center": [
+        51.05,
+        13.75
+      ]
+    },
+    {
+      "url": "https://www.wasgehtapp.de/index.php?geo_id=15879&ort=Düsseldorf&x=6.81217&y=51.2205&select_ort=1&radius=20&region=07",
+      "city": "Düsseldorf",
+      "center": [
+        51.2205,
+        6.81217
+      ]
+    },
+    {
+      "url": "https://www.wasgehtapp.de/index.php?geo_id=16601&ort=Frankfurt am Main&x=8.68333&y=50.1167&select_ort=1&radius=20&region=05",
+      "city": "Frankfurt am Main",
+      "center": [
+        50.1167,
+        8.68333
+      ]
+    },
+    {
+      "url": "https://www.wasgehtapp.de/index.php?geo_id=17838&ort=Hamburg&x=9.99458&y=53.5544&select_ort=1&radius=20&region=04",
+      "city": "Hamburg",
+      "center": [
+        53.5544,
+        9.99458
+      ]
+    },
+    {
+      "url": "https://www.wasgehtapp.de/index.php?geo_id=17873&ort=Hannover&x=9.7332&y=52.3705&select_ort=1&radius=20&region=06",
+      "city": "Hannover",
+      "center": [
+        52.3705,
+        9.7332
+      ]
+    },
+    {
+      "url": "https://www.wasgehtapp.de/index.php?geo_id=19511&ort=Köln&x=6.95&y=50.9333&select_ort=1&radius=20&region=07",
+      "city": "Köln",
+      "center": [
+        50.9333,
+        6.95
+      ]
+    },
+    {
+      "url": "https://www.wasgehtapp.de/index.php?geo_id=20112&ort=Leipzig&x=12.3713&y=51.3396&select_ort=1&radius=20&region=13",
+      "city": "Leipzig",
+      "center": [
+        51.3396,
+        12.3713
+      ]
+    },
+    {
+      "url": "https://www.wasgehtapp.de/index.php?geo_id=20556&ort=Mainz&x=8.27111&y=50&select_ort=1&radius=20&region=08",
+      "city": "Mainz",
+      "center": [
+        50.0,
+        8.27111
+      ]
+    },
+    {
+      "url": "https://www.wasgehtapp.de/index.php?geo_id=20600&ort=Mannheim&x=8.4796&y=49.4967&select_ort=1&radius=20&region=01",
+      "city": "Mannheim",
+      "center": [
+        49.4967,
+        8.4796
+      ]
+    },
+    {
+      "url": "https://www.wasgehtapp.de/index.php?geo_id=21179&ort=München&x=11.5755&y=48.1374&select_ort=1&radius=20&region=02",
+      "city": "München",
+      "center": [
+        48.1374,
+        11.5755
+      ]
+    },
+    {
+      "url": "https://www.wasgehtapp.de/index.php?geo_id=24718&ort=Stuttgart&x=9.177&y=48.7823&select_ort=1&radius=20&region=01",
+      "city": "Stuttgart",
+      "center": [
+        48.7823,
+        9.177
+      ]
+    },
+    {
+      "url": "https://www.wasgehtapp.de/index.php?geo_id=26124&ort=Wiesbaden&x=8.25&y=50.0833&select_ort=1&radius=20&region=05",
+      "city": "Wiesbaden",
+      "center": [
+        50.0833,
+        8.25
+      ]
+    }
+  ],
+  "Frankfurt-Tipp": [
+    {
+      "url": "https://www.frankfurt-tipp.de/veranstaltungen.html",
+      "city": "Frankfurt am Main",
+      "center": [
+        50.1167,
+        8.68333
+      ]
+    }
+  ]
+}

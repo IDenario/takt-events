@@ -2,7 +2,6 @@ import React, { useState as state, useEffect, useRef } from "react";
 import { createRoot } from "react-dom/client";
 import {
   Settings,
-  Sparkles,
   Moon,
   Sun,
   Heart,
@@ -21,10 +20,9 @@ import districts from "./districts.json";
 import "./style.css";
 type Point = [number, number];
 type Item = {
-  origin?: string;
   artists?: string[];
   listen?: Record<string, string>;
-  channel?: string;
+
   source: string;
   center?: Point;
   id: string;
@@ -47,15 +45,8 @@ type Item = {
   unconfirmed?: boolean;
   ai?: { rank?: number; genre?: string; description?: string; lineup?: string };
 };
-type VenueLink = { name: string; url: string; score?: number };
 type Feed = {
-  directory?: Record<
-    string,
-    {
-      center: Point;
-      feeds: Record<string, { day: string; entries: VenueLink[] }>;
-    }
-  >;
+  platforms: string[];
   events: Item[];
   updated: string;
   failed: string[];
@@ -78,7 +69,10 @@ const status = (e: Item) =>
       : e.changed
         ? "Geändert"
         : "";
-const time = (e: Item) => e.dateOnly ? "Uhrzeit offen" : (e.doors ? "Einlass " : "") + e.start.slice(11, 16);
+const time = (e: Item) =>
+  e.dateOnly
+    ? "Uhrzeit offen"
+    : (e.doors ? "Einlass " : "") + e.start.slice(11, 16);
 const colors = [
   "#c0abff",
   "#ff9976",
@@ -224,7 +218,7 @@ function Berlin({ items, pick }: { items: Item[]; pick: (v: string) => void }) {
     </section>
   );
 }
-const period = (a: Item) =>
+const period = (a: Item) => a.dateOnly ? "Zeit offen" :
   +a.start.slice(11, 13) >= 6 && +a.start.slice(11, 13) < 18
     ? "Daytime"
     : "Night";
@@ -247,23 +241,9 @@ import placesText from "./places.txt?raw";
 const places = (placesText as string)
   .split("\n")
   .filter((x) => !x.startsWith("Agentur für Arbeit "));
-const portals = [
-  [
-    "Eventbrite Frankfurt",
-    "https://www.eventbrite.de/d/germany--frankfurt-am-main/events/",
-  ],
-
-  ["Robert Johnson · Offenbach", "https://www.robert-johnson.de/#events"],
-  ["Jahrhunderthalle", "https://www.jahrhunderthalle.de/programm"],
-  ["Mousonturm", "https://www.mousonturm.de/"],
-  ["Velvet Club", "https://www.velvet-ffm.de/"],
-];
 
 function App() {
-  const [web, setWeb] = state("Clubs Konzerte Partys");
-  const [ebOnly, setEbOnly] = state(false);
-  const isEB = (a: Item) =>
-    a.source === "eventbrite" || !!a.ticket?.includes("eventbrite.");
+  const [platform, setPlatform] = state("");
 
   const [place, selectPlace] = state(
       (localStorage.place?.replace(/^Agentur für Arbeit /, "") ||
@@ -328,9 +308,7 @@ function App() {
     window.onhashchange = () => open(location.hash.slice(1));
     return () => clearInterval(t);
   }, []);
-  const [picked, pick] = state<string[]>(
-    JSON.parse(localStorage.channels || "[]"),
-  );
+
   const all = feed?.events || [];
   function near(a: Item) {
     return (
@@ -340,34 +318,7 @@ function App() {
         +(rad || 25)
     );
   }
-  function enabled(a: Item) {
-    return (
-      picked.includes(a.channel!) ||
-      ((a.source === "city16601" ||
-        a.source.startsWith("venue") ||
-        a.source.startsWith("site")) &&
-        ["konzert", "disco", "Programm"].includes(a.tags || "") &&
-        !picked.includes("-" + a.channel))
-    );
-  }
-  const candidates = all
-    .filter((a) => a.channel && near(a))
-    .sort((a, b) => (b.ai?.rank ?? -1) - (a.ai?.rank ?? -1))
-    .filter((a, i, r) => r.findIndex((x) => x.channel === a.channel) === i);
-  const [hidden, hide] = state<string[]>(
-    JSON.parse(localStorage.hiddenVenues || "[]"),
-  );
-  const frankfurt =
-    !!pos &&
-    Math.hypot((pos[0] - 50.1167) * 111, (pos[1] - 8.68333) * 70) <=
-      +(rad || 25);
-  const direct = all.filter((a) =>
-    ["zoom", "batsch", "gibson", "west", "tip"].includes(a.source),
-  );
-  const clubs = [...new Set(direct.map((a) => a.venue))].sort();
-  const items = all.filter(
-      (a) => (!a.channel || enabled(a)) && !hidden.includes(a.venue),
-    ),
+  const items = all,
     e = all.find((a) => a.id === id);
   useEffect(() => {
     if (e) dialog.current?.showModal();
@@ -381,7 +332,7 @@ function App() {
     localStorage.fav = JSON.stringify(next);
   }
   function reset() {
-    setEbOnly(false);
+    setPlatform("");
     searchDJ("");
     when("");
     order("Datum");
@@ -412,26 +363,10 @@ function App() {
   const local = items.filter(
     (a) => !rad || (a.center ? near(a) : distance(a) <= +rad),
   );
-  const area = Object.values(feed?.directory || {}).filter(
-    (a) =>
-      pos &&
-      Math.hypot((pos[0] - a.center[0]) * 111, (pos[1] - a.center[1]) * 70) <=
-        +(rad || 25),
-  );
-  const venueLinks = area
-    .flatMap((a) => Object.values(a.feeds).flatMap((f) => f.entries))
-    .filter((v, i, rows) => rows.findIndex((x) => x.url === v.url) === i);
-  const counts = new globalThis.Map<string, number>();
-  for (const a of local)
-    if (a.origin) counts.set(a.origin, (counts.get(a.origin) || 0) + 1);
-  venueLinks.sort(
-    (a, b) =>
-      (counts.get(b.url) || 0) - (counts.get(a.url) || 0) ||
-      (b.score || 0) - (a.score || 0),
-  );
+
   const chosen = local.filter(
     (a) =>
-      (!ebOnly || isEB(a)) &&
+      (!platform || a.source === platform) &&
       (!slot || slot === period(a)) &&
       matches(a, dj) &&
       (mode !== 3 || fav.includes(a.id)) &&
@@ -507,27 +442,18 @@ function App() {
           </button>
         </div>
       </header>
-      <button
-        className="active w-full mt-4"
-        aria-expanded={editing}
-        onClick={() => edit(!editing)}
-      >
-        <Sparkles size={20} />
-        {editing ? "Quellensuche schließen" : "KI-Quellensuche öffnen"}
-      </button>
+
       <div className="flex items-center justify-center gap-1 mt-2 text-sm">
         <MapPin size={15} />
         {place ? place.split("|")[0] : pos && rad ? "GPS" : "Alle Städte"}
-        {place
-          ? " · " +
-            (candidates.length + (frankfurt ? clubs.length : 0)) +
-            " Quellen"
-          : ""}
+        {" · " +
+          new Set(local.map((a) => a.source)).size +
+          " von 5 Plattformen"}
       </div>
       {editing && (
         <section className="p-4 mt-4 grid gap-2">
           <div className="flex justify-between items-center">
-            <b>Stadt & Quellen</b>
+            <b>Stadt & Plattformen</b>
             <button onClick={() => edit(false)}>Fertig</button>
           </div>
           <label>
@@ -553,226 +479,27 @@ function App() {
                 </button>
               ))}
           <small>
-            Regionalquellen nach Entfernung zur Stadtmitte, nicht zum einzelnen
-            Club. Daten von <a href="https://www.geonames.org/">GeoNames</a> (CC
-            BY 4.0).
+            Ohne genaue Adresse zählt die Stadtmitte. Ortsdaten von{" "}
+            <a href="https://www.geonames.org/">GeoNames</a> (CC BY 4.0).
           </small>
-          {place && (
-            <>
-              <h2>Automatische Ortssuche</h2>
-              <p>
-                Ohne Anmeldung · Takt sucht in offenen Verzeichnissen nach
-                Spielstätten und prüft ihre Programme schrittweise.
-              </p>
-              {venueLinks.length ? (
-                <details>
-                  <summary className="cursor-pointer font-bold">
-                    {venueLinks.length} Webseiten · {counts.size} mit
-                    importierten Terminen
-                  </summary>
-                  <div className="max-h-72 overflow-auto">
-                    {venueLinks.map((v) => (
-                      <div key={v.url} className="py-2">
-                        <a href={v.url} target="_blank" rel="noreferrer">
-                          {v.name} ↗
-                        </a>
-                        <br />
-                        <small>
-                          {counts.has(v.url)
-                            ? counts.get(v.url) + " Termine im Feed"
-                            : "Noch keine Termine übernommen"}
-                        </small>
-                      </div>
-                    ))}
-                  </div>
-                </details>
-              ) : (
-                <small>
-                  Für diesen Umkreis liegen noch keine Verzeichnistreffer vor.
-                </small>
-              )}
-              <small>
-                ©{" "}
-                <a href="https://www.openstreetmap.org/copyright">
-                  OpenStreetMap-Mitwirkende (ODbL)
-                </a>{" "}
-                · <a href="https://www.wikidata.org/">Wikidata (CC0)</a>
-              </small>
-              <h2>Freie Websuche</h2>
-              <label>
-                Suchbegriffe
-                <input value={web} onChange={(v) => setWeb(v.target.value)} />
-              </label>
-              <a
-                className="btn"
-                target="_blank"
-                rel="noreferrer"
-                href={
-                  "https://www.google.com/search?q=" +
-                  encodeURIComponent(city + " " + web)
-                }
-              >
-                Auf Google suchen ↗
-              </a>
-              <small>
-                Google öffnet sich separat. Ergänzend sucht Takt stündlich mit
-                Tavily für Frankfurt und wechselnde Städte, soweit das
-                Gratislimit reicht. Die Eingabe oben gilt nur für Google.
-              </small>
-              <button
-                className={ebOnly ? "active" : ""}
-                onClick={() => {
-                  reset();
-                  setEbOnly(!ebOnly);
-                  view(0);
-                  edit(false);
-                }}
-              >
-                {ebOnly ? "Alle Quellen anzeigen" : "Nur Eventbrite zeigen"} ·{" "}
-                {local.filter(isEB).length}
-              </button>
-              <small>
-                Eventbrite über datierte Suchtreffer. Bitte Uhrzeit und
-                Verfügbarkeit beim Anbieter prüfen.
-              </small>
-              {frankfurt && (
-                <>
-                  <h2>Automatische Quellensuche</h2>
-                  <p>
-                    Die KI bewertet Spielstätten aus regionalen Verzeichnissen.
-                    Takt prüft deren Kalender und Webseiten auf Termine. Neue
-                    Treffer landen im regionalen Feed oder unten in der
-                    Quellenauswahl.
-                  </p>
-                  <small>
-                    {
-                      all
-                        .filter(
-                          (a) =>
-                            a.source.startsWith("venue") ||
-                            a.source.startsWith("site"),
-                        )
-                        .filter(near).length
-                    }{" "}
-                    Termine aus automatisch gefundenen Kalendern im Umkreis
-                  </small>
-                  <h2>Frankfurt · Direktlinks</h2>
-                  <small>
-                    Öffnet externe Programme ohne automatischen Import.
-                  </small>
-                  <div className="flex flex-wrap gap-2">
-                    {portals.map(([name, url]) => (
-                      <a
-                        key={url}
-                        href={url}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="btn"
-                      >
-                        {name} ↗
-                      </a>
-                    ))}
-                  </div>
-                  <h2 className="mt-4">Clubs & Spielstätten</h2>
-                  <small>
-                    Automatisch aus den Programmen von Batschkapp, ZOOM und
-                    Gibson sowie Tanzhaus West und Frankfurt-Tipp. Je nach
-                    Kalender ist nur ein Teil der Termine verfügbar.
-                  </small>
-                  {clubs.map((v) => {
-                    const rows = direct.filter((a) => a.venue === v);
-                    const off = hidden.includes(v);
-                    return (
-                      <div
-                        key={v}
-                        className="flex gap-2 justify-between items-center"
-                      >
-                        <div>
-                          <b>{v}</b>
-                          <br />
-                          <small>
-                            {rows.length} Termine ·{" "}
-                            {rows[0].source === "batsch"
-                              ? "Batschkapp"
-                              : rows[0].source === "zoom"
-                                ? "ZOOM"
-                                : rows[0].source === "west"
-                                  ? "Tanzhaus West"
-                                  : rows[0].source === "tip"
-                                    ? "Frankfurt-Tipp"
-                                    : "Gibson"}
-                          </small>
-                        </div>
-                        <button
-                          aria-pressed={!off}
-                          onClick={() => {
-                            const next = off
-                              ? hidden.filter((x) => x !== v)
-                              : [...hidden, v];
-                            hide(next);
-                            localStorage.hiddenVenues = JSON.stringify(next);
-                            setVenue("");
-                          }}
-                        >
-                          {off ? "+ Hinzufügen" : "Entfernen"}
-                        </button>
-                      </div>
-                    );
-                  })}
-                </>
-              )}
-              <h2>KI-Quellensuche</h2>
-              <small>
-                {place.split("|")[0]} · {rad} km · {candidates.length} Quellen
-                über Was geht?{" "}
-                {candidates.some((a) => a.ai?.rank != null)
-                  ? "· KI sortiert nach Club- und Musikbezug"
-                  : "· ohne KI-Ranking"}
-              </small>
-              {candidates.length === 0 && (
-                <p>Keine Regionalquelle gefunden. Vergrößere den Suchradius.</p>
-              )}
-              <div className="max-h-72 overflow-auto">
-                {candidates.map((a) => (
-                  <div
-                    key={a.channel}
-                    className="flex items-center justify-between gap-2 py-2"
-                  >
-                    <div>
-                      <a
-                        href={
-                          "https://www.wasgehtapp.de/location.php?id=" +
-                          a.channel
-                        }
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        {a.venue}
-                      </a>
-                      <br />
-                      <small>
-                        {a.address} · {a.title}
-                      </small>
-                    </div>
-                    <button
-                      onClick={() => {
-                        const next = [
-                          ...picked.filter(
-                            (x) => x !== a.channel && x !== "-" + a.channel,
-                          ),
-                          enabled(a) ? "-" + a.channel : a.channel!,
-                        ];
-                        pick(next);
-                        localStorage.channels = JSON.stringify(next);
-                      }}
-                    >
-                      {enabled(a) ? "Entfernen" : "+ Hinzufügen"}
-                    </button>
-                  </div>
-                ))}
-              </div>
-            </>
-          )}
+          <label>
+            Eventplattform
+            <select
+              value={platform}
+              onChange={(v) => setPlatform(v.target.value)}
+            >
+              <option value="">Alle fünf Plattformen</option>
+              {feed?.platforms?.map((name) => (
+                <option key={name} value={name}>
+                  {name} · {local.filter((a) => a.source === name).length}
+                </option>
+              ))}
+            </select>
+          </label>
+          <small>
+            Genres aus Programm und Line-up. Bei unklaren Musikstilen hilft die
+            KI.
+          </small>
           <button onClick={() => choose("")}>Standort zurücksetzen</button>
         </section>
       )}
@@ -813,7 +540,7 @@ function App() {
       </div>
       <div className="grid grid-cols-2 gap-2 mb-4">
         <label className="col-span-2">
-          DJ-Suche · KI-Line-ups und Programm
+          Act oder Line-up
           <input
             placeholder="DJ-Name eingeben"
             value={dj}
@@ -912,25 +639,43 @@ function App() {
       )}
       {mode === 2 && (
         <>
-          {list.some((a) => a.source === "zoom") && (
-            <section className="p-4 mb-4">
-              <a href="https://www.openstreetmap.org/?mlat=50.1207&mlon=8.75173#map=16/50.1207/8.75173">
-                ZOOM Frankfurt auf OpenStreetMap öffnen ↗
-              </a>
-            </section>
-          )}
-          {list.some((a) => a.channel) && (
-            <small>
-              Regionalquellen ohne genaue Koordinaten erscheinen nur in der
-              Liste.
-            </small>
-          )}
-          {list.some((a) => a.geo && a.geo[0] > 52) && (
+          {list.some(
+            (a) =>
+              a.geo &&
+              Math.abs(a.geo[0] - 52.52) < 0.05 &&
+              Math.abs(a.geo[1] - 13.4) < 0.1,
+          ) && (
             <Berlin
-              items={list.filter((a) => a.geo && a.geo[0] > 52)}
+              items={list.filter(
+                (a) =>
+                  a.geo &&
+                  Math.abs(a.geo[0] - 52.52) < 0.05 &&
+                  Math.abs(a.geo[1] - 13.4) < 0.1,
+              )}
               pick={(v) => setVenue(venue === v ? "" : v)}
             />
           )}
+          <div className="flex flex-wrap gap-2 mb-4">
+            {list
+              .filter(
+                (a, i, r) =>
+                  a.geo && r.findIndex((v) => v.venue === a.venue) === i,
+              )
+              .map((a) => (
+                <a
+                  key={a.id}
+                  className="btn"
+                  href={
+                    "https://www.openstreetmap.org/?mlat=" +
+                    a.geo![0] +
+                    "&mlon=" +
+                    a.geo![1]
+                  }
+                >
+                  {a.venue} ↗
+                </a>
+              ))}
+          </div>
         </>
       )}
       <div className="flex items-center gap-2 mb-4 flex-wrap">
@@ -943,7 +688,7 @@ function App() {
           venue ||
           genre ||
           price ||
-          ebOnly ||
+          platform ||
           (rad && !place) ||
           q ||
           dj ||
@@ -957,7 +702,10 @@ function App() {
         </p>
       )}
       {!!feed?.failed.length && (
-        <p>Zuletzt gespeicherte Daten für {feed.failed.join(", ")}</p>
+        <details>
+          <summary>Einige Programme sind derzeit nicht abrufbar</summary>
+          {feed.failed.join(", ")}
+        </details>
       )}
       {!feed && !error
         ? "Lade Termine …"
@@ -965,7 +713,7 @@ function App() {
             <p>
               {mode === 3
                 ? "Markiere Events über das Herz oder prüfe deine Filter."
-                : "Keine Treffer. Unter Einstellungen kannst du regionale Quellen hinzufügen."}
+                : "Keine Treffer. Prüfe Stadt, Radius und Plattform."}
             </p>
           )}
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -975,10 +723,9 @@ function App() {
               <Art e={a} />
               <div className="px-4">
                 <small>
-                  {fmt(day(a), { dateStyle: "medium" })} · {period(a)}
+                  {fmt(day(a), { dateStyle: "medium" })} · {a.dateOnly ? "" : period(a)}
                   <br />
-                  {isEB(a) ? "Eventbrite · " : ""}
-                  {status(a)} {time(a)} · {type(a)}
+                  {a.source} · {status(a)} {time(a)} · {type(a)}
                   {a.ai?.genre ? " (KI)" : ""}
                 </small>
                 <h2 className="my-2">{a.title}</h2>
@@ -1010,10 +757,7 @@ function App() {
       </div>
       <footer className="mt-7 muted">
         Datenstand {feed && new Date(feed.updated).toLocaleString("de-DE")} ·
-        Regionaldaten von <a href="https://www.wasgehtapp.de/">Was geht?</a> ·
-        Ortszeit · Preise ggf. zzgl. Gebühren. Sportdaten von{" "}
-        <a href="https://www.openligadb.de">OpenLigaDB</a> (
-        <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>).{" "}
+        {feed?.platforms?.join(" · ")} · Ortszeit ·{" "}
         <a href="./events.json">JSON</a>
       </footer>
       <nav>
@@ -1057,12 +801,7 @@ function App() {
             <p>
               {money(e)} · {type(e)} {e.ai?.genre ? "(KI)" : ""}
             </p>
-            {e.ai?.description && (
-              <div className="mt-4">
-                <b>Kurzinfo · KI-Auszug</b>
-                <p>{e.ai.description}</p>
-              </div>
-            )}
+
             {e.info &&
               e.info !== e.ai?.lineup &&
               !e.info.startsWith("Line Up:") && (
@@ -1076,7 +815,7 @@ function App() {
             ) : null}
             {e.listen && Object.keys(e.listen).length > 0 && (
               <>
-                <b>Direkt hören · Links vom Veranstalter</b>
+                <b>Direkt hören · Songs und Künstlerprofile</b>
                 <div className="flex flex-wrap gap-2 my-3">
                   {Object.entries(e.listen).map(([name, url]) => (
                     <a
@@ -1086,44 +825,53 @@ function App() {
                       rel="noreferrer"
                       className="btn"
                     >
-                      {name} ↗
+                      {name} ·{" "}
+                      {url.includes("music.apple.com/")
+                        ? "Apple Music"
+                        : url.includes("spotify.com/")
+                          ? "Spotify"
+                          : "SoundCloud"}{" "}
+                      ↗
                     </a>
                   ))}
                 </div>
               </>
             )}
-            <details className="my-4">
-              <summary className="cursor-pointer">
-                Hörproben nach Act oder Titel suchen
-              </summary>
-              <small>
-                Suchergebnisse der Plattformen, keine bestätigten Aufnahmen.
-              </small>
-              {(e.artists?.length ? e.artists : [e.title]).map((act, i) => (
-                <div className="my-2" key={i}>
-                  <b>{act}</b>
-                  <div className="flex gap-3 text-sm flex-wrap">
-                    {Object.entries({
-                      Spotify: "https://open.spotify.com/search/",
-                      SoundCloud: "https://soundcloud.com/search/sounds?q=",
-                      YouTube: "https://www.youtube.com/results?search_query=",
-                    }).map(([name, base]) => (
-                      <a
-                        key={name}
-                        href={base + encodeURIComponent(act)}
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        {name} ↗
-                      </a>
-                    ))}
+            {!!e.artists?.length && (
+              <details className="my-4">
+                <summary className="cursor-pointer">
+                  Weitere Musik der Acts suchen
+                </summary>
+                <small>
+                  Suchergebnisse der Plattformen, keine bestätigten Aufnahmen.
+                </small>
+                {e.artists.map((act, i) => (
+                  <div className="my-2" key={i}>
+                    <b>{act}</b>
+                    <div className="flex gap-3 text-sm flex-wrap">
+                      {Object.entries({
+                        Spotify: "https://open.spotify.com/search/",
+                        SoundCloud: "https://soundcloud.com/search/sounds?q=",
+                        YouTube:
+                          "https://www.youtube.com/results?search_query=",
+                      }).map(([name, base]) => (
+                        <a
+                          key={name}
+                          href={base + encodeURIComponent(act)}
+                          target="_blank"
+                          rel="noreferrer"
+                        >
+                          {name} ↗
+                        </a>
+                      ))}
+                    </div>
                   </div>
-                </div>
-              ))}
-            </details>
+                ))}
+              </details>
+            )}
             <div className="flex flex-wrap gap-2 my-4">
               <a className="btn" href={e.url} target="_blank" rel="noreferrer">
-                Zur Quelle
+                Zu {e.source}
                 <ArrowUpRight size={18} />
               </a>
               {e.ticket && !e.cancelled && (
@@ -1133,7 +881,7 @@ function App() {
                   rel="noreferrer"
                   target="_blank"
                 >
-                  {isEB(e) ? "Eventbrite ↗" : "Tickets"}
+                  Tickets
                 </a>
               )}
               <button onClick={() => share(e)}>

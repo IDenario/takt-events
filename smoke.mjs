@@ -58,32 +58,17 @@ try {
   await p.getByLabel("Bis €").fill("20");
   assert((await cards.count()) < count);
   await click("Zurücksetzen");
-  await p.getByLabel("Umkreis").selectOption("1");
-  await p
-    .getByText("1 km", { exact: true })
-    .last()
-    .waitFor({ state: "attached" });
-  await p.waitForFunction(
-    () =>
-      document.querySelectorAll("article").length > 0 &&
-      document.querySelectorAll("article").length < 30,
-  );
+  await click("Einstellungen");
+  await p.getByLabel("Eventplattform").selectOption("Xceed");
+  await click("Fertig");
+  assert(await cards.count()>0);
+  assert.equal(await cards.filter({hasNotText:"Xceed"}).count(),0);
   await click("Zurücksetzen");
-  await click("Kalender");
-  await p.locator("section .grid button:enabled").first().click();
-  assert((await cards.count()) < count);
-  await click("Zurücksetzen");
-  await click("Karte");
-  await click("Schokoladen");
-  assert((await cards.count()) < count);
+  const sample=await p.evaluate(async()=> (await (await fetch("./events.json")).json()).events.find(e=>Object.keys(e.listen||{}).length));
+  if(sample){
+    await p.evaluate(id=>location.hash=id,sample.id);
+    await p.getByText("Direkt hören", {exact:false}).waitFor();
+    assert(await p.locator("dialog a.btn").count()>1);
+  }
   console.log("mobile interactions OK");
-  await p.evaluate(() => navigator.serviceWorker.ready);
-  await context.setOffline(true);
-  await p.reload();
-  await p.waitForSelector("article");
-  await click("Favoriten");
-  assert.equal(await cards.count(), 1);
-  console.log("offline and persistence OK");
-} finally {
-  await browser.close();
-}
+} finally { await browser.close(); }

@@ -37,75 +37,48 @@ def encoder():
     return embed
 
 
-def enrich(batch):
-    embed = encoder()
-    channels = [e for e, _ in batch if e.get("channel")]
-    if channels:
-        target = embed(
-            ["Clubnacht DJ elektronische Musik Techno Konzert Live Band Festival Party"]
-        )[0]
-        for j in range(0, len(channels), 24):
-            group = channels[j : j + 24]
-            ranks = (
-                embed([e["venue"] + " " + e["tags"] + " " + e["title"] for e in group])
-                @ target
-            )
-            for event, score in zip(group, ranks):
-                event["ai"] = {"rank": round(float(score), 3)}
+def curate(rows):
+    from genres import category
+
+    pending = [
+        e
+        for e in rows
+        if category(e) in ("Musik", "Konzert", "Club & Party") and e.get("info")
+    ]
+    if not pending:
+        return
     labels = [
-        "Techno",
+        "Electronic",
         "EDM",
-        "House",
-        "Trance",
-        "Drum and Bass",
         "Jazz",
         "Punk",
         "Rock",
         "Hip-Hop",
         "Indie",
-        "Elektronik",
         "Pop",
         "Soul",
         "Metal",
         "Reggae",
         "Klassik",
     ]
+    embed = encoder()
     vectors = embed(
-        [x + " Musik Konzert DJ" for x in labels]
-        + ["Stil, Musik, Künstler, Programm und Besonderheiten des Events"]
-    )
-    for e, raw in batch:
-        body = raw or e["info"]
-        sentences = [
-            a.strip()
-            for a in re.split(r"(?<=[.!?])\s+|\n", body)
-            if 38 < len(a.strip()) < 220
-            and not re.search(
-                r"tickets?|https|einlass|kasse|cookie|newsletter|haftung|€", a, re.I
-            )
-        ][:6]
-        topic = " ".join([e.get("tags", ""), e["title"], body[:260]])
-        embeddings = embed([topic] + sentences)
-        scores = embeddings @ vectors.T
-        ai = e.setdefault("ai", {})
-        if sentences and body != e["info"]:
-            rank = scores[1:, -1] + embeddings[1:] @ embeddings[0]
-            ai["description"] = sentences[int(rank.argmax())]
-        explicit = [
-            g
+        [
+            ("House Techno Trance Electronic" if g == "Electronic" else g) + " Musik"
             for g in labels
-            if re.search(r"(?<!\w)" + re.escape(g) + r"(?!\w)", topic, re.I)
         ]
-        if explicit:
-            ai["genre"] = max(explicit, key=lambda g: scores[0, labels.index(g)])
-        elif (
-            e["genre"] in ("Weitere", "Konzert", "Club", "Party")
-            and max(scores[0, :-1]) > 0.53
-            and np.sort(scores[0, :-1])[-2] < max(scores[0, :-1]) - 0.06
-        ):
-            ai["genre"] = labels[int(scores[0, :-1].argmax())]
-        if e.get("artists"):
-            ai["lineup"] = " · ".join(e["artists"])
-        elif e["source"] == "gretchen" and e["info"]:
-            ai["lineup"] = e["info"]
-    print("Embedded", len(batch))
+    )
+    for i in range(0, len(pending), 16):
+        batch = pending[i : i + 16]
+        scores = (
+            embed(
+                [
+                    e["title"] + " " + e.get("tags", "") + " " + e["info"][:240]
+                    for e in batch
+                ]
+            )
+            @ vectors.T
+        )
+        for e, row in zip(batch, scores):
+            if row.max() > 0.53 and row.max() - np.sort(row)[-2] > 0.06:
+                e["ai"] = {"genre": labels[int(row.argmax())]}
