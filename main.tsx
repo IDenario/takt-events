@@ -227,10 +227,25 @@ function matches(a: Item, name: string) {
 }
 // @ts-ignore Vite raw import
 import placesText from "./places.txt?raw";
-const places = (placesText as string).split("\n");
+const places = (placesText as string)
+  .split("\n")
+  .filter((x) => !x.startsWith("Agentur für Arbeit "));
+const portals = [
+  [
+    "Eventbrite Frankfurt",
+    "https://www.eventbrite.de/d/germany--frankfurt-am-main/events/",
+  ],
+  ["Tanzhaus West", "https://tanzhaus-west.de/programm/"],
+  ["Robert Johnson · Offenbach", "https://www.robert-johnson.de/#events"],
+  ["Jahrhunderthalle", "https://www.jahrhunderthalle.de/programm"],
+  ["Mousonturm", "https://www.mousonturm.de/"],
+  ["Velvet Club", "https://www.velvet-ffm.de/"],
+];
+
 function App() {
   const [place, selectPlace] = state(
-      (localStorage.place || (localStorage.allPlaces ? "" : undefined)) ??
+      (localStorage.place?.replace(/^Agentur für Arbeit /, "") ||
+        (localStorage.allPlaces ? "" : undefined)) ??
         "Frankfurt am Main · 60311|50.1112|8.6831",
     ),
     [editing, edit] = state(false),
@@ -315,7 +330,20 @@ function App() {
     .filter((a) => a.channel && near(a))
     .sort((a, b) => (b.ai?.rank ?? -1) - (a.ai?.rank ?? -1))
     .filter((a, i, r) => r.findIndex((x) => x.channel === a.channel) === i);
-  const items = all.filter((a) => !a.channel || enabled(a)),
+  const [hidden, hide] = state<string[]>(
+    JSON.parse(localStorage.hiddenVenues || "[]"),
+  );
+  const frankfurt =
+    !!pos &&
+    Math.hypot((pos[0] - 50.1167) * 111, (pos[1] - 8.68333) * 70) <=
+      +(rad || 25);
+  const direct = all.filter((a) =>
+    ["zoom", "batsch", "gibson"].includes(a.source),
+  );
+  const clubs = [...new Set(direct.map((a) => a.venue))].sort();
+  const items = all.filter(
+      (a) => (!a.channel || enabled(a)) && !hidden.includes(a.venue),
+    ),
     e = all.find((a) => a.id === id);
   useEffect(() => {
     if (e) dialog.current?.showModal();
@@ -357,7 +385,7 @@ function App() {
       city;
   }, [city, mode]);
   const local = items.filter(
-    (a) => !rad || (a.channel ? near(a) : distance(a) <= +rad),
+    (a) => !rad || (a.center ? near(a) : distance(a) <= +rad),
   );
   const chosen = local.filter(
     (a) =>
@@ -436,7 +464,11 @@ function App() {
       <div className="flex items-center justify-center gap-1 mt-2 text-sm">
         <MapPin size={15} />
         {place ? place.split("|")[0] : pos && rad ? "GPS" : "Alle Städte"}
-        {place ? " · " + candidates.length + " Quellen" : ""}
+        {place
+          ? " · " +
+            (candidates.length + (frankfurt ? clubs.length : 0)) +
+            " Quellen"
+          : ""}
       </div>
       {editing && (
         <section className="p-4 mt-4 grid gap-2">
@@ -473,6 +505,69 @@ function App() {
           </small>
           {place && (
             <>
+              {frankfurt && (
+                <>
+                  <h2>Frankfurt · Direktlinks</h2>
+                  <small>
+                    Öffnet externe Programme ohne automatischen Import.
+                  </small>
+                  <div className="flex flex-wrap gap-2">
+                    {portals.map(([name, url]) => (
+                      <a
+                        key={url}
+                        href={url}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="btn"
+                      >
+                        {name} ↗
+                      </a>
+                    ))}
+                  </div>
+                  <h2 className="mt-4">Clubs & Spielstätten</h2>
+                  <small>
+                    Automatisch aus den Programmen von Batschkapp, ZOOM und
+                    Gibson. Je nach Kalender ist nur ein Teil der Termine
+                    verfügbar.
+                  </small>
+                  {clubs.map((v) => {
+                    const rows = direct.filter((a) => a.venue === v);
+                    const off = hidden.includes(v);
+                    return (
+                      <div
+                        key={v}
+                        className="flex gap-2 justify-between items-center"
+                      >
+                        <div>
+                          <b>{v}</b>
+                          <br />
+                          <small>
+                            {rows.length} Termine ·{" "}
+                            {rows[0].source === "batsch"
+                              ? "Batschkapp"
+                              : rows[0].source === "zoom"
+                                ? "ZOOM"
+                                : "Gibson"}
+                          </small>
+                        </div>
+                        <button
+                          aria-pressed={!off}
+                          onClick={() => {
+                            const next = off
+                              ? hidden.filter((x) => x !== v)
+                              : [...hidden, v];
+                            hide(next);
+                            localStorage.hiddenVenues = JSON.stringify(next);
+                            setVenue("");
+                          }}
+                        >
+                          {off ? "+ Hinzufügen" : "Entfernen"}
+                        </button>
+                      </div>
+                    );
+                  })}
+                </>
+              )}
               <h2>KI-Quellensuche</h2>
               <small>
                 {place.split("|")[0]} · {rad} km · {candidates.length} Quellen

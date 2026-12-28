@@ -42,6 +42,11 @@ def genre(s):
 
 def parse(src, r):
     k = src["kind"]
+    if k in ("batsch", "gibson"):
+        from venues import frankfurt
+
+        yield from frankfurt(src, BeautifulSoup(r.text, "html.parser"), TZ, genre, txt)
+        return
     if k == "zoom" or k.startswith("city"):
         from discovery import parse_calendar
 
@@ -182,7 +187,7 @@ def fetch(s):
                     id=digest(s["kind"] + e.pop("ref")),
                     source=s["kind"],
                     venue=e.get("venue", s["name"]),
-                    address=s["address"],
+                    address=e.get("address", s["address"]),
                     geo=s.get("geo"),
                 )
                 if valid(e):

@@ -36,5 +36,17 @@
     "url": "https://api.openligadb.de/getmatchdata/bl1/{season}",
     "address": "Berlin",
     "team": 80
+  },
+  {
+    "kind": "batsch",
+    "url": "https://www.batschkapp.de/",
+    "name": "Batschkapp",
+    "address": "Frankfurt"
+  },
+  {
+    "kind": "gibson",
+    "url": "https://gibson-club.de/events/",
+    "name": "Gibson Club",
+    "address": "Zeil 85, Frankfurt"
   }
 ]
