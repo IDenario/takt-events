@@ -68,8 +68,8 @@
   },
   {
    "title": "Van Urst x Fevering & Co (cover set!) + Third Lung (weirdo mutant punk) + Big Gainer (synth-punk) live",
-   "start": "2026-12-31T20:00:00+01:00",
-   "doors": true,
+   "start": "2026-12-31T21:00:00+01:00",
+   "doors": false,
    "genre": "Punk",
    "tags": "Musik",
    "url": "https://www.schokoladen-mitte.de/#e20261231",
@@ -85,7 +85,8 @@
     52.5294,
     13.3978
    ],
-   "hash": "958446ef3a942d72bb4d",
+   "hash": "26c1317284dd465ca229",
+   "changed": "2026-12-28T07:41:36.820425+01:00",
    "ai": {}
   },
   {
@@ -1908,7 +1909,10 @@
     52.4958,
     13.388
    ],
-   "hash": "daa72621d5b52cf07c1e"
+   "hash": "daa72621d5b52cf07c1e",
+   "ai": {
+    "genre": "Punk"
+   }
   },
   {
    "title": "1. FC Union Berlin – SV Werder Bremen",
@@ -1942,7 +1946,8 @@
     52.4958,
     13.388
    ],
-   "hash": "c7bfaff2ad2b0ca48eed"
+   "hash": "c7bfaff2ad2b0ca48eed",
+   "ai": {}
   },
   {
    "title": "ROBINSON KHOURY - MŸA",
@@ -1963,7 +1968,10 @@
     52.4958,
     13.388
    ],
-   "hash": "0635882fc67ec5b6784d"
+   "hash": "0635882fc67ec5b6784d",
+   "ai": {
+    "lineup": "Robinson Khoury - MŸA (ACT Music /FR/LB)"
+   }
   },
   {
    "title": "JEMBAA GROOVE",
@@ -1984,7 +1992,10 @@
     52.4958,
     13.388
    ],
-   "hash": "6e854b4dcdf3ac8bbdda"
+   "hash": "6e854b4dcdf3ac8bbdda",
+   "ai": {
+    "lineup": "Jembaa Groove (agogo records/D/GH)"
+   }
   },
   {
    "title": "1. FC Union Berlin – Borussia Mönchengladbach",
@@ -2018,7 +2029,8 @@
     52.4958,
     13.388
    ],
-   "hash": "79d6d08c4324bcc6b98c"
+   "hash": "79d6d08c4324bcc6b98c",
+   "ai": {}
   },
   {
    "title": "BON ENTENDEUR",
@@ -2039,7 +2051,8 @@
     52.4958,
     13.388
    ],
-   "hash": "f79a42da74e9461de40a"
+   "hash": "f79a42da74e9461de40a",
+   "ai": {}
   },
   {
    "title": "Landstreicher presents: MANSUR BROWN",
@@ -2060,7 +2073,8 @@
     52.4958,
     13.388
    ],
-   "hash": "d2690df9e5ee2ef89fcf"
+   "hash": "d2690df9e5ee2ef89fcf",
+   "ai": {}
   },
   {
    "title": "DAINE",
@@ -2081,7 +2095,8 @@
     52.4958,
     13.388
    ],
-   "hash": "06376c879d8a66646d3e"
+   "hash": "06376c879d8a66646d3e",
+   "ai": {}
   },
   {
    "title": "BIA SOULL",
@@ -2102,7 +2117,10 @@
     52.4958,
     13.388
    ],
-   "hash": "c4e82b43c7158a768f44"
+   "hash": "c4e82b43c7158a768f44",
+   "ai": {
+    "lineup": "Bia Soull (Warner Music Brasil/BR)"
+   }
   },
   {
    "title": "Semmel Concerts presents: MARC SCIBILIA",
@@ -2123,7 +2141,8 @@
     52.4958,
     13.388
    ],
-   "hash": "0a870ea8da07372fb15d"
+   "hash": "0a870ea8da07372fb15d",
+   "ai": {}
   },
   {
    "title": "NSQK",
@@ -2144,7 +2163,8 @@
     52.4958,
     13.388
    ],
-   "hash": "b71c2dbb93d1e5d16b6d"
+   "hash": "b71c2dbb93d1e5d16b6d",
+   "ai": {}
   },
   {
    "title": "LYCHEE LASSI",
@@ -2165,7 +2185,8 @@
     52.4958,
     13.388
    ],
-   "hash": "d1122f2fa6cf905ff4ef"
+   "hash": "d1122f2fa6cf905ff4ef",
+   "ai": {}
   },
   {
    "title": "Hollywood Tramp: SLAYYYTER AFTER SHOW PARTY",
@@ -2186,7 +2207,8 @@
     52.4958,
     13.388
    ],
-   "hash": "a180f734b3ff668ea28d"
+   "hash": "a180f734b3ff668ea28d",
+   "ai": {}
   },
   {
    "title": "ISEO & DODOSOUND – Many Cities Tour 2027",
@@ -2207,7 +2229,8 @@
     52.4958,
     13.388
    ],
-   "hash": "da1fba2b07180b3fe80f"
+   "hash": "da1fba2b07180b3fe80f",
+   "ai": {}
   },
   {
    "title": "CONIC ROSE",
@@ -2228,7 +2251,8 @@
     52.4958,
     13.388
    ],
-   "hash": "d1d0cf5bbd4c166f88a7"
+   "hash": "d1d0cf5bbd4c166f88a7",
+   "ai": {}
   },
   {
    "title": "Trinity presents: DUB FX",
@@ -2249,10 +2273,11 @@
     52.4958,
     13.388
    ],
-   "hash": "d429c9281735509843f6"
+   "hash": "d429c9281735509843f6",
+   "ai": {}
   }
  ],
  "failed": [],
  "credit": "Sport: OpenLigaDB (www.openligadb.de), ODbL 1.0",
- "updated": "2026-12-28T07:38:55.489126+01:00"
+ "updated": "2026-12-28T07:41:36.820425+01:00"
 }
