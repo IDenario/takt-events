@@ -15,7 +15,7 @@ try {
   p.on("pageerror", console.error);
   const base = process.argv[2] || "https://idenario.github.io/takt-events/";
   await p.goto(base);
-  await p.evaluate(()=>{localStorage.place="";localStorage.range=""}); await p.reload();
+  await p.evaluate(()=>{localStorage.allPlaces="yes";localStorage.place="";localStorage.range=""}); await p.reload();
   await p.waitForSelector("article");
   const cards = p.locator("article");
   const click = (name) =>

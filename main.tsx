@@ -1,6 +1,8 @@
 import React, { useState as state, useEffect, useRef } from "react";
 import { createRoot } from "react-dom/client";
 import {
+  Settings,
+  Sparkles,
   Moon,
   Sun,
   Heart,
@@ -228,13 +230,16 @@ import placesText from "./places.txt?raw";
 const places = (placesText as string).split("\n");
 function App() {
   const [place, selectPlace] = state(
-      localStorage.place ?? "Frankfurt am Main · 60311|50.1112|8.6831",
+      (localStorage.place || (localStorage.allPlaces ? "" : undefined)) ??
+        "Frankfurt am Main · 60311|50.1112|8.6831",
     ),
     [editing, edit] = state(false),
     [term, enter] = state("");
   const point = (row: string): Point | undefined =>
     row ? [+row.split("|")[1], +row.split("|")[2]] : undefined;
   function choose(row: string) {
+    reset();
+    localStorage.allPlaces = row ? "" : "yes";
     selectPlace(row);
     localStorage.place = row;
     loc(point(row));
@@ -339,7 +344,22 @@ function App() {
     if (!pos || !a.geo) return Infinity;
     return Math.hypot((pos[0] - a.geo[0]) * 111.2, (pos[1] - a.geo[1]) * 67.7);
   }
-  const chosen = items.filter(
+  const city = place
+    ? place.split(" · ")[0]
+    : pos && rad
+      ? "deiner Nähe"
+      : "allen Städten";
+  useEffect(() => {
+    document.title =
+      "Takt – " +
+      ["Events", "Kalender", "Karte", "Favoriten"][mode] +
+      " in " +
+      city;
+  }, [city, mode]);
+  const local = items.filter(
+    (a) => !rad || (a.channel ? near(a) : distance(a) <= +rad),
+  );
+  const chosen = local.filter(
     (a) =>
       (!slot || slot === period(a)) &&
       matches(a, dj) &&
@@ -347,7 +367,6 @@ function App() {
       (!genre || genre === type(a)) &&
       (!venue || a.venue === venue) &&
       (!price || (a.price != null && a.price <= +price)) &&
-      (!rad || (a.channel ? near(a) : distance(a) <= +rad)) &&
       [a.title, a.venue, a.info, a.tags, type(a), a.address]
         .join(" ")
         .toLowerCase()
@@ -395,33 +414,40 @@ function App() {
         <div className="flex items-center gap-2 text-3xl tracking-tighter font-black">
           <AudioLines className="active rounded-xl p-1" size={38} />
           takt
-          <button
-            aria-label="Einstellungen"
-            className="text-sm tracking-normal font-normal max-w-48"
-            onClick={() => edit(!editing)}
-          >
-            <span>
-              <small>Einstellungen</small>
-              <br />
-              {place ? place.split("|")[0] : pos ? "GPS" : "Standort"}
-            </span>
+        </div>
+        <div className="flex gap-2">
+          <button aria-expanded={editing} onClick={() => edit(!editing)}>
+            <Settings size={19} />
+            Einstellungen
+          </button>
+          <button aria-label="Farbschema" onClick={() => theme(!light)}>
+            {light ? <Moon /> : <Sun />}
           </button>
         </div>
-        <button aria-label="Farbschema" onClick={() => theme(!light)}>
-          {light ? <Moon /> : <Sun />}
-        </button>
       </header>
+      <button
+        className="active w-full mt-4"
+        aria-expanded={editing}
+        onClick={() => edit(!editing)}
+      >
+        <Sparkles size={20} />
+        {editing ? "Quellensuche schließen" : "KI-Quellensuche öffnen"}
+      </button>
+      <div className="flex items-center justify-center gap-1 mt-2 text-sm">
+        <MapPin size={15} />
+        {place ? place.split("|")[0] : pos && rad ? "GPS" : "Alle Städte"}
+        {place ? " · " + candidates.length + " Quellen" : ""}
+      </div>
       {editing && (
         <section className="p-4 mt-4 grid gap-2">
           <div className="flex justify-between items-center">
-            <b>Einstellungen</b>
+            <b>Stadt & Quellen</b>
             <button onClick={() => edit(false)}>Fertig</button>
           </div>
           <label>
             Stadt oder PLZ in Deutschland
             <input
-              autoFocus
-              placeholder="z. B. Frankfurt oder 60311"
+              placeholder="Stadt oder Postleitzahl"
               value={term}
               onChange={(v) => enter(v.target.value)}
             />
@@ -514,15 +540,9 @@ function App() {
           </select>
         </label>
       )}
-      <h1 className="text-[clamp(36px,7vw,64px)] leading-none my-7 font-black tracking-[-.06em]">
-        {
-          [
-            "Was geht heute & bald?",
-            "Dein Kalender",
-            "Veranstaltungsorte",
-            "Deine Favoriten",
-          ][mode]
-        }
+      <h1 className="break-words text-[clamp(34px,7vw,64px)] leading-none my-7 font-black tracking-[-.06em]">
+        {["Events", "Kalender", "Veranstaltungsorte", "Favoriten"][mode]}
+        {" in " + city}
       </h1>
       <div className="flex gap-2 mb-3">
         <div className="grow relative min-w-0">
@@ -547,7 +567,7 @@ function App() {
         <label className="col-span-2">
           DJ-Suche · KI-Line-ups und Programm
           <input
-            placeholder="DJ-Name, z. B. Mala"
+            placeholder="DJ-Name eingeben"
             value={dj}
             onChange={(v) => searchDJ(v.target.value)}
           />
@@ -584,7 +604,7 @@ function App() {
             Genre
             <select value={genre} onChange={(v) => setGenre(v.target.value)}>
               <option value="">Alle</option>
-              {[...new Set(items.map(type))].sort().map((g) => (
+              {[...new Set(local.map(type))].sort().map((g) => (
                 <option key={g}>{g}</option>
               ))}
             </select>
@@ -593,7 +613,7 @@ function App() {
             Ort
             <select value={venue} onChange={(v) => setVenue(v.target.value)}>
               <option value="">Alle</option>
-              {[...new Set(items.map((a) => a.venue))].map((g) => (
+              {[...new Set(local.map((a) => a.venue))].map((g) => (
                 <option key={g}>{g}</option>
               ))}
             </select>

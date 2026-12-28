@@ -25,6 +25,12 @@ self.onfetch = (e) => {
   e.respondWith(
     caches.open(version).then(async (c) => {
       const hit = await c.match(e.request, { ignoreSearch: true });
+      if (e.request.mode === "navigate") {
+        try {
+          const page = await fetch(e.request, { cache: "no-cache" });
+          if (page.ok) return page;
+        } catch {}
+      }
       if (e.request.url.includes("/events.json")) {
         try {
           const r = await fetch(e.request, { cache: "no-store" });
