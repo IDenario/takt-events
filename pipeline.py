@@ -103,7 +103,7 @@ def parse(src, r):
             )
             raw = txt(a) + " " + txt(x)[:300]
         show = re.search(
-            r"(?:show|starts?|beginn)\s*:?\s*(\d{1,2})(?:[.:h](\d\d))?", line, re.I
+            r"(?:show|starts?|beginn|concert)\s*:?\s*(\d{1,2})(?:[.:h](\d\d))?", line, re.I
         )
         h = show or re.search(r"(\d{1,2})(?:[.:](\d\d)|h\b)", line)
         if not h or int(h[1]) > 23:
@@ -230,7 +230,7 @@ def run():
                     pending.append((e, raw))
                 fresh[e["id"]] = e
         except Exception as ex:
-            print("::warning::", s["name"], ex)
+            print("Source unavailable", s["name"], ex)
             failed.append(s["kind"])
     if not fresh:
         raise RuntimeError("No valid feeds")

@@ -242,6 +242,7 @@ function App() {
     e = items.find((a) => a.id === id);
   useEffect(() => {
     if (e) dialog.current?.showModal();
+    else dialog.current?.close();
   }, [e]);
   function love(a: Item) {
     const next = fav.includes(a.id)

@@ -140,3 +140,17 @@ dialog .active {
 a:not(.btn) {
   text-decoration: underline;
 }
+input[type="search"] {
+  padding-left: 42px;
+}
+article > button:first-child {
+  height: 100%;
+  display: flex;
+  align-items: stretch;
+  justify-content: flex-start;
+  flex-direction: column;
+  gap: 0;
+}
+.art {
+  flex-shrink: 0;
+}

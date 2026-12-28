@@ -21,3 +21,37 @@ class Tests(unittest.TestCase):
         )
         e = next(parse(dict(kind="schoko", url="https://example.com/"), r))
         self.assertTrue(e["cancelled"] and "20:00" in e["start"])
+
+    def test_doors_not_date(self):
+        r = httpx.Response(
+            200,
+            text='<div class="gig"><div class="date">Sa. 02.01.2027 Doors: 23.00</div><div class="title"><h2><a href="/abc">Live</a></h2></div></div>',
+        )
+        event = next(parse(dict(kind="gretchen", url="https://example.com/"), r))
+        self.assertTrue(event["doors"])
+        self.assertEqual(event["start"], "2027-01-02T23:00:00+01:00")
+
+    def test_outage_retains_data(self):
+        from unittest.mock import patch
+
+        before = file.read_bytes()
+        with patch("pipeline.fetch", side_effect=ValueError("simulated outage")):
+            with self.assertRaises(RuntimeError):
+                run()
+        self.assertEqual(before, file.read_bytes())
+
+    def test_archive_and_update(self):
+        import tempfile, contextlib
+        from unittest.mock import patch
+
+        row = json.loads(file.read_text())["events"][0]
+        old = dict(row, id="expired", start="2020-01-01T22:00:00+01:00")
+        with tempfile.TemporaryDirectory() as tmp, contextlib.chdir(tmp):
+            file.parent.mkdir()
+            file.write_text(json.dumps(dict(events=[row, old])))
+            Path("sources.json").write_text('[{"name":"test","kind":"schoko"}]')
+            new = dict(row, title="New title", start="2099-01-01T22:00:00+01:00")
+            with patch("pipeline.fetch", return_value=[new]):
+                run()
+            self.assertIn("expired", json.loads(Path("archive.json").read_text()))
+            self.assertIn("changed", json.loads(file.read_text())["events"][0])

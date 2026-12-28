@@ -1,0 +1,27 @@
+# Takt · Berlin
+
+[App](https://idenario.github.io/takt-events/) · [Daten](https://idenario.github.io/takt-events/events.json) · [Betriebsprotokoll](https://github.com/IDenario/takt-events/actions/workflows/hourly.yml)
+
+In Chrome über das Menü zum Startbildschirm hinzufügen. Nach dem ersten vollständigen Laden bleiben App und letzter Feed offline verfügbar. Favoriten und Farbschema bleiben auf dem Gerät. Der optionale Umkreis nutzt die Position lokal und näherungsweise für Berlin. Die Karte zeigt Bezirksgrenzen und nur bekannte Standorte. Keine externen Kartenkacheln. Bei unbekanntem Preis oder Standort schließt der jeweilige Filter den Eintrag aus.
+
+## Betrieb
+
+GitHub Actions läuft auf main bei Push, manuell und stündlich zur Minute 17 UTC. GitHub kann Läufe verzögern oder auslassen und Zeitpläne nach 60 Tagen Inaktivität deaktivieren. [Zeitplan und Einschränkungen](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule). Das Feld updated kennzeichnet die letzte Datenänderung. Bei unveränderten Daten entfällt das stündliche Deployment. Bei Bedarf unter Actions → Events → Run workflow neu veröffentlichen.
+
+HTTPX und BeautifulSoup lesen [Schokoladen](https://www.schokoladen-mitte.de/), [Gretchen](https://www.gretchen-club.de/) sowie [OpenLigaDB](https://www.openligadb.de/). Quellen und Koordinaten stehen in sources.json. Neue Formate in parse() mit eigenem kind und stabiler ref ergänzen und mit HTML- oder JSON-Fixtures testen. Die Bundesliga-Saison wechselt im Juli. Spielansetzungen sind vorläufig. Keine Gewähr für Vollständigkeit, kurzfristige Änderungen oder Ticketverfügbarkeit.
+
+events enthält id, start (ISO mit Berliner Offset), title, venue, genre, url und optionale Angaben wie ticket, price in EUR und geo als [Breite, Länge]. doors kennzeichnet Einlass. Titel, Ort und Beginn bestimmen Dubletten. Fehlende Termine werden als unbestätigt markiert, explizite Absagen als cancelled. Bei wechselnden Quell-IDs kann eine Verschiebung als neuer Termin erscheinen. Ohne Endzeiten gilt ein Archivfenster von sechs Stunden nach Beginn. archive.json hält bis zu 3000 Einträge.
+
+Drei Abrufversuche, Validierung und atomischer Dateiaustausch schützen den Feed. Bei Teilausfall bleiben alte Termine erhalten, failed nennt betroffene Quellen. Bei Totalausfall oder ungültigem Build bleibt die letzte Pages-Version online. Git versioniert Daten und Code. Kein externer Datenbankdienst.
+
+## KI und Kosten
+
+[Gemini](https://ai.google.dev/gemini-api/docs/rate-limits), [Groq](https://console.groq.com/docs/rate-limits) und [OpenRouter](https://openrouter.ai/docs/api/reference/limits) haben modell- oder kontobezogene Limits. Für dieses Projekt ist lokale Inferenz ohne API-Abrechnung entscheidend. GitHub lädt bei Bedarf [multilingual MiniLM](https://huggingface.co/Xenova/paraphrase-multilingual-MiniLM-L12-v2) in festgelegter Revision. ONNX vergleicht Texte mit Genres und wählt vorhandene Auszüge für Beschreibung und Line-up. Keine generierten Fakten. KI-Zuordnungen können irren. Maximal 80 neue oder geänderte Texte pro Lauf, Hash-Cache im Feed, bei Ausfällen regelbasierte Verarbeitung.
+
+Nur [öffentliche Standard-Runner](https://docs.github.com/en/billing/concepts/product-billing/github-actions), 12 Minuten Timeout, keine kostenpflichtigen APIs, keine externen Secrets. GitHub stellt GITHUB_TOKEN und Pages-OIDC kurzzeitig bereit. Private Repos werden übersprungen. [Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) erlaubt 1 GB Website und hat ein weiches Bandbreitenlimit von 100 GB pro Monat. Build unter 5 MiB, Pages-Artefakt einen Tag aufbewahrt. Kein automatischer Wechsel zu kostenpflichtigen Tarifen. Providerlimits und Verfügbarkeit können sich ändern.
+
+## Entwicklung
+
+Python 3.12 und Node 24. In einer virtuellen Umgebung pip install -r requirements.txt, python pipeline.py und python -m unittest ausführen. Für lokale KI siehe Abhängigkeiten im Workflow und LOCAL_AI=1. npm ci und npm run dev starten die Oberfläche. npm run build prüft TypeScript und erstellt dist samt Service Worker. npm test prüft die veröffentlichte App mit Playwright und Chromium (CHROME setzt den Pfad). Der Test simuliert den Standort, prüft die Zwischenablage und sendet keine Nachrichten.
+
+Sportdaten und daraus abgeleitete Spielplandaten von [OpenLigaDB](https://www.openligadb.de), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Vereinfachte Bezirksgrenzen nach [Berliner Morgenpost / m-hoerz / Amt für Statistik Berlin-Brandenburg](https://github.com/funkeinteraktiv/Berlin-Geodaten), CC BY. Veranstaltungsquellen sind pro Termin verlinkt.
