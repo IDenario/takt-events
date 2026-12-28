@@ -42,6 +42,10 @@ def genre(s):
 
 def parse(src, r):
     k = src["kind"]
+    if k == "mtw":
+        from venues import mtw
+        yield from mtw(src, BeautifulSoup(r.text, "html.parser"), now, txt)
+        return
     if k in ("batsch", "gibson"):
         from venues import frankfurt
 

@@ -60,5 +60,11 @@
     "url": "https://gibson-club.de/events/",
     "name": "Gibson Club",
     "address": "Zeil 85, Frankfurt"
+  },
+  {
+    "kind": "mtw",
+    "name": "MTW",
+    "url": "https://mtwclub.de/",
+    "address": "Nordring 131, Offenbach am Main"
   }
 ]

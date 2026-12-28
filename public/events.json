@@ -16652,6 +16652,28 @@
    }
   },
   {
+   "title": "WE ARE ONE x MTW – NYE",
+   "start": "2026-12-31T23:59:00+01:00",
+   "dateOnly": true,
+   "doors": false,
+   "url": "https://www.mtwclub.de/we-are-one-x-mtw-nye/",
+   "origin": "https://mtwclub.de/",
+   "ticket": "https://shop.weeztix.com/c0ca6d25-60f2-11ed-aa54-6a57c78572ab/tickets?shop_code=urq3zmyg&event=92ec2457-884f-4f1b-8651-da84603183e0",
+   "center": [
+    50.116,
+    8.74
+   ],
+   "genre": "Club",
+   "tags": "Club",
+   "info": "",
+   "cancelled": false,
+   "id": "ea5e2f5930bc16f1a674",
+   "source": "mtw",
+   "venue": "MTW",
+   "address": "Nordring 131, Offenbach am Main",
+   "geo": null
+  },
+  {
    "title": "\"Feuer & Flamme\" in Scharbeutz",
    "start": "2027-01-01T11:00:00+01:00",
    "venue": "Seebrücke, Scharbeutz",
@@ -27245,6 +27267,28 @@
     "rank": 0.531,
     "genre": "Pop"
    }
+  },
+  {
+   "title": "MTW La Boum",
+   "start": "2027-02-26T22:00:00+01:00",
+   "dateOnly": false,
+   "doors": false,
+   "url": "https://www.mtwclub.de/mtw-la-boum/",
+   "origin": "https://mtwclub.de/",
+   "ticket": null,
+   "center": [
+    50.116,
+    8.74
+   ],
+   "genre": "Club",
+   "tags": "Club",
+   "info": "",
+   "cancelled": false,
+   "id": "066fdc3ec53a6dc36e54",
+   "source": "mtw",
+   "venue": "MTW",
+   "address": "Nordring 131, Offenbach am Main",
+   "geo": null
   },
   {
    "title": "FRÜHTANZPARTY",

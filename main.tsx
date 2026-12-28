@@ -41,6 +41,7 @@ type Item = {
   url: string;
   cancelled?: boolean;
   doors?: boolean;
+  dateOnly?: boolean;
   changed?: string;
   unconfirmed?: boolean;
   ai?: { rank?: number; genre?: string; description?: string; lineup?: string };
@@ -76,7 +77,7 @@ const status = (e: Item) =>
       : e.changed
         ? "Geändert"
         : "";
-const time = (e: Item) => (e.doors ? "Einlass " : "") + e.start.slice(11, 16);
+const time = (e: Item) => e.dateOnly ? "Uhrzeit offen" : (e.doors ? "Einlass " : "") + e.start.slice(11, 16);
 const colors = [
   "#c0abff",
   "#ff9976",

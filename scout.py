@@ -252,7 +252,7 @@ def details(e):
     return " ".join(dict.fromkeys(parts))[:1000]
 
 
-def external(url):
+def external(url, redirects=3):
     """Fetch one public HTTPS page, pinning the checked IPv4 address. No redirects."""
     import ipaddress, socket, subprocess
 
@@ -274,6 +274,7 @@ def external(url):
             "*",
             "-fs",
             "--compressed",
+            "-w", "\n%{redirect_url}",
             "--proto",
             "=https",
             "--max-filesize",
@@ -291,7 +292,13 @@ def external(url):
         timeout=8,
         check=True,
     )
-    return BeautifulSoup(data.stdout, "html.parser")
+    body, _, target = data.stdout.rpartition(b"\n")
+    if target:
+        dest = target.decode()
+        if redirects <= 0 or urlsplit(dest).netloc.removeprefix("www.") != p.netloc.removeprefix("www."):
+            raise ValueError("Unexpected calendar redirect")
+        return external(dest, redirects - 1)
+    return BeautifulSoup(body, "html.parser")
 
 
 def schema_events(src, tz, genre):
@@ -332,9 +339,9 @@ def schema_events(src, tz, genre):
                 if not start.tzinfo:
                     start = start.replace(tzinfo=tz)
                 link = urljoin(root, str(x.get("url") or root))
-                if urlsplit(link).netloc != urlsplit(
+                if urlsplit(link).netloc.removeprefix("www.") != urlsplit(
                     root
-                ).netloc or not link.startswith("https://"):
+                ).netloc.removeprefix("www.") or not link.startswith("https://"):
                     continue
                 artists = x.get("performer", [])
                 if not isinstance(artists, list):
@@ -377,13 +384,13 @@ def schema_events(src, tz, genre):
             urljoin(root, a["href"])
             for a in soup.select("a[href]")
             if re.fullmatch(
-                "programm|events|konzerte|kalender|veranstaltungen", text(a), re.I
+                "programm|events?|konzerte|kalender|veranstaltungen|eventkalender|spielplan|termine|partys|upcoming events", text(a), re.I
             )
         ]
         links = [
             l
             for l in links
-            if urlsplit(l).netloc == urlsplit(root).netloc and l != root
+            if urlsplit(l).netloc.removeprefix("www.") == urlsplit(root).netloc.removeprefix("www.") and l != root
         ]
         if not links:
             break
