@@ -13463,15 +13463,15 @@
     8.75173
    ],
    "hash": "56f976dc4710597053da",
+   "ai": {
+    "description": "Auf der Bühne versprühen sie eine wahnsinnige Energie und sorgen für Begeisterungsstürme bei ihren Zuschauern, unabhängig von Alter und Musikgeschmack."
+   },
    "changed": "2026-12-28T07:55:12.373160+01:00",
    "listen": {
     "Spotify": "https://open.spotify.com/artist/1RAjZTPuQx4WC0R9rqBp5Z",
     "YouTube": "https://www.youtube.com/watch?v=EPB7uM1bqio"
    },
-   "checked": true,
-   "ai": {
-    "description": "Auf der Bühne versprühen sie eine wahnsinnige Energie und sorgen für Begeisterungsstürme bei ihren Zuschauern, unabhängig von Alter und Musikgeschmack."
-   }
+   "checked": true
   },
   {
    "title": "Grand Classic Ballet - Der Nussknacker",
@@ -16219,10 +16219,10 @@
     8.75173
    ],
    "hash": "e47baf1bf2fa4e1d9be6",
+   "ai": {},
    "changed": "2026-12-28T07:55:12.373160+01:00",
    "listen": {},
-   "checked": true,
-   "ai": {}
+   "checked": true
   },
   {
    "title": "Hippie New Year",
@@ -16311,7 +16311,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "09d8a085142d64cec8ce",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Frankfurt feiert Silvester dort, wo Legenden entstehen!"
+   }
   },
   {
    "title": "2000er Silvester Party",
@@ -16331,7 +16335,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "2f7467307967f19436c5",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Mitten in Frankfurt feiern wir gemeinsam ins neue Jahr – laut, wild und mit den Songs, die einfach jeder kennt."
+   }
   },
   {
    "title": "GIBSON Silvester Party – New Year. Bad Decisions.",
@@ -17387,7 +17395,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "05f9282fb4bacd75530b",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Eine charmante Verbeugung vor den Heldinnen des Alltags in vielen bezaubernden Geschichten über Mütter, Töchter, Großmütter und Schwiegermütter!"
+   }
   },
   {
    "title": "Karaoke Night w/ KJ Der Käpt'n",
@@ -18696,7 +18708,12 @@
    "source": "batsch",
    "geo": null,
    "hash": "e54fb5c01fd1d958d5f1",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "BAROCK steht seit Jahren für eine kompromisslose Classic-Rock-Show mit hoher Intensität, kraftvollem Sound und jener Direktheit, für die AC/DC weltweit bekannt geworden sind.",
+    "genre": "Rock"
+   }
   },
   {
    "title": "ABBA GOLD – THE CONCERT SHOW",
@@ -18809,13 +18826,14 @@
     8.75173
    ],
    "hash": "b1ff4ca75991ac658da9",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Your party with Power Pop by Zara, Gracie, Taylor, Sabrina and more!",
     "genre": "Pop"
-   }
+   },
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {},
+   "checked": true,
+   "ticket": "https://www.eventbrite.de/e/pop-girly-night-zoom-frankfurt-tickets-2003661737193"
   },
   {
    "title": "ALL STAR NIGHT",
@@ -19052,13 +19070,13 @@
     8.75173
    ],
    "hash": "82c22357cffe490db4d5",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Mit einer brandneuen Setlist, liebevoll arrangierten Songs und der einzigartigen Kombination aus Klavier, Violine und Gesang erwartet dich ein Abend voller Emotion, Nostalgie und Atmosphäre.",
     "genre": "Klassik"
-   }
+   },
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {},
+   "checked": true
   },
   {
    "title": "wXw WE LOVE WRESTLING 81",
@@ -19078,7 +19096,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "3e0ec8457093ce076407",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "*Card subject to change - Ankündigungen können sich ändern!"
+   }
   },
   {
    "title": "Possehl-Musikpreis-Konzert 2027",
@@ -19315,6 +19337,24 @@
    }
   },
   {
+   "id": "eb2007554167557",
+   "source": "eventbrite",
+   "title": "AFROCROWD CLUB SESSION",
+   "start": "2027-01-09T22:00:00+01:00",
+   "venue": "Fortuna Irgendwo",
+   "address": "Frankfurt am Main",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "genre": "Weitere",
+   "info": "Aus dem Suchindex · Termin beim Veranstalter prüfen",
+   "url": "https://www.eventbrite.de/e/afrocrowd-club-session-tickets-2007554167557",
+   "ticket": "https://www.eventbrite.de/e/afrocrowd-club-session-tickets-2007554167557",
+   "tags": "Eventbrite",
+   "hash": "2cf27d921d3bcce41f39"
+  },
+  {
    "title": "DJ DAG",
    "start": "2027-01-09T23:00:00+01:00",
    "venue": "Nachtleben",
@@ -19332,7 +19372,12 @@
    "source": "batsch",
    "geo": null,
    "hash": "d1acb1fcd9fa4825ba86",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "DJ DAG – The Legend from OMEN and DORIAN GRAY live!",
+    "genre": "Techno"
+   }
   },
   {
    "title": "OHRWÜRMER PARTY",
@@ -19352,7 +19397,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "7272e66751e2051ba2f1",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "wird die Batschkapp Frankfurt zur Zeitmaschine 🚀 Wir feiern die besten Hits der 80er, 90er & 00er – alle Genres, keine Gnade für Stimmbänder und Tanzflächen!"
+   }
   },
   {
    "title": "GIBSON LOVES SATURDAYS",
@@ -19511,12 +19560,12 @@
     8.75173
    ],
    "hash": "a68ee7fd2ce0bb28af44",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "A self-driving car has killed a person – and someone has to be held accountable."
-   }
+   },
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {},
+   "checked": true
   },
   {
    "title": "Musizierstunde Viola",
@@ -19838,7 +19887,12 @@
    "source": "batsch",
    "geo": null,
    "hash": "1902cb3d076c4529633e",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Geburtstag von Udo Dirkschneider, 40 Jahre U.D.O.",
+    "genre": "Metal"
+   }
   },
   {
    "title": "Musik für Violine",
@@ -19928,7 +19982,12 @@
    "source": "batsch",
    "geo": null,
    "hash": "d6617c2cedd53edbabdd",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Seit 2015 zieht die Band aus dem Schwarzwald ihr eigenes Ding durch und hat dabei einen Sound entwickelt, der druckvollen Alternative Rock mit elektronischer Tiefe, cineastischer Weite und rohem Gefühl verbindet.",
+    "genre": "Rock"
+   }
   },
   {
    "title": "Musik für Klavier",
@@ -20008,7 +20067,12 @@
    "source": "batsch",
    "geo": null,
    "hash": "dbc7786774094db8e6b3",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Die 2001 in Waterford, Michigan, gegründete Band The Black Dahlia Murder zählt zu den von Kritikern am meisten gefeierten und beständigsten Vertretern des amerikanischen Extreme Metal.",
+    "genre": "Metal"
+   }
   },
   {
    "title": "Falco meets Amadeus",
@@ -20258,12 +20322,13 @@
     8.75173
    ],
    "hash": "6466cf0d19728e12ce4c",
+   "ai": {
+    "description": "Eine Nacht voller Hitze, Glanz und Glitzer – zwischen reggaetongetränkten Hüften und trapgetriebenen Herzen."
+   },
    "changed": "2026-12-28T07:55:12.373160+01:00",
    "listen": {},
    "checked": true,
-   "ai": {
-    "description": "Eine Nacht voller Hitze, Glanz und Glitzer – zwischen reggaetongetränkten Hüften und trapgetriebenen Herzen."
-   }
+   "ticket": "https://www.eventbrite.de/e/wepa-bunny-zoom-frankfurt-tickets-2003193990149"
   },
   {
    "title": "MONDSCHEINBALL",
@@ -20283,7 +20348,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "b6122dbd93fe10438dd8",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "DJ Dead Stefan & DJ Evangel präsentieren einen düsteren Abend im Nachtleben Club Eine Party wie ihr sie aus den 90ern & frühen 2000ern in Erinnerung habt?"
+   }
   },
   {
    "title": "Boujee",
@@ -20434,10 +20503,10 @@
     8.75173
    ],
    "hash": "5bc6b0df7d9423d414b4",
+   "ai": {},
    "changed": "2026-12-28T07:55:12.373160+01:00",
    "listen": {},
-   "checked": true,
-   "ai": {}
+   "checked": true
   },
   {
    "title": "Ein Abend mit Angelika Milster - Jubiläumstournee",
@@ -20550,7 +20619,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "a169b1380573f1ac946c",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Settka's Tanzclub - Eine ausgelassen tanzfreudige Party."
+   }
   },
   {
    "title": "Ü40 Party",
@@ -20570,7 +20643,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "2f02c0f3a10ad9a00cb6",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Samstag, 16.01.2027 | Batschkapp Frankfurt | ab 21 Uhr Auch 2027 wird weitergefeiert!"
+   }
   },
   {
    "title": "OLDSCHOOL BEATS FEAT. PRODUCT G&B",
@@ -20590,14 +20667,14 @@
     8.75173
    ],
    "hash": "c8ce02292ae6b1a4a538",
+   "ai": {
+    "description": "Januar 2027, bringen wir den Sound der goldenen Ära zurück auf den Dancefloor im ZOOM Club Frankfurt."
+   },
    "changed": "2026-12-28T07:55:12.373160+01:00",
    "listen": {
     "YouTube": "https://www.youtube.com/watch?v=2BaGshH-3mM"
    },
-   "checked": true,
-   "ai": {
-    "description": "Januar 2027, bringen wir den Sound der goldenen Ära zurück auf den Dancefloor im ZOOM Club Frankfurt."
-   }
+   "checked": true
   },
   {
    "title": "Hüx",
@@ -20747,12 +20824,12 @@
     8.75173
    ],
    "hash": "9b8ecd952e29159e4478",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Am Sonntag, den 17.01.2027 gibt es viele neue und alte Schätze aus den Kellern, den Kleiderschränken oder die übriggebliebenen Geschenke von Weihnachten zu finden."
-   }
+   },
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {},
+   "checked": true
   },
   {
    "title": "Loriot",
@@ -21092,13 +21169,13 @@
     8.75173
    ],
    "hash": "9488fbe403172eba8e8f",
+   "ai": {},
    "changed": "2026-12-28T07:55:12.373160+01:00",
    "listen": {
     "Spotify": "https://open.spotify.com/artist/4MgKf1MjOXZipoP0Kbv4hi",
     "YouTube": "https://www.youtube.com/watch?v=h5nasHzbTEY"
    },
-   "checked": true,
-   "ai": {}
+   "checked": true
   },
   {
    "title": "Levin Liam",
@@ -21118,7 +21195,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "d705017378b3155e3637",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Levin Liam ist eine der markantesten Stimmen der deutschen Musikszene."
+   }
   },
   {
    "title": "Musik für Fagott",
@@ -21230,16 +21311,16 @@
     8.75173
    ],
    "hash": "91481f362bdea5e909bb",
+   "ai": {
+    "description": "1VERSE ist eine fünfköpfige, internationale K-Pop-Boygroup unter dem Label Singing Beetle, die am 18.",
+    "genre": "Pop"
+   },
    "changed": "2026-12-28T07:55:12.373160+01:00",
    "listen": {
     "Spotify": "https://open.spotify.com/artist/4F9V7425qp8GwTYw3Nq1xS",
     "YouTube": "https://www.youtube.com/watch?v=fs6SqNi0S6k"
    },
-   "checked": true,
-   "ai": {
-    "description": "1VERSE ist eine fünfköpfige, internationale K-Pop-Boygroup unter dem Label Singing Beetle, die am 18.",
-    "genre": "Pop"
-   }
+   "checked": true
   },
   {
    "title": "Catch Your Breath",
@@ -21259,7 +21340,12 @@
    "source": "batsch",
    "geo": null,
    "hash": "63a7953c7a13e3f67fe0",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Catch Your Breath ist eine frische, aufstrebende Hard-Rock-Formation aus Austin, Texas.",
+    "genre": "Rock"
+   }
   },
   {
    "title": "Stand-up Comedy cu Micutzu, Geo Adrian si George",
@@ -21394,13 +21480,14 @@
     8.75173
    ],
    "hash": "2f1f077fe4875f922f3c",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "💋🔥 Ein Abend voller Eskalation zu Songs von Mama Ikki und Artists mit dem selben vibe.",
     "genre": "Techno"
-   }
+   },
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {},
+   "checked": true,
+   "ticket": "https://www.eventbrite.de/e/ikkimel-party-zoom-frankfurt-tickets-2003290881955"
   },
   {
    "title": "The Dead Kennys Party",
@@ -21420,8 +21507,10 @@
    "source": "batsch",
    "geo": null,
    "hash": "1d8ef76fd81078a18f03",
+   "listen": {},
+   "checked": true,
    "ai": {
-    "lineup": "mit DJ Dead-Stefan & DJ Dead-Evangel"
+    "description": "Batcave, PostPunk, Minimal, 80s, GothRock, DeathRock und vieles mehr..."
    }
   },
   {
@@ -21535,7 +21624,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "e2a775a8b5febfe58ec7",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Whitechapel started writing for the new album at Householder’s studio in June of 2023, following the band’s headlining tour for The Valley."
+   }
   },
   {
    "title": "Frühtanzparty",
@@ -21555,8 +21648,10 @@
    "source": "batsch",
    "geo": null,
    "hash": "5657291be4d0356d5f59",
+   "listen": {},
+   "checked": true,
    "ai": {
-    "description": "Tanzen und Feiern am frühen Abend"
+    "description": "90er, 2000er, Charts, All-Time-Favorites – alles, was knallt und direkt ins Herz geht (DJ Mr."
    }
   },
   {
@@ -21669,12 +21764,12 @@
     8.75173
    ],
    "hash": "da5debceab7ff72e5b26",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Heat Season Opening 2027 Line up: KLOFAMA NACHTIGALLER KNTRLVRLST B2B GO$PEL CALAMITY & MISHA"
-   }
+   },
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {},
+   "checked": true
   },
   {
    "title": "2000er Party",
@@ -21694,7 +21789,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "6bac3d976788051b52aa",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Dort gibt es eine große Auswahl an Imbissen und Restaurants in der näheren Umgebung."
+   }
   },
   {
    "title": "GIBSON LOVES SATURDAYS",
@@ -21828,15 +21927,15 @@
     8.75173
    ],
    "hash": "440f8fbc38727b6948d2",
+   "ai": {
+    "description": "Steve Norman zählt zu den prägenden Musikern der legendären britischen Band Spandau Ballet."
+   },
    "changed": "2026-12-28T07:55:12.373160+01:00",
    "listen": {
     "Spotify": "https://open.spotify.com/artist/27XeblHJWBJ90JaaGUk3ho",
     "YouTube": "https://www.youtube.com/watch?v=QCLTmDTKKnY"
    },
-   "checked": true,
-   "ai": {
-    "description": "Steve Norman zählt zu den prägenden Musikern der legendären britischen Band Spandau Ballet."
-   }
+   "checked": true
   },
   {
    "title": "Daniel Luis",
@@ -21856,7 +21955,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "bb2937e66fd4aba99a0b",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "AUTOTUNE – Die neue Tour von Daniel Luis ab September 2026 Nach dem großen Erfolg seiner ersten Tour legt Daniel Luis nach – und dreht ab Herbst 2026 den Regler noch weiter auf: AUTOTUNE."
+   }
   },
   {
    "title": "CrimeNight",
@@ -21922,13 +22025,13 @@
     8.75173
    ],
    "hash": "d5bb5a7db2c6bb7a6ff0",
+   "ai": {},
    "changed": "2026-12-28T07:55:12.373160+01:00",
    "listen": {
     "Spotify": "https://open.spotify.com/artist/747B3lhFN6MsexRBAdYC9s",
     "YouTube": "https://www.youtube.com/watch?v=pDsX9FV50vE"
    },
-   "checked": true,
-   "ai": {}
+   "checked": true
   },
   {
    "title": "Floor Jansen",
@@ -22034,15 +22137,15 @@
     8.75173
    ],
    "hash": "227a81f270b2ce74437a",
+   "ai": {
+    "description": "SCHEIß LEBEN, GUTE SONGS … und damit ist ziemlich gut zusammengefasst, wie sich Antifuchs 2024 durch das Jahr navigiert hat."
+   },
    "changed": "2026-12-28T07:55:12.373160+01:00",
    "listen": {
     "Spotify": "https://open.spotify.com/artist/5cPSq1945RxgQSIHkxp3Jq",
     "YouTube": "https://www.youtube.com/watch?v=6lnDfVTBYlE"
    },
-   "checked": true,
-   "ai": {
-    "description": "SCHEIß LEBEN, GUTE SONGS … und damit ist ziemlich gut zusammengefasst, wie sich Antifuchs 2024 durch das Jahr navigiert hat."
-   }
+   "checked": true
   },
   {
    "title": "CASCADA",
@@ -22062,16 +22165,16 @@
     8.75173
    ],
    "hash": "5b39fda55eba98dce65b",
+   "ai": {
+    "description": "Seit dem internationalen Durchbruch Mitte der 2000er-Jahre zählt Cascada zu den erfolgreichsten Dance-Pop-Acts Europas und begeistert Millionen Fans rund um den Globus.",
+    "genre": "Pop"
+   },
    "changed": "2026-12-28T07:55:12.373160+01:00",
    "listen": {
     "Spotify": "https://open.spotify.com/artist/0N0d3kjwdY2h7UVuTdJGfp",
     "YouTube": "https://www.youtube.com/watch?v=4G6QDNC4jPs"
    },
-   "checked": true,
-   "ai": {
-    "description": "Seit dem internationalen Durchbruch Mitte der 2000er-Jahre zählt Cascada zu den erfolgreichsten Dance-Pop-Acts Europas und begeistert Millionen Fans rund um den Globus.",
-    "genre": "Pop"
-   }
+   "checked": true
   },
   {
    "title": "Michael Mittermeier - OLDBOY... sind wir bald da? Preview",
@@ -22179,16 +22282,16 @@
     8.75173
    ],
    "hash": "5c8dc9bc42205695e705",
+   "ai": {
+    "description": "Mit seiner unverwechselbaren Stimme und einem Sound zwischen Trip-Hop, Dub, Rock und elektronischer Musik schafft er eine intensive Atmosphäre, die auch live ihren ganz eigenen Sog entwickelt.",
+    "genre": "Rock"
+   },
    "changed": "2026-12-28T07:55:12.373160+01:00",
    "listen": {
     "Spotify": "https://open.spotify.com/artist/6hhA8TKRNryM8FNzqCqdDO",
     "YouTube": "https://www.youtube.com/watch?v=E3R_3h6zQEs"
    },
-   "checked": true,
-   "ai": {
-    "description": "Mit seiner unverwechselbaren Stimme und einem Sound zwischen Trip-Hop, Dub, Rock und elektronischer Musik schafft er eine intensive Atmosphäre, die auch live ihren ganz eigenen Sog entwickelt.",
-    "genre": "Rock"
-   }
+   "checked": true
   },
   {
    "title": "Dave Hause & The Mermaid",
@@ -22317,13 +22420,13 @@
     8.75173
    ],
    "hash": "3ba7613818a9f1f88718",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Broadway-Banger, Sing-Alongs & Dancefloor-Energy!",
     "genre": "Techno"
-   }
+   },
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {},
+   "checked": true
   },
   {
    "title": "MoreCore",
@@ -22390,6 +22493,24 @@
    "ai": {
     "description": "Tanzhaus West & Dora Brilliant Gutleutstraße 294 60327 Frankfurt"
    }
+  },
+  {
+   "id": "eb2002995621824",
+   "source": "eventbrite",
+   "title": "Musical Rave",
+   "start": "2027-01-29T23:00:00+01:00",
+   "venue": "ZOOM Frankfurt",
+   "address": "Frankfurt am Main",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "genre": "Weitere",
+   "info": "Aus dem Suchindex · Termin beim Veranstalter prüfen",
+   "url": "https://www.eventbrite.de/e/musical-rave-zoom-frankfurt-tickets-2002995621824",
+   "ticket": "https://www.eventbrite.de/e/musical-rave-zoom-frankfurt-tickets-2002995621824",
+   "tags": "Eventbrite",
+   "hash": "7e002c6be083eea2be8c"
   },
   {
    "title": "GIMME GIMME PARTY",
@@ -22474,12 +22595,12 @@
     8.75173
    ],
    "hash": "26c3d5f06ac96a32a854",
-   "changed": "2026-12-28T07:55:12.373160+01:00",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Line Up: DJ TÖRKE LOKIMITDERMASKE HARDWICK Special Guest: KOTORRI LUKE MADNESS JOZH"
-   }
+   },
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {},
+   "checked": true
   },
   {
    "title": "Just Mainscream",
@@ -22749,15 +22870,15 @@
     8.75173
    ],
    "hash": "be5b26734deaba6554d9",
+   "ai": {
+    "description": "Carolina Deslandes ist eine der bedeutendsten Künstlerinnen der aktuellen Generation portugiesischer Sängerinnen und Songwriterinnen."
+   },
    "changed": "2026-12-28T07:55:12.373160+01:00",
    "listen": {
     "Spotify": "https://open.spotify.com/artist/6xolQjWFT24ykWke55u9fU",
     "YouTube": "https://www.youtube.com/watch?v=ZsnxR2MEIVU"
    },
-   "checked": true,
-   "ai": {
-    "description": "Carolina Deslandes ist eine der bedeutendsten Künstlerinnen der aktuellen Generation portugiesischer Sängerinnen und Songwriterinnen."
-   }
+   "checked": true
   },
   {
    "title": "SYSTEM OLYMPIA",
@@ -22801,15 +22922,15 @@
     8.75173
    ],
    "hash": "b3416be9d8237ea372b0",
+   "ai": {
+    "description": "Seit Sommer 2026 meldet sich der Künstler mit den Singles «Alles», «Do It»,«Aspen» und «Kill Bill» feat."
+   },
    "changed": "2026-12-28T07:55:12.373160+01:00",
    "listen": {
     "Spotify": "https://open.spotify.com/artist/3TOydtHug7dBEddnhGvsJt",
     "YouTube": "https://www.youtube.com/watch?v=uYYH0Zz-gpA"
    },
-   "checked": true,
-   "ai": {
-    "description": "Seit Sommer 2026 meldet sich der Künstler mit den Singles «Alles», «Do It»,«Aspen» und «Kill Bill» feat."
-   }
+   "checked": true
   },
   {
    "title": "STILL TALK x CATAPULTS",
@@ -22915,10 +23036,10 @@
     8.75173
    ],
    "hash": "a87e11210897ba8c66c1",
+   "ai": {},
    "changed": "2026-12-28T07:55:12.373160+01:00",
    "listen": {},
-   "checked": true,
-   "ai": {}
+   "checked": true
   },
   {
    "title": "Lemony Rug",
@@ -22982,14 +23103,14 @@
     8.75173
    ],
    "hash": "41052678fcc075feff64",
+   "ai": {
+    "description": "Wer die Diskografie von Mother’s Cake betrachtet, blickt nicht auf eine Aneinanderreihung von Alben, sondern auf eine ständige Metamorphose, ein unermüdliches Ringen um die Wahrheit im Klang."
+   },
    "changed": "2026-12-28T07:55:12.373160+01:00",
    "listen": {
     "YouTube": "https://www.youtube.com/watch?v=q3_-ohNzwSI"
    },
-   "checked": true,
-   "ai": {
-    "description": "Wer die Diskografie von Mother’s Cake betrachtet, blickt nicht auf eine Aneinanderreihung von Alben, sondern auf eine ständige Metamorphose, ein unermüdliches Ringen um die Wahrheit im Klang."
-   }
+   "checked": true
   },
   {
    "title": "Urban Club Band",
@@ -23077,8 +23198,13 @@
     8.75173
    ],
    "hash": "9e44e4a7ecd00b266972",
-   "ai": {},
-   "changed": "2026-12-28T07:55:12.373160+01:00"
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "FLUID – A NEW ELECTRONIC EXPERIENCE AT ZOOM FRANKFURT Mit FLUID bekommt das ZOOM Frankfurt eine neue elektronische Partyreihe.",
+    "genre": "Techno"
+   }
   },
   {
    "title": "A NIGHT LIKE THIS",
@@ -23098,8 +23224,12 @@
     8.75173
    ],
    "hash": "390b0deb7a55da6e05b3",
-   "ai": {},
-   "changed": "2026-12-28T07:55:12.373160+01:00"
+   "changed": "2026-12-28T07:55:12.373160+01:00",
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "A night filled with wave and synth classics - dark, danceable, timeless!"
+   }
   },
   {
    "title": "Narrenkapp - Frankfurts grösste Faschingsparty!",
@@ -26237,7 +26367,8 @@
    "id": "db200a1aae1670b6a5aa",
    "source": "batsch",
    "geo": null,
-   "hash": "6bcbad8aba49aed8fd31"
+   "hash": "6bcbad8aba49aed8fd31",
+   "ai": {}
   },
   {
    "title": "KAZDOURA",
@@ -26278,7 +26409,10 @@
    "id": "70248e4e862afb7620a9",
    "source": "batsch",
    "geo": null,
-   "hash": "b87c245fb3c628631517"
+   "hash": "b87c245fb3c628631517",
+   "ai": {
+    "description": "Old but Gold Ü30 Hip Hop Party w/ Secret Act (Live)"
+   }
   },
   {
    "title": "Carla Ahad",
@@ -26297,7 +26431,8 @@
    "id": "45d8d96742c3497f91da",
    "source": "batsch",
    "geo": null,
-   "hash": "59e2285fe7bcd155b352"
+   "hash": "59e2285fe7bcd155b352",
+   "ai": {}
   },
   {
    "title": "Blackout Problems",
@@ -26316,7 +26451,8 @@
    "id": "c80a46c186cb9c7b31da",
    "source": "batsch",
    "geo": null,
-   "hash": "24f663ddf405a6c4b626"
+   "hash": "24f663ddf405a6c4b626",
+   "ai": {}
   },
   {
    "title": "TWIN NOIR",
@@ -26359,7 +26495,8 @@
    "id": "efc46f3ac5a96cf0261c",
    "source": "batsch",
    "geo": null,
-   "hash": "099c725eb0f7ba019d54"
+   "hash": "099c725eb0f7ba019d54",
+   "ai": {}
   },
   {
    "title": "Noah Derksen",
@@ -26378,7 +26515,8 @@
    "id": "6a509466c5897129b79e",
    "source": "batsch",
    "geo": null,
-   "hash": "361f00f35bb2eccbc4b5"
+   "hash": "361f00f35bb2eccbc4b5",
+   "ai": {}
   },
   {
    "title": "ISLANDMAN",
@@ -26443,7 +26581,8 @@
    "id": "0c50e75bc619bc1f5107",
    "source": "batsch",
    "geo": null,
-   "hash": "0eb19a186cd0ce112d4b"
+   "hash": "0eb19a186cd0ce112d4b",
+   "ai": {}
   },
   {
    "title": "LILLI",
@@ -26462,7 +26601,8 @@
    "id": "6fdd775982f902c0fad5",
    "source": "batsch",
    "geo": null,
-   "hash": "af17912ebe5b9bce1e23"
+   "hash": "af17912ebe5b9bce1e23",
+   "ai": {}
   },
   {
    "title": "World News",
@@ -26481,7 +26621,8 @@
    "id": "5fce19fa5c519f82fd52",
    "source": "batsch",
    "geo": null,
-   "hash": "51ad559aa2a8ef26cf5a"
+   "hash": "51ad559aa2a8ef26cf5a",
+   "ai": {}
   },
   {
    "title": "SALIN - Tuk Tuk Tour",
@@ -26522,7 +26663,8 @@
    "id": "34a96b56353e2be727dc",
    "source": "batsch",
    "geo": null,
-   "hash": "b459b2077969109d37ea"
+   "hash": "b459b2077969109d37ea",
+   "ai": {}
   },
   {
    "title": "Mieze",
@@ -26541,7 +26683,8 @@
    "id": "c4e7a66686d3d68988d4",
    "source": "batsch",
    "geo": null,
-   "hash": "57c244bcdfe85d349c40"
+   "hash": "57c244bcdfe85d349c40",
+   "ai": {}
   },
   {
    "title": "Crashdiet",
@@ -26560,7 +26703,8 @@
    "id": "f76d4e2e2229ba3e2b8d",
    "source": "batsch",
    "geo": null,
-   "hash": "d8ff7bbdbdd12e89e165"
+   "hash": "d8ff7bbdbdd12e89e165",
+   "ai": {}
   },
   {
    "title": "Botticelli Baby",
@@ -26640,7 +26784,8 @@
    "id": "ba1fc1b4c6237e233470",
    "source": "batsch",
    "geo": null,
-   "hash": "1df73f11809a6cf19611"
+   "hash": "1df73f11809a6cf19611",
+   "ai": {}
   },
   {
    "title": "Sarah Lesch - Poesie & Widerstand Tour 2027",
@@ -26682,7 +26827,8 @@
    "id": "3411c1bc8a5ba015a876",
    "source": "batsch",
    "geo": null,
-   "hash": "bb748eca85ad65e3216a"
+   "hash": "bb748eca85ad65e3216a",
+   "ai": {}
   },
   {
    "title": "DUST IN MIND + ALCHEMISTS",
@@ -26701,7 +26847,8 @@
    "id": "a13b31445c50473b1128",
    "source": "batsch",
    "geo": null,
-   "hash": "35f215bcdda2cf7375c6"
+   "hash": "35f215bcdda2cf7375c6",
+   "ai": {}
   },
   {
    "title": "Diana Arbenina",
@@ -26720,7 +26867,8 @@
    "id": "0c1eff97eb93717865cb",
    "source": "batsch",
    "geo": null,
-   "hash": "0cdefa9c4ef541bdd869"
+   "hash": "0cdefa9c4ef541bdd869",
+   "ai": {}
   },
   {
    "title": "Tiffany Aris",
@@ -26739,7 +26887,8 @@
    "id": "b1246cb585084096d45e",
    "source": "batsch",
    "geo": null,
-   "hash": "9ddc2bfc0eaa4ec7b4a7"
+   "hash": "9ddc2bfc0eaa4ec7b4a7",
+   "ai": {}
   },
   {
    "title": "TILAR",
@@ -26780,7 +26929,8 @@
    "id": "3b0d68d7ce51e89c0fb2",
    "source": "batsch",
    "geo": null,
-   "hash": "567742a56415740ee078"
+   "hash": "567742a56415740ee078",
+   "ai": {}
   },
   {
    "title": "Ghost61",
@@ -26799,7 +26949,8 @@
    "id": "43646fab0a2e89c948e9",
    "source": "batsch",
    "geo": null,
-   "hash": "a3d39e265661e3bc77a1"
+   "hash": "a3d39e265661e3bc77a1",
+   "ai": {}
   },
   {
    "title": "Teluxe",
@@ -26818,7 +26969,8 @@
    "id": "22dda77fe384e1b8e792",
    "source": "batsch",
    "geo": null,
-   "hash": "cff1943abdfafd8b7ee3"
+   "hash": "cff1943abdfafd8b7ee3",
+   "ai": {}
   },
   {
    "title": "Tulpe",
@@ -26837,7 +26989,8 @@
    "id": "9f416aab9f1be2f16ae0",
    "source": "batsch",
    "geo": null,
-   "hash": "c8910cc12bf981c0a91c"
+   "hash": "c8910cc12bf981c0a91c",
+   "ai": {}
   },
   {
    "title": "SKINSHAPE",
@@ -26878,7 +27031,10 @@
    "id": "e01181852a9e9fe2b2ec",
    "source": "batsch",
    "geo": null,
-   "hash": "658c9593319264e525fc"
+   "hash": "658c9593319264e525fc",
+   "ai": {
+    "description": "The Jeremy Days Work In Progress Tour 27"
+   }
   },
   {
    "title": "Serum 114",
@@ -26897,7 +27053,10 @@
    "id": "239803e28452da625851",
    "source": "batsch",
    "geo": null,
-   "hash": "ecc23f7fd256b6e509cb"
+   "hash": "ecc23f7fd256b6e509cb",
+   "ai": {
+    "description": "Serum 114 20 Jahre - Wir machen zwei Kreuze – Jubiläumstour"
+   }
   },
   {
    "title": "PIGEON – 360° Show",
@@ -26938,7 +27097,8 @@
    "id": "834ececf47ce32d88e8a",
    "source": "batsch",
    "geo": null,
-   "hash": "80b1db6652131c8fefbc"
+   "hash": "80b1db6652131c8fefbc",
+   "ai": {}
   },
   {
    "title": "Landstreicher presents: XAVI - Sorgenfrei Tour 2027",
@@ -26979,7 +27139,10 @@
    "id": "8a4a2db2d40bd92fc7c6",
    "source": "batsch",
    "geo": null,
-   "hash": "eed39225d2633ff92553"
+   "hash": "eed39225d2633ff92553",
+   "ai": {
+    "description": "HEAVYSAURUS Mission Dino Power Tour 2027"
+   }
   },
   {
    "title": "GANS",
@@ -26998,7 +27161,10 @@
    "id": "98116d843d3bbd257459",
    "source": "batsch",
    "geo": null,
-   "hash": "89940195af0117d72adb"
+   "hash": "89940195af0117d72adb",
+   "ai": {
+    "genre": "Klassik"
+   }
   },
   {
    "title": "TARA LILY",
@@ -27039,7 +27205,10 @@
    "id": "42dd0180231cf8ef802c",
    "source": "batsch",
    "geo": null,
-   "hash": "c310fe10bab99252b4a5"
+   "hash": "c310fe10bab99252b4a5",
+   "ai": {
+    "description": "The Cat Empire Bells of Midnight Album Tour"
+   }
   },
   {
    "title": "HOLYBRUNE",
@@ -27080,7 +27249,10 @@
    "id": "5dfdf4b0e6baaee7ca81",
    "source": "batsch",
    "geo": null,
-   "hash": "08f866a466623f668402"
+   "hash": "08f866a466623f668402",
+   "ai": {
+    "description": "Marc Broussard And His Band Live - 2027"
+   }
   },
   {
    "title": "Last Hounds",
@@ -27099,7 +27271,8 @@
    "id": "154524bc291514d39221",
    "source": "batsch",
    "geo": null,
-   "hash": "9f99ae8d6a434f2017bd"
+   "hash": "9f99ae8d6a434f2017bd",
+   "ai": {}
   },
   {
    "title": "SHARON MANSUR TRIO",
@@ -27140,7 +27313,8 @@
    "id": "e03a0b2c164be294fa48",
    "source": "batsch",
    "geo": null,
-   "hash": "9ff4293c41b19e7b1427"
+   "hash": "9ff4293c41b19e7b1427",
+   "ai": {}
   },
   {
    "title": "ROY HAMMER & DIE PRALINÉES",
@@ -27159,7 +27333,10 @@
    "id": "75ff44cb90fe6ba4ca6d",
    "source": "batsch",
    "geo": null,
-   "hash": "ba09aab208cbb5c8f24a"
+   "hash": "ba09aab208cbb5c8f24a",
+   "ai": {
+    "description": "ROY HAMMER & DIE PRALINÉES Tanz in den Mai Spezial"
+   }
   },
   {
    "title": "Madhouse Flowers / Tanz in den Mai",
@@ -27178,7 +27355,11 @@
    "id": "af67b34b305c1c91ce03",
    "source": "batsch",
    "geo": null,
-   "hash": "e3133bfe1cbd9619d155"
+   "hash": "e3133bfe1cbd9619d155",
+   "ai": {
+    "description": "Madhouse Flowers / Tanz in den Mai Madhouse Flowers (live) & Rock Into The 80s Party (DJ) ab ca 00 Uhr",
+    "genre": "Rock"
+   }
   },
   {
    "title": "Marc Atlas",
@@ -27197,7 +27378,8 @@
    "id": "aec0d10a62c3c8eac721",
    "source": "batsch",
    "geo": null,
-   "hash": "c8786095a9fab5ec9cf7"
+   "hash": "c8786095a9fab5ec9cf7",
+   "ai": {}
   },
   {
    "title": "Nevermore",
@@ -27216,7 +27398,10 @@
    "id": "900603e708810bcaed7d",
    "source": "batsch",
    "geo": null,
-   "hash": "f0d4d5c9a335fc803f84"
+   "hash": "f0d4d5c9a335fc803f84",
+   "ai": {
+    "description": "Nevermore Liminal Spaces European Tour 2027"
+   }
   },
   {
    "title": "Lacrimas Profundere",
@@ -27235,7 +27420,8 @@
    "id": "9f15f584d822083536f5",
    "source": "batsch",
    "geo": null,
-   "hash": "e26abbda364f67690545"
+   "hash": "e26abbda364f67690545",
+   "ai": {}
   },
   {
    "title": "STINGmeetsGABRIEL",
@@ -27254,7 +27440,10 @@
    "id": "1ac3b228cb7d50ab2524",
    "source": "batsch",
    "geo": null,
-   "hash": "1818e834778837e6c534"
+   "hash": "1818e834778837e6c534",
+   "ai": {
+    "description": "STINGmeetsGABRIEL Die Tributeshow zur Peter Gabriel und Stings \"RockPaperScissor Tour 2016\""
+   }
   },
   {
    "title": "ELLICE",
@@ -27273,7 +27462,8 @@
    "id": "2c4430eaaf535c7f19b3",
    "source": "batsch",
    "geo": null,
-   "hash": "9f6c702a281993c1fe18"
+   "hash": "9f6c702a281993c1fe18",
+   "ai": {}
   },
   {
    "title": "Elvana - Elvis Fronted Nirvana",
@@ -27292,7 +27482,10 @@
    "id": "650faa942a431fc7db6a",
    "source": "batsch",
    "geo": null,
-   "hash": "67287119dc89257cfd80"
+   "hash": "67287119dc89257cfd80",
+   "ai": {
+    "description": "Elvana - Elvis Fronted Nirvana European Tour 2027"
+   }
   },
   {
    "title": "MO-TORRES",
@@ -27311,7 +27504,10 @@
    "id": "5d786c8ae7b12921fb1a",
    "source": "batsch",
    "geo": null,
-   "hash": "6288241885b1696f9068"
+   "hash": "6288241885b1696f9068",
+   "ai": {
+    "description": "MO-TORRES MINDESTENS FÜR IMMER - TOUR 2027"
+   }
   },
   {
    "title": "Felipe Baldomir",
@@ -27330,7 +27526,8 @@
    "id": "9253314d519cd448a022",
    "source": "batsch",
    "geo": null,
-   "hash": "95da313c5fe4830f123b"
+   "hash": "95da313c5fe4830f123b",
+   "ai": {}
   },
   {
    "title": "MIND Enterprises GmbH presents: WRESTLEFEST Europa - Opening Night",
@@ -27373,7 +27570,8 @@
    "id": "48bfbcae4dc8060f4ecf",
    "source": "batsch",
    "geo": null,
-   "hash": "3115734a7e39aafff685"
+   "hash": "3115734a7e39aafff685",
+   "ai": {}
   },
   {
    "title": "SUICIDE SILENCE",
@@ -27392,7 +27590,10 @@
    "id": "688ab9330698af8a3983",
    "source": "batsch",
    "geo": null,
-   "hash": "9e8245f9f7f312946b04"
+   "hash": "9e8245f9f7f312946b04",
+   "ai": {
+    "description": "SUICIDE SILENCE Cursed Since Birth European Tour 2027"
+   }
   },
   {
    "title": "beslik",
@@ -27411,7 +27612,8 @@
    "id": "a0ea20e112bf90f25918",
    "source": "batsch",
    "geo": null,
-   "hash": "03ead47aa60f04fa7356"
+   "hash": "03ead47aa60f04fa7356",
+   "ai": {}
   },
   {
    "title": "Morpheuz",
@@ -27430,7 +27632,8 @@
    "id": "c8dc4aec5f29a1472495",
    "source": "batsch",
    "geo": null,
-   "hash": "957845c9b0f3a5c07402"
+   "hash": "957845c9b0f3a5c07402",
+   "ai": {}
   },
   {
    "title": "1. FC Union Berlin – SV Werder Bremen",
@@ -27484,7 +27687,8 @@
    "id": "9330f44f6d1f257b784a",
    "source": "batsch",
    "geo": null,
-   "hash": "c96a733a946a510fe819"
+   "hash": "c96a733a946a510fe819",
+   "ai": {}
   },
   {
    "title": "Memphis May Fire & Dead by April",
@@ -27503,7 +27707,10 @@
    "id": "d893442b4fbf5e60b4af",
    "source": "batsch",
    "geo": null,
-   "hash": "dd8d3cad2dcb91bef7a6"
+   "hash": "dd8d3cad2dcb91bef7a6",
+   "ai": {
+    "description": "Memphis May Fire & Dead by April EU/UK Co-Headline Tour 2027"
+   }
   },
   {
    "title": "NITE",
@@ -27522,7 +27729,8 @@
    "id": "39f24a8cd0e11a222645",
    "source": "batsch",
    "geo": null,
-   "hash": "ce6e920f43d60d2e9015"
+   "hash": "ce6e920f43d60d2e9015",
+   "ai": {}
   },
   {
    "title": "Matt Simons",
@@ -27541,7 +27749,8 @@
    "id": "e6eab1452cf620b9a3c7",
    "source": "batsch",
    "geo": null,
-   "hash": "1be7f3f311adc2b6c0d6"
+   "hash": "1be7f3f311adc2b6c0d6",
+   "ai": {}
   },
   {
    "title": "Mike & The Mechanics",
@@ -27560,7 +27769,8 @@
    "id": "6b52074c39c7cf3d978a",
    "source": "batsch",
    "geo": null,
-   "hash": "1bfe3169420b2c4e1fdf"
+   "hash": "1bfe3169420b2c4e1fdf",
+   "ai": {}
   },
   {
    "title": "NightWash Das Sing Ding",
@@ -27579,7 +27789,8 @@
    "id": "8b774eb7fc88882551df",
    "source": "batsch",
    "geo": null,
-   "hash": "1980aacbd31beeccfc91"
+   "hash": "1980aacbd31beeccfc91",
+   "ai": {}
   },
   {
    "title": "DIE ÄRZTE",
@@ -27598,7 +27809,10 @@
    "id": "eb86d25441ccfd122fef",
    "source": "batsch",
    "geo": null,
-   "hash": "51daad9932b0aae00def"
+   "hash": "51daad9932b0aae00def",
+   "ai": {
+    "description": "DIE ÄRZTE Eine Gänsehaut nach dem andern!"
+   }
   },
   {
    "title": "DIE ÄRZTE",
@@ -27617,7 +27831,10 @@
    "id": "e077eca4733ca8f66ab0",
    "source": "batsch",
    "geo": null,
-   "hash": "3cc3e897e3077242263d"
+   "hash": "3cc3e897e3077242263d",
+   "ai": {
+    "description": "DIE ÄRZTE Eine Gänsehaut nach dem andern!"
+   }
   },
   {
    "title": "Chasing Abbey",
@@ -27636,7 +27853,8 @@
    "id": "116063a74fd76e985a24",
    "source": "batsch",
    "geo": null,
-   "hash": "c1b8ba7a2b73d6749277"
+   "hash": "c1b8ba7a2b73d6749277",
+   "ai": {}
   },
   {
    "title": "Aries Spears",
@@ -27655,7 +27873,8 @@
    "id": "aab961af5fdc62afbbc6",
    "source": "batsch",
    "geo": null,
-   "hash": "95ac5307fd9a089510a0"
+   "hash": "95ac5307fd9a089510a0",
+   "ai": {}
   },
   {
    "title": "ROBINSON KHOURY - MŸA",
@@ -27698,7 +27917,8 @@
    "id": "9fe8a42c09cae06695de",
    "source": "batsch",
    "geo": null,
-   "hash": "691bf9ec79bbd778757a"
+   "hash": "691bf9ec79bbd778757a",
+   "ai": {}
   },
   {
    "title": "Tom Hengst",
@@ -27717,7 +27937,10 @@
    "id": "3ed8d0cea895bbb9fc8f",
    "source": "batsch",
    "geo": null,
-   "hash": "e4b93000ee340f7da0e4"
+   "hash": "e4b93000ee340f7da0e4",
+   "ai": {
+    "description": "Tom Hengst ZWEI ZIMMER TOUR – Tom Hengst 2027"
+   }
   },
   {
    "title": "JEMBAA GROOVE",
@@ -27760,7 +27983,10 @@
    "id": "35640721df37cd699095",
    "source": "batsch",
    "geo": null,
-   "hash": "2c83e81c8102d5bf2890"
+   "hash": "2c83e81c8102d5bf2890",
+   "ai": {
+    "description": "MACE LIVE 2027 - 10 JAHRE SCHUBLADENDENKEN"
+   }
   },
   {
    "title": "KC REBELL & VEYSEL",
@@ -27779,7 +28005,10 @@
    "id": "29c43550158792e81812",
    "source": "batsch",
    "geo": null,
-   "hash": "de102b55acd803504154"
+   "hash": "de102b55acd803504154",
+   "ai": {
+    "description": "KC REBELL & VEYSEL MACH KEINE FILME TOUR 2027"
+   }
   },
   {
    "title": "1. FC Union Berlin – Borussia Mönchengladbach",
@@ -27835,7 +28064,8 @@
    "id": "f5940109c3c9116080a1",
    "source": "batsch",
    "geo": null,
-   "hash": "b6961a62c3b38fd67581"
+   "hash": "b6961a62c3b38fd67581",
+   "ai": {}
   },
   {
    "title": "11FREUNDE",
@@ -27854,7 +28084,8 @@
    "id": "0480dc8c50b0ea7dba6e",
    "source": "batsch",
    "geo": null,
-   "hash": "84178a03ebc99709026c"
+   "hash": "84178a03ebc99709026c",
+   "ai": {}
   },
   {
    "title": "OMAR76",
@@ -27873,7 +28104,10 @@
    "id": "ad245dbb11c1432f3094",
    "source": "batsch",
    "geo": null,
-   "hash": "c69ccf7808da80af3b0b"
+   "hash": "c69ccf7808da80af3b0b",
+   "ai": {
+    "description": "OMAR76 Sommertour 2027 - Vom Zellenblock auf die Bühne"
+   }
   },
   {
    "title": "SUN ATLAS – 360° Show",
@@ -27914,7 +28148,8 @@
    "id": "3ad5b0cbc8cdebfb2bc0",
    "source": "batsch",
    "geo": null,
-   "hash": "8975facc9a33be99b13d"
+   "hash": "8975facc9a33be99b13d",
+   "ai": {}
   },
   {
    "title": "palebloom",
@@ -27933,7 +28168,8 @@
    "id": "eca9fc4918df7b85f3eb",
    "source": "batsch",
    "geo": null,
-   "hash": "369b3af3b0e91b5ab182"
+   "hash": "369b3af3b0e91b5ab182",
+   "ai": {}
   },
   {
    "title": "BON ENTENDEUR",
@@ -27997,7 +28233,10 @@
    "id": "db53af6ef82671004006",
    "source": "batsch",
    "geo": null,
-   "hash": "6a4e0946c0dcc3601600"
+   "hash": "6a4e0946c0dcc3601600",
+   "ai": {
+    "description": "GIMME GIMME PARTY DIE MITSING-SHOW MIT DEN GRÖSSTEN HITS VON ABBA"
+   }
   },
   {
    "title": "Knochenfabrik",
@@ -28040,7 +28279,10 @@
    "id": "91c447b5b58684a43a7c",
    "source": "batsch",
    "geo": null,
-   "hash": "3f37a45e9a26e6074bb4"
+   "hash": "3f37a45e9a26e6074bb4",
+   "ai": {
+    "description": "Serdar Somuncu HASSIAS - Er ist wieder da."
+   }
   },
   {
    "title": "Landstreicher presents: MANSUR BROWN",
@@ -28081,7 +28323,8 @@
    "id": "9628c6ccd5067a0e6ca9",
    "source": "batsch",
    "geo": null,
-   "hash": "22b1336f3fb0b62f589a"
+   "hash": "22b1336f3fb0b62f589a",
+   "ai": {}
   },
   {
    "title": "STATIC-X",
@@ -29925,5 +30168,5 @@
  ],
  "failed": [],
  "credit": "Sport: OpenLigaDB (www.openligadb.de), ODbL 1.0",
- "updated": "2026-12-28T08:18:14.064012+01:00"
+ "updated": "2026-12-28T08:28:38.859498+01:00"
 }
