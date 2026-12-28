@@ -21,6 +21,7 @@ import districts from "./districts.json";
 import "./style.css";
 type Point = [number, number];
 type Item = {
+  origin?: string;
   artists?: string[];
   listen?: Record<string, string>;
   channel?: string;
@@ -44,7 +45,19 @@ type Item = {
   unconfirmed?: boolean;
   ai?: { rank?: number; genre?: string; description?: string; lineup?: string };
 };
-type Feed = { events: Item[]; updated: string; failed: string[] };
+type VenueLink = { name: string; url: string; score?: number };
+type Feed = {
+  directory?: Record<
+    string,
+    {
+      center: Point;
+      feeds: Record<string, { day: string; entries: VenueLink[] }>;
+    }
+  >;
+  events: Item[];
+  updated: string;
+  failed: string[];
+};
 const day = (e: Item) => e.start.slice(0, 10),
   type = (e: Item) => e.ai?.genre || e.genre;
 const fmt = (s: string, opts: Intl.DateTimeFormatOptions) =>
@@ -397,6 +410,23 @@ function App() {
   const local = items.filter(
     (a) => !rad || (a.center ? near(a) : distance(a) <= +rad),
   );
+  const area = Object.values(feed?.directory || {}).filter(
+    (a) =>
+      pos &&
+      Math.hypot((pos[0] - a.center[0]) * 111, (pos[1] - a.center[1]) * 70) <=
+        +(rad || 25),
+  );
+  const venueLinks = area
+    .flatMap((a) => Object.values(a.feeds).flatMap((f) => f.entries))
+    .filter((v, i, rows) => rows.findIndex((x) => x.url === v.url) === i);
+  const counts = new globalThis.Map<string, number>();
+  for (const a of local)
+    if (a.origin) counts.set(a.origin, (counts.get(a.origin) || 0) + 1);
+  venueLinks.sort(
+    (a, b) =>
+      (counts.get(b.url) || 0) - (counts.get(a.url) || 0) ||
+      (b.score || 0) - (a.score || 0),
+  );
   const chosen = local.filter(
     (a) =>
       (!ebOnly || isEB(a)) &&
@@ -525,6 +555,45 @@ function App() {
           </small>
           {place && (
             <>
+              <h2>Automatische Ortssuche</h2>
+              <p>
+                Ohne Anmeldung · Takt sucht in offenen Verzeichnissen nach
+                Spielstätten und prüft ihre Programme schrittweise.
+              </p>
+              {venueLinks.length ? (
+                <details>
+                  <summary className="cursor-pointer font-bold">
+                    {venueLinks.length} Webseiten · {counts.size} mit
+                    importierten Terminen
+                  </summary>
+                  <div className="max-h-72 overflow-auto">
+                    {venueLinks.map((v) => (
+                      <div key={v.url} className="py-2">
+                        <a href={v.url} target="_blank" rel="noreferrer">
+                          {v.name} ↗
+                        </a>
+                        <br />
+                        <small>
+                          {counts.has(v.url)
+                            ? counts.get(v.url) + " Termine im Feed"
+                            : "Noch keine Termine übernommen"}
+                        </small>
+                      </div>
+                    ))}
+                  </div>
+                </details>
+              ) : (
+                <small>
+                  Für diesen Umkreis liegen noch keine Verzeichnistreffer vor.
+                </small>
+              )}
+              <small>
+                ©{" "}
+                <a href="https://www.openstreetmap.org/copyright">
+                  OpenStreetMap-Mitwirkende (ODbL)
+                </a>{" "}
+                · <a href="https://www.wikidata.org/">Wikidata (CC0)</a>
+              </small>
               <h2>Freie Websuche</h2>
               <label>
                 Suchbegriffe
@@ -542,9 +611,9 @@ function App() {
                 Auf Google suchen ↗
               </a>
               <small>
-                Google öffnet sich separat. Die automatische Websuche läuft
-                stündlich mit Tavily für Frankfurt und wechselnde Städte, soweit
-                das Gratislimit reicht. Die Eingabe oben gilt nur für Google.
+                Google öffnet sich separat. Ergänzend sucht Takt stündlich mit
+                Tavily für Frankfurt und wechselnde Städte, soweit das
+                Gratislimit reicht. Die Eingabe oben gilt nur für Google.
               </small>
               <button
                 className={ebOnly ? "active" : ""}

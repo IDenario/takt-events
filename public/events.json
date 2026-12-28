@@ -30167,6 +30167,646 @@
   }
  ],
  "failed": [],
- "credit": "Sport: OpenLigaDB (www.openligadb.de), ODbL 1.0",
- "updated": "2026-12-28T08:28:38.859498+01:00"
+ "credit": "Quellenverzeichnis: © OpenStreetMap contributors (ODbL), Wikidata (CC0). Sport: OpenLigaDB (www.openligadb.de), ODbL 1.0",
+ "updated": "2026-12-28T08:28:38.859498+01:00",
+ "directory": {
+  "Frankfurt am Main": {
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "feeds": {
+    "OpenStreetMap": {
+     "day": "2026-12-28",
+     "entries": [
+      {
+       "name": "Volksbühne im Großen Hirschgraben",
+       "url": "https://volksbuehne.net/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Stalburg Theater",
+       "url": "https://stalburg.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Capitol",
+       "url": "https://www.capitol-online.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "MTW",
+       "url": "https://mtwclub.de/",
+       "tag": "nightclub"
+      },
+      {
+       "name": "Die KäS",
+       "url": "https://www.die-kaes.com/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Mousonturm",
+       "url": "https://www.mousonturm.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Kulturprojekt 21 e.V.",
+       "url": "https://www.brotfabrik.de/",
+       "tag": "arts_centre"
+      },
+      {
+       "name": "Die Schmiere",
+       "url": "https://www.die-schmiere.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Ka Eins",
+       "url": "https://www.ka-eins.de/",
+       "tag": "events_venue"
+      },
+      {
+       "name": "Neues Theater",
+       "url": "https://www.neues-theater.de/",
+       "tag": "arts_centre"
+      },
+      {
+       "name": "Theateratelier 14H",
+       "url": "https://www.theateratelier.info/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Waggon am Kulturgleis",
+       "url": "https://waggon.blogsport.de/",
+       "tag": "arts_centre"
+      },
+      {
+       "name": "RUK",
+       "url": "https://www.ruk-ev.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Theater t-raum",
+       "url": "https://www.of-t-raum.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Frankfurter Autoren Theater",
+       "url": "https://www.fat-web.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Theater Willy Praml",
+       "url": "https://www.theater-willypraml.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Ensemble Modern",
+       "url": "https://www.ensemble-modern.com/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Tigerpalast",
+       "url": "https://www.tigerpalast.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Hafen 2",
+       "url": "https://www.hafen2.net/",
+       "tag": "arts_centre"
+      },
+      {
+       "name": "Das Bett",
+       "url": "https://bett-club.de/",
+       "tag": "nightclub"
+      },
+      {
+       "name": "AdLib",
+       "url": "https://www.adlib-ffm.de/",
+       "tag": "nightclub"
+      },
+      {
+       "name": "Salin Event Palace",
+       "url": "https://www.salin-event-palace.de/",
+       "tag": "events_venue"
+      },
+      {
+       "name": "Batschkapp Frankfurter Kulturzentrum e.V.",
+       "url": "https://batschkapp.net/",
+       "tag": "nightclub"
+      },
+      {
+       "name": "English Theatre Frankfurt",
+       "url": "https://www.english-theatre.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "PRACHT",
+       "url": "https://pracht.club/",
+       "tag": "nightclub"
+      },
+      {
+       "name": "Zollamt Studios",
+       "url": "https://www.zollamtstudios.de/",
+       "tag": "arts_centre"
+      },
+      {
+       "name": "Kunstverein Familie Montez",
+       "url": "https://kvfm.de/",
+       "tag": "arts_centre"
+      },
+      {
+       "name": "The Cave",
+       "url": "https://the-cave.rocks/",
+       "tag": "nightclub"
+      },
+      {
+       "name": "Belluga",
+       "url": "https://www.belluga.de/",
+       "tag": "nightclub"
+      },
+      {
+       "name": "Zoulou",
+       "url": "https://www.zoulou-bar.de/zoulou/home",
+       "tag": "events_venue"
+      },
+      {
+       "name": "zwanzignachvier",
+       "url": "https://www.zwanzignachvier.de/",
+       "tag": "events_venue"
+      },
+      {
+       "name": "Gibson",
+       "url": "https://www.gibson-club.de/",
+       "tag": "nightclub"
+      },
+      {
+       "name": "studioNAXOS",
+       "url": "https://www.studionaxos.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Orange Peel",
+       "url": "https://www.orange-peel.de/",
+       "tag": "nightclub"
+      },
+      {
+       "name": "Ponyhof",
+       "url": "https://ponyhof-club.de/",
+       "tag": "nightclub"
+      },
+      {
+       "name": "Landungsbrücken Frankfurt",
+       "url": "https://www.landungsbruecken.org/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Kunstbühne Neu-Isenburg",
+       "url": "https://kb-ni.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Pik Dame",
+       "url": "https://www.pikdamefrankfurt.com/pik",
+       "tag": "nightclub"
+      },
+      {
+       "name": "Escape Events Frankfurt",
+       "url": "https://www.escape-events.de/",
+       "tag": "events_venue"
+      },
+      {
+       "name": "Gallus Theater",
+       "url": "https://www.gallustheater.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Mantis Roofgarden",
+       "url": "https://www.mantis-ffm.de/",
+       "tag": "nightclub"
+      },
+      {
+       "name": "zur Petra",
+       "url": "https://www.dein-platz-zum-feiern.de/salon_zur_petra.html",
+       "tag": "events_venue"
+      },
+      {
+       "name": "Internationales Theater Frankfurt",
+       "url": "https://www.internationales-theater.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Theaterhaus",
+       "url": "https://www.theaterhaus-frankfurt.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Le Panther",
+       "url": "https://lepanther.de/",
+       "tag": "events_venue"
+      },
+      {
+       "name": "Schlosskeller Höchst",
+       "url": "https://www.schlosskellerhoechst.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Parkside Studios",
+       "url": "https://www.parksidestudios.de/",
+       "tag": "arts_centre"
+      },
+      {
+       "name": "Theater Alte Brücke",
+       "url": "https://www.theater-alte-bruecke.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Zoom",
+       "url": "https://www.zoomfrankfurt.com/",
+       "tag": "nightclub"
+      },
+      {
+       "name": "Romanfabrik",
+       "url": "https://www.romanfabrik.de/",
+       "tag": "arts_centre"
+      },
+      {
+       "name": "Burgfestspiele",
+       "url": "https://www.kultur-bad-vilbel.de/burgfestspiele/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Elferclub",
+       "url": "https://elferclub.de/",
+       "tag": "nightclub"
+      },
+      {
+       "name": "FREUD",
+       "url": "https://freud.zone/",
+       "tag": "nightclub"
+      },
+      {
+       "name": "Fortuna Irgendwo",
+       "url": "https://fortuna-irgendwo.de/",
+       "tag": "nightclub"
+      },
+      {
+       "name": "Milchsackfabrik",
+       "url": "https://milchsackfabrik.de/",
+       "tag": "arts_centre"
+      },
+      {
+       "name": "Black Rabbit Theatre",
+       "url": "https://www.blackrabbittheatre.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Deutsch-Italienische Vereinigung e.V. - Italienstiftung - Frankfurter Westend Galerie",
+       "url": "https://www.div-web.de/",
+       "tag": "events_venue"
+      },
+      {
+       "name": "ATELIERFRANKFURT e.V.",
+       "url": "https://www.atelierfrankfurt.de/de/",
+       "tag": "arts_centre"
+      },
+      {
+       "name": "TOKONOMA",
+       "url": "https://www.tokonoma.club/",
+       "tag": "nightclub"
+      },
+      {
+       "name": "Junge Theaterwerkstatt am Zoo",
+       "url": "https://www.mousonturm.de/de/programm/projekte/12900/junge-theaterwerkstatt",
+       "tag": "theatre"
+      },
+      {
+       "name": "Kommune2010",
+       "url": "https://kommune2010.com/",
+       "tag": "arts_centre"
+      },
+      {
+       "name": "Agentur des städtischen Wandels",
+       "url": "https://frankfurt.de/mittefrankfurt/ueber-das-projekt/raeume",
+       "tag": "events_venue"
+      },
+      {
+       "name": "RAUM 25",
+       "url": "https://www.raum25-frankfurt.de/",
+       "tag": "events_venue"
+      },
+      {
+       "name": "Memox",
+       "url": "https://memox.com/",
+       "tag": "events_venue"
+      },
+      {
+       "name": "meetinn - Konferenzzentrum",
+       "url": "https://www.meetinn.de/",
+       "tag": "events_venue"
+      },
+      {
+       "name": "Galli Theater",
+       "url": "https://www.galli-frankfurt.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Le Petite Noir",
+       "url": "https://www.zoulou-bar.de/le-petite-noir/home",
+       "tag": "events_venue"
+      },
+      {
+       "name": "Ono2",
+       "url": "https://ono2.de/",
+       "tag": "events_venue"
+      },
+      {
+       "name": "Frankfurt Comedy Club",
+       "url": "https://comedyclubfrankfurt.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Flinch Club",
+       "url": "https://flinsch-club.de/",
+       "tag": "nightclub"
+      },
+      {
+       "name": "Bash Rooms Frankfurt",
+       "url": "https://www.bash-rooms.de/frankfurt",
+       "tag": "events_venue"
+      },
+      {
+       "name": "Tanzbar",
+       "url": "https://www.tanzbar-frankfurt.de/",
+       "tag": "nightclub"
+      },
+      {
+       "name": "Frankfurt.LAB",
+       "url": "https://frankfurt-lab.de/",
+       "tag": "events_venue"
+      },
+      {
+       "name": "Bürgerhaus Sprendlingen",
+       "url": "https://www.buergerhaeuser-dreieich.de/",
+       "tag": "events_venue"
+      },
+      {
+       "name": "Haus der Chöre",
+       "url": "https://www.hausderchoere.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Portikus",
+       "url": "https://www.portikus.de/",
+       "tag": "arts_centre"
+      },
+      {
+       "name": "Antagon",
+       "url": "https://www.antagon.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Papageno-Theater",
+       "url": "https://papageno-theater.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "DIE AU - autonomes Wohn- und Kulturzentrum",
+       "url": "https://www.au-frankfurt.org/",
+       "tag": "arts_centre"
+      },
+      {
+       "name": "Art/OF",
+       "url": "https://art-offenbach.com/",
+       "tag": "arts_centre"
+      },
+      {
+       "name": "Die Fabrik",
+       "url": "https://www.die-fabrik-frankfurt.de/",
+       "tag": "arts_centre"
+      },
+      {
+       "name": "Alte Oper",
+       "url": "https://www.alteoper.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Vespergärtchen",
+       "url": "https://walch-catering.de/vespergaertchen/",
+       "tag": "events_venue"
+      },
+      {
+       "name": "Gateway Gardens Ocean Club",
+       "url": "https://ocean-club-ffm.de/",
+       "tag": "events_venue"
+      }
+     ]
+    },
+    "Wikidata": {
+     "day": "2026-12-28",
+     "entries": [
+      {
+       "name": "Jahrhunderthalle",
+       "url": "https://www.jahrhunderthalle.de/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Oper Frankfurt",
+       "url": "https://www.oper-frankfurt.de/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Städtische Bühnen Frankfurt",
+       "url": "https://www.buehnen-frankfurt.de/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Theater Alte Brücke",
+       "url": "https://www.theater-alte-bruecke.de/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Oper Frankfurt",
+       "url": "https://www.oper-frankfurt.de/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Holiday Inn Frankfurt - Alte Oper, an Ihg Hotel",
+       "url": "https://www.ihg.com/holidayinn/hotels/gb/en/frankfurt/fraao/hoteldetail",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Holiday Inn Frankfurt - Alte Oper, an Ihg Hotel",
+       "url": "https://alteoperstay.com/de/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Die Dramatische Bühne",
+       "url": "https://www.diedramatischebuehne.de/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Festhalle Frankfurt",
+       "url": "https://festhalle.messefrankfurt.com/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Gallus Theater",
+       "url": "https://www.gallustheater.de/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Archiv Frau und Musik",
+       "url": "https://www.archiv-frau-musik.de/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Eissporthalle Frankfurt",
+       "url": "https://www.eissporthalle-ffm.de/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Weltkulturen Museum",
+       "url": "https://www.weltkulturenmuseum.de/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Kellertheater Frankfurt",
+       "url": "https://www.kellertheater-frankfurt.de/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Schirn Kunsthalle Frankfurt",
+       "url": "https://www.schirn.de/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Weltkulturen Museum, Bibliothek",
+       "url": "https://www.weltkulturenmuseum.de/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Grüne Soße Festival",
+       "url": "https://www.gruene-sosse-festival.de/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Lesbisch-Schwules Kulturhaus Frankfurt am Main",
+       "url": "https://www.lskh.de/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "OpernTurm",
+       "url": "https://www.opernturm.com/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Sofitel Frankfurt Opera",
+       "url": "https://www.sofitel-frankfurt.com/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Deutsches Museum für Kochkunst und Tafelkultur",
+       "url": "https://www.tafelkultur.com/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Stadtbibliothek Neu-Isenburg, Forum für Medien- und Lesekultur",
+       "url": "https://neu-isenburg.de/kultur-und-freizeit/stadtbibliothek/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "BigCityBeats World Club Dome",
+       "url": "https://www.worldclubdome.com/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Hochschule für Musik und Darstellende Kunst, Bibliothek",
+       "url": "https://www.hfmdk-frankfurt.info/hochschule/bibliothek/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Gesellschaft für Theaterwissenschaft e.V.",
+       "url": "https://www.theater-wissenschaft.de/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Opernplatzfest",
+       "url": "https://www.opernplatzfest.eu/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Frankfurter Autoren Theater",
+       "url": "https://www.fat-web.de/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Hochschule für Musik und Darstellende Kunst Frankfurt am Main",
+       "url": "https://www.hfmdk-frankfurt.info/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Alte Oper",
+       "url": "https://www.alteoper.de/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Föderale IT-Kooperation",
+       "url": "https://www.fitko.de/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Osthafen-Festival",
+       "url": "https://www.osthafenfestival.de/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Stalburg Theater",
+       "url": "https://stalburg.de/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Kulturhaus Frankfurt (Die Katakombe)",
+       "url": "https://www.katakombe.de/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Theater Willy Praml",
+       "url": "https://theaterwillypraml.de/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Fritz Rémond Theater",
+       "url": "https://www.fritzremond.de/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Kulturhaus Frankfurt (Die Katakombe)",
+       "url": "https://www.kulturhaus-frankfurt.de/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Internationales Theater",
+       "url": "https://internationales-theater.de/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Stadthalle Offenbach",
+       "url": "https://www.stadthalle-offenbach.de/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Digital Retro Park Museum für digitale Kultur",
+       "url": "https://www.digitalretropark.net/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "FMW Frankfurter Musikwerkstatt",
+       "url": "https://www.fmw.de/",
+       "tag": "Kultur"
+      }
+     ]
+    }
+   }
+  }
+ }
 }

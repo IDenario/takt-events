@@ -184,6 +184,9 @@ def fetch(s):
                 center=s.get("center", [50.1167, 8.68333]),
                 address=s["address"],
             )
+            if s["kind"].startswith("open"):
+                e.pop("channel", None)
+                e["origin"] = s["homepage"]
             e.setdefault("venue", s["name"])
             if valid(e):
                 out.append(e)
@@ -246,14 +249,19 @@ def run():
     failed = []
     fresh = {}
     pending = []
+    directory = (
+        json.loads(file.read_text()).get("directory", {}) if file.exists() else {}
+    )
+    cities = []
     sources = json.loads(Path("sources.json").read_text())
     if any(s.get("discover") for s in sources):
         try:
             from discovery import regions
 
+            cities = list(regions())
             sources.extend(
                 s
-                for i, s in enumerate(regions())
+                for i, s in enumerate(cities)
                 if s["kind"] == "city16601"
                 or i % 12 == now.hour % 12
                 or os.getenv("INITIAL")
@@ -263,6 +271,9 @@ def run():
     from scout import discover, details
 
     if os.getenv("LOCAL_AI"):
+        from openvenues import refresh
+
+        sources.extend(list(refresh(directory, cities, now)))
         sources.extend(list(discover(sources, now)))
     remaining = 24
     for s in sources:
@@ -372,8 +383,9 @@ def run():
         raise ValueError("Invalid output")
     payload = dict(
         events=events,
+        directory=directory,
         failed=failed,
-        credit="Sport: OpenLigaDB (www.openligadb.de), ODbL 1.0",
+        credit="Quellenverzeichnis: © OpenStreetMap contributors (ODbL), Wikidata (CC0). Sport: OpenLigaDB (www.openligadb.de), ODbL 1.0",
     )
     previous = json.loads(file.read_text()) if file.exists() else {}
     previous.pop("updated", None)

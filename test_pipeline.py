@@ -98,3 +98,20 @@ class Tests(unittest.TestCase):
             parse_hit(dict(hits[0], url="https://example.com/"), city, TZ, genre)
         )
         self.assertIsNone(parse_hit(hits[0], dict(city, name="Hamburg"), TZ, genre))
+
+    def test_independent_directory(self):
+        from unittest.mock import patch
+        from openvenues import refresh
+
+        directory = {}
+        with patch("openvenues.osm", side_effect=TimeoutError()), patch(
+            "openvenues.wiki",
+            return_value=[("Testclub", "https://example.org/", "Club")],
+        ):
+            rows = list(refresh(directory, [], now))
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["name"], "Testclub")
+        with patch("openvenues.osm", side_effect=TimeoutError()), patch(
+            "openvenues.wiki", side_effect=TimeoutError()
+        ):
+            self.assertTrue(list(refresh(directory, [], now + timedelta(days=1))))

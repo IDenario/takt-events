@@ -273,6 +273,7 @@ def external(url):
             "--noproxy",
             "*",
             "-fs",
+            "--compressed",
             "--proto",
             "=https",
             "--max-filesize",
