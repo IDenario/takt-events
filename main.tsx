@@ -24,6 +24,7 @@ type Item = {
   listen?: Record<string, string>;
 
   source: string;
+  exception?: boolean;
   center?: Point;
   id: string;
   title: string;
@@ -260,7 +261,7 @@ function App() {
     selectPlace(row);
     localStorage.place = row;
     loc(point(row));
-    radius(row ? "25" : "");
+    radius(row ? "100" : "");
     edit(!!row);
     enter("");
     msg("");
@@ -279,14 +280,14 @@ function App() {
     [genre, setGenre] = state(""),
     [venue, setVenue] = state(""),
     [price, max] = state(""),
-    [rad, radius] = state(place ? localStorage.range || "25" : ""),
+    [rad, radius] = state(place ? localStorage.taktRadius || "100" : ""),
     [pos, loc] = state<Point | undefined>(point(place)),
     [note, msg] = state(""),
     [id, open] = state(location.hash.slice(1)),
     [light, theme] = state(localStorage.theme === "light"),
     [fav, save] = state<string[]>(JSON.parse(localStorage.fav || "[]"));
   useEffect(() => {
-    if (place) localStorage.range = rad;
+    if (place) localStorage.taktRadius = rad;
   }, [rad, place]);
   const dialog = useRef<HTMLDialogElement>(null);
   useEffect(() => {
@@ -361,7 +362,7 @@ function App() {
       city;
   }, [city, mode]);
   const local = items.filter(
-    (a) => !rad || (a.center ? near(a) : distance(a) <= +rad),
+    (a) => !rad || (a.exception && place.startsWith("Frankfurt am Main") && +rad >= 100) || (a.center ? near(a) : distance(a) <= +rad),
   );
 
   const chosen = local.filter(
@@ -448,12 +449,12 @@ function App() {
         {place ? place.split("|")[0] : pos && rad ? "GPS" : "Alle Städte"}
         {" · " +
           new Set(local.map((a) => a.source)).size +
-          " von 5 Plattformen"}
+          " Quellen"}
       </div>
       {editing && (
         <section className="p-4 mt-4 grid gap-2">
           <div className="flex justify-between items-center">
-            <b>Stadt & Plattformen</b>
+            <b>Stadt & Quellen</b>
             <button onClick={() => edit(false)}>Fertig</button>
           </div>
           <label>
@@ -483,12 +484,12 @@ function App() {
             <a href="https://www.geonames.org/">GeoNames</a> (CC BY 4.0).
           </small>
           <label>
-            Eventplattform
+            Quelle
             <select
               value={platform}
               onChange={(v) => setPlatform(v.target.value)}
             >
-              <option value="">Alle fünf Plattformen</option>
+              <option value="">Alle Quellen</option>
               {feed?.platforms?.map((name) => (
                 <option key={name} value={name}>
                   {name} · {local.filter((a) => a.source === name).length}
@@ -505,7 +506,7 @@ function App() {
       )}
       {place && (
         <label className="block mt-3">
-          Suchradius
+          Suchradius · ab 100 km inkl. Gastclubs bei Frankfurt
           <select value={rad} onChange={(v) => radius(v.target.value)}>
             {[1, 3, 5, 10, 25, 50, 100, 250, 500, 1000].map((n) => (
               <option key={n} value={n}>

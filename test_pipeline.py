@@ -15,7 +15,7 @@ class FeedTests(unittest.TestCase):
         self.assertEqual(len(rows), len({e["id"] for e in rows}))
         for e in rows:
             self.assertTrue(p.valid(e))
-            self.assertIn(e["source"], p.sources)
+            self.assertIn(e["source"], [*p.sources, "Spielstätten"])
             self.assertTrue(set(e.get("listen", {})) <= set(e.get("artists", [])))
             self.assertTrue(e["category"])
 

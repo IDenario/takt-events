@@ -59,7 +59,7 @@ try {
   assert((await cards.count()) < count);
   await click("Zurücksetzen");
   await click("Einstellungen");
-  await p.getByLabel("Eventplattform").selectOption("Xceed");
+  await p.getByLabel("Quelle").selectOption("Xceed");
   await click("Fertig");
   assert(await cards.count()>0);
   assert.equal(await cards.filter({hasNotText:"Xceed"}).count(),0);

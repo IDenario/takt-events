@@ -1,0 +1,5907 @@
+[
+ {
+  "name": "MS Connexion Complex",
+  "url": "https://www.msconnexion.com/",
+  "city": "Mannheim",
+  "center": [
+   49.45,
+   8.49
+  ],
+  "kind": "nightclub",
+  "exception": false
+ },
+ {
+  "name": "Das Zimmer",
+  "url": "https://www.daszimmer.com/",
+  "city": "Mannheim",
+  "center": [
+   49.49,
+   8.47
+  ],
+  "kind": "nightclub",
+  "exception": false
+ },
+ {
+  "name": "Robert Johnson",
+  "url": "https://www.robert-johnson.de/",
+  "city": "Offenbach",
+  "center": [
+   50.11,
+   8.74
+  ],
+  "kind": "nightclub",
+  "exception": false
+ },
+ {
+  "name": "Tanzhaus West",
+  "url": "https://tanzhaus-west.de/programm/",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1,
+   8.64
+  ],
+  "kind": "nightclub",
+  "exception": false
+ },
+ {
+  "name": "GOTEC",
+  "url": "https://gotec-club.com/",
+  "city": "Karlsruhe",
+  "center": [
+   49.01,
+   8.36
+  ],
+  "kind": "nightclub",
+  "exception": true
+ },
+ {
+  "name": "Volksbühne im Großen Hirschgraben",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://volksbuehne.net/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Stalburg Theater",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://stalburg.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Capitol",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.capitol-online.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "MTW",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://mtwclub.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Die KäS",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.die-kaes.com/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Mousonturm",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.mousonturm.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Kulturprojekt 21 e.V.",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.brotfabrik.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Die Schmiere",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.die-schmiere.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Ka Eins",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.ka-eins.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Neues Theater",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.neues-theater.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Theateratelier 14H",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.theateratelier.info/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Waggon am Kulturgleis",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://waggon.blogsport.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "RUK",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.ruk-ev.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Theater t-raum",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.of-t-raum.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Frankfurter Autoren Theater",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.fat-web.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Theater Willy Praml",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.theater-willypraml.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Ensemble Modern",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.ensemble-modern.com/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Tigerpalast",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.tigerpalast.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Hafen 2",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.hafen2.net/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Das Bett",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://bett-club.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "AdLib",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.adlib-ffm.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Salin Event Palace",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.salin-event-palace.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Batschkapp Frankfurter Kulturzentrum e.V.",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://batschkapp.net/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "English Theatre Frankfurt",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.english-theatre.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "PRACHT",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://pracht.club/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Zollamt Studios",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.zollamtstudios.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Kunstverein Familie Montez",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://kvfm.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "The Cave",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://the-cave.rocks/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Belluga",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.belluga.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Zoulou",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.zoulou-bar.de/zoulou/home",
+  "kind": "events_venue"
+ },
+ {
+  "name": "zwanzignachvier",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.zwanzignachvier.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Gibson",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.gibson-club.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "studioNAXOS",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.studionaxos.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Orange Peel",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.orange-peel.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Ponyhof",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://ponyhof-club.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Landungsbrücken Frankfurt",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.landungsbruecken.org/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Kunstbühne Neu-Isenburg",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://kb-ni.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Pik Dame",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.pikdamefrankfurt.com/pik",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Escape Events Frankfurt",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.escape-events.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Gallus Theater",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.gallustheater.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Mantis Roofgarden",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.mantis-ffm.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "zur Petra",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.dein-platz-zum-feiern.de/salon_zur_petra.html",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Internationales Theater Frankfurt",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.internationales-theater.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Theaterhaus",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.theaterhaus-frankfurt.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Le Panther",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://lepanther.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Schlosskeller Höchst",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.schlosskellerhoechst.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Parkside Studios",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.parksidestudios.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Theater Alte Brücke",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.theater-alte-bruecke.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Zoom",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.zoomfrankfurt.com/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Romanfabrik",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.romanfabrik.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Burgfestspiele",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.kultur-bad-vilbel.de/burgfestspiele/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Elferclub",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://elferclub.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "FREUD",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://freud.zone/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Fortuna Irgendwo",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://fortuna-irgendwo.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Milchsackfabrik",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://milchsackfabrik.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Black Rabbit Theatre",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.blackrabbittheatre.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Deutsch-Italienische Vereinigung e.V. - Italienstiftung - Frankfurter Westend Galerie",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.div-web.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "ATELIERFRANKFURT e.V.",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.atelierfrankfurt.de/de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "TOKONOMA",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.tokonoma.club/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Junge Theaterwerkstatt am Zoo",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.mousonturm.de/de/programm/projekte/12900/junge-theaterwerkstatt",
+  "kind": "theatre"
+ },
+ {
+  "name": "Kommune2010",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://kommune2010.com/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Agentur des städtischen Wandels",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://frankfurt.de/mittefrankfurt/ueber-das-projekt/raeume",
+  "kind": "events_venue"
+ },
+ {
+  "name": "RAUM 25",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.raum25-frankfurt.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Memox",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://memox.com/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "meetinn - Konferenzzentrum",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.meetinn.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Galli Theater",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.galli-frankfurt.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Le Petite Noir",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.zoulou-bar.de/le-petite-noir/home",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Ono2",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://ono2.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Frankfurt Comedy Club",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://comedyclubfrankfurt.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Flinch Club",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://flinsch-club.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Bash Rooms Frankfurt",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.bash-rooms.de/frankfurt",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Tanzbar",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.tanzbar-frankfurt.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Frankfurt.LAB",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://frankfurt-lab.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Bürgerhaus Sprendlingen",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.buergerhaeuser-dreieich.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Haus der Chöre",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.hausderchoere.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Portikus",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.portikus.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Antagon",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.antagon.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Papageno-Theater",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://papageno-theater.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "DIE AU - autonomes Wohn- und Kulturzentrum",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.au-frankfurt.org/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Art/OF",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://art-offenbach.com/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Die Fabrik",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.die-fabrik-frankfurt.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Alte Oper",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.alteoper.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Vespergärtchen",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://walch-catering.de/vespergaertchen/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Gateway Gardens Ocean Club",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://ocean-club-ffm.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Jahrhunderthalle",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.jahrhunderthalle.de/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "Oper Frankfurt",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.oper-frankfurt.de/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "Städtische Bühnen Frankfurt",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.buehnen-frankfurt.de/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "Holiday Inn Frankfurt - Alte Oper, an Ihg Hotel",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.ihg.com/holidayinn/hotels/gb/en/frankfurt/fraao/hoteldetail",
+  "kind": "Kultur"
+ },
+ {
+  "name": "Holiday Inn Frankfurt - Alte Oper, an Ihg Hotel",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://alteoperstay.com/de/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "Die Dramatische Bühne",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.diedramatischebuehne.de/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "Festhalle Frankfurt",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://festhalle.messefrankfurt.com/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "Archiv Frau und Musik",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.archiv-frau-musik.de/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "Eissporthalle Frankfurt",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.eissporthalle-ffm.de/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "Weltkulturen Museum",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.weltkulturenmuseum.de/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "Kellertheater Frankfurt",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.kellertheater-frankfurt.de/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "Schirn Kunsthalle Frankfurt",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.schirn.de/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "Grüne Soße Festival",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.gruene-sosse-festival.de/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "Lesbisch-Schwules Kulturhaus Frankfurt am Main",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.lskh.de/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "OpernTurm",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.opernturm.com/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "Sofitel Frankfurt Opera",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.sofitel-frankfurt.com/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "Deutsches Museum für Kochkunst und Tafelkultur",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.tafelkultur.com/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "Stadtbibliothek Neu-Isenburg, Forum für Medien- und Lesekultur",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://neu-isenburg.de/kultur-und-freizeit/stadtbibliothek/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "BigCityBeats World Club Dome",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.worldclubdome.com/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "Hochschule für Musik und Darstellende Kunst, Bibliothek",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.hfmdk-frankfurt.info/hochschule/bibliothek/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "Gesellschaft für Theaterwissenschaft e.V.",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.theater-wissenschaft.de/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "Opernplatzfest",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.opernplatzfest.eu/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "Hochschule für Musik und Darstellende Kunst Frankfurt am Main",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.hfmdk-frankfurt.info/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "Föderale IT-Kooperation",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.fitko.de/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "Osthafen-Festival",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.osthafenfestival.de/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "Kulturhaus Frankfurt (Die Katakombe)",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.katakombe.de/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "Theater Willy Praml",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://theaterwillypraml.de/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "Fritz Rémond Theater",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.fritzremond.de/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "Kulturhaus Frankfurt (Die Katakombe)",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.kulturhaus-frankfurt.de/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "Internationales Theater",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://internationales-theater.de/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "Stadthalle Offenbach",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.stadthalle-offenbach.de/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "Digital Retro Park Museum für digitale Kultur",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.digitalretropark.net/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "FMW Frankfurter Musikwerkstatt",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "url": "https://www.fmw.de/",
+  "kind": "Kultur"
+ },
+ {
+  "name": "Schabernack",
+  "city": "Weinheim",
+  "center": [
+   49.5373108,
+   8.6588448
+  ],
+  "url": "https://schabernackweinheim.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "KunstLANDing",
+  "city": "Aschaffenburg",
+  "center": [
+   49.9752157,
+   9.1453492
+  ],
+  "url": "https://www.kunstlanding.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Staatstheater Mainz - Kleines Haus",
+  "city": "Mainz",
+  "center": [
+   49.9996349,
+   8.2703276
+  ],
+  "url": "https://www.staatstheater-mainz.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Kurtheater Bad Kissingen",
+  "city": "Bad Kissingen",
+  "center": [
+   50.1991703,
+   10.0797634
+  ],
+  "url": "https://www.badkissingen.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Colos-Saal",
+  "city": "Aschaffenburg",
+  "center": [
+   49.9758274,
+   9.1491725
+  ],
+  "url": "https://colos-saal.de/",
+  "kind": "music_venue"
+ },
+ {
+  "name": "Ulenspiegel-Club",
+  "city": "Gießen",
+  "center": [
+   50.5830491,
+   8.6728774
+  ],
+  "url": "https://www.ulenspiegel-giessen.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Kulturbühne Alte Druckerei",
+  "city": "Rhein-Main",
+  "center": [
+   49.5534818,
+   8.6719184
+  ],
+  "url": "https://www.altedruckerei.com/",
+  "kind": "theatre"
+ },
+ {
+  "name": "halb Neun Theater",
+  "city": "Darmstadt",
+  "center": [
+   49.8674069,
+   8.6473876
+  ],
+  "url": "https://www.halbneuntheater.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Bad Habit",
+  "city": "Würzburg",
+  "center": [
+   49.7978539,
+   9.93459
+  ],
+  "url": "https://bad-habit.club/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Mannheimer Kleinkunstbühne Klapsmühl' am Rathaus",
+  "city": "Mannheim",
+  "center": [
+   49.4891197,
+   8.46165
+  ],
+  "url": "https://www.klapsmuehl.eu/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Theater Alte Feuerwache e. V. (TAF)",
+  "city": "Rhein-Main",
+  "center": [
+   50.3629673,
+   8.7412715
+  ],
+  "url": "https://taf.theater/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Schlosskeller",
+  "city": "Darmstadt",
+  "center": [
+   49.8737123,
+   8.6548286
+  ],
+  "url": "https://www.schlosskeller-darmstadt.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Jugendkulturzentrum FORUM",
+  "city": "Mannheim",
+  "center": [
+   49.494532,
+   8.4787963
+  ],
+  "url": "https://www.forum-mannheim.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Jazzinstitut Darmstadt",
+  "city": "Darmstadt",
+  "center": [
+   49.8579658,
+   8.6478657
+  ],
+  "url": "https://www.jazzinstitut.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Theater und Nedelmann",
+  "city": "Rödermark",
+  "center": [
+   49.9743196,
+   8.8020017
+  ],
+  "url": "https://www.theater-und-nedelmann.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Ye Old Carriage Inn",
+  "city": "Lindenfels",
+  "center": [
+   49.6840392,
+   8.7798082
+  ],
+  "url": "https://www.yeoldcarriageinn.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Marienhof",
+  "city": "Rhein-Main",
+  "center": [
+   49.9158619,
+   9.1092003
+  ],
+  "url": "https://marienhof-fecher.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Sapperlot Theater",
+  "city": "Rhein-Main",
+  "center": [
+   49.6525409,
+   8.5647537
+  ],
+  "url": "https://www.sapperlottheater.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Hotel garni \"Bei Liebe's\"",
+  "city": "Erlenbach a. Main",
+  "center": [
+   49.8024498,
+   9.1625543
+  ],
+  "url": "https://www.bei-liebes.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Kulturzentrum Kreuz",
+  "city": "Rhein-Main",
+  "center": [
+   50.5643576,
+   9.6593402
+  ],
+  "url": "https://kreuz.com/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "MusicHall Oppau",
+  "city": "Ludwigshafen am Rhein",
+  "center": [
+   49.5206537,
+   8.4032974
+  ],
+  "url": "https://meine-hall.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "SGW Zirkuszelt",
+  "city": "Rhein-Main",
+  "center": [
+   49.9066791,
+   8.5708365
+  ],
+  "url": "https://www.diesportgemeinde.de/Sportangebot/Abteilungen/Zirkus/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Eberhards Scheuer",
+  "city": "Bad Soden am Taunus",
+  "center": [
+   50.1415623,
+   8.4827938
+  ],
+  "url": "https://www.eberhardsscheuer.com/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Kulturfabrik Koblenz",
+  "city": "Rhein-Main",
+  "center": [
+   50.3727013,
+   7.5972633
+  ],
+  "url": "https://www.kufa-koblenz.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Kultur- und Tagungshaus",
+  "city": "Eltville am Rhein-Rauenthal",
+  "center": [
+   50.058523,
+   8.1107653
+  ],
+  "url": "https://www.kuta-rauenthal.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Jazzkeller",
+  "city": "Hofheim am Taunus",
+  "center": [
+   50.0837624,
+   8.4468077
+  ],
+  "url": "https://www.jazzkeller-hofheim.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Feldberger Restaurant",
+  "city": "Schmitten im Taunus",
+  "center": [
+   50.2409868,
+   8.4352263
+  ],
+  "url": "https://www.tauna-tours.de/feldberger-restaurant",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Café Hahn",
+  "city": "Koblenz",
+  "center": [
+   50.3445782,
+   7.5497544
+  ],
+  "url": "https://www.cafehahn.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Gerry Jansen Theater",
+  "city": "Alzey",
+  "center": [
+   49.745341,
+   8.114199
+  ],
+  "url": "https://www.gerryjansen.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Theater Mobile",
+  "city": "Zwingenberg",
+  "center": [
+   49.7217844,
+   8.6142514
+  ],
+  "url": "https://www.mobile-zwingenberg.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Hochzeitslocation Sankt Gereon",
+  "city": "Nackenheim",
+  "center": [
+   49.9151202,
+   8.3419007
+  ],
+  "url": "https://www.gereon-event.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Das Kult Gundersweiler",
+  "city": "Rhein-Main",
+  "center": [
+   49.593075,
+   7.7847415
+  ],
+  "url": "https://www.daskult.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Club ACTION Disco",
+  "city": "Rhein-Main",
+  "center": [
+   49.4913129,
+   8.4741425
+  ],
+  "url": "https://www.club-action-disco.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Hofgarten Kabarett",
+  "city": "Rhein-Main",
+  "center": [
+   49.9748249,
+   9.1542
+  ],
+  "url": "https://hofgarten-kabarett.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Gasthaus zum Taunus",
+  "city": "Heidenrod",
+  "center": [
+   50.1606523,
+   7.9161655
+  ],
+  "url": "https://www.zum-taunus-zorn.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Thing",
+  "city": "Rhein-Main",
+  "center": [
+   50.3871474,
+   8.0620264
+  ],
+  "url": "https://thing-ev.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "CEE Club Ebene Eins - Die Scheune",
+  "city": "Rhein-Main",
+  "center": [
+   49.3848825,
+   8.3705518
+  ],
+  "url": "https://www.clubebeneeins.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Theatrium Steinau",
+  "city": "Steinau an der Straße",
+  "center": [
+   50.3124273,
+   9.4609019
+  ],
+  "url": "https://theatrium-steinau.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Werkraumtheater Walldorf",
+  "city": "Walldorf",
+  "center": [
+   49.3024837,
+   8.6411731
+  ],
+  "url": "https://www.werkraumtheater-walldorf.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "StudioBühne",
+  "city": "Rhein-Main",
+  "center": [
+   49.6470426,
+   8.7771638
+  ],
+  "url": "https://www.matthiasdoersam.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Soho",
+  "city": "Rhein-Main",
+  "center": [
+   49.4936654,
+   8.4630468
+  ],
+  "url": "https://www.soho-club.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Cafe Central",
+  "city": "Weinheim",
+  "center": [
+   49.551362,
+   8.6683162
+  ],
+  "url": "https://www.cafecentral.de/",
+  "kind": "music_venue"
+ },
+ {
+  "name": "Altstadtbühne \"KARO-Keller\"",
+  "city": "Ortenberg",
+  "center": [
+   50.3581333,
+   9.0559382
+  ],
+  "url": "https://www.kulturkreis-ortenberg.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Theater oliv",
+  "city": "Rhein-Main",
+  "center": [
+   49.4969585,
+   8.472038
+  ],
+  "url": "https://www.theateroliv.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Gastwerk",
+  "city": "Rhein-Main",
+  "center": [
+   50.5108443,
+   7.8132984
+  ],
+  "url": "https://gastwerk-eventhaus.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "CUBES",
+  "city": "Rhein-Main",
+  "center": [
+   49.4841865,
+   8.4734334
+  ],
+  "url": "https://cubes-mannheim.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Städt. Musikschule Mannheim",
+  "city": "Rhein-Main",
+  "center": [
+   49.4890826,
+   8.4633137
+  ],
+  "url": "https://www.mannheim.de/bildung-staerken/musikschule",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Prinzregenten Theater",
+  "city": "Rhein-Main",
+  "center": [
+   49.4893266,
+   8.4381478
+  ],
+  "url": "https://www.prinzregenten-theater.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Hof Theater Tromm",
+  "city": "Rhein-Main",
+  "center": [
+   49.6068506,
+   8.8147568
+  ],
+  "url": "https://www.hof-theater-tromm.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Muddy's Club",
+  "city": "Weinheim",
+  "center": [
+   49.5504083,
+   8.6687107
+  ],
+  "url": "https://muddys-club.net/",
+  "kind": "music_venue"
+ },
+ {
+  "name": "Kikeriki Theater",
+  "city": "Darmstadt",
+  "center": [
+   49.8552092,
+   8.6464438
+  ],
+  "url": "https://www.comedyhall.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Event.Galerie",
+  "city": "Obernburg am Main",
+  "center": [
+   49.8311242,
+   9.1297614
+  ],
+  "url": "https://www.dexsa.de/eventgalerie/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Dietzenbacher Capitol",
+  "city": "Dietzenbach",
+  "center": [
+   50.0194896,
+   8.7833357
+  ],
+  "url": "https://www.dietzenbach.de/Kultur-Freizeit/Kultur/Dietzenbacher-Capitol/",
+  "kind": "theatre"
+ },
+ {
+  "name": "halle02",
+  "city": "Heidelberg",
+  "center": [
+   49.4021824,
+   8.6704571
+  ],
+  "url": "https://www.halle02.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Odeon Lounge",
+  "city": "Würzburg",
+  "center": [
+   49.7913069,
+   9.9285344
+  ],
+  "url": "https://odeon-lounge.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Theater im Pariser Hof",
+  "city": "Rhein-Main",
+  "center": [
+   50.0852992,
+   8.2426652
+  ],
+  "url": "https://www.theaterimpariserhof.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Oststadttheater Mannheim",
+  "city": "Mannheim",
+  "center": [
+   49.4865007,
+   8.4656934
+  ],
+  "url": "https://www.oststadt-theater.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "bloomwerk",
+  "city": "Mömlingen",
+  "center": [
+   49.8492425,
+   9.0731878
+  ],
+  "url": "https://eventgalerie-moemlingen.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Convenartis e. V. - Kabarett und Kleinkunst",
+  "city": "Wertheim",
+  "center": [
+   49.7570331,
+   9.5187954
+  ],
+  "url": "https://www.convenartis.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Frankfurter Hof",
+  "city": "Rhein-Main",
+  "center": [
+   49.9971049,
+   8.2742367
+  ],
+  "url": "https://www.frankfurter-hof-mainz.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Theater im Bahnhof",
+  "city": "Dielheim",
+  "center": [
+   49.2845108,
+   8.7359018
+  ],
+  "url": "https://www.theaterimbahnhof.com/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Junge Bühne",
+  "city": "Georgenborn",
+  "center": [
+   50.0886023,
+   8.1209688
+  ],
+  "url": "https://guckkasten.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Altes Kino Franklin",
+  "city": "Mannheim",
+  "center": [
+   49.5182282,
+   8.5359616
+  ],
+  "url": "https://www.nationaltheater-mannheim.de/spielorte/kino-franklin/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Schatzkistl - Das Musik-Kabarett",
+  "city": "Mannheim",
+  "center": [
+   49.4826312,
+   8.4783743
+  ],
+  "url": "https://www.schatzkistl.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Tiffany Disco und Club",
+  "city": "Rhein-Main",
+  "center": [
+   49.4848814,
+   8.4720401
+  ],
+  "url": "https://tiffany-mannheim.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Das Palü",
+  "city": "Rhein-Main",
+  "center": [
+   49.4682628,
+   8.5612117
+  ],
+  "url": "https://www.palue-mannheim.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "VYBZ Club",
+  "city": "Gründau",
+  "center": [
+   50.2023473,
+   9.1356823
+  ],
+  "url": "https://vybzclub.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Cave 54",
+  "city": "Rhein-Main",
+  "center": [
+   49.4116648,
+   8.7096531
+  ],
+  "url": "https://www.cave54.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Theater im Felina Areal",
+  "city": "Mannheim",
+  "center": [
+   49.4982625,
+   8.4763199
+  ],
+  "url": "https://www.theater-felina.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "AWO-Haus Epfelbach",
+  "city": "Rhein-Main",
+  "center": [
+   49.3365633,
+   8.9077535
+  ],
+  "url": "https://www.awo-rhein-neckar.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Freilichtbühne TFN",
+  "city": "Rhein-Main",
+  "center": [
+   50.4189235,
+   7.9761146
+  ],
+  "url": "https://www.theaterfreunde-niedererbach.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Theater Alte Werkstatt e. V.",
+  "city": "Frankenthal (Pfalz)",
+  "center": [
+   49.5465042,
+   8.3511593
+  ],
+  "url": "https://www.tawfrankenthal.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Kulturbahnhof",
+  "city": "Bad Homburg v.d. Höhe",
+  "center": [
+   50.2204955,
+   8.6212577
+  ],
+  "url": "https://www.kulturbahnhof-bad-homburg.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Scheier 1664",
+  "city": "Wörrstadt",
+  "center": [
+   49.8233203,
+   8.0899174
+  ],
+  "url": "https://kulturkreis-woerrstadt.de/locations/in-der-scheuer/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Theatertreff Breitenbach - \"Klarteckst\"",
+  "city": "Breitenbach am Herzberg",
+  "center": [
+   50.7746772,
+   9.5172336
+  ],
+  "url": "https://www.klarteckst.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Zimmertheater",
+  "city": "Rhein-Main",
+  "center": [
+   49.4146365,
+   8.7190255
+  ],
+  "url": "https://www.zimmertheaterhd.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Zwinger1 und Zwinger3",
+  "city": "Heidelberg",
+  "center": [
+   49.4106641,
+   8.7092445
+  ],
+  "url": "https://www.theaterheidelberg.de/spielorte/zwinger/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Amphitheater im Schlosspark Phillipsruhe",
+  "city": "Hanau",
+  "center": [
+   50.1261351,
+   8.8870717
+  ],
+  "url": "https://www.hanau.de/kultur/grimm/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Theater am Park",
+  "city": "Bad Nauheim",
+  "center": [
+   50.3679966,
+   8.7456042
+  ],
+  "url": "https://www.theater-am-park.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Toniq",
+  "city": "Heidelberg",
+  "center": [
+   49.4099627,
+   8.6942341
+  ],
+  "url": "https://www.toniq-club.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "PiPaPo-Kellertheater",
+  "city": "Rhein-Main",
+  "center": [
+   49.68064,
+   8.6213991
+  ],
+  "url": "https://www.kellertheater-bensheim.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Gold'n Club",
+  "city": "Rhein-Main",
+  "center": [
+   49.4450406,
+   7.7724272
+  ],
+  "url": "https://goldnclub.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Hoftheater Hasch-Masch",
+  "city": "Bobenheim-Roxheim",
+  "center": [
+   49.5869809,
+   8.3561756
+  ],
+  "url": "https://www.theaterkreis1975.de/unser-verein/hoftheater-hasch-masch",
+  "kind": "theatre"
+ },
+ {
+  "name": "Disco ZWEI",
+  "city": "Rhein-Main",
+  "center": [
+   49.4893086,
+   8.474629
+  ],
+  "url": "https://discozwei.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Imperial",
+  "city": "Mainz",
+  "center": [
+   50.0149006,
+   8.2418309
+  ],
+  "url": "https://www.imperial-mainz.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Finn's Penthouse Eventlocation",
+  "city": "Mainz",
+  "center": [
+   49.9937322,
+   8.2785992
+  ],
+  "url": "https://www.finns-mainz.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Velvets - Black & Light Theater",
+  "city": "Rhein-Main",
+  "center": [
+   50.0575624,
+   8.2563827
+  ],
+  "url": "https://www.velvets-theater.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Theater in der Gerbergasse",
+  "city": "Karlstadt",
+  "center": [
+   49.9618935,
+   9.7634008
+  ],
+  "url": "https://www.theater-gerbergasse.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "CAC - Community Art Center",
+  "city": "Rhein-Main",
+  "center": [
+   49.4976594,
+   8.4708521
+  ],
+  "url": "https://www.communityartcenter-mannheim.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Improtheater Mannheim",
+  "city": "Rhein-Main",
+  "center": [
+   49.5002026,
+   8.4651718
+  ],
+  "url": "https://www.improtheater-mannheim.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Das Wormser",
+  "city": "Worms",
+  "center": [
+   49.6317018,
+   8.3562229
+  ],
+  "url": "https://das-wormser.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "ABsteige",
+  "city": "Aschaffenburg",
+  "center": [
+   49.9747476,
+   9.1503657
+  ],
+  "url": "https://www.ab-steige.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "HoffART Theater",
+  "city": "Rhein-Main",
+  "center": [
+   49.8784609,
+   8.6593199
+  ],
+  "url": "https://www.hoffart-theater.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Studio 56",
+  "city": "Koblenz",
+  "center": [
+   50.358922,
+   7.5929576
+  ],
+  "url": "https://studio56.club/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Kulturforum Hochtaunus",
+  "city": "Weilrod",
+  "center": [
+   50.3379658,
+   8.3440225
+  ],
+  "url": "https://www.kulturforum-hochtaunus.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Kleinkunstbühne \"Gackeleia\"",
+  "city": "Rhein-Main",
+  "center": [
+   50.2351012,
+   9.0575624
+  ],
+  "url": "https://gackeleia.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Kunsthalle Mainz",
+  "city": "Mainz",
+  "center": [
+   50.0120554,
+   8.2623855
+  ],
+  "url": "https://www.kunsthalle-mainz.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Nachtwache",
+  "city": "Rhein-Main",
+  "center": [
+   50.3609126,
+   7.5951313
+  ],
+  "url": "https://www.vogue-koblenz.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Rampenlicht im Casino",
+  "city": "Mannheim",
+  "center": [
+   49.4973261,
+   8.4726091
+  ],
+  "url": "https://www.rampenlicht-im-casino.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Stamitz-Orchester Mannheim",
+  "city": "Rhein-Main",
+  "center": [
+   49.4890923,
+   8.4633226
+  ],
+  "url": "https://www.stamitzorchester-mannheim.de/home.html",
+  "kind": "concert_hall"
+ },
+ {
+  "name": "edenRoom",
+  "city": "Rhein-Main",
+  "center": [
+   50.0009179,
+   8.2673174
+  ],
+  "url": "https://www.eden-mainz.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Das Oberhaus",
+  "city": "Alzey",
+  "center": [
+   49.745543,
+   8.1126712
+  ],
+  "url": "https://www.alzeyeroberhaus.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Musische Gruppe Auerbach",
+  "city": "Darmstadt",
+  "center": [
+   49.8717506,
+   8.6607997
+  ],
+  "url": "https://www.mga-darmstadt.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Goldene Krone",
+  "city": "Darmstadt",
+  "center": [
+   49.8727953,
+   8.6565878
+  ],
+  "url": "https://www.goldene-krone.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Hock's Restaurant",
+  "city": "Karben",
+  "center": [
+   50.2128893,
+   8.7908796
+  ],
+  "url": "https://www.hocks-restaurant.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Festungskeller",
+  "city": "Rüsselsheim am Main",
+  "center": [
+   49.9994786,
+   8.4192834
+  ],
+  "url": "https://cafe-in-der-festung.de/festungskeller",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Kleines Haus",
+  "city": "Gießen",
+  "center": [
+   50.5845237,
+   8.6800029
+  ],
+  "url": "https://stadttheater-giessen.de/de/service/anfahrt/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Kulturbrücken Jungbusch e.V.",
+  "city": "Rhein-Main",
+  "center": [
+   49.4948318,
+   8.4579655
+  ],
+  "url": "https://www.kulturbruecken-jungbusch.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Jazzhaus Heidelberg",
+  "city": "Heidelberg",
+  "center": [
+   49.4130925,
+   8.7132383
+  ],
+  "url": "https://www.jazzhaus-heidelberg.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "TIP Theater im Pädagog",
+  "city": "Darmstadt",
+  "center": [
+   49.8707012,
+   8.6572718
+  ],
+  "url": "https://paedagogtheater.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Vogel Convention Center (VCC)",
+  "city": "Würzburg",
+  "center": [
+   49.7964181,
+   9.9004903
+  ],
+  "url": "https://www.vcc-wuerzburg.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Theater im Park",
+  "city": "Rhein-Main",
+  "center": [
+   49.4870285,
+   8.485859
+  ],
+  "url": "https://www.theater-park.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Look - Klein.Stadt.Klub",
+  "city": "Bad Kissingen",
+  "center": [
+   50.1786894,
+   10.0804133
+  ],
+  "url": "https://look-kleinstadtklub.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Tanzcafè Papillon",
+  "city": "Darmstadt",
+  "center": [
+   49.855486,
+   8.6462562
+  ],
+  "url": "https://www.tanzcafe-papillon.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "TTZ - Technologie- & Tagungszentrum Marburg",
+  "city": "Marburg",
+  "center": [
+   50.8025537,
+   8.7687594
+  ],
+  "url": "https://www.ttz-marburg.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "8750",
+  "city": "Rhein-Main",
+  "center": [
+   49.9694447,
+   9.1631914
+  ],
+  "url": "https://8750-disco.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "BLUEBOX-KINO",
+  "city": "Wiesbaden",
+  "center": [
+   50.0825997,
+   8.2363605
+  ],
+  "url": "https://www.bluebox24.com/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Ponyhof Darmstadt",
+  "city": "Darmstadt",
+  "center": [
+   49.8836111,
+   8.6275622
+  ],
+  "url": "https://ponyhof-darmstadt.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Improvisationstheater DRAMA light",
+  "city": "Mannheim",
+  "center": [
+   49.4885722,
+   8.4727344
+  ],
+  "url": "https://www.drama-light.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Theader",
+  "city": "Rhein-Main",
+  "center": [
+   49.5058871,
+   8.2151292
+  ],
+  "url": "https://www.theader.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Musikwerkstatt Club",
+  "city": "Neustadt an der Weinstraße",
+  "center": [
+   49.3543615,
+   8.1362902
+  ],
+  "url": "https://www.mws-club.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Admiral Music Lounge",
+  "city": "Gießen",
+  "center": [
+   50.596321,
+   8.7136371
+  ],
+  "url": "https://www.admiralmusiclounge.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Dance Heaven",
+  "city": "Speyer",
+  "center": [
+   49.3350387,
+   8.4331578
+  ],
+  "url": "https://www.danceheaven-speyer.com/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Märchentheater",
+  "city": "Rhein-Main",
+  "center": [
+   49.9752222,
+   9.14642
+  ],
+  "url": "https://www.storystage.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "theater ensemble Würzburg",
+  "city": "Würzburg",
+  "center": [
+   49.7937542,
+   9.8930554
+  ],
+  "url": "https://theater-ensemble.net/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Kulturpalast",
+  "city": "Wiesbaden",
+  "center": [
+   50.0866891,
+   8.2413674
+  ],
+  "url": "https://www.kulturpalast-wiesbaden.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Resident Event Club",
+  "city": "Rhein-Main",
+  "center": [
+   49.8417626,
+   8.1292963
+  ],
+  "url": "https://www.resident-event-club.com/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Theater im Romanischen Keller",
+  "city": "Heidelberg",
+  "center": [
+   49.4102711,
+   8.7082977
+  ],
+  "url": "https://www.uni-heidelberg.de/rose/einrichtungen/romankeller/",
+  "kind": "theatre"
+ },
+ {
+  "name": "GLEIS4 Frankenthal",
+  "city": "Rhein-Main",
+  "center": [
+   49.5440495,
+   8.3510417
+  ],
+  "url": "https://www.kuz-gleis4.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Kunstwerkstatt Wiesbaden",
+  "city": "Rhein-Main",
+  "center": [
+   50.0769074,
+   8.2325982
+  ],
+  "url": "https://www.kunstwerkstatt-wiesbaden.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Soku",
+  "city": "Neustadt an der Weinstraße",
+  "center": [
+   49.3487696,
+   8.1527561
+  ],
+  "url": "https://linktr.ee/soku_nw",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Posthalle",
+  "city": "Würzburg",
+  "center": [
+   49.8018183,
+   9.932727
+  ],
+  "url": "https://posthalle.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "maximal",
+  "city": "Rhein-Main",
+  "center": [
+   50.0243646,
+   8.8830768
+  ],
+  "url": "https://www.maximal-rodgau.de/",
+  "kind": "music_venue"
+ },
+ {
+  "name": "Foxy",
+  "city": "Rhein-Main",
+  "center": [
+   49.4415112,
+   7.7717641
+  ],
+  "url": "https://foxyclub.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Weingut Weyell",
+  "city": "Rhein-Main",
+  "center": [
+   49.8459367,
+   8.3184331
+  ],
+  "url": "https://kadh.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Nachtleben (Club)",
+  "city": "Frankfurt am Main",
+  "center": [
+   50.1140812,
+   8.6875129
+  ],
+  "url": "https://batschkapp.tickets.de/de/customer/blogs/index/2-Nachtleben_Partys",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Marionettentheater Schartenhof",
+  "city": "Biedenkopf",
+  "center": [
+   50.8839109,
+   8.5480801
+  ],
+  "url": "https://www.schartenhof.de/marionetten/index.html",
+  "kind": "theatre"
+ },
+ {
+  "name": "Zimmertheater Speyer",
+  "city": "Speyer",
+  "center": [
+   49.3166227,
+   8.4381623
+  ],
+  "url": "https://zimmertheater-speyer.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Open World",
+  "city": "Rhein-Main",
+  "center": [
+   50.0218202,
+   8.8778096
+  ],
+  "url": "https://www.openstage-rodgau.de/",
+  "kind": "music_venue"
+ },
+ {
+  "name": "Quincy Schultz",
+  "city": "Rhein-Main",
+  "center": [
+   49.9794892,
+   9.1427018
+  ],
+  "url": "https://www.quincyschultz.club/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Kellerperle",
+  "city": "Würzburg",
+  "center": [
+   49.7860025,
+   9.9339765
+  ],
+  "url": "https://www.kellerperle.de/",
+  "kind": "music_venue"
+ },
+ {
+  "name": "Kurt & Komisch",
+  "city": "Würzburg",
+  "center": [
+   49.7893293,
+   9.9306102
+  ],
+  "url": "https://www.kurtundkomisch.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Kulturhalle Stockheim",
+  "city": "Rhein-Main",
+  "center": [
+   50.3263522,
+   9.0104661
+  ],
+  "url": "https://www.kulturhalle-stockheim.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "HebelHalle",
+  "city": "Heidelberg",
+  "center": [
+   49.3965772,
+   8.6794909
+  ],
+  "url": "https://www.hebelhalle.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Deutsches Kabarettarchiv",
+  "city": "Mainz",
+  "center": [
+   49.999376,
+   8.265355
+  ],
+  "url": "https://kabarett.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Die Scheune",
+  "city": "Rhein-Main",
+  "center": [
+   49.9836013,
+   7.964575
+  ],
+  "url": "https://www.geisenheim.de/Startseite/Leben-und-Lernen-Bildung/Kulturtreff-Die-Scheune/K156.htm",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Kleinkunstbühne Kochsmühle",
+  "city": "Obernburg am Main",
+  "center": [
+   49.8405534,
+   9.1486783
+  ],
+  "url": "https://kochsmuehle.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "13haFreiheit",
+  "city": "Mannheim",
+  "center": [
+   49.5023015,
+   8.4909654
+  ],
+  "url": "https://13hafreiheit.de/startseite.html",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Tanzcafé Atlanta",
+  "city": "Rhein-Main",
+  "center": [
+   49.2959355,
+   8.6670743
+  ],
+  "url": "https://www.tanzcafe-atlanta.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Club Fourknox",
+  "city": "Worms",
+  "center": [
+   49.6337956,
+   8.3604738
+  ],
+  "url": "https://fourknox.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Club 1900",
+  "city": "Rhein-Main",
+  "center": [
+   49.411543,
+   8.7046178
+  ],
+  "url": "https://club1900.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Chateau Schembs",
+  "city": "Rhein-Main",
+  "center": [
+   49.6587631,
+   8.3292353
+  ],
+  "url": "https://www.chateau-schembs.de/schembs/home.php",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Das Q - Qulturwerkstatt e.V.",
+  "city": "Netphen",
+  "center": [
+   50.8837909,
+   8.1437487
+  ],
+  "url": "https://qulturwerkstatt.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Theater mittendrin",
+  "city": "Fulda",
+  "center": [
+   50.5511415,
+   9.6834632
+  ],
+  "url": "https://www.theater-mittendrin.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Don Carlitos Tanzpalast",
+  "city": "Rhein-Main",
+  "center": [
+   49.4085921,
+   8.6284103
+  ],
+  "url": "https://don-carlitos-tanzpalast.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Theater neben dem Turm (TnT)",
+  "city": "Marburg",
+  "center": [
+   50.8202828,
+   8.7700968
+  ],
+  "url": "https://www.theaternebendemturm.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "KunstWerkStatt",
+  "city": "Marburg",
+  "center": [
+   50.8062283,
+   8.7711071
+  ],
+  "url": "https://www.kunstwerkstatt-marburg.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "ardekpark Hochzeits- & Konferenzsaal",
+  "city": "Hofheim am Taunus",
+  "center": [
+   50.064275,
+   8.3885219
+  ],
+  "url": "https://www.ardekpark.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Diamant Events",
+  "city": "Hofheim am Taunus",
+  "center": [
+   50.0642365,
+   8.3910924
+  ],
+  "url": "https://www.diamant-events.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Hessisches Landestheater Marburg",
+  "city": "Rhein-Main",
+  "center": [
+   50.810889,
+   8.7750868
+  ],
+  "url": "https://theater-marburg.com/tm/Index",
+  "kind": "theatre"
+ },
+ {
+  "name": "Tassili",
+  "city": "Herborn",
+  "center": [
+   50.675593,
+   8.3089402
+  ],
+  "url": "https://www.tassili-restaurant.de/richterturm.htm",
+  "kind": "events_venue"
+ },
+ {
+  "name": "C'est la vie",
+  "city": "Rhein-Main",
+  "center": [
+   50.2894854,
+   9.3677616
+  ],
+  "url": "https://cestlavie-events.eu/CestLaVie_/wordpress/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Theater Lilli Chapeau",
+  "city": "Rhein-Main",
+  "center": [
+   49.7834013,
+   9.1828462
+  ],
+  "url": "https://lilli-chapeaus-theater.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Spessartbühne",
+  "city": "Mespelbrunn",
+  "center": [
+   49.9309878,
+   9.2927916
+  ],
+  "url": "https://www.spessart-buehne.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Two Ice",
+  "city": "Gelnhausen",
+  "center": [
+   50.1861478,
+   9.176264
+  ],
+  "url": "https://www.eventstadl-twoice.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Kammerspiele",
+  "city": "Darmstadt",
+  "center": [
+   49.868254,
+   8.6495966
+  ],
+  "url": "https://www.staatstheater-darmstadt.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Circus Luna",
+  "city": "Rhein-Main",
+  "center": [
+   50.1209969,
+   9.938607
+  ],
+  "url": "https://circusluna.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Hofgut von Hünersdorff",
+  "city": "Wörth am Main",
+  "center": [
+   49.7933399,
+   9.1608821
+  ],
+  "url": "https://www.huenersdorff.com/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Die Kulturei",
+  "city": "Mainz",
+  "center": [
+   49.9932938,
+   8.275737
+  ],
+  "url": "https://diekulturei.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "frei:RAUM",
+  "city": "Siegen",
+  "center": [
+   50.8733907,
+   8.0247241
+  ],
+  "url": "https://frei-doppelpunkt-raum.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "M8",
+  "city": "Rhein-Main",
+  "center": [
+   50.0039868,
+   8.2720088
+  ],
+  "url": "https://www.m8-mainz.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Schauspielschule Mainz",
+  "city": "Mainz",
+  "center": [
+   49.9748456,
+   8.253219
+  ],
+  "url": "https://www.schauspielschule-mainz.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "ubuntu e.V.",
+  "city": "Darmstadt",
+  "center": [
+   49.8829264,
+   8.6533099
+  ],
+  "url": "https://www.ubuntu-dorf.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Lauter Atelier",
+  "city": "Rhein-Main",
+  "center": [
+   49.4400202,
+   7.7652462
+  ],
+  "url": "https://lauteratelier.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "D48",
+  "city": "Rhein-Main",
+  "center": [
+   49.9732377,
+   9.1439003
+  ],
+  "url": "https://www.d48-bar.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Gewölbekeller",
+  "city": "Obernburg am Main",
+  "center": [
+   49.8392565,
+   9.144197
+  ],
+  "url": "https://www.bildungsforum.com/pages/gewoelbekeller.php",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Ebert Keller",
+  "city": "Klingenberg am Main",
+  "center": [
+   49.7751449,
+   9.1844047
+  ],
+  "url": "https://ebertkeller.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Weißer Saal",
+  "city": "Hanau",
+  "center": [
+   50.1270333,
+   8.892753
+  ],
+  "url": "https://www.schlossphilippsruhe-hanau.de/der-weisse-saal",
+  "kind": "events_venue"
+ },
+ {
+  "name": "The Aircraft",
+  "city": "Dreieich",
+  "center": [
+   50.0023538,
+   8.7181689
+  ],
+  "url": "https://www.the-aircraft.com/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Haus der Kulturen",
+  "city": "Mainz",
+  "center": [
+   49.9758797,
+   8.312509
+  ],
+  "url": "https://www.haus-der-kulturen-mainz.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Roof 175",
+  "city": "Mainz",
+  "center": [
+   50.0226566,
+   8.237189
+  ],
+  "url": "https://xceed.me/de/mainz/club/roof-175",
+  "kind": "nightclub"
+ },
+ {
+  "name": "NLP Deutschland",
+  "city": "Bad Endbach",
+  "center": [
+   50.7517606,
+   8.4973556
+  ],
+  "url": "https://www.nlp-deutschland.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Hendsemer Eiskeller",
+  "city": "Rhein-Main",
+  "center": [
+   49.429121,
+   8.6831661
+  ],
+  "url": "https://www.hendsemer-eiskeller.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Theaterladen Mundenheim",
+  "city": "Rhein-Main",
+  "center": [
+   49.4621483,
+   8.4290527
+  ],
+  "url": "https://www.theaterkumpanei.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Erthal-Theater",
+  "city": "Aschaffenburg",
+  "center": [
+   49.978875,
+   9.1449566
+  ],
+  "url": "https://erthal-theater.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Kulturbahnhof Weiterstadt",
+  "city": "Weiterstadt",
+  "center": [
+   49.9096053,
+   8.5790138
+  ],
+  "url": "https://www.kuba-weiterstadt.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Edition/19 - Atelierhaus Oberstadt",
+  "city": "Siegen",
+  "center": [
+   50.8750578,
+   8.0234001
+  ],
+  "url": "https://edition19.space/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Theater Spielberg",
+  "city": "Würzburg",
+  "center": [
+   49.8012896,
+   9.9527416
+  ],
+  "url": "https://www.theater-spielberg.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Villa Musica",
+  "city": "Mainz",
+  "center": [
+   49.9967346,
+   8.2616015
+  ],
+  "url": "https://www.villamusica.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Akzent Theater",
+  "city": "Wiesbaden",
+  "center": [
+   50.0773289,
+   8.2365046
+  ],
+  "url": "https://akzent-theater.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Adolphsbühlhalle",
+  "city": "Gemünden am Main",
+  "center": [
+   50.0332602,
+   9.738643
+  ],
+  "url": "https://vereinsring-adelsberg.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Haaner Kerb",
+  "city": "Rhein-Main",
+  "center": [
+   50.0018303,
+   8.7162331
+  ],
+  "url": "https://www.haanerkerb.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Betriebswerk",
+  "city": "Heidelberg",
+  "center": [
+   49.4086809,
+   8.6523771
+  ],
+  "url": "https://tankturm.de/betriebswerk/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Heimhof-Theater",
+  "city": "Burbach",
+  "center": [
+   50.7617997,
+   8.1407244
+  ],
+  "url": "https://www.heimhoftheater.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Marmorsaal",
+  "city": "Rhein-Main",
+  "center": [
+   50.330714,
+   7.7262379
+  ],
+  "url": "https://www.badems-nassau.info/poi/marmorsaal",
+  "kind": "events_venue"
+ },
+ {
+  "name": "ZEEEM Experience",
+  "city": "Aschaffenburg",
+  "center": [
+   49.9653053,
+   9.1308327
+  ],
+  "url": "https://www.zeeem.racing/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Wandelhalle",
+  "city": "Bad König",
+  "center": [
+   49.7425152,
+   9.0063555
+  ],
+  "url": "https://www.wandelhalle-badkoenig.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Fachschule für Hygienetechnik Desinfektorenschule Mainz",
+  "city": "Bad Kreuznach",
+  "center": [
+   49.8773632,
+   7.9198774
+  ],
+  "url": "https://www.fht-dsm.com/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Home of Oldies",
+  "city": "Röllbach",
+  "center": [
+   49.7730284,
+   9.2431166
+  ],
+  "url": "https://www.home-of-oldies.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Backes Oppenhausen",
+  "city": "Boppard",
+  "center": [
+   50.2001031,
+   7.4814128
+  ],
+  "url": "https://backesoppenhausen.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Hemshofschachtel",
+  "city": "Rhein-Main",
+  "center": [
+   49.4895197,
+   8.4310627
+  ],
+  "url": "https://www.theater-hemshofschachtel.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "CVJM Baumhauscamp EV. Campgelände 2021/2022/2023",
+  "city": "Rhein-Main",
+  "center": [
+   49.4406392,
+   8.8676054
+  ],
+  "url": "https://cvjm-baumhauscamp.org/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Filmfestival Ludwigshafen",
+  "city": "Rhein-Main",
+  "center": [
+   49.4719586,
+   8.4610283
+  ],
+  "url": "https://www.festival-des-deutschen-films.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Cave de Lion",
+  "city": "Bingen",
+  "center": [
+   49.9681814,
+   7.8947862
+  ],
+  "url": "https://www.cavedelion.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "KammerMusik & Literatur am Feldberg",
+  "city": "Schmitten im Taunus",
+  "center": [
+   50.242846,
+   8.4397086
+  ],
+  "url": "https://www.kultur-feldberg.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Atelier L(i)ebenszeit",
+  "city": "Braunfels",
+  "center": [
+   50.5141164,
+   8.3903669
+  ],
+  "url": "https://lenakatrinweber.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Weihnachtsmarkt am Stromwerk Mannheim",
+  "city": "Mannheim",
+  "center": [
+   49.5035377,
+   8.4585472
+  ],
+  "url": "https://weihnachtsmarkt-stromwerk.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Alte Turnhalle",
+  "city": "Butzbach",
+  "center": [
+   50.4364921,
+   8.6723556
+  ],
+  "url": "https://stadt-butzbach.de/buerger-service/vermietung/alte-turnhalle/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Metropolink/LOWBROS",
+  "city": "Heidelberg",
+  "center": [
+   49.3706736,
+   8.627933
+  ],
+  "url": "https://www.metropolink.art/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Schauburg Rüsselsheim",
+  "city": "Rüsselsheim am Main",
+  "center": [
+   49.9921751,
+   8.4138553
+  ],
+  "url": "https://www.schauburg-ruesselsheim.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Kunst im Park",
+  "city": "Schmalfelderhof",
+  "center": [
+   49.6971479,
+   7.8402847
+  ],
+  "url": "https://www.ilojung.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Beavers",
+  "city": "Rhein-Main",
+  "center": [
+   49.820144,
+   9.1555012
+  ],
+  "url": "https://beavers-music.de/",
+  "kind": "music_venue"
+ },
+ {
+  "name": "Blattform Wetzlar",
+  "city": "Wetzlar",
+  "center": [
+   50.5342409,
+   8.5325356
+  ],
+  "url": "https://blattform-wetzlar.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Inspirit - Showroom",
+  "city": "Wetzlar",
+  "center": [
+   50.534436,
+   8.5335082
+  ],
+  "url": "https://inspirit-dekoration.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Karlstorbahnhof",
+  "city": "Rhein-Main",
+  "center": [
+   49.3865921,
+   8.6811425
+  ],
+  "url": "https://www.karlstorbahnhof.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Freilichttheater",
+  "city": "Rhein-Main",
+  "center": [
+   49.3005156,
+   8.1651417
+  ],
+  "url": "https://edelhoftheater.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Lahn Dill Art",
+  "city": "Wetzlar",
+  "center": [
+   50.5476116,
+   8.5311333
+  ],
+  "url": "https://lahn-dill-art.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Neues Kellertheater Wetzlar",
+  "city": "Wetzlar",
+  "center": [
+   50.5535497,
+   8.5058224
+  ],
+  "url": "https://kellertheater-wetzlar.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Event Werkstatt",
+  "city": "Wetzlar",
+  "center": [
+   50.5648757,
+   8.4842137
+  ],
+  "url": "https://www.event-werkstatt.org/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Haus Toni Weber",
+  "city": "Neunkirchen",
+  "center": [
+   50.7780812,
+   7.9985576
+  ],
+  "url": "https://haus-toni-weber.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Kleinkunstbühne Grosse Freiheit",
+  "city": "Rhein-Main",
+  "center": [
+   49.9308805,
+   9.0086315
+  ],
+  "url": "https://www.kleinkunstbuehne-schaafheim.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "The Keller Theatre",
+  "city": "Gießen",
+  "center": [
+   50.5796665,
+   8.6735367
+  ],
+  "url": "https://keller-theatre.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "TINKO Kindertheater",
+  "city": "Gießen",
+  "center": [
+   50.5797286,
+   8.6737209
+  ],
+  "url": "https://www.tinko-kindertheater.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Refugium Aschaffenburg",
+  "city": "Aschaffenburg",
+  "center": [
+   49.9749833,
+   9.145765
+  ],
+  "url": "https://www.raum-in-aschaffenburg-mieten.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "KFZ",
+  "city": "Rhein-Main",
+  "center": [
+   50.8105855,
+   8.7748827
+  ],
+  "url": "https://www.kfz-marburg.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Casa Una",
+  "city": "Bad Kreuznach",
+  "center": [
+   49.8462584,
+   7.8553956
+  ],
+  "url": "https://www.casa-una-in-bad-kreuznach.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Silver Event Club",
+  "city": "Wetzlar",
+  "center": [
+   50.5542338,
+   8.5010371
+  ],
+  "url": "https://silver-eventclub.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Wiesbaden Performing Arts Center",
+  "city": "Wiesbaden",
+  "center": [
+   50.0817711,
+   8.2334571
+  ],
+  "url": "https://www.wiesbaden-performing-arts-center.org/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Black Inn",
+  "city": "Ranstadt",
+  "center": [
+   50.3595833,
+   8.9872233
+  ],
+  "url": "https://www.black-inn.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Bürgersaal Biebrich",
+  "city": "Wiesbaden",
+  "center": [
+   50.043775,
+   8.2415039
+  ],
+  "url": "https://www.wiesbaden.de/leben-in-wiesbaden/freizeit/buergerhaeuser/buergersaal-biebrich.php",
+  "kind": "events_venue"
+ },
+ {
+  "name": "CONTRA`N",
+  "city": "Rhein-Main",
+  "center": [
+   49.4954572,
+   8.4590006
+  ],
+  "url": "https://www.contra-n.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Festplatz Sportgelände Wiesthal",
+  "city": "Wiesthal",
+  "center": [
+   50.0333293,
+   9.4299697
+  ],
+  "url": "https://www.tsv-wiesthal.net/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Kultur im Keller (Historica Gewölbe)",
+  "city": "Rhein-Main",
+  "center": [
+   50.4345121,
+   7.831489
+  ],
+  "url": "https://kultur-im-keller.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Atelierhaus Waggonfabrik",
+  "city": "Mainz",
+  "center": [
+   50.0148734,
+   8.2342363
+  ],
+  "url": "https://www.mainz.de/angebote-entdecken/kultur/kunst/atelierhaus-waggonfabrik",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Konzertmuschel",
+  "city": "Rhein-Main",
+  "center": [
+   49.5019389,
+   8.4858542
+  ],
+  "url": "https://www.herzogenriedpark.de/veranstaltungen/konzertmuschel",
+  "kind": "theatre"
+ },
+ {
+  "name": "Einhards Eventlocation",
+  "city": "Seligenstadt",
+  "center": [
+   50.0412138,
+   8.9677599
+  ],
+  "url": "https://einhards.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Living Room",
+  "city": "Herborn",
+  "center": [
+   50.6839857,
+   8.3027634
+  ],
+  "url": "https://livingroom-herborn.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Hansibar",
+  "city": "Aschaffenburg",
+  "center": [
+   49.9752975,
+   9.1452022
+  ],
+  "url": "https://hansibar-ab.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Theaterfabrik Blaue Halle",
+  "city": "Würzburg",
+  "center": [
+   49.8148756,
+   9.8825535
+  ],
+  "url": "https://www.mainfrankentheater.de/blog/blaue-halle/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Teamescape",
+  "city": "Koblenz",
+  "center": [
+   50.3563168,
+   7.5901464
+  ],
+  "url": "https://teamescape.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Kammerspiele Wiesbaden",
+  "city": "Wiesbaden",
+  "center": [
+   50.0869432,
+   8.2392642
+  ],
+  "url": "https://www.kammerspiele-wiesbaden.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Alte Schmelze",
+  "city": "Wiesbaden",
+  "center": [
+   50.0480728,
+   8.2045644
+  ],
+  "url": "https://www.alte-schmelze.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Rheinische Philharmonie",
+  "city": "Rhein-Main",
+  "center": [
+   50.3612783,
+   7.5994234
+  ],
+  "url": "https://www.rheinische-philharmonie.de/",
+  "kind": "music_venue"
+ },
+ {
+  "name": "Jess' Kantine",
+  "city": "Rhein-Main",
+  "center": [
+   49.6995553,
+   9.2477817
+  ],
+  "url": "https://www.jesskantine.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "five elements",
+  "city": "Plankstadt",
+  "center": [
+   49.4035263,
+   8.5772146
+  ],
+  "url": "https://five-elements.events/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Kantine 16",
+  "city": "Rhein-Main",
+  "center": [
+   49.3500274,
+   8.1424246
+  ],
+  "url": "https://www.projekt51.com/orte/kantine-16/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Musicparc A66",
+  "city": "Kalbach",
+  "center": [
+   50.4291634,
+   9.6428248
+  ],
+  "url": "https://www.musicparc-a66.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Agora - Kultur am Ostbahnhof",
+  "city": "Darmstadt",
+  "center": [
+   49.8740721,
+   8.6749304
+  ],
+  "url": "https://agora-eg.de/kultur/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "NextLevel Erlebnisse",
+  "city": "Rhein-Main",
+  "center": [
+   50.7531844,
+   9.2703033
+  ],
+  "url": "https://nextlevel-erlebnisse.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Keller Z87",
+  "city": "Würzburg",
+  "center": [
+   49.7946048,
+   9.8918109
+  ],
+  "url": "https://z87.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Café Blütezeit",
+  "city": "Brechen",
+  "center": [
+   50.3631435,
+   8.1485583
+  ],
+  "url": "https://www.cafe-bluetezeit.de/hochzeitslocation/hochzeitslocation.html",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Mach-o-theke",
+  "city": "Rhein-Main",
+  "center": [
+   49.8814356,
+   8.6603078
+  ],
+  "url": "https://www.studio573grad.de/mach-o-theke",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Frauenbad",
+  "city": "Rhein-Main",
+  "center": [
+   49.4082355,
+   8.6884505
+  ],
+  "url": "https://www.frauenbad-heidelberg.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Zentrum Baukultur",
+  "city": "Mainz",
+  "center": [
+   50.0007749,
+   8.2755519
+  ],
+  "url": "https://www.zentrumbaukultur.de/veranstaltungen/aktuelle-veranstaltungen.html",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Der Paritätische Forum am Park",
+  "city": "Rhein-Main",
+  "center": [
+   49.4069705,
+   8.6893598
+  ],
+  "url": "https://www.forum-am-park.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Kulturhof",
+  "city": "Rhein-Main",
+  "center": [
+   49.3062816,
+   8.1304241
+  ],
+  "url": "https://www.kulturhof1590.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "KulturPark Koblenz",
+  "city": "Koblenz",
+  "center": [
+   50.3762459,
+   7.5826179
+  ],
+  "url": "https://bz-ticket.de/kulturpark-koblenz-koblenz",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Culture Club",
+  "city": "Rhein-Main",
+  "center": [
+   50.1193141,
+   8.9602484
+  ],
+  "url": "https://www.cultureclub-hanau.com/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "KulturKirche Oberaula",
+  "city": "Rhein-Main",
+  "center": [
+   50.852808,
+   9.4660778
+  ],
+  "url": "https://www.kulturkirche-oberaula.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Burgspiele Altleiningen",
+  "city": "Rhein-Main",
+  "center": [
+   49.5115845,
+   8.08244
+  ],
+  "url": "https://burgspiele-altleiningen.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Areal82",
+  "city": "Idstein",
+  "center": [
+   50.2176924,
+   8.256037
+  ],
+  "url": "https://www.areal82.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Workloft Rheinhessen",
+  "city": "Ingelheim am Rhein",
+  "center": [
+   49.9735457,
+   8.1150633
+  ],
+  "url": "https://www.workloft-rheinhessen.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Mult Bodega",
+  "city": "Weinheim",
+  "center": [
+   49.5445118,
+   8.660505
+  ],
+  "url": "https://www.mult-bodega.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Sitte Tagungsräume",
+  "city": "Darmstadt",
+  "center": [
+   49.8696112,
+   8.6562904
+  ],
+  "url": "https://www.restaurant-sitte.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Nobless Club Thr3e",
+  "city": "Rhein-Main",
+  "center": [
+   49.5109195,
+   8.4657219
+  ],
+  "url": "https://nobless-club.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Hüttenwerk",
+  "city": "Michelstadt",
+  "center": [
+   49.6963417,
+   9.0049955
+  ],
+  "url": "https://huettenwerk.events/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Freilichtbühne",
+  "city": "Rhein-Main",
+  "center": [
+   49.7414754,
+   9.0082522
+  ],
+  "url": "https://freilichtbuehne-bad-koenig.de/",
+  "kind": "music_venue"
+ },
+ {
+  "name": "Bunter Hund",
+  "city": "Külsheim",
+  "center": [
+   49.6904485,
+   9.4670692
+  ],
+  "url": "https://www.bunterhundhundheim.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Fat Jack's Blues Club",
+  "city": "Rhein-Main",
+  "center": [
+   50.3057539,
+   8.5181509
+  ],
+  "url": "https://www.fat-jacks-blues-club.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Kunstwerkstatt",
+  "city": "Rhein-Main",
+  "center": [
+   49.845117,
+   7.857545
+  ],
+  "url": "https://kunstwerkstatt-kh.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Genusswerkstatt Haiger",
+  "city": "Haiger",
+  "center": [
+   50.7685169,
+   8.1545501
+  ],
+  "url": "https://www.genusswerkstatt-haiger.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Carousel e.V.",
+  "city": "Rhein-Main",
+  "center": [
+   49.3968437,
+   8.6805044
+  ],
+  "url": "https://altesauto.haus/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Die Fleischgalerie",
+  "city": "Hösbach",
+  "center": [
+   50.0034814,
+   9.2037955
+  ],
+  "url": "https://die-fleischgalerie-1.jimdosite.com/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Trommelpalast",
+  "city": "Mannheim",
+  "center": [
+   49.5096005,
+   8.5020243
+  ],
+  "url": "https://trommelpalast.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Theater Koblenz",
+  "city": "Koblenz",
+  "center": [
+   50.3581575,
+   7.5994076
+  ],
+  "url": "https://theater-koblenz.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "s' Kännele",
+  "city": "Mudau",
+  "center": [
+   49.5398083,
+   9.1538483
+  ],
+  "url": "https://www.s-kaennele.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Bodega El Rey del Vino",
+  "city": "Kirchheim an der Weinstraße",
+  "center": [
+   49.5394854,
+   8.1812062
+  ],
+  "url": "https://elreydelvino.goestoweb.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Partyraum Wiesbaden",
+  "city": "Rhein-Main",
+  "center": [
+   50.0684009,
+   8.2584235
+  ],
+  "url": "https://partyraum-wiesbaden.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Kultur Raum im Aufi",
+  "city": "Mannheim",
+  "center": [
+   49.4511409,
+   8.4859087
+  ],
+  "url": "https://www.lebensnaheslernen.de/index.html",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Arno's Eventgastronomie",
+  "city": "Haiger",
+  "center": [
+   50.7451778,
+   8.1938285
+  ],
+  "url": "https://www.arnos-event.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "N4 Eventlocation",
+  "city": "Rhein-Main",
+  "center": [
+   50.5626534,
+   9.6765676
+  ],
+  "url": "https://n4-eventlocation.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Schlossufer Pokal",
+  "city": "Aschaffenburg",
+  "center": [
+   49.9612651,
+   9.1335786
+  ],
+  "url": "https://regatta.rca1898.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "BASH BOOM BANG",
+  "city": "Siegen",
+  "center": [
+   50.8761354,
+   8.0274325
+  ],
+  "url": "https://www.bash-boom-bang.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Harmony",
+  "city": "Rhein-Main",
+  "center": [
+   49.9254084,
+   8.325593
+  ],
+  "url": "https://harmony-event.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Walhalla im Exil",
+  "city": "Wiesbaden",
+  "center": [
+   50.08758,
+   8.2403366
+  ],
+  "url": "https://www.walhalla-im-exil.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Partyraum Lehr",
+  "city": "Herborn",
+  "center": [
+   50.6805605,
+   8.3046864
+  ],
+  "url": "https://www.partyraum-lehr.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Comoedienhaus",
+  "city": "Rhein-Main",
+  "center": [
+   50.148236,
+   8.8841572
+  ],
+  "url": "https://www.comoedienhaus.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Wirtshaus Eventscheune Waldesruh",
+  "city": "Rhein-Main",
+  "center": [
+   49.8823382,
+   9.0652529
+  ],
+  "url": "https://www.wirtshaus-waldesruh.com/Wirtshaus-Eventscheune/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Kunstdepot der Wissenschaftsstadt Darmstadt",
+  "city": "Rhein-Main",
+  "center": [
+   49.8824394,
+   8.6305563
+  ],
+  "url": "https://www.mathildenhoehe.de/institut-mathildenhoehe/sammlung/kunstdepot",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Haus der Musik Dossenheim",
+  "city": "Rhein-Main",
+  "center": [
+   49.4413394,
+   8.6710655
+  ],
+  "url": "https://www.livemusik-dossenheim.de/haus-der-musik/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Jazz club Heidelberg",
+  "city": "Heidelberg",
+  "center": [
+   49.4273038,
+   8.6789641
+  ],
+  "url": "https://www.jazzclub-heidelberg.de/",
+  "kind": "music_venue"
+ },
+ {
+  "name": "Murx",
+  "city": "Rhein-Main",
+  "center": [
+   49.4116209,
+   8.7109553
+  ],
+  "url": "https://www.murx-heidelberg.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Gambachter Theatergruppe",
+  "city": "Rhein-Main",
+  "center": [
+   50.4600704,
+   8.7290201
+  ],
+  "url": "https://www.gambacher-theatergruppe.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Eifel-Abenteuer – Team Events",
+  "city": "Gappenach",
+  "center": [
+   50.2843429,
+   7.3609085
+  ],
+  "url": "https://eifel-abenteuer.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Krimikeller Rothenfels",
+  "city": "Rothenfels",
+  "center": [
+   49.8930829,
+   9.5908285
+  ],
+  "url": "https://krimikeller.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "l'ab",
+  "city": "Wiesloch",
+  "center": [
+   49.2943384,
+   8.7018027
+  ],
+  "url": "https://bliss-group.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Gemeinschaftsraum Wooge",
+  "city": "Heidelberg",
+  "center": [
+   49.3896294,
+   8.682561
+  ],
+  "url": "https://www.woge-marktwain-hd.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "monoton",
+  "city": "Mainz",
+  "center": [
+   50.014784,
+   8.2549798
+  ],
+  "url": "https://www.monoton.club/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Die alte Mission",
+  "city": "Weinheim",
+  "center": [
+   49.5525754,
+   8.6670059
+  ],
+  "url": "https://www.madebymaennl.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Dom Palais",
+  "city": "Wetzlar",
+  "center": [
+   50.5549533,
+   8.5018696
+  ],
+  "url": "https://dom-palais.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Planetarium",
+  "city": "Rhein-Main",
+  "center": [
+   49.4773301,
+   8.4928812
+  ],
+  "url": "https://www.planetarium-mannheim.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "dasHaus Dôme",
+  "city": "Ludwigshafen am Rhein",
+  "center": [
+   49.4820251,
+   8.4425292
+  ],
+  "url": "https://dashaus-lu.de/services/vermietung/dome",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Gretels",
+  "city": "Rhein-Main",
+  "center": [
+   50.8441853,
+   8.7157069
+  ],
+  "url": "https://www.gretels-tagungen.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Opera Sociale Ferrero",
+  "city": "Stadtallendorf",
+  "center": [
+   50.8163259,
+   9.0022259
+  ],
+  "url": "https://operasociale.ferrero.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Projekt Feld",
+  "city": "Rhein-Main",
+  "center": [
+   49.4305632,
+   8.6738505
+  ],
+  "url": "https://projektfeld.com/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Motorenfabrik Darmstadt",
+  "city": "Darmstadt",
+  "center": [
+   49.8805087,
+   8.6365115
+  ],
+  "url": "https://www.motorenfabrik-darmstadt.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Gemeinschaftsraum 'Wohnen am Hartenbergpark'",
+  "city": "Mainz",
+  "center": [
+   50.0085119,
+   8.2399913
+  ],
+  "url": "https://padlet.com/gemeinschaftsraumimwoha/pinnwand-quartier-am-hartenberg-8cmnop8mgepnmpzj",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Theater Rüsselsheim",
+  "city": "Rüsselsheim am Main",
+  "center": [
+   49.9922698,
+   8.4257921
+  ],
+  "url": "https://theater-ruesselsheim.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Buderus-Arena",
+  "city": "Wetzlar",
+  "center": [
+   50.565007,
+   8.5083854
+  ],
+  "url": "https://buderus-arena.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Halle 45",
+  "city": "Mainz",
+  "center": [
+   50.016747,
+   8.2340092
+  ],
+  "url": "https://www.halle45.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Alte Lokhalle",
+  "city": "Mainz",
+  "center": [
+   50.0151397,
+   8.2414818
+  ],
+  "url": "https://lokhalle-mainz.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Infinity Club",
+  "city": "Sandhausen",
+  "center": [
+   49.3509035,
+   8.6507164
+  ],
+  "url": "https://www.infinityclub-sandhausen.com/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Zimmertheater",
+  "city": "Aschaffenburg",
+  "center": [
+   49.9745359,
+   9.1569015
+  ],
+  "url": "https://www.junge-buehne.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Stadthalle am Schloss",
+  "city": "Aschaffenburg",
+  "center": [
+   49.9765705,
+   9.1441128
+  ],
+  "url": "https://stadthalle-aschaffenburg.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Stadttheater Aschaffenburg",
+  "city": "Rhein-Main",
+  "center": [
+   49.974107,
+   9.1440986
+  ],
+  "url": "https://www.stadttheater-aschaffenburg.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Apollo Theater",
+  "city": "Siegen",
+  "center": [
+   50.8739727,
+   8.0174314
+  ],
+  "url": "https://www.apollosiegen.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Messecenter Rhein-Main",
+  "city": "Rhein-Main",
+  "center": [
+   50.063573,
+   8.3878056
+  ],
+  "url": "https://mcrm.muveo.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Rudolf-Wild-Halle",
+  "city": "Eppelheim",
+  "center": [
+   49.4028012,
+   8.6288856
+  ],
+  "url": "https://www.rudolf-wild-halle.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Kulturzentrum Bessunger Knabenschule",
+  "city": "Darmstadt",
+  "center": [
+   49.8560043,
+   8.6517336
+  ],
+  "url": "https://www.knabenschule.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Stadthalle Wetzlar",
+  "city": "Wetzlar",
+  "center": [
+   50.5537068,
+   8.5058994
+  ],
+  "url": "https://stadthallewetzlar.de/stadthalle_wiruberuns.php",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Kulturzentrum Kammgarn",
+  "city": "Kaiserslautern",
+  "center": [
+   49.4473785,
+   7.7561431
+  ],
+  "url": "https://www.kammgarn.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Kinki Palace",
+  "city": "Sinsheim",
+  "center": [
+   49.2470305,
+   8.8855995
+  ],
+  "url": "https://www.kinki.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Lokschuppen Aßlar",
+  "city": "Aßlar",
+  "center": [
+   50.5961106,
+   8.4538784
+  ],
+  "url": "https://www.lokschuppen-asslar.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Kelterscheune",
+  "city": "Rödermark",
+  "center": [
+   49.9703764,
+   8.7965086
+  ],
+  "url": "https://roedermark.de/kultur-sport-freizeit/kelterscheune/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Kulturzentrum Villa Sachsen",
+  "city": "Bingen am Rhein",
+  "center": [
+   49.9685489,
+   7.9259157
+  ],
+  "url": "https://www.sgi-d.org/villa-sachsen/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Bruchwerk Theater",
+  "city": "Siegen",
+  "center": [
+   50.8706268,
+   8.0168072
+  ],
+  "url": "https://bruchwerk-theater.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Kulturhaus Lÿz",
+  "city": "Siegen",
+  "center": [
+   50.8702201,
+   8.0156369
+  ],
+  "url": "https://www.lyz.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Rohrbacher Kulturhaus",
+  "city": "Heidelberg",
+  "center": [
+   49.3742246,
+   8.6864568
+  ],
+  "url": "https://www.rohrbacher-kulturhaus.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Kulturbahnhof Idstein",
+  "city": "Idstein",
+  "center": [
+   50.2167805,
+   8.2568848
+  ],
+  "url": "https://www.kulturbahnhof-idstein.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Freilichtbühne Bonbaden",
+  "city": "Rhein-Main",
+  "center": [
+   50.4922193,
+   8.4130288
+  ],
+  "url": "https://www.freilichtbuehne-bonbaden.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Steinbruchtheater",
+  "city": "Mühltal",
+  "center": [
+   49.8323333,
+   8.6998208
+  ],
+  "url": "https://www.steinbruch-theater.club/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "BüchnerBühne",
+  "city": "Riedstadt",
+  "center": [
+   49.8570407,
+   8.4450718
+  ],
+  "url": "https://buechnerbuehne.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Hüttenmühle",
+  "city": "Lorch",
+  "center": [
+   50.0507206,
+   7.8144578
+  ],
+  "url": "https://www.huettenmuehle.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Kulturzentrum Stiftskirche Sunnisheim",
+  "city": "Sinsheim",
+  "center": [
+   49.2556309,
+   8.8815774
+  ],
+  "url": "https://www.kultur-im-kreis.net/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Eintrachthütte",
+  "city": "Rhein-Main",
+  "center": [
+   50.5588668,
+   8.3511736
+  ],
+  "url": "https://www.eintracht66.de/hüttenvermietung",
+  "kind": "events_venue"
+ },
+ {
+  "name": "MuK Gießen e.V.",
+  "city": "Gießen",
+  "center": [
+   50.5725258,
+   8.7108088
+  ],
+  "url": "https://www.muk-giessen.de/",
+  "kind": "music_venue"
+ },
+ {
+  "name": "Einhaus",
+  "city": "Aßlar",
+  "center": [
+   50.5960055,
+   8.4337553
+  ],
+  "url": "https://www.diskothek-einhaus.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Alte Wollfabrik",
+  "city": "Schwetzingen",
+  "center": [
+   49.3872416,
+   8.5717922
+  ],
+  "url": "https://alte-wollfabrik.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Saalbau",
+  "city": "Neustadt an der Weinstraße",
+  "center": [
+   49.3507719,
+   8.1393752
+  ],
+  "url": "https://www.neustadt.eu/Wein-Tourismus/Stadthalle-Saalbau",
+  "kind": "theatre"
+ },
+ {
+  "name": "Zentrum am Park",
+  "city": "Emmelshausen",
+  "center": [
+   50.1553818,
+   7.5561102
+  ],
+  "url": "https://www.das-zap.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Dr.-Sieber-Halle",
+  "city": "Sinsheim",
+  "center": [
+   49.2508685,
+   8.8788757
+  ],
+  "url": "https://www.sinsheim.de/pb/site/Sinsheim/node/383222",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Kolpingscheier",
+  "city": "Rhein-Main",
+  "center": [
+   49.5603881,
+   8.6253133
+  ],
+  "url": "https://www.kolping-weinheim.de/ueber-uns/kolpingsscheier/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Sanner Forum",
+  "city": "Bensheim",
+  "center": [
+   49.7064045,
+   8.6139213
+  ],
+  "url": "https://sanner-forum.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Freilichtbühne",
+  "city": "Rhein-Main",
+  "center": [
+   49.3989067,
+   8.8366008
+  ],
+  "url": "https://www.burgbuehne-dilsberg.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Rue's",
+  "city": "Bockenau",
+  "center": [
+   49.8512668,
+   7.6598431
+  ],
+  "url": "https://www.rues.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Feierscheune Jakobshof",
+  "city": "Rhein-Main",
+  "center": [
+   49.9240051,
+   9.0893404
+  ],
+  "url": "https://feierscheune-jakobshof.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "SK 1920 Herbornseelbach",
+  "city": "Herborn",
+  "center": [
+   50.7115414,
+   8.3365154
+  ],
+  "url": "https://skh-online.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Big Valley",
+  "city": "Freiensteinau",
+  "center": [
+   50.4027158,
+   9.359307
+  ],
+  "url": "https://www.bigvalley.de/home",
+  "kind": "nightclub"
+ },
+ {
+  "name": "NOVA Event Center",
+  "city": "Darmstadt",
+  "center": [
+   49.8801124,
+   8.6310515
+  ],
+  "url": "https://novaeventcenter.com/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Deutsch-Amerikanisches Institut",
+  "city": "Heidelberg",
+  "center": [
+   49.4077709,
+   8.6939103
+  ],
+  "url": "https://www.dai-heidelberg.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "VEB – Politik, Kunst und Unterhaltung",
+  "city": "Siegen",
+  "center": [
+   50.8701774,
+   8.0306863
+  ],
+  "url": "https://www.veb-siegen.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Aralia Ballroom",
+  "city": "Florstadt",
+  "center": [
+   50.3291581,
+   8.9336712
+  ],
+  "url": "https://aralia.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Elsenburg",
+  "city": "Kaub",
+  "center": [
+   50.0842543,
+   7.769638
+  ],
+  "url": "https://www.neue-elsenburg.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Capitol",
+  "city": "Mannheim",
+  "center": [
+   49.4975907,
+   8.4726598
+  ],
+  "url": "https://www.capitol-mannheim.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Alte Guldenmühle",
+  "city": "Niedernhausen",
+  "center": [
+   50.1501932,
+   8.3329239
+  ],
+  "url": "https://www.guldenmuehle.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "MS Connexion",
+  "city": "Mannheim",
+  "center": [
+   49.4494045,
+   8.4961682
+  ],
+  "url": "https://www.msconnexion.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Musikhalle Gambach",
+  "city": "Karlstadt",
+  "center": [
+   50.0007005,
+   9.7555312
+  ],
+  "url": "https://www.musikverein-gambach.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "RUDE7 | music & culture",
+  "city": "Rhein-Main",
+  "center": [
+   49.50595,
+   8.4593023
+  ],
+  "url": "https://www.rude-7.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "7er-Club Mannheim",
+  "city": "Mannheim",
+  "center": [
+   49.50559,
+   8.4594362
+  ],
+  "url": "https://www.7er-club.com/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Alte Kupferschmiede",
+  "city": "Gießen",
+  "center": [
+   50.5854468,
+   8.6716523
+  ],
+  "url": "https://www.altekupferschmiede.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Chambinzky HAFENTHEATER",
+  "city": "Würzburg",
+  "center": [
+   49.8010312,
+   9.9227029
+  ],
+  "url": "https://chambinzky.com/hafentheater",
+  "kind": "theatre"
+ },
+ {
+  "name": "KulturScheune",
+  "city": "Herborn",
+  "center": [
+   50.6689025,
+   8.3071228
+  ],
+  "url": "https://www.kusch-herborn.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Grillhütte Heiligkreuzsteinach",
+  "city": "Rhein-Main",
+  "center": [
+   49.4887791,
+   8.7906922
+  ],
+  "url": "https://www.heiligkreuzsteinach.de/freizeit-tourismus/sport-freizeitanlagen/grillh%C3%BCtte/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Musiktheater REX",
+  "city": "Bensheim",
+  "center": [
+   49.6756112,
+   8.6172284
+  ],
+  "url": "https://www.musiktheater-rex.de/impressum.htm",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Viva",
+  "city": "Bad Kreuznach",
+  "center": [
+   49.8532137,
+   7.8974034
+  ],
+  "url": "https://www.viva-kh.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Unser Forsthaus",
+  "city": "Neckarbischofsheim",
+  "center": [
+   49.275137,
+   9.0271439
+  ],
+  "url": "https://www.unserforsthaus.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Dreschhalle",
+  "city": "Driedorf",
+  "center": [
+   50.6163925,
+   8.1885182
+  ],
+  "url": "https://www.dreschhalle-muenchhausen.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Wartenberg Oval",
+  "city": "Wartenberg",
+  "center": [
+   50.6264515,
+   9.4518801
+  ],
+  "url": "https://www.wartenberg-oval.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Friedrich-Ludwig-Jahn-Halle",
+  "city": "Bobenheim-Roxheim",
+  "center": [
+   49.5874722,
+   8.3518198
+  ],
+  "url": "https://www.bobenheim-roxheim.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Elia's Lounge",
+  "city": "Weinheim",
+  "center": [
+   49.5440185,
+   8.6586448
+  ],
+  "url": "https://www.elias-restaurants.de/lounge-weinheim",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Freilichtbühne im Schlosspark",
+  "city": "Marburg",
+  "center": [
+   50.8100684,
+   8.7633095
+  ],
+  "url": "https://www.stadthalle-marburg.de/de/17295",
+  "kind": "theatre"
+ },
+ {
+  "name": "Alte Mälzerei",
+  "city": "Mosbach",
+  "center": [
+   49.3531583,
+   9.1498373
+  ],
+  "url": "https://www.reservix.de/mosbach/venue/alte-maelzerei/v8255",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Freilichtbühne Mannheim",
+  "city": "Mannheim",
+  "center": [
+   49.5353268,
+   8.4921822
+  ],
+  "url": "https://www.flbmannheim.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Mehrzweckhalle Ottrau",
+  "city": "Ottrau",
+  "center": [
+   50.8036111,
+   9.384415
+  ],
+  "url": "https://www.ottrau.de/verzeichnis/visitenkarte.php",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Hundinghütte",
+  "city": "Rhein-Main",
+  "center": [
+   50.1896862,
+   9.9617418
+  ],
+  "url": "https://hundinghuette.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Alte Kirche",
+  "city": "Niedernhausen",
+  "center": [
+   50.1602207,
+   8.3189535
+  ],
+  "url": "https://www.zak-niedernhausen.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Turnerheim",
+  "city": "Herborn",
+  "center": [
+   50.6758395,
+   8.2893615
+  ],
+  "url": "https://www.tvherborn.de/ueber-den-verein/turnerheim-mieten.html",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Amtshaus",
+  "city": "Rhein-Main",
+  "center": [
+   49.7415979,
+   9.3232568
+  ],
+  "url": "https://www.freudenberg-main.de/index.php",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Juze Lohr",
+  "city": "Rhein-Main",
+  "center": [
+   49.9917643,
+   9.5787947
+  ],
+  "url": "https://www.juze-lohr.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Puppentheater Plappermaul",
+  "city": "Heidelberg",
+  "center": [
+   49.3954603,
+   8.6497647
+  ],
+  "url": "https://www.puppentheater-plappermaul.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Villa Meixner",
+  "city": "Brühl",
+  "center": [
+   49.3949403,
+   8.538052
+  ],
+  "url": "https://www.bruehl-baden.de/villa-meixner/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Schule für Clowns, Komik und Comedy",
+  "city": "Hofheim am Taunus",
+  "center": [
+   50.1170363,
+   8.4212818
+  ],
+  "url": "https://www.clownschule.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Velvet Club",
+  "city": "Brühl",
+  "center": [
+   49.4090948,
+   8.5404671
+  ],
+  "url": "https://www.bel-air-terminal.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Musik- und Kulturclub Altes E-Werk Nierstein",
+  "city": "Nierstein",
+  "center": [
+   49.8710675,
+   8.3405145
+  ],
+  "url": "https://www.altes-e-werk-nierstein.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Kulturzentrum Schlachthof",
+  "city": "Wiesbaden",
+  "center": [
+   50.0664793,
+   8.2476115
+  ],
+  "url": "https://www.schlachthof-wiesbaden.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "AJK Kulturzentrum",
+  "city": "Bad Kreuznach",
+  "center": [
+   49.8455125,
+   7.8650842
+  ],
+  "url": "https://www.ajk-kulturzentrum.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Gutshof Ladenburg",
+  "city": "Ladenburg",
+  "center": [
+   49.4700499,
+   8.6373808
+  ],
+  "url": "https://www.gutshof-ladenburg.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Güterhalle Höchst",
+  "city": "Höchst im Odenwald",
+  "center": [
+   49.7952564,
+   8.9888841
+  ],
+  "url": "https://www.gueterhalle-hoechst.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Dancing Club \"Zum Tal\"",
+  "city": "Lohra",
+  "center": [
+   50.7412049,
+   8.6204975
+  ],
+  "url": "https://www.zum-tal.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Pumpwerk",
+  "city": "Hockenheim",
+  "center": [
+   49.3162253,
+   8.5656576
+  ],
+  "url": "https://www.pumpwerk-hockenheim.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Centralstation",
+  "city": "Darmstadt",
+  "center": [
+   49.871764,
+   8.652564
+  ],
+  "url": "https://www.centralstation-darmstadt.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Alte Schule Rheingau",
+  "city": "Geisenheim",
+  "center": [
+   50.0348443,
+   7.9490502
+  ],
+  "url": "https://www.alteschule-rheingau.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Alte Güterhalle",
+  "city": "Monsheim",
+  "center": [
+   49.6334207,
+   8.2096069
+  ],
+  "url": "https://www.monsheim.de/service/hallenbuchung/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "EINDRUCKWERK",
+  "city": "Monsheim",
+  "center": [
+   49.6341677,
+   8.2198926
+  ],
+  "url": "https://eindruckwerk.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Villa Nachttanz - aktiön 2001 e.V.",
+  "city": "Heidelberg",
+  "center": [
+   49.4053278,
+   8.6385581
+  ],
+  "url": "https://villanachttanz.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Ein-Frau-Theater",
+  "city": "Rhein-Main",
+  "center": [
+   50.7516835,
+   8.4939155
+  ],
+  "url": "https://www.bk-mr.de/einfrautheater-galerie-alte-schule/",
+  "kind": "theatre"
+ },
+ {
+  "name": "WAAS.sche-Fabrik",
+  "city": "Geisenheim",
+  "center": [
+   49.9875456,
+   7.9732564
+  ],
+  "url": "https://waas.sche-fabrik.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Theater Mollerhaus",
+  "city": "Darmstadt",
+  "center": [
+   49.8677837,
+   8.6506064
+  ],
+  "url": "https://theatermollerhaus.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Festhalle Malapertus",
+  "city": "Wetzlar",
+  "center": [
+   50.5797213,
+   8.5008724
+  ],
+  "url": "https://festhalle-malapertus.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Eventhouse Weber",
+  "city": "Brühl",
+  "center": [
+   49.409439,
+   8.5338947
+  ],
+  "url": "https://www.eventhouse-weber.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Bildungs- und Begegnungszentrum Holzhausen",
+  "city": "Burbach",
+  "center": [
+   50.7382305,
+   8.1310942
+  ],
+  "url": "https://www.blaues-kreuz.de/de/westfalen/burbach/bildungs-und-begegnungszentrum-holzhausen/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Alte Ziegelei Ottrau Bhf",
+  "city": "Ottrau",
+  "center": [
+   50.8137476,
+   9.4115671
+  ],
+  "url": "https://az-ottrau.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Club Live Arena (geschlossen)",
+  "city": "Münster (Hessen)",
+  "center": [
+   49.9300719,
+   8.8271875
+  ],
+  "url": "https://www.club-livearena.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Bahnhof 1910",
+  "city": "Hardheim",
+  "center": [
+   49.6029846,
+   9.4710335
+  ],
+  "url": "https://www.bahnhof1910.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Theater Altes Hallenbad",
+  "city": "Friedberg (Hessen)",
+  "center": [
+   50.3357666,
+   8.7566094
+  ],
+  "url": "https://www.aha-friedberg.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Zehntscheuer",
+  "city": "Amorbach",
+  "center": [
+   49.6442598,
+   9.2207731
+  ],
+  "url": "https://www.zehntscheuer-amorbach.de/zehntscheuer/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Speichertheater Oberhausen",
+  "city": "Oberhausen-Rheinhausen",
+  "center": [
+   49.260298,
+   8.4825492
+  ],
+  "url": "https://www.speichertheater.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "TheaterhausG7",
+  "city": "Mannheim",
+  "center": [
+   49.4916405,
+   8.4620188
+  ],
+  "url": "https://tig7.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Freilichtbühne Loreley",
+  "city": "Bornich",
+  "center": [
+   50.1426218,
+   7.7313988
+  ],
+  "url": "https://www.loreley-freilichtbuehne.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Neue Bühne",
+  "city": "Darmstadt",
+  "center": [
+   49.9138971,
+   8.6549585
+  ],
+  "url": "https://www.neue-buehne.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Kinder- und Jugendzirkus Chicana",
+  "city": "Rhein-Main",
+  "center": [
+   50.0197076,
+   8.7785793
+  ],
+  "url": "https://www.zirkus-chicana.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Das Rind",
+  "city": "Rüsselsheim am Main",
+  "center": [
+   49.9959851,
+   8.4119093
+  ],
+  "url": "https://www.dasrind.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Villa Sturm",
+  "city": "Rüdesheim am Rhein",
+  "center": [
+   49.977785,
+   7.9197662
+  ],
+  "url": "https://villa-sturm.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Neue Stadthalle Langen",
+  "city": "Langen (Hessen)",
+  "center": [
+   49.9862261,
+   8.6667118
+  ],
+  "url": "https://www.neue-stadthalle-langen.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Kunsthalle Jesuitenkirche",
+  "city": "Aschaffenburg",
+  "center": [
+   49.9754113,
+   9.1438534
+  ],
+  "url": "https://www.museen-aschaffenburg.de/Kunsthalle-Jesuitenkirche/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Ramon-Chormann-Theater",
+  "city": "Kirchheimbolanden",
+  "center": [
+   49.6596654,
+   8.0181738
+  ],
+  "url": "https://chormann.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Mittelrheinhalle",
+  "city": "Andernach",
+  "center": [
+   50.4414418,
+   7.3961383
+  ],
+  "url": "https://www.parkhotel-andernach.de/feiern/veranstaltungsraeume/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Freilichtbühne Seeheim-Jugenheim",
+  "city": "Rhein-Main",
+  "center": [
+   49.7616442,
+   8.6320442
+  ],
+  "url": "https://filmseher.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "DAKIMA Country",
+  "city": "Petersberg",
+  "center": [
+   50.6185921,
+   9.705431
+  ],
+  "url": "https://dakima-country.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Bellissima Polaris - Kinderzirkus & Varieté",
+  "city": "Speyer",
+  "center": [
+   49.3139822,
+   8.4137999
+  ],
+  "url": "https://www.kinderzirkusbellissima-polaris.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Tennisheim Herbornseelbach",
+  "city": "Herborn",
+  "center": [
+   50.7082046,
+   8.3433547
+  ],
+  "url": "https://ttc-herbornseelbach.de/vereinsheim",
+  "kind": "events_venue"
+ },
+ {
+  "name": "William's Tanztreff",
+  "city": "Ehringshausen",
+  "center": [
+   50.6457834,
+   8.4160658
+  ],
+  "url": "https://www.williams-tanztreff.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Villa am See / Joy",
+  "city": "Groß-Gerau",
+  "center": [
+   49.9469003,
+   8.4756811
+  ],
+  "url": "https://villa-am-see-gg.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Adlerpalast",
+  "city": "Rüsselsheim am Main",
+  "center": [
+   49.9955691,
+   8.4133269
+  ],
+  "url": "https://www.adlerpalast.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Hoher Darsberg",
+  "city": "Neckarsteinach",
+  "center": [
+   49.4190145,
+   8.8359987
+  ],
+  "url": "https://www.hoher-darsberg.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Gartenbauhäuschen",
+  "city": "Solms",
+  "center": [
+   50.5372145,
+   8.438099
+  ],
+  "url": "https://www.gartenbau-albshausen.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "unikat Eventhalle",
+  "city": "Siershahn",
+  "center": [
+   50.4774123,
+   7.7829911
+  ],
+  "url": "https://www.unikat-eventhalle.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Casals Forum",
+  "city": "Kronberg im Taunus",
+  "center": [
+   50.180766,
+   8.5143517
+  ],
+  "url": "https://casalsforum.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Musicarium",
+  "city": "Klingenberg am Main",
+  "center": [
+   49.7752879,
+   9.1698921
+  ],
+  "url": "https://www.mv-trennfurt.de/musicarium/das-musicarium",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Grünes Klassenzimmer",
+  "city": "Rhein-Main",
+  "center": [
+   49.9687627,
+   7.8868669
+  ],
+  "url": "https://www.bingen.de/leben/kinder-familien-senioren/kinder/gruenes-klassenzimmer-bingen",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Nahetal-Arena",
+  "city": "Rhein-Main",
+  "center": [
+   49.8906671,
+   7.9196609
+  ],
+  "url": "https://classicx-landhaus.de/nahetal-arena/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Rhönfesthalle",
+  "city": "Burkardroth",
+  "center": [
+   50.2892705,
+   9.9805308
+  ],
+  "url": "https://www.rhoenfesthalle.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Karimu",
+  "city": "Burbach",
+  "center": [
+   50.7418483,
+   8.13957
+  ],
+  "url": "https://karimu.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Rosesaal",
+  "city": "Oftersheim",
+  "center": [
+   49.3719957,
+   8.579911
+  ],
+  "url": "https://www.oftersheim.de/kultur-und-freizeit/einrichtungen/hallen-saele/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Rokokotheater",
+  "city": "Rhein-Main",
+  "center": [
+   49.3853855,
+   8.5685618
+  ],
+  "url": "https://www.schloss-schwetzingen.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Sängerheim",
+  "city": "Alsheim",
+  "center": [
+   49.7634803,
+   8.3409086
+  ],
+  "url": "https://alsheimertoene.jimdofree.com/s%C3%A4ngerheim/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "KUZ",
+  "city": "Mainz",
+  "center": [
+   49.9950732,
+   8.2818542
+  ],
+  "url": "https://www.kulturzentrummainz.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Heinrich Press Halle",
+  "city": "Raunheim",
+  "center": [
+   50.0129672,
+   8.4456562
+  ],
+  "url": "https://tsvraunheim.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Kunsthalle Mannheim",
+  "city": "Mannheim",
+  "center": [
+   49.4826058,
+   8.4752
+  ],
+  "url": "https://www.kuma.art/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Kultur Dschungel",
+  "city": "Rhein-Main",
+  "center": [
+   50.0969901,
+   8.2184233
+  ],
+  "url": "https://kultur-dschungel.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Kulturscheune",
+  "city": "Rhein-Main",
+  "center": [
+   49.782657,
+   9.8785424
+  ],
+  "url": "https://www.kulturscheune-hoechberg.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Kettenheimer Hof",
+  "city": "Ladenburg",
+  "center": [
+   49.4719098,
+   8.6076524
+  ],
+  "url": "https://www.kettenheimerhof.de/",
+  "kind": "music_venue"
+ },
+ {
+  "name": "Rotes Haus Seelbach",
+  "city": "Seelbach (Westerwald)",
+  "center": [
+   50.638168,
+   7.5611027
+  ],
+  "url": "https://rotes-haus-seelbach.de/haus-und-historie/",
+  "kind": "theatre"
+ },
+ {
+  "name": "MGV Frohsinn 1887 Rödersheim e. V.",
+  "city": "Rödersheim-Gronau",
+  "center": [
+   49.42952,
+   8.255329
+  ],
+  "url": "https://www.frohsinn-roedersheim.de/",
+  "kind": "music_venue"
+ },
+ {
+  "name": "Schützenverein 1883 Oberbiel e.V.",
+  "city": "Solms",
+  "center": [
+   50.5531708,
+   8.434285
+  ],
+  "url": "https://schuetzenverein-oberbiel.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Kallemännerhütte",
+  "city": "Braunfels",
+  "center": [
+   50.5068297,
+   8.385606
+  ],
+  "url": "https://www.burschenschaft-kallemaenner.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Eventlocation Sonnenhof",
+  "city": "Hofheim am Taunus",
+  "center": [
+   50.0520776,
+   8.3655244
+  ],
+  "url": "https://sonnenhof-wallau.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "airside",
+  "city": "Speyer",
+  "center": [
+   49.3027763,
+   8.4507992
+  ],
+  "url": "https://airside.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Club Discothek Fantasy Night",
+  "city": "Rhein-Main",
+  "center": [
+   49.6813117,
+   8.6204779
+  ],
+  "url": "https://fantasy-night.de/",
+  "kind": "nightclub"
+ },
+ {
+  "name": "Epiphaniaskirche",
+  "city": "Rhein-Main",
+  "center": [
+   49.4902826,
+   8.524195
+  ],
+  "url": "https://www.kulturkirche-epiphanias.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "JNTM Mannheim - Studio Feuerwache",
+  "city": "Mannheim",
+  "center": [
+   49.4955547,
+   8.4741239
+  ],
+  "url": "https://www.altefeuerwache.com/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Maximilian Kolbe Haus",
+  "city": "Meckenheim",
+  "center": [
+   49.4074768,
+   8.2393685
+  ],
+  "url": "https://www.pfarrei-deidesheim.de/einrichtungen/pfarrheime/pfarrheim-meckenheim-maximilian-kolbe-haus/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "bühne rôtbuche",
+  "city": "Rhein-Main",
+  "center": [
+   50.7434913,
+   9.2722668
+  ],
+  "url": "https://villa-raab.de/erleben/buehne-rotbuche/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Rosengarten",
+  "city": "Mannheim",
+  "center": [
+   49.4851528,
+   8.4775687
+  ],
+  "url": "https://www.mcon-mannheim.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Grillhütte Landmetzgerei Steidl",
+  "city": "Weinheim",
+  "center": [
+   49.5551985,
+   8.6231076
+  ],
+  "url": "https://www.landmetzgerei-steidl.de/unsere-grillh%C3%BCtte",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Skulpturenpark Siegfried Fietz",
+  "city": "Greifenstein",
+  "center": [
+   50.567342,
+   8.2820873
+  ],
+  "url": "https://skulpturenpark.info/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Haus Mainusch",
+  "city": "Mainz",
+  "center": [
+   49.9931072,
+   8.2337663
+  ],
+  "url": "https://www.haus-mainusch.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Dezernat 16",
+  "city": "Rhein-Main",
+  "center": [
+   49.4068057,
+   8.6719136
+  ],
+  "url": "https://kreativwirtschaftszentren-heidelberg.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Burgfestspiele Dreieichenhain",
+  "city": "Dreieich",
+  "center": [
+   50.00202,
+   8.7162947
+  ],
+  "url": "https://www.burgfestspiele-dreieichenhain.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "Skulpturen Garten",
+  "city": "Darmstadt",
+  "center": [
+   49.8771368,
+   8.6830685
+  ],
+  "url": "https://www.skulpturengarten-spanischer-turm.de/",
+  "kind": "arts_centre"
+ },
+ {
+  "name": "Plicana",
+  "city": "Kronau",
+  "center": [
+   49.2292634,
+   8.6108274
+  ],
+  "url": "https://plicana.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "CORE",
+  "city": "Rhein-Main",
+  "center": [
+   50.4082445,
+   7.479577
+  ],
+  "url": "https://www.core-eventlocation.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Palazzo",
+  "city": "Rhein-Main",
+  "center": [
+   49.517905,
+   8.5477801
+  ],
+  "url": "https://palazzo-mannheim.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "\"Alter Bahnhof\" Beilstein Gleis 1",
+  "city": "Greifenstein",
+  "center": [
+   50.6066444,
+   8.234955
+  ],
+  "url": "https://alter-bahnhof-beilstein.de/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Stebbche",
+  "city": "Rhein-Main",
+  "center": [
+   50.7422864,
+   8.4216961
+  ],
+  "url": "https://www.naturbad-siegbach.de/stebbche-3",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Mozartareal",
+  "city": "Würzburg",
+  "center": [
+   49.7934661,
+   9.9356874
+  ],
+  "url": "https://wuerzburg-b2b.de/mozartareal/",
+  "kind": "events_venue"
+ },
+ {
+  "name": "Hessisches Staatstheater",
+  "city": "Wiesbaden",
+  "center": [
+   50.0837697,
+   8.2459604
+  ],
+  "url": "https://www.staatstheater-wiesbaden.de/",
+  "kind": "theatre"
+ },
+ {
+  "name": "b-05 Art and Design Centre",
+  "city": "Rhein-Main",
+  "center": [
+   50.4165381,
+   7.770849
+  ],
+  "url": "https://www.kunst-kultur-natur-forum.de/",
+  "kind": "arts_centre"
+ }
+]

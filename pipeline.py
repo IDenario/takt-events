@@ -1,3 +1,4 @@
+from curated import curated, merge
 from genres import genre, category
 import hashlib, json, re, time, os
 from datetime import datetime, timedelta
@@ -307,7 +308,11 @@ def listening(rows, old):
 
 def run():
     old = (
-        [e for e in json.loads(file.read_text())["events"] if e["source"] in sources]
+        [
+            e
+            for e in json.loads(file.read_text())["events"]
+            if e["source"] in sources or e["source"] == "Spielstätten"
+        ]
         if file.exists()
         else []
     )
@@ -324,9 +329,9 @@ def run():
             for e in batch:
                 if datetime.fromisoformat(e["start"]) + timedelta(hours=6) > now:
                     data[e["id"]] = e
-    if not data:
+    rows = merge(data.values(), curated(now, old))
+    if not rows:
         raise ValueError("Empty feed")
-    rows = sorted(data.values(), key=lambda e: e["start"])
     listening(rows, old)
     if os.getenv("LOCAL_AI"):
         try:
@@ -338,7 +343,10 @@ def run():
     for e in rows:
         e["category"] = category(e)
     payload = dict(
-        events=rows, failed=failed, platforms=list(sources), updated=now.isoformat()
+        events=rows,
+        failed=failed,
+        platforms=["Spielstätten", *sources],
+        updated=now.isoformat(),
     )
     tmp = file.with_suffix(".tmp")
     tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=1))

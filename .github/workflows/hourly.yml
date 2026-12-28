@@ -14,7 +14,7 @@ jobs:
   publish:
     if: github.event.repository.private == false
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -23,11 +23,14 @@ jobs:
       - run: pip install -r requirements.txt
       - run: pip install onnxruntime==1.22.1 tokenizers==0.21.4 numpy==2.2.6
         continue-on-error: true
+      - run: python update_venues.py
+        env:
+          FULL_SCAN: ${{ github.event_name == 'schedule' && '1' || '' }}
       - run: LOCAL_AI=1 python pipeline.py
       - run: python -m unittest
       - id: data
         run: |
-          git add public/events.json
+          git add public/events.json automatic.json
           if ! git diff --cached --quiet; then
             git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m 'Refresh curated events'
             git push
