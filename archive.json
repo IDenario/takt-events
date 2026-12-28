@@ -158,5 +158,856 @@
    "OLEN_Ger",
    "Flowdown in the Box"
   ]
+ },
+ "62ac914097ed3bd3b1f7": {
+  "title": "Das Dschungelbuch",
+  "start": "2026-12-28T10:00:00+01:00",
+  "venue": "GOP Varieté Theater, Essen",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=45537376&date=2026-12-28",
+  "genre": "Theater",
+  "tags": "theater",
+  "info": "",
+  "channel": "6311",
+  "center": [
+   51.4678,
+   7.19654
+  ],
+  "cancelled": false,
+  "id": "62ac914097ed3bd3b1f7",
+  "source": "city14634",
+  "address": "Bochum · Region",
+  "geo": null,
+  "hash": "0ac36f6e11ff5444bb52",
+  "ticket": null,
+  "ai": {
+   "rank": 0.349
+  }
+ },
+ "115507feb53f0aac7c7c": {
+  "title": "Ein Sternbild für Flappi",
+  "start": "2026-12-28T10:00:00+01:00",
+  "venue": "Zeiss Planetarium",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=48018504&date=2026-12-28",
+  "genre": "Medien",
+  "tags": "medien",
+  "info": "tags kinder",
+  "channel": "6088",
+  "center": [
+   51.4678,
+   7.19654
+  ],
+  "cancelled": false,
+  "id": "115507feb53f0aac7c7c",
+  "source": "city14634",
+  "address": "Bochum · Region",
+  "geo": null,
+  "hash": "d4a33c2cf6e511233e89",
+  "ai": {
+   "rank": 0.104
+  }
+ },
+ "779c538550910f17d540": {
+  "title": "Ein Sternbild für Flappi",
+  "start": "2026-12-28T10:00:00+01:00",
+  "venue": "Zeiss Planetarium, Bochum",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=48018504&date=2026-12-28",
+  "genre": "Medien",
+  "tags": "medien",
+  "info": "tags kinder",
+  "channel": "6088",
+  "center": [
+   51.5149,
+   7.466
+  ],
+  "cancelled": false,
+  "id": "779c538550910f17d540",
+  "source": "city15779",
+  "address": "Dortmund · Region",
+  "geo": null,
+  "hash": "d6a6c340543a796df630",
+  "ai": {
+   "rank": 0.115
+  }
+ },
+ "e3dd0b882ff2fcbbdbb8": {
+  "title": "EisSalon Ruhr",
+  "start": "2026-12-28T10:00:00+01:00",
+  "venue": "Jahrhunderthalle, Bochum",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=46519496&date=2026-12-28",
+  "genre": "Sonstige",
+  "tags": "sonstige",
+  "info": "",
+  "channel": "6089",
+  "center": [
+   51.5149,
+   7.466
+  ],
+  "cancelled": false,
+  "id": "e3dd0b882ff2fcbbdbb8",
+  "source": "city15779",
+  "address": "Dortmund · Region",
+  "geo": null,
+  "hash": "6a6b9b2b689f935e9ab4",
+  "ai": {
+   "rank": 0.32
+  }
+ },
+ "64e20599e266cff69620": {
+  "title": "Gärtnern im Gemeinschaftsgarten Alsengrün",
+  "start": "2026-12-28T10:00:00+01:00",
+  "venue": "Offenes Zentrum",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=46961219&date=2026-12-28",
+  "genre": "Sonstige",
+  "tags": "sonstige",
+  "info": "",
+  "channel": "84385",
+  "center": [
+   51.5149,
+   7.466
+  ],
+  "cancelled": false,
+  "id": "64e20599e266cff69620",
+  "source": "city15779",
+  "address": "Dortmund · Region",
+  "geo": null,
+  "hash": "c955a6edcd4644339f4f",
+  "ai": {
+   "rank": 0.092
+  }
+ },
+ "18aff671196714c59ecd": {
+  "title": "Herr Eichhorn und der erste Schnee",
+  "start": "2026-12-28T10:00:00+01:00",
+  "venue": "tjg. theater junge generation (Kleine Bühne)",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=46703109&date=2026-12-28",
+  "genre": "Theater",
+  "tags": "theater",
+  "info": "",
+  "channel": "10604",
+  "center": [
+   51.05,
+   13.75
+  ],
+  "cancelled": false,
+  "id": "18aff671196714c59ecd",
+  "source": "city15827",
+  "address": "Dresden · Region",
+  "geo": null,
+  "hash": "6e040042b1aeabe13307",
+  "ai": {
+   "rank": 0.361
+  }
+ },
+ "d78e0e74e954629d17ea": {
+  "title": "Das tapfere Schneiderlein (10 Restkarten)",
+  "start": "2026-12-28T10:00:00+01:00",
+  "venue": "Puppentheater Marco Vollmann",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=47641356&date=2026-12-28",
+  "genre": "Theater",
+  "tags": "theater",
+  "info": "",
+  "channel": "62828",
+  "center": [
+   51.05,
+   13.75
+  ],
+  "cancelled": false,
+  "id": "d78e0e74e954629d17ea",
+  "source": "city15827",
+  "address": "Dresden · Region",
+  "geo": null,
+  "hash": "c75b194a713093f91764",
+  "ai": {
+   "rank": 0.27
+  }
+ },
+ "94f4aadb650a73bdbaf2": {
+  "title": "Das Dschungelbuch",
+  "start": "2026-12-28T10:00:00+01:00",
+  "venue": "GOP Varieté Theater",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=45537376&date=2026-12-28",
+  "genre": "Theater",
+  "tags": "theater",
+  "info": "",
+  "channel": "6311",
+  "center": [
+   51.4625,
+   7.00865
+  ],
+  "cancelled": false,
+  "id": "94f4aadb650a73bdbaf2",
+  "source": "city16348",
+  "address": "Essen, Ruhr · Region",
+  "geo": null,
+  "hash": "82246d4368d0203a606b",
+  "ai": {
+   "rank": 0.361
+  }
+ },
+ "32428e6dd1bfdb2fda35": {
+  "title": "Gärtnern im Gemeinschaftsgarten Alsengrün",
+  "start": "2026-12-28T10:00:00+01:00",
+  "venue": "Offenes Zentrum, Dortmund",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=46961219&date=2026-12-28",
+  "genre": "Sonstige",
+  "tags": "sonstige",
+  "info": "",
+  "channel": "84385",
+  "center": [
+   51.3606,
+   7.4785
+  ],
+  "cancelled": false,
+  "id": "32428e6dd1bfdb2fda35",
+  "source": "city17755",
+  "address": "Hagen (Westfalen) · Region",
+  "geo": null,
+  "hash": "04429f7c0625bbd82698",
+  "ai": {
+   "rank": 0.179
+  }
+ },
+ "2ecf93454855f9ae6ac0": {
+  "title": "Der Räuber Hotzenplotz",
+  "start": "2026-12-28T10:00:00+01:00",
+  "venue": "Schmidt Theater",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=46787729&date=2026-12-28",
+  "genre": "Theater",
+  "tags": "theater",
+  "info": "ab 30.59 € tags kinder",
+  "channel": "907",
+  "center": [
+   53.5544,
+   9.99458
+  ],
+  "cancelled": false,
+  "id": "2ecf93454855f9ae6ac0",
+  "source": "city17838",
+  "address": "Hamburg · Region",
+  "geo": null,
+  "hash": "3f8980203576c0f306f1",
+  "ai": {
+   "rank": 0.368
+  }
+ },
+ "efe36be8cebf1addd825": {
+  "title": "Die Kuh Swantje (L. Strehler) Krabbeltheater",
+  "start": "2026-12-28T10:00:00+01:00",
+  "venue": "Horizont Theater",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=46700140&date=2026-12-28",
+  "genre": "Theater",
+  "tags": "theater",
+  "info": "",
+  "channel": "7571",
+  "center": [
+   50.9333,
+   6.95
+  ],
+  "cancelled": false,
+  "id": "efe36be8cebf1addd825",
+  "source": "city19511",
+  "address": "Köln · Region",
+  "geo": null,
+  "hash": "5a416b9bcd296f9f261f",
+  "ai": {
+   "rank": 0.384
+  }
+ },
+ "4c9fd6ac662647162980": {
+  "title": "Anouk - Das Kindermusical",
+  "start": "2026-12-28T10:00:00+01:00",
+  "venue": "Spiegelpalast auf dem Burgplatz",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=46607935&date=2026-12-28",
+  "genre": "Theater",
+  "tags": "theater",
+  "info": "",
+  "channel": "7142",
+  "center": [
+   51.3396,
+   12.3713
+  ],
+  "cancelled": false,
+  "id": "4c9fd6ac662647162980",
+  "source": "city20112",
+  "address": "Leipzig · Region",
+  "geo": null,
+  "hash": "4ff0c71a16155185d7ee",
+  "ai": {
+   "rank": 0.335
+  }
+ },
+ "c4b9c2515dd63ab816ea": {
+  "title": "Die Kuh Swantje (L. Strehler) Krabbeltheater",
+  "start": "2026-12-28T10:00:00+01:00",
+  "venue": "Horizont Theater, Köln",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=46700140&date=2026-12-28",
+  "genre": "Theater",
+  "tags": "theater",
+  "info": "",
+  "channel": "7571",
+  "center": [
+   51.05,
+   7.01667
+  ],
+  "cancelled": false,
+  "id": "c4b9c2515dd63ab816ea",
+  "source": "city20180",
+  "address": "Leverkusen · Region",
+  "geo": null,
+  "hash": "baea01b8c7fe3e32bda7",
+  "ai": {
+   "rank": 0.369
+  }
+ },
+ "974964b281dbd06a7739": {
+  "title": "Gigantische Dinosaurier Winterwelten Magdeburg - Urzeitabenteuer auf dem Großen Cracauer Anger",
+  "start": "2026-12-28T10:00:00+01:00",
+  "venue": "Elbauenpark",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=47909744&date=2026-12-28",
+  "genre": "Sonstige",
+  "tags": "sonstige",
+  "info": "",
+  "channel": "9240",
+  "center": [
+   52.132,
+   11.6266
+  ],
+  "cancelled": false,
+  "id": "974964b281dbd06a7739",
+  "source": "city20538",
+  "address": "Magdeburg · Region",
+  "geo": null,
+  "hash": "9f7dafe1000e380d4034",
+  "ai": {
+   "rank": 0.123
+  }
+ },
+ "3f10a8766c4cb1cf9e54": {
+  "title": "Eine kleine Weihnachtsgeschichte",
+  "start": "2026-12-28T10:00:00+01:00",
+  "venue": "Münchner Theater für Kinder",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=48193564&date=2026-12-28",
+  "genre": "Theater",
+  "tags": "theater",
+  "info": "nach Charles Dickens",
+  "channel": "52065",
+  "center": [
+   48.1374,
+   11.5755
+  ],
+  "cancelled": false,
+  "id": "3f10a8766c4cb1cf9e54",
+  "source": "city21179",
+  "address": "München · Region",
+  "geo": null,
+  "hash": "fdb8bb2f08fa3f8cb982",
+  "ai": {
+   "rank": 0.336
+  }
+ },
+ "5371c1deaf6111ae04db": {
+  "title": "Saarbrücker Christkindl-Markt",
+  "start": "2026-12-28T10:00:00+01:00",
+  "venue": "St. Johanner Markt",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=47555075&date=2026-12-28",
+  "genre": "Sonstige",
+  "tags": "sonstige",
+  "info": "",
+  "channel": "62578",
+  "center": [
+   49.2333,
+   7.0
+  ],
+  "cancelled": false,
+  "id": "5371c1deaf6111ae04db",
+  "source": "city23458",
+  "address": "Saarbrücken · Region",
+  "geo": null,
+  "hash": "befc28427f0190fb7421",
+  "ai": {
+   "rank": 0.204
+  }
+ },
+ "cd1497b195a3d116c4c4": {
+  "title": "WinterStubb Wiesbaden",
+  "venue": "WinterStubb Wiesbaden",
+  "start": "2026-12-28T10:30:00+01:00",
+  "url": "https://www.frankfurt-tipp.de/veranstaltungen/s/event/winterstubb-wiesbaden.html",
+  "genre": "Literatur",
+  "tags": "Frankfurt-Tipp",
+  "info": "",
+  "source": "tip",
+  "id": "cd1497b195a3d116c4c4",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "address": "Region Frankfurt",
+  "hash": "a14fd1ecf29a6f1a1155",
+  "ai": {
+   "description": "Zwischen Fachwerkhäuschen, frisch gebackenen Waffeln und hessischen Spezialitäten könnt Ihr eine Pause vom Weihnachtseinkauf einlegen oder den Abend gemeinsam ausklingen lassen."
+  },
+  "unconfirmed": true
+ },
+ "3f7dd23faf774edef1e4": {
+  "title": "Das Elmar-Abenteuer (3+)",
+  "start": "2026-12-28T11:00:00+01:00",
+  "venue": "Junges Theater",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=46336781&date=2026-12-28",
+  "genre": "Theater",
+  "tags": "theater",
+  "info": "",
+  "channel": "6098",
+  "center": [
+   50.7333,
+   7.1
+  ],
+  "cancelled": false,
+  "id": "3f7dd23faf774edef1e4",
+  "source": "city14755",
+  "address": "Bonn · Region",
+  "geo": null,
+  "hash": "66bacb7d792b733f532e",
+  "ai": {
+   "rank": 0.374
+  }
+ },
+ "a5f4acfdc2af8f048209": {
+  "title": "Familienshow mit Tim Jantzen - Die Zaubershow für die ganze Familie",
+  "start": "2026-12-28T11:00:00+01:00",
+  "venue": "Zaubertheater",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=45468428&date=2026-12-28",
+  "genre": "Theater",
+  "tags": "theater",
+  "info": "Ein magisches Erlebnis für die ganze Familie, ab 28,00 € tags kinder",
+  "channel": "74800",
+  "center": [
+   53.0752,
+   8.80777
+  ],
+  "cancelled": false,
+  "id": "a5f4acfdc2af8f048209",
+  "source": "city14937",
+  "address": "Bremen · Region",
+  "geo": null,
+  "hash": "66c27d1ae76eb5495364",
+  "ai": {
+   "rank": 0.389
+  }
+ },
+ "914cee2a8a60a9759730": {
+  "title": "Armstrong – Die abenteuerliche Reise einer Maus zum Mond",
+  "start": "2026-12-28T11:00:00+01:00",
+  "venue": "Olbers-Planetarium",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=47914843&date=2026-12-28",
+  "genre": "Medien",
+  "tags": "medien",
+  "info": "ab 5 Jahren tags kinder",
+  "channel": "20737",
+  "center": [
+   53.0752,
+   8.80777
+  ],
+  "cancelled": false,
+  "id": "914cee2a8a60a9759730",
+  "source": "city14937",
+  "address": "Bremen · Region",
+  "geo": null,
+  "hash": "8dc961a67727ff2de162",
+  "ai": {
+   "rank": 0.143
+  }
+ },
+ "e4fac717a7f74c575ece": {
+  "title": "Sandtheater Dresden - DIE SCHNEEKÖNIGIN",
+  "start": "2026-12-28T11:00:00+01:00",
+  "venue": "Boulevardtheater (Großer Saal)",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=44613902&date=2026-12-28",
+  "genre": "Theater",
+  "tags": "theater",
+  "info": "",
+  "channel": "6211",
+  "center": [
+   51.05,
+   13.75
+  ],
+  "cancelled": false,
+  "id": "e4fac717a7f74c575ece",
+  "source": "city15827",
+  "address": "Dresden · Region",
+  "geo": null,
+  "hash": "c655d7afe2fdbccbe6d3",
+  "ai": {
+   "rank": 0.307
+  }
+ },
+ "105deb326e9b3bd586da": {
+  "title": "Die Schneekönigin, ab 7 Jahre",
+  "start": "2026-12-28T11:00:00+01:00",
+  "venue": "Theater Waidspeicher",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=47445333&date=2026-12-28",
+  "genre": "Theater",
+  "tags": "theater",
+  "info": "tags kinder",
+  "channel": "26124",
+  "center": [
+   50.9833,
+   11.0333
+  ],
+  "cancelled": false,
+  "id": "105deb326e9b3bd586da",
+  "source": "city16263",
+  "address": "Erfurt · Region",
+  "geo": null,
+  "hash": "75a95a77688db2a9fba6",
+  "ai": {
+   "rank": 0.314
+  }
+ },
+ "04182aa8893df7f2b47a": {
+  "title": "EHRLICH BROTHERS",
+  "start": "2026-12-28T11:00:00+01:00",
+  "venue": "Festhalle Frankfurt",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=45951614&date=2026-12-28",
+  "genre": "Theater",
+  "tags": "theater",
+  "info": "WONDERWORLD",
+  "channel": "3987",
+  "center": [
+   50.1167,
+   8.68333
+  ],
+  "cancelled": false,
+  "id": "04182aa8893df7f2b47a",
+  "source": "city16601",
+  "address": "Frankfurt am Main · Region",
+  "geo": null,
+  "hash": "d8444f599f66b3bbee97",
+  "ai": {
+   "rank": 0.489
+  }
+ },
+ "892949296c87e2f90046": {
+  "title": "Die Olchis – Das große Weltraumabenteuer",
+  "start": "2026-12-28T11:00:00+01:00",
+  "venue": "Planetarium Halle",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=47736380&date=2026-12-28",
+  "genre": "Medien",
+  "tags": "medien",
+  "info": "",
+  "channel": "57596",
+  "center": [
+   51.4804,
+   11.9689
+  ],
+  "cancelled": false,
+  "id": "892949296c87e2f90046",
+  "source": "city17817",
+  "address": "Halle (Saale) · Region",
+  "geo": null,
+  "hash": "ee1845c1676a8a79b196",
+  "ai": {
+   "rank": 0.191
+  }
+ },
+ "a14075fe8c0697a26f46": {
+  "title": "Weihnachten mit Bibi & Tina - Das Musical in Hamburg",
+  "start": "2026-12-28T11:00:00+01:00",
+  "venue": "Stage Operettenhaus",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=46064656&date=2026-12-28",
+  "genre": "Theater",
+  "tags": "theater",
+  "info": "ab 32.49 €",
+  "channel": "904",
+  "center": [
+   53.5544,
+   9.99458
+  ],
+  "cancelled": false,
+  "id": "a14075fe8c0697a26f46",
+  "source": "city17838",
+  "address": "Hamburg · Region",
+  "geo": null,
+  "hash": "e9ff296d1ddd74d9549e",
+  "ai": {
+   "rank": 0.425
+  }
+ },
+ "0eb1cf099a5141a84003": {
+  "title": "Der kleine Eisbär (ab 3)",
+  "start": "2026-12-28T11:00:00+01:00",
+  "venue": "marotte Figurentheater",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=46072728&date=2026-12-28",
+  "genre": "Theater",
+  "tags": "theater",
+  "info": "ab 7,00 €",
+  "channel": "9936",
+  "center": [
+   49.0047,
+   8.38583
+  ],
+  "cancelled": false,
+  "id": "0eb1cf099a5141a84003",
+  "source": "city19107",
+  "address": "Karlsruhe (Baden) · Region",
+  "geo": null,
+  "hash": "ea1ba7cc64c19cd923fb",
+  "ai": {
+   "rank": 0.291
+  }
+ },
+ "8394ad8a399cd1aab082": {
+  "title": "Sternlesmarkt",
+  "start": "2026-12-28T11:00:00+01:00",
+  "venue": "Ettlinger Altstadt, Ettlingen",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=48295447&date=2026-12-28",
+  "genre": "Sonstige",
+  "tags": "sonstige",
+  "info": "",
+  "channel": "2779",
+  "center": [
+   49.0047,
+   8.38583
+  ],
+  "cancelled": false,
+  "id": "8394ad8a399cd1aab082",
+  "source": "city19107",
+  "address": "Karlsruhe (Baden) · Region",
+  "geo": null,
+  "hash": "3ecf951b772d73c8d124",
+  "ai": {
+   "rank": 0.275
+  }
+ },
+ "f39d4971442a23e5ad88": {
+  "title": "Spuren im Schnee",
+  "start": "2026-12-28T11:00:00+01:00",
+  "venue": "Puppentheater Sterntaler",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=46882080&date=2026-12-28",
+  "genre": "Theater",
+  "tags": "theater",
+  "info": "Eine Weihnachtsgeschichte von und mit Wilmi und Wolfgang Gerber",
+  "channel": "12489",
+  "center": [
+   51.3396,
+   12.3713
+  ],
+  "cancelled": false,
+  "id": "f39d4971442a23e5ad88",
+  "source": "city20112",
+  "address": "Leipzig · Region",
+  "geo": null,
+  "hash": "03f5188e89a7373577ab",
+  "ai": {
+   "rank": 0.319
+  }
+ },
+ "563934d08cdfb62c1f8d": {
+  "title": "Schaum ich an (2+)",
+  "start": "2026-12-28T11:00:00+01:00",
+  "venue": "Alte Feuerwache (Studio), Mannheim",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=47539848&date=2026-12-28",
+  "genre": "Theater",
+  "tags": "theater",
+  "info": "",
+  "channel": "2296",
+  "center": [
+   49.4811,
+   8.43528
+  ],
+  "cancelled": false,
+  "id": "563934d08cdfb62c1f8d",
+  "source": "city20425",
+  "address": "Ludwigshafen am Rhein · Region",
+  "geo": null,
+  "hash": "b9685d8f83012b589458",
+  "ai": {
+   "rank": 0.324
+  }
+ },
+ "b15d244185f1b480a19e": {
+  "title": "51. Weihnachts- und Neujahrsmarkt 2026",
+  "start": "2026-12-28T11:00:00+01:00",
+  "venue": "Maximilianstraße, Speyer",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=47635374&date=2026-12-28",
+  "genre": "Sonstige",
+  "tags": "sonstige",
+  "info": "",
+  "channel": "50174",
+  "center": [
+   49.4811,
+   8.43528
+  ],
+  "cancelled": false,
+  "id": "b15d244185f1b480a19e",
+  "source": "city20425",
+  "address": "Ludwigshafen am Rhein · Region",
+  "geo": null,
+  "hash": "e51f29eae87bc467f3e4",
+  "ticket": null,
+  "ai": {
+   "rank": 0.28
+  }
+ },
+ "0c8a349c8f322fc49217": {
+  "title": "\"Feuer & Flamme\" in Scharbeutz",
+  "start": "2026-12-28T11:00:00+01:00",
+  "venue": "Seebrücke, Scharbeutz",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=45979360&date=2026-12-28",
+  "genre": "Disco",
+  "tags": "disco",
+  "info": "tags (teilw.) eintritt frei",
+  "channel": "42473",
+  "center": [
+   53.8696,
+   10.6871
+  ],
+  "cancelled": false,
+  "id": "0c8a349c8f322fc49217",
+  "source": "city20437",
+  "address": "Lübeck · Region",
+  "geo": null,
+  "hash": "b0d534725eb3ffb45c32",
+  "ai": {
+   "rank": 0.379
+  }
+ },
+ "d94ecca9d9f071291479": {
+  "title": "Frau Holle",
+  "start": "2026-12-28T11:00:00+01:00",
+  "venue": "Galli Theater, Wiesbaden",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=46690905&date=2026-12-28",
+  "genre": "Theater",
+  "tags": "theater",
+  "info": "Märchentheater für die ganze Familie, ab 13,10 € tags kinder",
+  "channel": "2236",
+  "center": [
+   50.0,
+   8.27111
+  ],
+  "cancelled": false,
+  "id": "d94ecca9d9f071291479",
+  "source": "city20556",
+  "address": "Mainz · Region",
+  "geo": null,
+  "hash": "a22ce1c7b1e347119c26",
+  "ai": {
+   "rank": 0.236
+  }
+ },
+ "a13947863e56a728367e": {
+  "title": "Schaum ich an (2+)",
+  "start": "2026-12-28T11:00:00+01:00",
+  "venue": "Alte Feuerwache (Studio)",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=47539848&date=2026-12-28",
+  "genre": "Theater",
+  "tags": "theater",
+  "info": "",
+  "channel": "2296",
+  "center": [
+   49.4967,
+   8.4796
+  ],
+  "cancelled": false,
+  "id": "a13947863e56a728367e",
+  "source": "city20600",
+  "address": "Mannheim · Region",
+  "geo": null,
+  "hash": "54944ee5b68c40d5f688",
+  "ai": {
+   "rank": 0.405
+  }
+ },
+ "c0b04f171216defe889d": {
+  "title": "Die Weihnachtsbäckerei - Das Musical",
+  "start": "2026-12-28T11:00:00+01:00",
+  "venue": "Stage Palladium Theater",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=47025737&date=2026-12-28",
+  "genre": "Theater",
+  "tags": "theater",
+  "info": "Das Musical mit den Liedern von Rolf Zuckowski",
+  "channel": "6756",
+  "center": [
+   48.7823,
+   9.177
+  ],
+  "cancelled": false,
+  "id": "c0b04f171216defe889d",
+  "source": "city24718",
+  "address": "Stuttgart · Region",
+  "geo": null,
+  "hash": "f8bdb549dee0ce780e5a",
+  "ai": {
+   "rank": 0.39
+  }
+ },
+ "62c600997da64e6b9549": {
+  "title": "Frau Holle",
+  "start": "2026-12-28T11:00:00+01:00",
+  "venue": "Galli Theater",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=46690905&date=2026-12-28",
+  "genre": "Theater",
+  "tags": "theater",
+  "info": "Märchentheater für die ganze Familie, ab 13,10 € tags kinder",
+  "channel": "2236",
+  "center": [
+   50.0833,
+   8.25
+  ],
+  "cancelled": false,
+  "id": "62c600997da64e6b9549",
+  "source": "city26124",
+  "address": "Wiesbaden · Region",
+  "geo": null,
+  "hash": "1814cff5908c2fc55cb8",
+  "ai": {
+   "rank": 0.219
+  }
+ },
+ "4c413e8f6a434b613470": {
+  "title": "Planeten - Expedition ins Sonnensystem",
+  "start": "2026-12-28T11:15:00+01:00",
+  "venue": "Zeiss Planetarium",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=46255681&date=2026-12-28",
+  "genre": "Medien",
+  "tags": "medien",
+  "info": "",
+  "channel": "6088",
+  "center": [
+   51.4678,
+   7.19654
+  ],
+  "cancelled": false,
+  "id": "4c413e8f6a434b613470",
+  "source": "city14634",
+  "address": "Bochum · Region",
+  "geo": null,
+  "hash": "3cae0c8d179a60375a40",
+  "ai": {
+   "rank": 0.131
+  }
+ },
+ "7f590e284f868b541249": {
+  "title": "Planeten - Expedition ins Sonnensystem",
+  "start": "2026-12-28T11:15:00+01:00",
+  "venue": "Zeiss Planetarium, Bochum",
+  "url": "https://www.wasgehtapp.de/termin_details.php?id=46255681&date=2026-12-28",
+  "genre": "Medien",
+  "tags": "medien",
+  "info": "",
+  "channel": "6088",
+  "center": [
+   51.5149,
+   7.466
+  ],
+  "cancelled": false,
+  "id": "7f590e284f868b541249",
+  "source": "city15779",
+  "address": "Dortmund · Region",
+  "geo": null,
+  "hash": "5fb1449ffe7c513474ab",
+  "ai": {
+   "rank": 0.083
+  }
  }
 }
