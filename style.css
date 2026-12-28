@@ -176,3 +176,16 @@ article>div.absolute button{border-radius:50%;background:#14121fdf;color:white}
 article h2{font-size:24px;letter-spacing:-.04em}
 nav{backdrop-filter:blur(16px);background:color-mix(in srgb,var(--panel) 90%,transparent);bottom:calc(10px + env(safe-area-inset-bottom))}
 nav button:not(.active){background:none}
+.viewtabs{display:flex;gap:4px;padding:4px;background:var(--panel);border-radius:16px;margin-bottom:14px}
+.viewtabs button{flex:1;min-height:38px;padding:6px;font-size:14px}
+.calgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}
+.calgrid button{padding:3px;flex-direction:column;gap:1px;border-radius:11px;font-weight:650}
+.calgrid button:disabled{opacity:.42;background:transparent}
+.calgrid .hasShows{background:#9e87ed29}
+.calgrid button small{font-size:11px;color:inherit}
+.acts{margin:18px 0}
+.acts h3{font-weight:800;font-size:19px}
+.acts p{color:var(--dim);font-size:13px;margin:6px 0 12px}
+.acts>div{display:flex;align-items:center;justify-content:space-between;padding:8px 0;gap:8px;border-top:1px solid #9994}
+.acts a{flex:none;font-size:12px}
+dialog p{line-height:1.55}

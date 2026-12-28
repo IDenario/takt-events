@@ -111,55 +111,118 @@ function Art({ e }: { e: Item }) {
     </div>
   );
 }
+const isoDay = (d: Date) =>
+  [
+    d.getFullYear(),
+    String(d.getMonth() + 1).padStart(2, "0"),
+    String(d.getDate()).padStart(2, "0"),
+  ].join("-");
 function Calendar({
   items,
   date,
   set,
+  anchor,
+  move,
+  week,
+  toggle,
 }: {
   items: Item[];
   date: string;
-  set: (s: string) => void;
+  set: (d: string) => void;
+  anchor: string;
+  move: (d: string) => void;
+  week: boolean;
+  toggle: (v: boolean) => void;
 }) {
-  const [m, month] = state(
-    new Date((date || day(items[0])).slice(0, 7) + "-01T12:00"),
-  );
-  const y = m.getFullYear(),
+  const m = new Date(anchor + "T12:00"),
+    y = m.getFullYear(),
     i = m.getMonth();
+  const start = week
+    ? new Date(y, i, m.getDate() - ((m.getDay() + 6) % 7))
+    : new Date(y, i, 1);
+  const days = Array.from(
+    { length: week ? 7 : new Date(y, i + 1, 0).getDate() },
+    (_, j) =>
+      new Date(start.getFullYear(), start.getMonth(), start.getDate() + j),
+  );
+  function go(n: number) {
+    set("");
+    move(
+      isoDay(
+        week ? new Date(y, i, m.getDate() + 7 * n) : new Date(y, i + n, 1),
+      ),
+    );
+  }
   return (
-    <section className="p-3 mb-4">
-      <div className="flex items-center justify-between">
-        <button onClick={() => month(new Date(y, i - 1, 1))}>←</button>
-        <b>{m.toLocaleString("de-DE", { month: "long", year: "numeric" })}</b>
-        <button onClick={() => month(new Date(y, i + 1, 1))}>→</button>
-      </div>
-      <div className="grid grid-cols-7 text-center gap-1 mt-2">
-        {"Mo Di Mi Do Fr Sa So".split(" ").map((d) => (
-          <small key={d}>{d}</small>
+    <section className="calendar p-3 mb-4">
+      <div className="flex justify-between">
+        {["Monat", "Woche"].map((v, n) => (
+          <button
+            key={v}
+            className={week === !!n ? "active" : ""}
+            onClick={() => {
+              toggle(!!n);
+              move(date || anchor);
+              set("");
+            }}
+          >
+            {v}
+          </button>
         ))}
-        {Array.from({ length: new Date(y, i + 1, 0).getDate() }, (_, j) => {
-          const s = [
-              y,
-              String(i + 1).padStart(2, "0"),
-              String(j + 1).padStart(2, "0"),
-            ].join("-"),
-            count = items.filter((e) => day(e) === s).length;
+        <button
+          onClick={() => {
+            set("");
+            move(isoDay(new Date()));
+          }}
+        >
+          Heute
+        </button>
+      </div>
+      <div className="flex justify-between items-center my-2">
+        <button aria-label="Zurückblättern" onClick={() => go(-1)}>
+          ←
+        </button>
+        <b>
+          {week
+            ? days[0].toLocaleDateString("de-DE", {
+                day: "numeric",
+                month: "short",
+              }) +
+              " – " +
+              days[6].toLocaleDateString("de-DE", {
+                day: "numeric",
+                month: "short",
+                year: "numeric",
+              })
+            : m.toLocaleString("de-DE", { month: "long", year: "numeric" })}
+        </b>
+        <button aria-label="Weiterblättern" onClick={() => go(1)}>
+          →
+        </button>
+      </div>
+      <div className="calgrid">
+        {"Mo Di Mi Do Fr Sa So".split(" ").map((w) => (
+          <small key={w}>{w}</small>
+        ))}
+        {days.map((d, j) => {
+          const k = isoDay(d),
+            n = items.filter((a) => day(a) === k).length;
           return (
             <button
-              key={s}
-              disabled={!count}
+              key={k}
+              disabled={!n}
+              aria-label={k + " · " + n + " Events"}
               style={{
-                gridColumnStart: j ? undefined : ((m.getDay() + 6) % 7) + 1,
+                gridColumnStart: j ? undefined : ((d.getDay() + 6) % 7) + 1,
               }}
-              className={
-                "p-0 flex-col gap-0 " +
-                (s === date ? "active" : !count ? "opacity-35" : "")
-              }
-              onClick={() => set(s === date ? "" : s)}
+              className={k === date ? "active" : n ? "hasShows" : ""}
+              onClick={() => {
+                move(k);
+                set(date === k ? "" : k);
+              }}
             >
-              {j + 1}
-              <span className="text-xs">
-                {count ? "•".repeat(Math.min(3, count)) : ""}
-              </span>
+              {d.getDate()}
+              <small>{n || " "}</small>
             </button>
           );
         })}
@@ -274,6 +337,8 @@ function App() {
   const [feed, load] = state<Feed>(),
     [error, fail] = state(false),
     [mode, view] = state(0),
+    [week, setWeek] = state(false),
+    [cursor, move] = state(""),
     [filters, toggle] = state(false),
     [q, query] = state(""),
     [date, setDate] = state(""),
@@ -398,7 +463,20 @@ function App() {
         .toLowerCase()
         .includes(q.trim().toLowerCase()),
   );
+  const anchor =
+    cursor || date || (chosen.length ? day(chosen[0]) : isoDay(new Date()));
+  const monday = new Date(anchor + "T12:00");
+  monday.setDate(monday.getDate() - ((monday.getDay() + 6) % 7));
+  const sunday = new Date(monday);
+  sunday.setDate(monday.getDate() + 6);
   const list = chosen
+    .filter(
+      (a) =>
+        mode !== 1 ||
+        (week
+          ? day(a) >= isoDay(monday) && day(a) <= isoDay(sunday)
+          : day(a).slice(0, 7) === anchor.slice(0, 7)),
+    )
     .filter((a) => !date || day(a) === date)
     .sort((a, b) => {
       const group = (e: Item) =>
@@ -510,6 +588,25 @@ function App() {
         {["Deine Nächte", "Kalender", "Spielstätten", "Favoriten"][mode]}
         <em>.</em>
       </h1>
+      {mode < 2 && (
+        <div className="viewtabs">
+          {["Liste", "Kalender"].map((v, i) => (
+            <button
+              aria-label={i ? "Kalender öffnen" : "Liste öffnen"}
+              className={mode === i ? "active" : ""}
+              key={v}
+              onClick={() => {
+                view(i);
+                move(date);
+                if (!i) setDate("");
+              }}
+            >
+              {i ? <CalendarDays size={17} /> : <Radio size={17} />}
+              {v}
+            </button>
+          ))}
+        </div>
+      )}
       <div className="chips">
         {["", ...new Set(local.map(type))].map((g) => (
           <button
@@ -576,7 +673,10 @@ function App() {
             <input
               type="date"
               value={date}
-              onChange={(v) => setDate(v.target.value)}
+              onChange={(v) => {
+                setDate(v.target.value);
+                move(v.target.value);
+              }}
             />
           </label>
           <label>
@@ -639,7 +739,15 @@ function App() {
       )}
       {note && !e && <p>{note}</p>}
       {mode === 1 && chosen.length > 0 && (
-        <Calendar items={chosen} date={date} set={setDate} />
+        <Calendar
+          items={chosen}
+          date={date}
+          set={setDate}
+          anchor={anchor}
+          move={move}
+          week={week}
+          toggle={setWeek}
+        />
       )}
       {mode === 2 && (
         <>
@@ -776,7 +884,11 @@ function App() {
         {[Radio, CalendarDays, Map, Heart].map((Icon, i) => (
           <button
             key={i}
-            onClick={() => view(i)}
+            onClick={() => {
+              view(i);
+              move(date);
+              if (mode === 1 && i !== 1) setDate("");
+            }}
             className={mode === i ? "active" : ""}
           >
             <Icon size={20} />
@@ -819,67 +931,42 @@ function App() {
               !e.info.startsWith("Line Up:") && (
                 <p className="muted my-3">{e.info}</p>
               )}
-            {e.artists?.length || e.ai?.lineup ? (
-              <div className="my-4">
-                <b>Line-up</b>
-                <p>{e.artists?.join(" · ") || e.ai?.lineup}</p>
-              </div>
-            ) : null}
-            {e.listen && Object.keys(e.listen).length > 0 && (
-              <>
-                <b>Direkt hören · Songs und Künstlerprofile</b>
-                <div className="flex flex-wrap gap-2 my-3">
-                  {Object.entries(e.listen).map(([name, url]) => (
-                    <a
-                      key={name}
-                      href={url}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="btn"
-                    >
-                      {name} ·{" "}
-                      {url.includes("music.apple.com/")
-                        ? "Apple Music"
-                        : url.includes("spotify.com/")
-                          ? "Spotify"
-                          : "SoundCloud"}{" "}
-                      ↗
-                    </a>
-                  ))}
-                </div>
-              </>
-            )}
-            {!!e.artists?.length && (
-              <details className="my-4">
-                <summary className="cursor-pointer">
-                  Weitere Musik der Acts suchen
-                </summary>
-                <small>
-                  Suchergebnisse der Plattformen, keine bestätigten Aufnahmen.
-                </small>
-                {e.artists.map((act, i) => (
-                  <div className="my-2" key={i}>
-                    <b>{act}</b>
-                    <div className="flex gap-3 text-sm flex-wrap">
-                      {Object.entries({
-                        Spotify: "https://open.spotify.com/search/",
-                        SoundCloud: "https://soundcloud.com/search/sounds?q=",
-                        YouTube:
-                          "https://www.youtube.com/results?search_query=",
-                      }).map(([name, base]) => (
-                        <a
-                          key={name}
-                          href={base + encodeURIComponent(act)}
-                          target="_blank"
-                          rel="noreferrer"
-                        >
-                          {name} ↗
-                        </a>
-                      ))}
+            {e.artists?.length ? (
+              <div className="acts">
+                <h3>Line-up · {e.artists.length}</h3>
+                <p>Direkt hören · Aufnahmen und Künstlerprofile</p>
+                {e.artists.map((name) => {
+                  const url = e.listen?.[name];
+                  return (
+                    <div key={name}>
+                      <b>{name}</b>
+                      <a
+                        className={url ? "btn" : "muted"}
+                        href={
+                          url ||
+                          "https://soundcloud.com/search/sounds?q=" +
+                            encodeURIComponent(name + " DJ set")
+                        }
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        {!url
+                          ? "Set suchen ↗"
+                          : url.includes("youtube.com") ||
+                              url.includes("youtu.be")
+                            ? "▶ YouTube"
+                            : url.includes("soundcloud")
+                              ? "SoundCloud ↗"
+                              : url.includes("spotify")
+                                ? "Spotify ↗"
+                                : "▶ Apple Music"}
+                      </a>
                     </div>
-                  </div>
-                ))}
-              </details>
+                  );
+                })}
+              </div>
+            ) : (
+              <p className="muted">Line-up noch offen</p>
             )}
             <div className="flex flex-wrap gap-2 my-4">
               <a className="btn" href={e.url} target="_blank" rel="noreferrer">

@@ -12,7 +12,7 @@
   "url": "https://gotogotec.ticket.io/QTxCwxny/",
   "genre": "Electronic",
   "exception": true,
-  "info": "Dasstudach b2b Gustav Ørgano, DJ Sportschuh all night long und Svetec b2b Golpe. Auch In Furcht, NYRA und Trancy sind angekündigt.",
+  "info": "Beim Jahreswechsel im GOTEC teilen sich Dasstudach und Gustav Ørgano die Decks. DJ Sportschuh spielt ein All-Night-Set. Zu den weiteren Gästen zählen Noise Not War, Obscure Shape und Svetec.",
   "ticket": "https://gotogotec.ticket.io/QTxCwxny/",
   "price": 34.9,
   "artists": [
@@ -45,7 +45,7 @@
   "url": "https://gotogotec.ticket.io/XRPZRMLR/",
   "genre": "Electronic",
   "exception": true,
-  "info": "Zum Auftakt spielen unter anderem Alex Farell, DYEN und Gustav Ørgano b2b Dasstudach.",
+  "info": "Das erste GOTEC-Programm des Jahres bringt Alex Farell und DYEN nach Karlsruhe. Mit Dasstudach und Gustav Ørgano sind auch zwei Gäste der Silvesternacht wieder dabei.",
   "ticket": "https://gotogotec.ticket.io/XRPZRMLR/",
   "price": 21,
   "artists": [
@@ -74,7 +74,7 @@
   "url": "https://gotogotec.ticket.io/huJeBnFi/",
   "genre": "Electronic",
   "exception": true,
-  "info": "Schranz mit Felix Kröcher, DRAKK, Per Pleks und weiteren Acts.",
+  "info": "Der Abend ist ganz dem Schranz gewidmet. Felix Kröcher trifft in Karlsruhe auf DRAKK und Per Pleks. Wer die unterschiedlichen Spielarten vergleichen möchte, findet unten Sets aller drei DJs.",
   "ticket": "https://gotogotec.ticket.io/huJeBnFi/",
   "price": 18,
   "artists": [
@@ -106,7 +106,8 @@
   "exception": true,
   "listen": {
    "Nicolas Julian": "https://music.apple.com/de/album/la-la-la/1695515572?i=1695515573&uo=4"
-  }
+  },
+  "info": "Die frühe Session mit Nicolas Julian startet um 20:30 Uhr. Für das anschließende All-Night-Long ab 23 Uhr gibt es einen eigenen Termin. Prüfe vor dem Kauf, welche Session dein Ticket umfasst."
  },
  {
   "title": "NICOLAS JULIAN ALL NIGHT LONG PRES. BY HIVE",
@@ -126,7 +127,8 @@
   "exception": true,
   "listen": {
    "Nicolas Julian": "https://music.apple.com/de/album/la-la-la/1695515572?i=1695515573&uo=4"
-  }
+  },
+  "info": "Ab 23 Uhr übernimmt Nicolas Julian für die ganze Nacht. HIVE präsentiert diesen zweiten Teil des Abends im GOTEC. Die frühere Inner Circle Session ist separat gelistet."
  },
  {
   "key": "https://gotogotec.ticket.io/2jQkJ9hp/",
@@ -141,7 +143,7 @@
   "url": "https://gotogotec.ticket.io/2jQkJ9hp/",
   "genre": "Electronic",
   "exception": true,
-  "info": "Mit Bruno Brero, CALLUSH, L.S.RAW und weiteren Acts.",
+  "info": "Das Hard-Techno-Format Verknipt kommt nach Karlsruhe. CALLUSH, Bruno Brero und L.S.RAW gehören zum angekündigten Aufgebot. Die Hörlinks geben dir einen Eindruck von ihren jeweiligen Sets.",
   "ticket": "https://gotogotec.ticket.io/2jQkJ9hp/",
   "price": 25,
   "artists": [
@@ -168,14 +170,16 @@
   "url": "https://gotogotec.ticket.io/IxmsqRUz/",
   "genre": "Electronic",
   "exception": true,
-  "info": "Mit SLVL, Penelope und weiteren Acts.",
+  "info": "Im GOTEC stehen bei der Hard Night die härteren Spielarten elektronischer Musik im Mittelpunkt. Angekündigt sind unter anderem SLVL und Penelope.",
   "ticket": "https://gotogotec.ticket.io/IxmsqRUz/",
   "price": 22,
   "artists": [
-   "SLVL"
+   "SLVL",
+   "Penelope"
   ],
   "listen": {
-   "SLVL": "https://www.youtube.com/watch?v=VK5_9gmG1-I"
+   "SLVL": "https://www.youtube.com/watch?v=VK5_9gmG1-I",
+   "Penelope": "https://www.youtube.com/watch?v=jBJfUPQwe6Y"
   }
  },
  {
@@ -191,7 +195,7 @@
   "url": "https://gotogotec.ticket.io/cP1kU4g4/",
   "genre": "Electronic",
   "exception": true,
-  "info": "DJ Törke b2b Lokimitdermaske und weitere Acts.",
+  "info": "Der Schwerpunkt liegt auf Tekk. DJ Törke und Lokimitdermaske spielen gemeinsam im Wechsel an den Decks. Über ihre Einzelsets kannst du die beiden vorab kennenlernen.",
   "ticket": "https://gotogotec.ticket.io/cP1kU4g4/",
   "tags": "Tekk",
   "price": 30,
@@ -222,7 +226,8 @@
   "exception": true,
   "listen": {
    "Marlon Hoffstadt": "https://music.apple.com/de/album/call-me/1684584570?i=1684584572&uo=4"
-  }
+  },
+  "info": "Das Tagesprogramm mit Marlon Hoffstadt beginnt schon um 14 Uhr. Für die spätere Veranstaltung im GOTEC gibt es einen eigenen Eintrag. Weitere Acts des Daytime-Programms sind hier noch offen."
  },
  {
   "title": "BCCO x GOTEC",
@@ -239,7 +244,8 @@
   "price": 19,
   "cancelled": false,
   "mainAct": null,
-  "exception": true
+  "exception": true,
+  "info": "Das Berliner Techno-Kollektiv BCCO ist im GOTEC zu Gast. Die Clubnacht beginnt um 22 Uhr. Für diesen Termin liegen noch keine bestätigten Namen für die einzelnen Sets vor."
  },
  {
   "title": "UNREAL x GOTEC",
@@ -256,7 +262,8 @@
   "price": 35,
   "cancelled": false,
   "mainAct": null,
-  "exception": true
+  "exception": true,
+  "info": "UNREAL bringt seine Techno-Reihe ins GOTEC nach Karlsruhe. Der Beginn ist für 22 Uhr angesetzt. Die Besetzung der einzelnen Floors steht in diesem Eintrag noch aus."
  },
  {
   "key": "https://www.mtwclub.de/we-are-one-x-mtw-nye/2026-12-31",
@@ -270,7 +277,7 @@
   "start": "2026-12-31T22:00:00+01:00",
   "url": "https://www.weareonekollektiv.de/events/2026/new-year/",
   "genre": "Electronic",
-  "info": "Matthias Olck und Karamustan auf dem Mainfloor. Zwei Floors von 22 bis 08 Uhr, ab 18 Jahren.",
+  "info": "Im MTW in Offenbach verteilt sich die Silvesternacht auf zwei Floors. Matthias Olck und Karamustan spielen im Hauptsaal. Unten findest du für beide eine eigene Hörprobe.",
   "ticket": "https://shop.weeztix.com/c0ca6d25-60f2-11ed-aa54-6a57c78572ab/tickets?shop_code=urq3zmyg&event=92ec2457-884f-4f1b-8651-da84603183e0",
   "artists": [
    "Matthias Olck",
@@ -287,7 +294,7 @@
   "venue": "Batschkapp",
   "address": "Gwinnerstrasse 5 60388 Frankfurt",
   "url": "https://batschkapp.net/events/batschkapp-silvester-party-frankfurt-batschkapp-2026-12-31-220000",
-  "info": "mit Buffalo&Wallace",
+  "info": "Buffalo & Wallace übernehmen die Silvesterparty in der Batschkapp. Einlass und Beginn sind um 22 Uhr in der Gwinnerstraße. Zutritt ab 18 Jahren.",
   "tags": "Party",
   "genre": "Club & Party",
   "center": [
@@ -295,7 +302,13 @@
    8.68333
   ],
   "cancelled": false,
-  "key": "9062986c-beb3-4609-a4d2-6d621575c4b5"
+  "key": "9062986c-beb3-4609-a4d2-6d621575c4b5",
+  "artists": [
+   "Buffalo & Wallace"
+  ],
+  "listen": {
+   "Buffalo & Wallace": "https://www.youtube.com/watch?v=Tay9b8GcWl8"
+  }
  },
  {
   "title": "2000er Silvester Party",
@@ -303,7 +316,7 @@
   "venue": "Nachtleben",
   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
   "url": "https://batschkapp.net/events/2000er-silvester-party-frankfurt-nachtleben-2026-12-31-220000",
-  "info": "Mitten in Frankfurt",
+  "info": "Das Nachtleben am Konstablerwache-Platz feiert Silvester mit Hits der 2000er. Los geht es um 22 Uhr in der Kurt-Schumacher-Straße. Der Eintritt ist ab 18 Jahren möglich.",
   "tags": "Party",
   "genre": "Club & Party",
   "center": [
@@ -319,7 +332,7 @@
   "venue": "Batschkapp",
   "address": "Gwinnerstrasse 5 60388 Frankfurt",
   "url": "https://batschkapp.net/events/barock-the-acdc-tribute-show-frankfurt-batschkapp-2027-01-08-200000",
-  "info": "Power Surge Tour",
+  "info": "BAROCK bringt die Musik von AC/DC auf die Frankfurter Bühne. Die Tribute-Show gehört zur Power Surge Tour und setzt auf die bekannten Gitarrenriffs und den Live-Sound der Band.",
   "tags": "Konzert",
   "genre": "Rock",
   "center": [
@@ -330,7 +343,10 @@
   "key": "5ee15d37-1aea-4ee8-9e9b-54d89d16e33f",
   "artists": [
    "BAROCK"
-  ]
+  ],
+  "listen": {
+   "BAROCK": "https://www.youtube.com/watch?v=AXrGBHC9YdM"
+  }
  },
  {
   "title": "DJ DAG",
@@ -338,7 +354,7 @@
   "venue": "Nachtleben",
   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
   "url": "https://batschkapp.net/events/dj-dag-frankfurt-nachtleben-2026-12-30-1011",
-  "info": "All Night Long",
+  "info": "DJ Dag bestreitet den ganzen Abend im Nachtleben. Ab 23 Uhr hat er Zeit, sein Trance-Set über mehrere Stunden aufzubauen. Die verlinkte Liveaufnahme stammt von der Nature One.",
   "tags": "Trance",
   "genre": "Electronic",
   "center": [
@@ -349,7 +365,10 @@
   "key": "3056192f-7458-419c-838d-b22f89fa9a75",
   "artists": [
    "DJ DAG"
-  ]
+  ],
+  "listen": {
+   "DJ DAG": "https://www.youtube.com/watch?v=b-QmghHHlek"
+  }
  },
  {
   "title": "U.D.O.",
@@ -357,7 +376,7 @@
   "venue": "Batschkapp",
   "address": "Gwinnerstrasse 5 60388 Frankfurt",
   "url": "https://batschkapp.net/events/udo-frankfurt-batschkapp-2027-01-12-200000",
-  "info": "TRIPLE ANNIVERSARY TOUR 2027",
+  "info": "U.D.O. feiern auf der Triple Anniversary Tour drei Anlässe zusammen. Udo Dirkschneider wird 75, die Band wird 40 und ihr zwanzigstes Studioalbum steht an.",
   "tags": "Konzert",
   "genre": "Metal",
   "center": [
@@ -368,7 +387,10 @@
   "key": "55696bd8-694f-4dad-bb6a-bfaa73cf76b9",
   "artists": [
    "U.D.O."
-  ]
+  ],
+  "listen": {
+   "U.D.O.": "https://www.youtube.com/watch?v=LK7fEeAeRJ8"
+  }
  },
  {
   "title": "THE BLACK DAHLIA MURDER",
@@ -376,7 +398,7 @@
   "venue": "Batschkapp",
   "address": "Gwinnerstrasse 5 60388 Frankfurt",
   "url": "https://batschkapp.net/events/the-black-dahlia-murder-frankfurt-batschkapp-2027-01-14-200000",
-  "info": "Two Decades Of Nocturnal - Europe 2027",
+  "info": "Die Death-Metal-Tour erinnert an 20 Jahre „Nocturnal“. Celestial Sanctuary eröffnen den Abend, danach spielen Fuming Mouth vor The Black Dahlia Murder. Einlass ab 19 Uhr, Beginn um 20 Uhr.",
   "tags": "Konzert",
   "genre": "Metal",
   "center": [
@@ -386,8 +408,15 @@
   "cancelled": false,
   "key": "ceb661e9-dfad-4e6a-b308-62a1299b1203",
   "artists": [
-   "THE BLACK DAHLIA MURDER"
-  ]
+   "THE BLACK DAHLIA MURDER",
+   "Fuming Mouth",
+   "Celestial Sanctuary"
+  ],
+  "listen": {
+   "THE BLACK DAHLIA MURDER": "https://www.youtube.com/watch?v=U3FxOg5qL-I",
+   "Fuming Mouth": "https://www.youtube.com/watch?v=2f5K8qrWsPU",
+   "Celestial Sanctuary": "https://www.youtube.com/watch?v=k8dKO1Hu8VQ"
+  }
  },
  {
   "title": "Enslaved & Solstafir",
@@ -395,7 +424,7 @@
   "venue": "Batschkapp",
   "address": "Gwinnerstrasse 5 60388 Frankfurt",
   "url": "https://batschkapp.net/events/enslaved-und-solstafir-frankfurt-batschkapp-2027-02-08-184500",
-  "info": "SOL MIDGARDIAE EUROPA 2027",
+  "info": "Die Norweger Enslaved und die Isländer Sólstafir teilen sich den Hauptslot der Europatour. Gaahls Wyrd kommen als Special Guest mit. Der Konzertabend beginnt bereits um 18:45 Uhr.",
   "tags": "Konzert",
   "genre": "Metal",
   "center": [
@@ -406,8 +435,14 @@
   "key": "e6668ca8-6be4-44e6-aaeb-0390221ca9be",
   "artists": [
    "Enslaved",
-   "Sólstafir"
-  ]
+   "Sólstafir",
+   "Gaahls Wyrd"
+  ],
+  "listen": {
+   "Enslaved": "https://www.youtube.com/watch?v=8btoPs8QqE0",
+   "Sólstafir": "https://www.youtube.com/watch?v=ShR4VfpvdBQ",
+   "Gaahls Wyrd": "https://www.youtube.com/watch?v=zIsjlE93UBI"
+  }
  },
  {
   "title": "JAILL",
@@ -415,7 +450,7 @@
   "venue": "Batschkapp",
   "address": "Gwinnerstrasse 5 60388 Frankfurt",
   "url": "https://batschkapp.net/events/jaill-frankfurt-batschkapp-2027-02-20-190000",
-  "info": "",
+  "info": "Der Hamburger Rapper JAILL kommt für ein Konzert in die Frankfurter Batschkapp. Ab 19 Uhr stehen seine deutschsprachigen Tracks im Mittelpunkt. Unten ist ein Konzertmitschnitt verlinkt.",
   "tags": "Konzert",
   "genre": "Hip-Hop",
   "center": [
@@ -426,7 +461,10 @@
   "key": "eb14904f-13c0-415a-9308-70e7edafde58",
   "artists": [
    "JAILL"
-  ]
+  ],
+  "listen": {
+   "JAILL": "https://www.youtube.com/watch?v=aKMuVhJjD9w"
+  }
  },
  {
   "title": "PA Sports",
@@ -434,7 +472,7 @@
   "venue": "Batschkapp",
   "address": "Gwinnerstrasse 5 60388 Frankfurt",
   "url": "https://batschkapp.net/events/pa-sports-frankfurt-batschkapp-2027-03-12-200000",
-  "info": "VOM GLÜCK ZURÜCK TOUR 2027",
+  "info": "PA Sports gastiert mit seiner Tour „Vom Glück zurück“ in der Batschkapp. Das Frankfurter Deutschrap-Konzert beginnt um 20 Uhr. Zum Reinhören findest du einen Liveauftritt bei JAM FM.",
   "tags": "Konzert",
   "genre": "Hip-Hop",
   "center": [
@@ -445,7 +483,10 @@
   "key": "d05615eb-8dcc-466b-8c39-0698d6a4e71d",
   "artists": [
    "PA Sports"
-  ]
+  ],
+  "listen": {
+   "PA Sports": "https://www.youtube.com/watch?v=kVXS6xe2Kqo"
+  }
  },
  {
   "title": "Schandmaul",
@@ -453,7 +494,7 @@
   "venue": "Batschkapp",
   "address": "Gwinnerstrasse 5 60388 Frankfurt",
   "url": "https://batschkapp.net/events/schandmaul-frankfurt-batschkapp-2027-03-19-200000",
-  "info": "Sternensegler Tour 2027",
+  "info": "Mit der Sternensegler-Tour kehren Schandmaul nach längerer Tourpause zurück. Die Band verbindet Rock mit mittelalterlichen Instrumenten. Der Festivalmitschnitt zeigt, wie das live klingt.",
   "tags": "Konzert",
   "genre": "Rock",
   "center": [
@@ -464,7 +505,10 @@
   "key": "0f54bf38-2b39-4765-bfcd-5187bb915bff",
   "artists": [
    "Schandmaul"
-  ]
+  ],
+  "listen": {
+   "Schandmaul": "https://www.youtube.com/watch?v=sgBX2qqVe60"
+  }
  },
  {
   "title": "GIBSON Silvester Party – New Year. Bad Decisions.",
@@ -472,7 +516,7 @@
   "venue": "Gibson",
   "address": "Frankfurt am Main",
   "url": "https://gibson-club.de/events/silvester-party-frankfurt/",
-  "info": "Line Up: Oli Roventa, Le Alen, E-Roll, Flowdown in the Box, NADIIA at the Entrance",
+  "info": "Im Gibson gibt es zwei Einlasszeiten, ab 22 Uhr und ab 2 Uhr. Neben Oli Roventa, Le Alen und E-Roll spielen Flowdown in der Box und NADIIA am Eingang.",
   "tags": "Club",
   "genre": "Club & Party",
   "center": [
@@ -487,7 +531,14 @@
    "E-Roll",
    "Flowdown",
    "NADIIA"
-  ]
+  ],
+  "listen": {
+   "Oli Roventa": "https://www.youtube.com/watch?v=ygXUSFT5H8Q",
+   "Le Alen": "https://www.youtube.com/watch?v=vuXxs01EJ4A",
+   "E-Roll": "https://www.youtube.com/watch?v=feB3nacwyPk",
+   "Flowdown": "https://soundcloud.com/florian-huber-54096252",
+   "NADIIA": "https://soundcloud.com/nnadjavi"
+  }
  },
  {
   "title": "GIBSON LOVES SATURDAYS",
@@ -495,7 +546,7 @@
   "venue": "Gibson",
   "address": "Frankfurt am Main",
   "url": "https://gibson-club.de/events/gibson-loves-saturdays/",
-  "info": "Line Up: Oli Roventa, Le Alen",
+  "info": "Beim ersten Gibson-Samstag im Januar stehen Oli Roventa und Le Alen an den Decks. Die Clubnacht beginnt um 23 Uhr. Beide DJs kannst du über separate Sets vorab hören.",
   "tags": "Club",
   "genre": "Club & Party",
   "center": [
@@ -507,7 +558,11 @@
   "artists": [
    "Oli Roventa",
    "Le Alen"
-  ]
+  ],
+  "listen": {
+   "Oli Roventa": "https://www.youtube.com/watch?v=ygXUSFT5H8Q",
+   "Le Alen": "https://www.youtube.com/watch?v=vuXxs01EJ4A"
+  }
  },
  {
   "title": "Urban Club Band",
@@ -515,7 +570,7 @@
   "venue": "Gibson",
   "address": "Frankfurt am Main",
   "url": "https://gibson-club.de/events/urban-club-band-2/",
-  "info": "Line Up: Urban Club Band, DJ E-Roll",
+  "info": "Die Urban Club Band tritt live im Gibson auf. DJ E-Roll ergänzt das Konzert mit einem DJ-Set. Die beiden verlinkten Mitschnitte zeigen Band und DJ im Frankfurter Club.",
   "tags": "Club",
   "genre": "Club & Party",
   "center": [
@@ -527,7 +582,11 @@
   "artists": [
    "Urban Club Band",
    "DJ E-Roll"
-  ]
+  ],
+  "listen": {
+   "Urban Club Band": "https://www.youtube.com/watch?v=Z1nBI3nY1bU",
+   "DJ E-Roll": "https://www.youtube.com/watch?v=feB3nacwyPk"
+  }
  },
  {
   "title": "Boujee",
@@ -535,7 +594,7 @@
   "venue": "Gibson",
   "address": "Frankfurt am Main",
   "url": "https://gibson-club.de/events/boujee/",
-  "info": "Line Up: Juizzed, Le Alen, Dancing Queens",
+  "info": "Juizzed und Le Alen spielen Hip-Hop und Urban Beats. Dazu treten die Dancing Queens live auf. Für beide DJs findest du unten ein eigenes Set.",
   "tags": "Club",
   "genre": "Club & Party",
   "center": [
@@ -546,9 +605,12 @@
   "key": "https://gibson-club.de/events/boujee/2027-01-15",
   "artists": [
    "Juizzed",
-   "Le Alen",
-   "Dancing Queens"
-  ]
+   "Le Alen"
+  ],
+  "listen": {
+   "Juizzed": "https://www.youtube.com/watch?v=tp81TY535g0",
+   "Le Alen": "https://www.youtube.com/watch?v=vuXxs01EJ4A"
+  }
  },
  {
   "title": "ICY",
@@ -556,7 +618,7 @@
   "venue": "Gibson",
   "address": "Frankfurt am Main",
   "url": "https://gibson-club.de/events/icy/",
-  "info": "Line Up: Frizzo, Le Alen, Ema Koof",
+  "info": "ICY bringt Hip-Hop und Trap ins Gibson. Frizzo, Ema Koof und Le Alen sind angekündigt. Einlass ab 23 Uhr, Abendkasse 15 Euro.",
   "tags": "Club",
   "genre": "Club & Party",
   "center": [
@@ -569,7 +631,13 @@
    "Frizzo",
    "Le Alen",
    "Ema Koof"
-  ]
+  ],
+  "price": 15,
+  "listen": {
+   "Frizzo": "https://www.youtube.com/watch?v=qkMdw61rr0g",
+   "Le Alen": "https://www.youtube.com/watch?v=vuXxs01EJ4A",
+   "Ema Koof": "https://www.youtube.com/watch?v=TQBi2kEKazU"
+  }
  },
  {
   "title": "DIVISIONS x TO.SECTION - NYE 2027",
@@ -586,8 +654,8 @@
    50.1097035,
    8.6631356
   ],
-  "genre": "Electronic",
-  "info": "",
+  "genre": "Hip-Hop",
+  "info": "DIVISIONS und TO.SECTION feiern den Jahreswechsel gemeinsam in der Shuka Bar in der Niddastraße. Der Schwerpunkt liegt auf Hip-Hop. Sieben Acts stehen ab 22 Uhr auf dem Programm.",
   "tags": "",
   "artists": [
    "MAIDATOUCH",
@@ -602,7 +670,9 @@
    "MAIDATOUCH": "https://soundcloud.com/maidatouch",
    "VENTI": "https://soundcloud.com/ventiventi",
    "DOLCE CITA": "https://soundcloud.com/dolcecita",
-   "CUANTO": "https://soundcloud.com/cuanto"
+   "CUANTO": "https://soundcloud.com/cuanto",
+   "Hao": "https://www.youtube.com/watch?v=YrDyzKWSOMw",
+   "Thaobsy": "https://www.youtube.com/watch?v=3bebGqhw21g"
   },
   "price": 25.0,
   "cancelled": false,
@@ -625,7 +695,7 @@
    8.6432205
   ],
   "genre": "Electronic",
-  "info": "Für den Morgen nach Mitternacht. Demuja und Lorenzo Lacchesi stehen mit fünf weiteren Acts im Line-up.",
+  "info": "Die CIRCLE-Nacht im Tokonoma startet nach dem Jahreswechsel um 1 Uhr. Demuja, Lorenzo Lacchesi und fünf weitere DJs teilen sich das Programm zwischen House und Techno.",
   "tags": "deep house, disco house, float house, lo-fi house, romanian electronic, rominimal",
   "artists": [
    "Demuja",
@@ -642,7 +712,8 @@
    "Tom Ries": "https://soundcloud.com/tomries",
    "CRYPTOFAUNA": "https://soundcloud.com/cryptofauna",
    "Cristi Cons": "https://soundcloud.com/cristi-cons",
-   "Nizar Sarakbi": "https://open.spotify.com/artist/4WzYUAMYLTbunT0Cmkboex"
+   "Nizar Sarakbi": "https://open.spotify.com/artist/4WzYUAMYLTbunT0Cmkboex",
+   "Barbara Preisinger": "https://www.youtube.com/watch?v=hQ3RqAEIKDQ"
   },
   "price": 10.0,
   "cancelled": false,
@@ -664,8 +735,8 @@
    50.1087391,
    8.670599
   ],
-  "genre": "Club & Party",
-  "info": "",
+  "genre": "Electronic",
+  "info": "Jan Ehret bringt Kinky Galore für zwei Nächte ins K39. Dieser Termin gilt für Freitag ab 22 Uhr. Neben Techno gehören Performances zum Programm. Beachte die Einlassregeln auf der Originalseite.",
   "tags": "",
   "artists": [
    "Jan Ehret"
@@ -694,7 +765,7 @@
    8.7506186
   ],
   "genre": "Musical",
-  "info": "Musical-Hits zum Mitsingen und Tanzen.",
+  "info": "Im ZOOM wird zu bekannten Musicalnummern getanzt und mitgesungen. Trotz des Namens steht Broadway statt Techno auf dem Programm. Die Party beginnt um 23 Uhr.",
   "tags": "Pop, Music, Party or Social Gathering, Musical, Disney, Singalong, Hamilton, Broadway, Frankfurt, Wicked, frankfurt_events, musical_event, musical_rave",
   "artists": [],
   "listen": {},
@@ -716,14 +787,36 @@
   "url": "https://bootshaus.tv/events/311226-bootshaus-loonyland-pres-nye-2026/",
   "genre": "EDM",
   "exception": true,
-  "info": "OBS auf dem Mainfloor, Borgore mit einem NIHILISM Hard-Techno-Set in der BLCKBX. Ende um 06 Uhr.",
+  "info": "Von 21 bis 6 Uhr sind drei Floors geöffnet. OBS spielt auf dem Mainfloor, Borgore präsentiert in der BLCKBX sein Hard-Techno-Set als NIHILISM. In der Dreherei sind unter anderem Teknoclash und Lil Berlin dabei. Ab 18.",
   "artists": [
    "OBS",
-   "Borgore"
+   "Borgore",
+   "VIMA",
+   "BOSEP",
+   "DANTH",
+   "Dave Replay",
+   "Milly",
+   "Emin",
+   "MIXXR",
+   "Teknoclash",
+   "Lil Berlin",
+   "Timbo",
+   "This Chris",
+   "Benster",
+   "Sepsis"
   ],
   "listen": {
    "OBS": "https://www.youtube.com/watch?v=i6D1coPWcz8",
-   "Borgore": "https://www.youtube.com/watch?v=ej0TfUXsYAE"
+   "Borgore": "https://www.youtube.com/watch?v=ej0TfUXsYAE",
+   "Dave Replay": "https://www.youtube.com/watch?v=ItWWqyty3nc",
+   "MIXXR": "https://www.youtube.com/watch?v=G3efgv9lXjc",
+   "Teknoclash": "https://www.youtube.com/watch?v=lYXlGruQ3Bo",
+   "Timbo": "https://www.youtube.com/watch?v=biNz9r1sHTQ",
+   "Benster": "https://www.youtube.com/watch?v=7U8ffcUBtEU",
+   "VIMA": "https://music.apple.com/de/album/do-it-all-again/6788492450?i=6788492451&uo=4",
+   "BOSEP": "https://music.apple.com/de/album/techno-in-my-soul-extended/1824047419?i=1824047420&uo=4",
+   "DANTH": "https://music.apple.com/de/album/used-to/1499570720?i=1499570722&uo=4",
+   "Lil Berlin": "https://music.apple.com/de/album/weightless/1817843441?i=1817843442&uo=4"
   }
  },
  {
@@ -738,12 +831,65 @@
   "start": "2026-12-31T22:00:00+01:00",
   "url": "https://www.msconnexion.com/event/slvstr-hard-ins-neue-jahr-3.html",
   "genre": "Electronic",
-  "info": "Seimen Dexter in der Kolbenhalle. Hard Techno, Industrial, Schranz, Hardcore und Drum & Bass bis 10 Uhr.",
+  "info": "Zwölf Stunden auf fünf Floors in Mannheim. In der Kolbenhalle läuft Hard- und Industrial-Techno, auf dem Mainfloor Drum & Bass, im Stahlwerk Schranz und im Tanzsaal Hardcore. Im Treibhaus spielen Shoe Bee und Sebastian Bertsch gemeinsam.",
   "artists": [
-   "Seimen Dexter"
+   "Seimen Dexter",
+   "Jack Aura",
+   "Poupinator",
+   "Fouyou",
+   "Sally",
+   "Hudicev Hoof",
+   "Safi",
+   "Teher",
+   "Dead Sin",
+   "Sonair",
+   "Cptn Rdbrd",
+   "S.G.",
+   "KKZNB",
+   "CRASH:OUT",
+   "General Rush",
+   "Mark Mayu",
+   "Djane Poisen",
+   "Der Hutmann",
+   "Schranzmeier",
+   "Mr.Angelo",
+   "Uptempo Rangers",
+   "Get a Min",
+   "Haix",
+   "Basara",
+   "The Devils Army",
+   "MSD3R",
+   "Klatschhour",
+   "Crystal.S",
+   "Salacious",
+   "Terrortempo",
+   "Shoe Bee",
+   "Sebastian Bertsch",
+   "The Idiot Squat"
   ],
   "listen": {
-   "Seimen Dexter": "https://www.youtube.com/watch?v=fXanV9e6n1Y"
+   "Seimen Dexter": "https://www.youtube.com/watch?v=fXanV9e6n1Y",
+   "Jack Aura": "https://www.youtube.com/watch?v=WdDqHdjBwoA",
+   "Hudicev Hoof": "https://www.youtube.com/watch?v=EMjo3RR1Q0E",
+   "Mark Mayu": "https://www.youtube.com/watch?v=o9jcI5L7jws",
+   "Djane Poisen": "https://www.youtube.com/watch?v=ky3JZwXxQ90",
+   "Der Hutmann": "https://www.youtube.com/watch?v=0hR266eQ3_8",
+   "Schranzmeier": "https://www.youtube.com/watch?v=Y2z12p4RJmI",
+   "Uptempo Rangers": "https://www.youtube.com/watch?v=tzuTu-HlJiQ",
+   "Sebastian Bertsch": "https://www.youtube.com/watch?v=9KUxhi7hDko",
+   "Teher": "https://soundcloud.com/teherc",
+   "Dead Sin": "https://soundcloud.com/user-238419180",
+   "Sonair": "https://soundcloud.com/sonair",
+   "Cptn Rdbrd": "https://soundcloud.com/captain-redbeard-88",
+   "KKZNB": "https://soundcloud.com/kaykznbass",
+   "CRASH:OUT": "https://soundcloud.com/crashoutdnb",
+   "General Rush": "https://soundcloud.com/general_rush",
+   "Get a Min": "https://soundcloud.com/leon-beatzzz",
+   "The Devils Army": "https://soundcloud.com/the_devils_army",
+   "MSD3R": "https://soundcloud.com/msd3r",
+   "Crystal.S": "https://soundcloud.com/user-547807548-503254515",
+   "Salacious": "https://soundcloud.com/a-o-29",
+   "Terrortempo": "https://soundcloud.com/joe-grober"
   }
  },
  {
@@ -758,19 +904,59 @@
   "start": "2026-12-31T22:00:00+01:00",
   "url": "https://tanzhaus-west.de/veranstaltungen/tanzhaus-silwester-2/",
   "genre": "Electronic",
-  "info": "Hyperaktivist und Klaps im Tanzhaus, Lola Palmer und Peter Schumann in der Dora. Vier Floors mit Techno, House, Trance und Drum & Bass.",
+  "info": "Vier Floors verbinden Tanzhaus West und Dora Brilliant. Hyperaktivist und Klaps spielen Techno, Lola Palmer und Peter Schumann sind in der Dora. LUCID bringt Trance und Bounce, KONKRETE Drum & Bass ins Café. Im Hof gibt es eine Feuerstelle.",
   "ticket": "https://milchsackfabrik.ticket.io/nc4ZVYTC/?lang=de",
   "artists": [
    "Hyperaktivist",
    "Klaps",
    "Lola Palmer",
-   "Peter Schumann"
+   "Peter Schumann",
+   "DJ Bling",
+   "KFM",
+   "DJ MEY",
+   "DJ Textor",
+   "Nikush",
+   "felix",
+   "Frau Laura",
+   "J Shape",
+   "Kakuzi",
+   "KIMMO",
+   "La Medica",
+   "Laurine Philippe",
+   "LSDAVE",
+   "MARCEY99",
+   "Originaler Nusser",
+   "PAULPIRAT",
+   "Peter Eilmes",
+   "Otis",
+   "Joel Gross",
+   "Porco Rosso",
+   "Quentin069",
+   "Steffen Scheuermann",
+   "Trendy Andy",
+   "UNЯUH",
+   "VIPEOUT"
   ],
   "listen": {
    "Hyperaktivist": "https://www.youtube.com/watch?v=U_f_2i8OWrQ",
    "Klaps": "https://www.youtube.com/watch?v=Vqtkc2205bw",
    "Lola Palmer": "https://www.youtube.com/watch?v=-mExWYnSYII",
-   "Peter Schumann": "https://www.youtube.com/watch?v=5Zock--hXJg"
+   "Peter Schumann": "https://www.youtube.com/watch?v=5Zock--hXJg",
+   "DJ Textor": "https://www.youtube.com/watch?v=yqx2jUsIdkU",
+   "Nikush": "https://www.youtube.com/watch?v=DhizSp5bobY",
+   "Kakuzi": "https://www.youtube.com/watch?v=7rAVIb6cbNM",
+   "Laurine Philippe": "https://www.youtube.com/watch?v=PoS_bJDfd0w",
+   "MARCEY99": "https://www.youtube.com/watch?v=jarZkpBWKAw",
+   "Peter Eilmes": "https://www.youtube.com/watch?v=cyuZEeMwPUY",
+   "Joel Gross": "https://www.youtube.com/watch?v=4gW0VaLIoP0",
+   "Frau Laura": "https://music.apple.com/de/album/see-you-inside/1252573312?i=1252573315&uo=4",
+   "KIMMO": "https://soundcloud.com/kimmodnb",
+   "LSDAVE": "https://soundcloud.com/lsdave_dnb",
+   "Porco Rosso": "https://soundcloud.com/schweineprince",
+   "Quentin069": "https://music.apple.com/de/album/eyes-closed/1753686204?i=1753686205&uo=4",
+   "Steffen Scheuermann": "https://music.apple.com/de/album/ipponme/1771629899?i=1771630130&uo=4",
+   "UNЯUH": "https://soundcloud.com/maximilian-unruh-853951528",
+   "VIPEOUT": "https://soundcloud.com/vipeoutdnb"
   }
  },
  {
@@ -785,7 +971,7 @@
   "start": "2026-12-31T23:59:00+01:00",
   "url": "https://ra.co/events/2596000",
   "genre": "Electronic",
-  "info": "House und Techno mit Ata und den KRZWL Residents bis 08 Uhr.",
+  "info": "Ata und die Residents der Galerie Kurzweil begleiten den Jahreswechsel in Darmstadt mit House und Techno. Die Nacht geht bis 8 Uhr morgens.",
   "artists": [
    "Ata"
   ],
@@ -811,7 +997,8 @@
   ],
   "listen": {
    "Alinka": "https://www.youtube.com/watch?v=cyglBQ9Roi4"
-  }
+  },
+  "info": "Alinka ist für die Silvesternacht im Robert Johnson angekündigt. Der Club liegt direkt am Main in Offenbach. Die genaue Startzeit ist noch offen."
  },
  {
   "key": "https://www.daszimmer.com/programm/event894/",
@@ -825,12 +1012,20 @@
   "start": "2027-01-01T01:00:00+01:00",
   "url": "https://www.daszimmer.com/programm/event894/",
   "genre": "Electronic",
-  "info": "Von 01 bis 09 Uhr mit Dr. Diemah, L.S.RAW, Lensch, Postmann und TLNMR. Early-Morning-Tickets gelten ab 05 Uhr.",
+  "info": "Nach Mitternacht geht es im Zimmer in Mannheim von 1 bis 9 Uhr weiter. JOSCOT bringt fünf DJs zusammen. Wer erst morgens kommt, kann das Early-Morning-Ticket ab 5 Uhr nutzen.",
   "artists": [
-   "L.S.RAW"
+   "L.S.RAW",
+   "Dr. Diemah",
+   "Lensch",
+   "Postmann",
+   "TLNMR"
   ],
   "listen": {
-   "L.S.RAW": "https://www.youtube.com/watch?v=nS8VRu8KTZ0"
+   "L.S.RAW": "https://www.youtube.com/watch?v=nS8VRu8KTZ0",
+   "Dr. Diemah": "https://www.youtube.com/watch?v=yBWXDKUUJjY",
+   "Lensch": "https://www.youtube.com/watch?v=PJGrFltOuXs",
+   "Postmann": "https://www.youtube.com/watch?v=T0Gu3qvlTP0",
+   "TLNMR": "https://www.youtube.com/watch?v=3wP4bxinGXI"
   }
  },
  {
@@ -845,7 +1040,7 @@
   "start": "2027-01-07T19:00:00+01:00",
   "url": "https://colos-saal.de/komplettes-programm/frisch-gebucht/polis-marek-arnolds-artrock-project.html",
   "genre": "Rock",
-  "info": "Das Doppelkonzert fällt aus.",
+  "info": "Das Doppelkonzert von Polis und Marek Arnold’s Artrock Project im Colos-Saal wurde abgesagt. Hinweise zur Rückgabe bereits gekaufter Karten findest du beim Veranstalter.",
   "cancelled": true,
   "artists": [
    "Polis",
@@ -868,7 +1063,7 @@
   "start": "2027-01-08T23:00:00+01:00",
   "url": "https://www.daszimmer.com/programm/event910/",
   "genre": "Electronic",
-  "info": "House und Disco bis 07 Uhr.",
+  "info": "Gerd Janson nimmt sich in Mannheim Zeit für ein verlängertes Set. Im Zentrum stehen House und Disco. Das Programm im Zimmer läuft bis 7 Uhr morgens.",
   "price": 15,
   "artists": [
    "Gerd Janson"
@@ -889,12 +1084,14 @@
   "start": "2027-01-09T23:00:00+01:00",
   "url": "https://www.daszimmer.com/programm/event904/",
   "genre": "Electronic",
-  "info": "Ausverkauft laut Clubprogramm. Mit AZZEL 447 und Sammy J.",
+  "info": "AZZEL 447 und Sammy J spielen im Zimmer in Mannheim. Der Club führt diesen Termin als ausverkauft. Prüfe den Ticketstatus vor der Anreise direkt beim Veranstalter.",
   "artists": [
-   "AZZEL 447"
+   "AZZEL 447",
+   "Sammy J"
   ],
   "listen": {
-   "AZZEL 447": "https://www.youtube.com/watch?v=3wTcOrtUUG0"
+   "AZZEL 447": "https://www.youtube.com/watch?v=3wTcOrtUUG0",
+   "Sammy J": "https://www.youtube.com/watch?v=DCveNs-yj9U"
   }
  },
  {
@@ -909,12 +1106,40 @@
   "start": "2027-01-15T23:00:00+01:00",
   "url": "https://tanzhaus-west.de/veranstaltungen/hard-bock-drauf-49/",
   "genre": "Electronic",
-  "info": "Mit Anxhela, DeGuzman, Kacy und weiteren Acts.",
+  "info": "Hard Bock Drauf startet im Tanzhaus West ins elfte Jahr. Neben Anxhela und DeGuzman gibt es gemeinsame Sets von Juneberry und Trendy Andy sowie DJ Clumsy und Kass. Ab 23 Uhr, Zutritt ab 18 mit Originalausweis.",
   "artists": [
-   "Anxhela"
+   "Anxhela",
+   "DeGuzman",
+   "Kacy",
+   "Niikita",
+   "Sodabass",
+   "Tanja Miju",
+   "Belgii",
+   "Charnaux",
+   "Josh Yob.",
+   "Nina:W",
+   "Paranormila",
+   "Juneberry",
+   "Trendy Andy",
+   "DJ Clumsy",
+   "Kass",
+   "Eddytude"
   ],
   "listen": {
-   "Anxhela": "https://www.youtube.com/watch?v=a4wFFpIs4zY"
+   "Anxhela": "https://www.youtube.com/watch?v=a4wFFpIs4zY",
+   "DeGuzman": "https://www.youtube.com/watch?v=CcFk4yntMnk",
+   "Kacy": "https://www.youtube.com/watch?v=sve17qzjQzg",
+   "Niikita": "https://www.youtube.com/watch?v=TmcT0YFR9IY",
+   "Sodabass": "https://www.youtube.com/watch?v=tRkemmWEIuI",
+   "Tanja Miju": "https://www.youtube.com/watch?v=bd1jdVvoWjw",
+   "Charnaux": "https://www.youtube.com/watch?v=t0VBCOfBVN8",
+   "Josh Yob.": "https://www.youtube.com/watch?v=4WbwjU1l0Vc",
+   "Nina:W": "https://www.youtube.com/watch?v=s0UP3c38OrE",
+   "Paranormila": "https://www.youtube.com/watch?v=UwTfuOP0GAg",
+   "Juneberry": "https://soundcloud.com/juneberry_dj",
+   "DJ Clumsy": "https://soundcloud.com/djclumsy24",
+   "Kass": "https://soundcloud.com/kaska-72553261",
+   "Eddytude": "https://soundcloud.com/eddy-12374"
   }
  },
  {
@@ -935,7 +1160,8 @@
   ],
   "listen": {
    "Cassy": "https://www.youtube.com/watch?v=VlptoniIKOc"
-  }
+  },
+  "info": "Das Frankfurter Label Pressure Traxx ist im Robert Johnson zu Gast. Cassy ist für die Nacht in Offenbach angekündigt. Die Startzeit bitte vor der Anreise beim Club prüfen."
  },
  {
   "key": "https://www.daszimmer.com/programm/event908/",
@@ -949,13 +1175,15 @@
   "start": "2027-01-16T23:00:00+01:00",
   "url": "https://www.daszimmer.com/programm/event908/",
   "genre": "Electronic",
-  "info": "Mit Moonbootica und Anikay.",
+  "info": "Das Hamburger Duo Moonbootica kommt ins Zimmer nach Mannheim. Anikay ergänzt das elektronische Programm. Die Hörlinks sind nach Acts getrennt.",
   "price": 15,
   "artists": [
-   "Moonbootica"
+   "Moonbootica",
+   "Anikay"
   ],
   "listen": {
-   "Moonbootica": "https://www.youtube.com/watch?v=fbwoMtjcbO8"
+   "Moonbootica": "https://www.youtube.com/watch?v=fbwoMtjcbO8",
+   "Anikay": "https://soundcloud.com/anikayy"
   }
  },
  {
@@ -970,7 +1198,7 @@
   "start": "2027-01-22T23:00:00+01:00",
   "url": "https://www.daszimmer.com/programm/event907/",
   "genre": "Electronic",
-  "info": "Techno mit SHDW bei Shifted Grooves.",
+  "info": "Shifted Grooves lädt SHDW für ein verlängertes Techno-Set ins Zimmer ein. Im Mittelpunkt stehen hypnotische Grooves und ein treibender Rhythmus. Der Club bietet vergünstigte Studierendentickets an.",
   "price": 15,
   "artists": [
    "SHDW"
@@ -999,7 +1227,8 @@
   "listen": {
    "Âme DJ": "https://www.youtube.com/watch?v=jveRvYaj_sg",
    "JAMIIE": "https://www.youtube.com/watch?v=FXQqA1gDzYU"
-  }
+  },
+  "info": "Âme tritt bei Electric Friday im Robert Johnson mit einem DJ-Set auf. JAMIIE ist ebenfalls angekündigt. Beide Acts sind einzeln verlinkt, die genaue Spielreihenfolge ist noch offen."
  },
  {
   "key": "https://www.daszimmer.com/programm/event898/",
@@ -1019,7 +1248,8 @@
   ],
   "listen": {
    "Mika Heggemann": "https://www.youtube.com/watch?v=CIuxYDo_MGM"
-  }
+  },
+  "info": "Mika Heggemann spielt im Zimmer in Mannheim. Der Club öffnet um 23 Uhr und schließt um 5 Uhr. Einlass ab 18 Jahren, für Studierende gibt es ermäßigte Tickets."
  },
  {
   "key": "https://www.daszimmer.com/programm/event909/",
@@ -1033,12 +1263,14 @@
   "start": "2027-01-29T23:00:00+01:00",
   "url": "https://www.daszimmer.com/programm/event909/",
   "genre": "Electronic",
-  "info": "Mit Anna Reusch und Lorenz Harry.",
+  "info": "Anna Reusch ist zu Gast im Zimmer in Mannheim. Lorenz Harry ergänzt das Techno-Programm. Unten kannst du die beiden anhand ihrer eigenen Sets vergleichen.",
   "artists": [
-   "Anna Reusch"
+   "Anna Reusch",
+   "Lorenz Harry"
   ],
   "listen": {
-   "Anna Reusch": "https://www.youtube.com/watch?v=eWFXTUwS0iA"
+   "Anna Reusch": "https://www.youtube.com/watch?v=eWFXTUwS0iA",
+   "Lorenz Harry": "https://www.youtube.com/watch?v=pVj9CVrxagg"
   }
  },
  {
@@ -1061,7 +1293,8 @@
   "listen": {
    "Benwal": "https://www.youtube.com/watch?v=0FUTK_kY7GI",
    "DJ Gigola": "https://www.youtube.com/watch?v=XG_34UOwRTg"
-  }
+  },
+  "info": "Benwal und DJ Gigola stehen an diesem Freitag im Robert Johnson an den Decks. Für beide gibt es einen eigenen Mitschnitt. Die genaue Startzeit ist noch offen."
  },
  {
   "key": "https://tanzhaus-west.de/veranstaltungen/berliner-naechte-27/",
@@ -1075,12 +1308,33 @@
   "start": "2027-01-30T23:00:00+01:00",
   "url": "https://tanzhaus-west.de/veranstaltungen/berliner-naechte-27/",
   "genre": "Electronic",
-  "info": "Showcase mit Nina Hepburn, Atric, Anna Reinhard und weiteren Acts.",
+  "info": "Rebellion der Träumer bringt einen Showcase ins Tanzhaus West. Das Programm reicht von Atrics melodischem Downtempo bis zu Carlo Bonanzas Italo- und Disco-Sound. Felix und Cuenni sowie niCOlodeon und Francesco Framor spielen jeweils zusammen.",
   "artists": [
-   "Nina Hepburn"
+   "Nina Hepburn",
+   "Atric",
+   "Anna Reinhard",
+   "Bait & Switch",
+   "Carlo Bonanza",
+   "Ele Luz",
+   "ELSA",
+   "felix",
+   "Cuenni",
+   "Horst Haller",
+   "niCOlodeon",
+   "Francesco Framor",
+   "Otis"
   ],
   "listen": {
-   "Nina Hepburn": "https://www.youtube.com/watch?v=whOJTRKawm0"
+   "Nina Hepburn": "https://www.youtube.com/watch?v=whOJTRKawm0",
+   "Atric": "https://www.youtube.com/watch?v=6dRrVD36uTI",
+   "Anna Reinhard": "https://www.youtube.com/watch?v=NJezAXp4oWY",
+   "Bait & Switch": "https://www.youtube.com/watch?v=O2nBo1udSbI",
+   "Carlo Bonanza": "https://www.youtube.com/watch?v=G9Qt8Ewn6RI",
+   "Ele Luz": "https://www.youtube.com/watch?v=yrelH_2b2LE",
+   "Horst Haller": "https://www.youtube.com/watch?v=_hKGhSa1xmI",
+   "Francesco Framor": "https://www.youtube.com/watch?v=Kgm2L7lxyZw",
+   "Cuenni": "https://soundcloud.com/c-neyt-emir-1",
+   "niCOlodeon": "https://soundcloud.com/user-221332598-31138989"
   }
  },
  {
@@ -1101,7 +1355,8 @@
   ],
   "listen": {
    "In Verruf": "https://www.youtube.com/watch?v=lfoDnOBO_Ts"
-  }
+  },
+  "info": "In Verruf übernimmt die Decks im Zimmer in Mannheim. Die Clubnacht läuft von 23 bis 5 Uhr. Einlass ab 18 Jahren, ermäßigte Studierendentickets sind angekündigt."
  },
  {
   "key": "https://robertjohnson.ticket.io/0Vw19jGt/?lang=de",
@@ -1125,7 +1380,8 @@
    "Cecilia Tosh": "https://www.youtube.com/watch?v=yeu8MxTw9dA",
    "FJAAK": "https://www.youtube.com/watch?v=JdAboqblhxQ",
    "Vincent Neumann": "https://www.youtube.com/watch?v=siafMsSpCqE"
-  }
+  },
+  "info": "Cecilia Tosh, FJAAK und Vincent Neumann spielen bei Lifesaver Saturday im Robert Johnson. Für alle drei gibt es separate Hörlinks. Die Reihenfolge ihrer Sets ist noch offen."
  },
  {
   "key": "99682484b4f3a654995a",
@@ -1139,7 +1395,7 @@
   "start": "2027-02-21T10:00:00+01:00",
   "url": "https://www.kuz-gleis4.de/improvisationsworkshop-mit-thomas-siffling-2027-02-21/",
   "genre": "Jazz",
-  "info": "Vom 20. auf den 21. Februar 2027 verlegt. Einlass ab 09:45 Uhr.",
+  "info": "Thomas Siffling leitet einen Workshop zur musikalischen Improvisation im GLEIS4. Der Termin wurde vom 20. auf den 21. Februar verschoben. Einlass ab 9:45 Uhr.",
   "price": 40,
   "artists": [
    "Thomas Siffling"
@@ -1161,7 +1417,7 @@
   "url": "https://gotogotec.ticket.io/kNG7XBZJ/",
   "genre": "Electronic",
   "exception": true,
-  "info": "Bad Kid Showcase mit Paraçek und weiteren Acts.",
+  "info": "Der Bad-Kid-Showcase im GOTEC fällt auf denselben Tag wie das Daytime-Event mit Marlon Hoffstadt. Für den Abend ist unter anderem Paraçek angekündigt. Beachte die getrennten Termine beim Ticketkauf.",
   "ticket": "https://gotogotec.ticket.io/kNG7XBZJ/",
   "price": 26.9,
   "artists": [
@@ -1184,7 +1440,7 @@
   "url": "https://bootshaus.tv/events/260227-meduza-pres-by-we-rave-you-bootshaus/",
   "genre": "Electronic",
   "exception": true,
-  "info": "Melodic House auf dem Mainfloor bis 06 Uhr.",
+  "info": "MEDUZA spielt auf dem Mainfloor des Kölner Bootshauses. Melodic House und tiefe Grooves bestimmen die Nacht bis 6 Uhr. Einlass ab 18 Jahren.",
   "artists": [
    "MEDUZA"
   ],
@@ -1205,7 +1461,7 @@
   "url": "https://bootshaus.tv/events/270227-nicolas-julian-all-night-long-tour-2027/",
   "genre": "Electronic",
   "exception": true,
-  "info": "Nicolas Julian spielt von 23 bis 06 Uhr auf dem Mainfloor.",
+  "info": "Nicolas Julian spielt den Mainfloor im Bootshaus von 23 bis 6 Uhr durch. Für das siebenstündige Hardtechno-Set ist ein Mindestalter von 18 Jahren angegeben.",
   "artists": [
    "Nicolas Julian"
   ],
@@ -1226,7 +1482,7 @@
   "url": "https://schlachthof-wiesbaden.de/index.php/events/carpenter-brut-2027",
   "genre": "Electronic",
   "dateOnly": true,
-  "info": "Die Europatour im März fällt aus. Tickets können bei der Verkaufsstelle zurückgegeben werden.",
+  "info": "Die Europatour von Carpenter Brut im März wurde abgesagt. Bereits gekaufte Karten können bei der jeweiligen Verkaufsstelle zurückgegeben werden.",
   "cancelled": true,
   "tags": "Darksynth, Synthwave",
   "artists": [
@@ -1248,7 +1504,7 @@
   "start": "2027-04-27T19:30:00+02:00",
   "url": "https://schlachthof-wiesbaden.de/events/culcha-candela-04-2027",
   "genre": "Hip-Hop",
-  "info": "Vom 14. März auf den 27. April 2027 verschoben. Tickets bleiben gültig oder können bei der Verkaufsstelle zurückgegeben werden. Einlass ab 18 Uhr.",
+  "info": "Das Konzert von Culcha Candela wurde vom 14. März auf den 27. April 2027 verlegt. Bereits gekaufte Tickets bleiben gültig. Prüfe vor der Anreise die aktuellen Einlasszeiten beim Schlachthof.",
   "price": 62.9,
   "artists": [
    "Culcha Candela"

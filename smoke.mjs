@@ -62,6 +62,15 @@ try {
   await click("Electronic");
   assert(await cards.count()>0);
   assert.equal(await cards.filter({hasNotText:"Electronic"}).count(),0);
+  await click("Zurücksetzen");
+  await click("Kalender öffnen");
+  await click("Woche");
+  assert.equal(await p.locator(".calgrid button").count(),7);
+  await p.locator(".calgrid button:enabled").first().click();
+  assert(await cards.count()>0);
+  await click("Monat");
+  assert(await p.locator(".calgrid button").count()>=28);
+  await click("Liste öffnen");
   const sample=await p.evaluate(async()=> (await (await fetch("./events.json")).json()).events.find(e=>Object.keys(e.listen||{}).length));
   if(sample){
     await p.evaluate(id=>location.hash=id,sample.id);
