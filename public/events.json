@@ -387,7 +387,8 @@
    "hash": "a14fd1ecf29a6f1a1155",
    "ai": {
     "description": "Zwischen Fachwerkhäuschen, frisch gebackenen Waffeln und hessischen Spezialitäten könnt Ihr eine Pause vom Weihnachtseinkauf einlegen oder den Abend gemeinsam ausklingen lassen."
-   }
+   },
+   "unconfirmed": true
   },
   {
    "title": "Das Elmar-Abenteuer (3+)",
@@ -1213,7 +1214,8 @@
    "hash": "17fdf8360cb8dc66a5cb",
    "ai": {
     "description": "Ein Winterspaziergang zwischen leuchtenden Bäumen und Baumwipfeln: Ab dem 3."
-   }
+   },
+   "unconfirmed": true
   },
   {
    "title": "Frau Holle",
@@ -1740,7 +1742,8 @@
    "hash": "dd9ff242ff2a59b170f0",
    "ai": {
     "description": "Wenn das große Da Capo-Zelt wieder auf dem Karolinenplatz steht, gehört das Varieté für einige Wochen fest zur Vorweihnachtszeit in Darmstadt."
-   }
+   },
+   "unconfirmed": true
   },
   {
    "title": "DA CAPO VARIETÉ: WORLD CHRISTMAS SHOW",
@@ -1760,7 +1763,8 @@
    "hash": "808a5358a644915d6f32",
    "ai": {
     "description": "Für das Jubiläum setzt das Varieté auf eine Mischung aus moderner Artistik, Zirkus und Live-Unterhaltung."
-   }
+   },
+   "unconfirmed": true
   },
   {
    "title": "Familienshow mit Tim Jantzen - Die Zaubershow für die ganze Familie",
@@ -2795,7 +2799,8 @@
    "hash": "cc7eba44fef838a8b006",
    "ai": {
     "description": "Andere Sitzkategorien kosten mehr, im Vorverkauf kommen je nach Anbieter Gebühren hinzu."
-   }
+   },
+   "unconfirmed": true
   },
   {
    "title": "Drei Haselnüsse für Aschenbrödel",
@@ -4180,7 +4185,6 @@
    "address": "Krefeld · Region",
    "geo": null,
    "hash": "83c9ce7bc560c38a6c18",
-   "ticket": null,
    "ai": {
     "rank": 0.467
    }
@@ -6049,7 +6053,8 @@
    "hash": "15005c7a6652e31b729c",
    "ai": {
     "rank": 0.227
-   }
+   },
+   "ticket": null
   },
   {
    "title": "Fräsch: Young Comedy im Pavillon",
@@ -7689,7 +7694,6 @@
    "address": "Krefeld · Region",
    "geo": null,
    "hash": "e5afb3ff3222c272b1ba",
-   "ticket": null,
    "ai": {
     "rank": 0.356
    }
@@ -8500,6 +8504,26 @@
    "hash": "9a76a00e487b9f9243b0",
    "ai": {
     "rank": 0.325
+   }
+  },
+  {
+   "title": "Great Christmas Circus Frankfurt 2026",
+   "venue": "Am Ratsweg",
+   "start": "2026-12-28T19:30:00+01:00",
+   "url": "https://www.frankfurt-tipp.de/veranstaltungen/s/event/great-christmas-circus-frankfurt.html",
+   "genre": "Punk",
+   "tags": "Frankfurt-Tipp",
+   "info": "",
+   "source": "tip",
+   "id": "220f5715213370cf2f24",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Region Frankfurt",
+   "hash": "0097dbface84449e367c",
+   "ai": {
+    "description": "Andere Sitzkategorien kosten mehr, im Vorverkauf kommen je nach Anbieter Gebühren hinzu."
    }
   },
   {
@@ -10322,7 +10346,6 @@
    "address": "Krefeld · Region",
    "geo": null,
    "hash": "8c80e9bc6b54b0a73519",
-   "ticket": null,
    "ai": {
     "rank": 0.404
    }
@@ -10369,7 +10392,6 @@
    "address": "Krefeld · Region",
    "geo": null,
    "hash": "f0c86f0cc61ff0b83ff1",
-   "ticket": null,
    "ai": {
     "rank": 0.094
    }
@@ -10393,7 +10415,6 @@
    "address": "Krefeld · Region",
    "geo": null,
    "hash": "fcd802da3083282a0eb8",
-   "ticket": null,
    "ai": {
     "rank": 0.314
    }
@@ -10417,7 +10438,6 @@
    "address": "Krefeld · Region",
    "geo": null,
    "hash": "164ccb25db3c37690d37",
-   "ticket": null,
    "ai": {
     "rank": 0.177
    }
@@ -11180,7 +11200,8 @@
    "hash": "f26da0cb13beb0fca484",
    "ai": {
     "rank": 0.405
-   }
+   },
+   "ticket": null
   },
   {
    "title": "presented Suzie Trio | Hektor & Rositha | Salewski Parlamenti",
@@ -11939,6 +11960,46 @@
    "hash": "6ba3dcda551e984710cb",
    "ai": {
     "rank": 0.19
+   }
+  },
+  {
+   "title": "Da Capo Varieté – Darmstadt",
+   "venue": "Da Capo Varieté",
+   "start": "2026-12-28T20:00:00+01:00",
+   "url": "https://www.frankfurt-tipp.de/veranstaltungen/s/event/da-capo-variete-darmstadt.html",
+   "genre": "Punk",
+   "tags": "Frankfurt-Tipp",
+   "info": "",
+   "source": "tip",
+   "id": "cc2a8f7ff4cf81af7afc",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Region Frankfurt",
+   "hash": "d7d665a503d86506a522",
+   "ai": {
+    "description": "Wenn das große Da Capo-Zelt wieder auf dem Karolinenplatz steht, gehört das Varieté für einige Wochen fest zur Vorweihnachtszeit in Darmstadt."
+   }
+  },
+  {
+   "title": "DA CAPO VARIETÉ: WORLD CHRISTMAS SHOW",
+   "venue": "Volksfestplatz Aschaffenburg",
+   "start": "2026-12-28T20:00:00+01:00",
+   "url": "https://www.frankfurt-tipp.de/veranstaltungen/s/event/da-capo-variete-world-christmas-show.html",
+   "genre": "Punk",
+   "tags": "Frankfurt-Tipp",
+   "info": "",
+   "source": "tip",
+   "id": "b7eaf6d915e84bd67b98",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Region Frankfurt",
+   "hash": "12e356ca1b8d5a4e3211",
+   "ai": {
+    "description": "Für das Jubiläum setzt das Varieté auf eine Mischung aus moderner Artistik, Zirkus und Live-Unterhaltung."
    }
   },
   {
@@ -13158,6 +13219,26 @@
    }
   },
   {
+   "title": "WinterStubb Wiesbaden",
+   "venue": "WinterStubb Wiesbaden",
+   "start": "2026-12-29T10:30:00+01:00",
+   "url": "https://www.frankfurt-tipp.de/veranstaltungen/s/event/winterstubb-wiesbaden.html",
+   "genre": "Literatur",
+   "tags": "Frankfurt-Tipp",
+   "info": "",
+   "source": "tip",
+   "id": "f052dca8cbf8fbc90401",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Region Frankfurt",
+   "hash": "a59acb14ae1b423d6819",
+   "ai": {
+    "description": "Zwischen Fachwerkhäuschen, frisch gebackenen Waffeln und hessischen Spezialitäten könnt Ihr eine Pause vom Weihnachtseinkauf einlegen oder den Abend gemeinsam ausklingen lassen."
+   }
+  },
+  {
    "title": "Propaganda – Flooding the Zone with Shit – It’s About Money, Stupid!",
    "venue": "Frankfurter Kunstverein",
    "start": "2026-12-29T11:00:00+01:00",
@@ -13244,6 +13325,26 @@
    "hash": "baff06111b1ae19304c7",
    "ai": {
     "rank": 0.279
+   }
+  },
+  {
+   "title": "Magische Winterlichter auf dem Baumwipfelweg Bad Camberg",
+   "venue": "Baumwipfelweg Bad Camberg",
+   "start": "2026-12-29T13:00:00+01:00",
+   "url": "https://www.frankfurt-tipp.de/veranstaltungen/s/event/winterlichter-auf-dem-baumwipfelweg-bad-camberg.html",
+   "genre": "Soul",
+   "tags": "Frankfurt-Tipp",
+   "info": "",
+   "source": "tip",
+   "id": "9de638d9bf7fec37a622",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "address": "Region Frankfurt",
+   "hash": "6054eec511622482ee92",
+   "ai": {
+    "description": "Ein Winterspaziergang zwischen leuchtenden Bäumen und Baumwipfeln: Ab dem 3."
    }
   },
   {
@@ -14102,6 +14203,29 @@
    "hash": "929986f7e5032062a8b5",
    "ai": {
     "rank": 0.264
+   }
+  },
+  {
+   "title": "Comedyflash - Die Stand Up Comedy Show",
+   "start": "2026-12-29T20:00:00+01:00",
+   "venue": "Comedy Club, Düsseldorf",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=46256691&date=2026-12-29",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "tags comedy",
+   "channel": "81728",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "e22380641bf5886aa7c0",
+   "source": "city19658",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "4f2b8f465c0ed2ee4c41",
+   "ai": {
+    "rank": 0.3
    }
   },
   {
@@ -15046,6 +15170,29 @@
    "hash": "ffaafacce212d940c870",
    "ai": {
     "rank": 0.4
+   }
+  },
+  {
+   "title": "Discofox",
+   "start": "2026-12-30T20:00:00+01:00",
+   "venue": "Tanzpalast Odeon",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=34192000&date=2026-12-30",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "",
+   "channel": "33561",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "e166b9fc81da5235195c",
+   "source": "venue33561",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "78d954632c8d73e0a20f",
+   "ai": {
+    "rank": 0.6
    }
   },
   {
@@ -16671,7 +16818,10 @@
    "source": "mtw",
    "venue": "MTW",
    "address": "Nordring 131, Offenbach am Main",
-   "geo": null
+   "geo": null,
+   "hash": "aed7150b8d515cb04576",
+   "changed": "2026-12-28T15:39:07.959319+01:00",
+   "ai": {}
   },
   {
    "title": "\"Feuer & Flamme\" in Scharbeutz",
@@ -18026,7 +18176,6 @@
    "address": "Krefeld · Region",
    "geo": null,
    "hash": "3ff47635bdd2a5ae414a",
-   "ticket": null,
    "ai": {
     "rank": 0.281
    }
@@ -18395,6 +18544,29 @@
    "hash": "dcb7499d2ef3609bc67a",
    "ai": {
     "rank": 0.437
+   }
+  },
+  {
+   "title": "Discofox",
+   "start": "2027-01-06T20:00:00+01:00",
+   "venue": "Tanzpalast Odeon",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=34192000&date=2027-01-06",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "",
+   "channel": "33561",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "17f9837af2856ca29b58",
+   "source": "venue33561",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "d768265065fbd81b2ab7",
+   "ai": {
+    "rank": 0.6
    }
   },
   {
@@ -19873,7 +20045,8 @@
    "hash": "8d72442deba1e16384f7",
    "ai": {
     "rank": 0.347
-   }
+   },
+   "unconfirmed": true
   },
   {
    "title": "Sterne zum Verlieben",
@@ -20007,7 +20180,8 @@
    "url": "https://www.eventbrite.de/e/afrocrowd-club-session-tickets-2007554167557",
    "ticket": "https://www.eventbrite.de/e/afrocrowd-club-session-tickets-2007554167557",
    "tags": "Eventbrite",
-   "hash": "2cf27d921d3bcce41f39"
+   "hash": "2cf27d921d3bcce41f39",
+   "ai": {}
   },
   {
    "title": "DJ DAG",
@@ -20807,6 +20981,29 @@
    }
   },
   {
+   "title": "Discofox",
+   "start": "2027-01-13T20:00:00+01:00",
+   "venue": "Tanzpalast Odeon",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=34192000&date=2027-01-13",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "",
+   "channel": "33561",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "3206a8fa90d2ee3b4421",
+   "source": "venue33561",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "e8dfeedd161a4870f336",
+   "ai": {
+    "rank": 0.6
+   }
+  },
+  {
    "title": "1. FC Union Berlin – SC Paderborn 07",
    "start": "2027-01-13T20:30:00+01:00",
    "genre": "Sport",
@@ -21305,6 +21502,29 @@
    }
   },
   {
+   "title": "Schlachtplatte 26",
+   "start": "2027-01-15T20:00:00+01:00",
+   "venue": "Steinhof",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=46790237&date=2027-01-15",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "Die Jahresendabrechnung, 30,00€ tags satire",
+   "channel": "6234",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "9ddb02806a1ed9783743",
+   "source": "venue6234",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "2728ee56178c1a8c006f",
+   "ai": {
+    "rank": 0.313
+   }
+  },
+  {
    "title": "Blackhouse Blues Band",
    "start": "2027-01-15T20:30:00+01:00",
    "venue": "Jazzclub",
@@ -21667,6 +21887,29 @@
    }
   },
   {
+   "title": "ichi ichi fest mit: dame area, lisa übel, nixnoies, schimmel über berlin, schnecken im hochbeet",
+   "start": "2027-01-16T19:00:00+01:00",
+   "venue": "Cafee Koz",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48082496&date=2027-01-16",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "",
+   "channel": "28106",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "3c250a8e21720c549354",
+   "source": "venue28106",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "19e7828b6cae7329865e",
+   "ai": {
+    "rank": 0.358
+   }
+  },
+  {
    "title": "Die Unfassbaren – Magic Comedy & Hypnose",
    "start": "2027-01-16T20:00:00+01:00",
    "venue": "Jahrhunderthalle",
@@ -21734,6 +21977,52 @@
    "ai": {
     "rank": 0.648,
     "genre": "Punk"
+   }
+  },
+  {
+   "title": "TanzBar Ü 40",
+   "start": "2027-01-16T20:00:00+01:00",
+   "venue": "Steinhof",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=46790238&date=2027-01-16",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "Winterlounge - Kulthits der 70'er, 17,50€",
+   "channel": "6234",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "9b37c97c24b9c877e298",
+   "source": "venue6234",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "b3559184ce3d5987db3d",
+   "ai": {
+    "rank": 0.542
+   }
+  },
+  {
+   "title": "Zauberlehrling",
+   "start": "2027-01-16T20:00:00+01:00",
+   "venue": "Schwarzer Adler",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=46516912&date=2027-01-16",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "",
+   "channel": "34456",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "75637a39a6f35e4d9afb",
+   "source": "venue34456",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "18981486fab1540907e2",
+   "ai": {
+    "rank": 0.203
    }
   },
   {
@@ -22521,6 +22810,29 @@
    }
   },
   {
+   "title": "Discofox",
+   "start": "2027-01-20T20:00:00+01:00",
+   "venue": "Tanzpalast Odeon",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=34192000&date=2027-01-20",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "",
+   "channel": "33561",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "0c0fe88cd11fbfd9deca",
+   "source": "venue33561",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "d003189937a27c07a81a",
+   "ai": {
+    "rank": 0.6
+   }
+  },
+  {
    "title": "Liquid Lipstick",
    "start": "2027-01-20T23:00:00+01:00",
    "venue": "Chinaski Club",
@@ -22752,6 +23064,29 @@
    "hash": "01dfa6ab4ba6e2dbe05b",
    "ai": {
     "rank": 0.257
+   }
+  },
+  {
+   "title": "Matthias Reuter",
+   "start": "2027-01-21T20:00:00+01:00",
+   "venue": "Steinhof",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45213748&date=2027-01-21",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "Ich bin noch gut, 22,50€ tags kabarett",
+   "channel": "6234",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "4477a4000f4f071c7c27",
+   "source": "venue6234",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "3e278b98d5b948b638fc",
+   "ai": {
+    "rank": 0.242
    }
   },
   {
@@ -23838,11 +24173,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "2f1faff6ac14580dd4bb",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Floor Jansen schlägt mit der Veröffentlichung ihrer neuen Single „Bring Me Silence“ über REVAMP Music / Warner Music ein härteres und direkteres Kapitel ihrer Solokarriereauf."
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "FabrikKino: »Vaterland« mit Sandra Hüller - Eine Reise in die verwundete deutsche Seele",
@@ -23908,11 +24243,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "f598ba5dea2f5deb8ac8",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Am Di., 26.01.2027 tritt Alliteration am Arsch mit dem Programm \"Bastian Bielendorfer & Reinhard Remfort LIVE\" im Batschkapp in Frankfurt auf."
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "Der Norden Singt",
@@ -24004,6 +24339,29 @@
    "hash": "925add65f3a0946a7cd6",
    "ai": {
     "rank": 0.168
+   }
+  },
+  {
+   "title": "Discofox",
+   "start": "2027-01-27T20:00:00+01:00",
+   "venue": "Tanzpalast Odeon",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=34192000&date=2027-01-27",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "",
+   "channel": "33561",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "6466d0be9ae1eeced830",
+   "source": "venue33561",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "bd5798a5e54d82e6a141",
+   "ai": {
+    "rank": 0.603
    }
   },
   {
@@ -24103,6 +24461,29 @@
     "YouTube": "https://www.youtube.com/watch?v=6lnDfVTBYlE"
    },
    "checked": true
+  },
+  {
+   "title": "PIK COMEDY",
+   "start": "2027-01-28T19:30:00+01:00",
+   "venue": "Nachtclub Pik Dame",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47924237&date=2027-01-28",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "Comedyshow in der PIK DAME Frankfurt tags comedy",
+   "channel": "26460",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "f07258ca169dc0b4a50d",
+   "source": "venue26460",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "9d665ef1d10163a031dd",
+   "ai": {
+    "rank": 0.236
+   }
   },
   {
    "title": "CASCADA",
@@ -24339,11 +24720,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "da138e3f9987f21a1520",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Die anstehenden Shows versprechen intensive Momente, die von einer Dringlichkeit getragen werden, die Dave Hause und seine Band seit jeher auszeichnet und die auch live nichts an Kraft verliert."
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "2LADE",
@@ -24363,11 +24744,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "70354215409902a0fd10",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Ultimatives Live-Workout für den Deutschrap-Underground Der Hamburger Rapper 2LADE gehört mit seiner tiefen, rauen Stimme zu den markantesten Erscheinungen im Deutschrap."
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "Toxic Frogs",
@@ -24413,6 +24794,29 @@
    "hash": "3bf8f90fcd4429007cf6",
    "ai": {
     "rank": 0.36
+   }
+  },
+  {
+   "title": "die feisten",
+   "start": "2027-01-29T20:00:00+01:00",
+   "venue": "Steinhof",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=44076183&date=2027-01-29",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "Moskito, 35,00€",
+   "channel": "6234",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "be0c9fc1463a75b00456",
+   "source": "venue6234",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "d654f7e11d19942272bc",
+   "ai": {
+    "rank": 0.259
    }
   },
   {
@@ -24505,11 +24909,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "c6faee98b882583ccce8",
-   "listen": {},
-   "checked": true,
    "ai": {
     "genre": "Metal"
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "F*** L´ Amour",
@@ -24573,7 +24977,8 @@
    "url": "https://www.eventbrite.de/e/musical-rave-zoom-frankfurt-tickets-2002995621824",
    "ticket": "https://www.eventbrite.de/e/musical-rave-zoom-frankfurt-tickets-2002995621824",
    "tags": "Eventbrite",
-   "hash": "7e002c6be083eea2be8c"
+   "hash": "7e002c6be083eea2be8c",
+   "ai": {}
   },
   {
    "title": "Clubhouse",
@@ -24617,11 +25022,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "0cc4481c81034d31b1bb",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Die GIMME GIMME PARTY geht auf Europatournee und kommt nach Frankfurt (Batschkapp Frankfurt) – mit einem mitreißenden Musik- und Showerlebnis voller Energie, Emotionen und den größten Hits von ABBA!"
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "Trinity presents: SPANISH LOVE SONGS",
@@ -24692,6 +25097,29 @@
    }
   },
   {
+   "title": "die feisten - ZUSATZVERANSTALTUNG",
+   "start": "2027-01-30T20:00:00+01:00",
+   "venue": "Steinhof",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47637134&date=2027-01-30",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "Moskito, 35,00€",
+   "channel": "6234",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "b333768a0a0625451895",
+   "source": "venue6234",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "01f49567bf87129ce234",
+   "ai": {
+    "rank": 0.269
+   }
+  },
+  {
    "title": "WE ARE TOGETHER: HEAT X DJ TÖRKE, LOKIMITDERMASKE & HARDWICK",
    "start": "2027-01-30T23:00:00+01:00",
    "doors": true,
@@ -24734,12 +25162,12 @@
    "source": "batsch",
    "geo": null,
    "hash": "b008f47bd3bd7c2751b8",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Masma und Nevermore legen wieder Perlen aus Metalcore, Hardcore, NuMetal, Alternative und artverwandtem auf.",
     "genre": "House"
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "GIBSON LOVES OLEN",
@@ -24864,11 +25292,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "2cd11409652b18a77de1",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Die Kids.Doc Show – 2027 wieder live auf Tour Nach 16 Shows geht der KidsDoc 2027 mit einem komplett neuen Programm wieder auf Tour."
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "Vernissage: Diana Höding »Sichtbar unerwartet« - Collagen, Skulpturen",
@@ -25213,11 +25641,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "820aeeb6908ac0748bfe",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Dieses Mal kommen Catapults aber nicht als alleiniger Headliner, sondern teilen sich die Ehre im Emo-Tag-Team mit Still Talk aus Köln."
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "BORA - AUF NACH BORA BORA - ALL INCLUSIVE (Das neue Programm)",
@@ -25352,12 +25780,12 @@
    "source": "batsch",
    "geo": null,
    "hash": "e3e66ed4f1c1dd4f8565",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "YU steht für deutschsprachigen Indie-Pop mit klarer Haltung und emotionaler Tiefe.",
     "genre": "Indie"
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "CELO & ABDI",
@@ -25400,12 +25828,12 @@
    "source": "batsch",
    "geo": null,
    "hash": "1091b470a93e5ba11569",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Lemony Rug schreibt Songs für die wunderbar Unbeirrbaren, für alle, die stolpern, wieder aufstehen und weitermachen.",
     "genre": "Indie"
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "G SESSIONS - 360 ° (Live) Show ft. RAY LOZANO, JSPHYNX, LISA BUCHHOLZ & NIKO ZEIDLER",
@@ -25619,11 +26047,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "4204e1f4c0adbd936247",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "🎶 Musikalisch gibt's alles, was Spaß macht und zum Eskalieren einlädt: Partyhits, Schlager, Malle-Hits und jede Menge Faschingsklassiker!"
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "ALL STAR NIGHT",
@@ -25713,11 +26141,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "f0105d9755873fa155fa",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Yonaka im Frühjahr 2027 für sechs Konzerte in Deutschland Das Nachtleben befindet sich direkt in der Frankfurter Innenstadt."
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "CAROLINA DESLANDES",
@@ -25782,11 +26210,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "b4a5ce2733a71ecd018d",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "🥳 Freut euch auf eine wilde Partynacht mit den größten Hits der 90er & 2000er, den besten Karnevalshits und jeder Menge Malle-Krachern!"
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "GIBSON LOVES SATURDAYS",
@@ -25877,11 +26305,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "812cb83d77e5aaa8276b",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Japanische Genre-Vagabunden auf erster Headline-Welttournee Anfang 2027 fünf Konzerte in Deutschland SiM sind nicht bloß eine Band – SiM sind ein Phänomen geworden, das seit 2022 weltweit begeistert."
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "Monday Shorts",
@@ -25924,11 +26352,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "f182ff4b197283ded549",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "ENSLAVED & SÓLSTAFIR CO-HEADLINE UK AND EUROPEAN TOUR Norway’s progressive metallers Enslaved have announced a co-headline with Iceland's Sólstafir, with support coming from Norway's Gaahls Wyrd."
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "Delain",
@@ -25948,12 +26376,12 @@
    "source": "batsch",
    "geo": null,
    "hash": "a45eb70139b54c3a3554",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "For this special tour, DELAIN will present a special format fea",
     "genre": "Metal"
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "Samuel Sibilski",
@@ -25973,11 +26401,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "ba8dc53e45086fc069a4",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Nach dem erfolgreichen Abschluss seiner zweiten Solo-Tour „Reicht langsam!“, die er vor ausverkauften Sälen spielte, geht Samuel mit „Platzhirsch“ auf seine dritte und bislang größte Tour."
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "Spielezeit in der Bibliothek",
@@ -26043,11 +26471,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "adfe430d0d9741c5317d",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "17 Anspielstationen, starke Gäste und zwei Protagonisten in Topform."
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "ARTEFUCKT",
@@ -26067,11 +26495,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "9e733d3447572fa1a643",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Ein Abend voller Kraft, voller Spaß und voller Emotionen wartet nach Erscheinen des fünften Studioalbums „Alchemie“ auf euch."
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "Musikkabarett: Schöne Mannheims - Glanzstücke - Beschd of 2.0",
@@ -26185,14 +26613,14 @@
    "source": "batsch",
    "geo": null,
    "hash": "5e43e8c6a0877dbf49ff",
-   "listen": {
-    "Spotify": "https://open.spotify.com/artist/354NaNKVwFQMQjwnx14AeR"
-   },
-   "checked": true,
    "ai": {
     "description": "Butterwegge Solo konnte man auch eine „musikalische LaberLesung“ nennen.",
     "genre": "Klassik"
-   }
+   },
+   "listen": {
+    "Spotify": "https://open.spotify.com/artist/354NaNKVwFQMQjwnx14AeR"
+   },
+   "checked": true
   },
   {
    "title": "Vanja Sky",
@@ -26260,11 +26688,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "78cd6759898a40159eed",
-   "listen": {},
-   "checked": true,
    "ai": {
     "description": "Am 12.2 feiern wir die erste Old but Gold Ü30 Hip Hop Party mit Ausweispflicht in Frankfurt in der Batschkapp dieses Jahr mit Special Guest Denyo Live am Mic & an den Turntables!"
-   }
+   },
+   "listen": {},
+   "checked": true
   },
   {
    "title": "Recycle: DANCE MACABRE Berlin",
@@ -26343,7 +26771,34 @@
    "source": "batsch",
    "geo": null,
    "hash": "39287b8441a976a04368",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Set I: Der Brauch – performed in it‘s entirety Mit einem besonderen Konzertformat kehren The Hirsch Effekt 2027 auf die Bühne zurück."
+   }
+  },
+  {
+   "title": "Mr. Rod",
+   "start": "2027-02-13T20:00:00+01:00",
+   "venue": "Steinhof",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=44441285&date=2027-02-13",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "The No. 1 Rod Stewart Show, 28,50€",
+   "channel": "6234",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "3d282d14b56357f4fc63",
+   "source": "venue6234",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "651304d88ec937eecbb8",
+   "ai": {
+    "rank": 0.144
+   }
   },
   {
    "title": "Gute Stube #3",
@@ -26386,7 +26841,58 @@
    "source": "batsch",
    "geo": null,
    "hash": "2a5a510fe14b34c3520f",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "💘 MEGA SINGLE PARTY – VALENTINES SPECIAL 💘 in der Batschkapp Frankfurt!"
+   }
+  },
+  {
+   "title": "BACK TO POISON",
+   "start": "2027-02-13T22:00:00+01:00",
+   "venue": "R25-Kulturschlachthof",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47248279&date=2027-02-13",
+   "genre": "Disco",
+   "tags": "disco",
+   "info": "tags techno",
+   "channel": "32286",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "e092658946a76f63cf2d",
+   "source": "venue32286",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "0d1466c48ae98b64ce7e",
+   "ai": {
+    "rank": 0.434,
+    "genre": "Techno"
+   }
+  },
+  {
+   "title": "AMORE - Tribute to Michael Bublé",
+   "start": "2027-02-14T19:00:00+01:00",
+   "venue": "Steinhof",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=46790239&date=2027-02-14",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "mit der Kenny Stewart Big Band, 37,50€",
+   "channel": "6234",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "bc60b289dcc799fe8981",
+   "source": "venue6234",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "fabfe3c98c2f4bc0d9db",
+   "ai": {
+    "rank": 0.165
+   }
   },
   {
    "title": "NAFT",
@@ -26406,7 +26912,12 @@
    "source": "batsch",
    "geo": null,
    "hash": "a759083842712b33bbec",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "NAFT ist eine explosive Tech-House-Sensation aus Belgien, die die Kraft von Blasinstrumenten mit den pulsierenden Beats von Techno und House kombiniert.",
+    "genre": "House"
+   }
   },
   {
    "title": "Westside Gunn",
@@ -26426,7 +26937,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "0b0573ba7401781cb872",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Combining gritty boom-bap production, street authenticity, high fashion, wrestling culture, and an unmistakable artistic vision, he has built a movement that extends far beyond music."
+   }
   },
   {
    "title": "The Intersphere",
@@ -26446,7 +26961,32 @@
    "source": "batsch",
    "geo": null,
    "hash": "c6e5db3e03888a3e1453",
+   "listen": {},
+   "checked": true,
    "ai": {}
+  },
+  {
+   "title": "Crazy Monday Comedy",
+   "start": "2027-02-15T19:00:00+01:00",
+   "venue": "Schwarzer Adler",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47340960&date=2027-02-15",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "tags comedy",
+   "channel": "34456",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "501c61cba26cc2470a42",
+   "source": "venue34456",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "5603aad87039c0b0366a",
+   "ai": {
+    "rank": 0.164
+   }
   },
   {
    "title": "Monday Shorts",
@@ -26512,7 +27052,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "cf69e01523c0a8e2c7df",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Flannery zählt zu den renommierten Songwritern Irlands."
+   }
   },
   {
    "title": "Kabarett: Henni Nachtsheim - Null Null Sibbe",
@@ -26555,7 +27099,12 @@
    "source": "batsch",
    "geo": null,
    "hash": "f9b503dc8e7df0fd5d85",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Branching away from the blues that provided the trio their initial inspiration, the Zac Schulze Gang open the album with \"The Rocker,\" whose breathless hooks almost feel like a rallying call,",
+    "genre": "Rock"
+   }
   },
   {
    "title": "OG LU",
@@ -26575,7 +27124,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "5947ed54ddd318ac44c6",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Trockene Punchlines und messerscharfe Texte mit feministischer Haltung – OG LU steht für ehrlichen und smarten Frankfurter Straßenrap."
+   }
   },
   {
    "title": "Spielezeit in der Bibliothek",
@@ -26618,7 +27171,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "34be0e8665f8a17ee8b8",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Irgendwo zwischen Indie, Rap und Ostblock-Techno erwartet dich Jugo mit seiner Liveband Glatz’n’Roses bei einem der 9 Tourstopps."
+   }
   },
   {
    "title": "fiora",
@@ -26638,7 +27195,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "7444fdd26b54b0cd20eb",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Ihre Konzerte sind ein Ort für Verletzlichkeit, traurig-schöne Erinnerungen und all das, was man schon lange mit sich herumträgt."
+   }
   },
   {
    "title": "Greyzone presents: LOS BITCHOS & FRIENDS",
@@ -26680,8 +27241,10 @@
    "source": "batsch",
    "geo": null,
    "hash": "5b45ba06167e2a1a91d1",
+   "listen": {},
+   "checked": true,
    "ai": {
-    "lineup": "„Musik vom und fürs Herz“ Tour 2027"
+    "description": "🫶 Euch erwartet eine komplett neue Show, frische Musik, fette Pyro-Momente und natürlich Live-Sängerinnen und Sänger."
    }
   },
   {
@@ -26794,7 +27357,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "ca2a45157be105c266c9",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Sitzgelegenheiten sind im Außenbereich vorhanden."
+   }
   },
   {
    "title": "MENSCH & MASCHINE",
@@ -26865,9 +27432,32 @@
    }
   },
   {
+   "title": "René Steinberg",
+   "start": "2027-02-20T20:00:00+01:00",
+   "venue": "Steinhof",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45213749&date=2027-02-20",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "Rebellion und Trallafitti, 29,00€",
+   "channel": "6234",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "b6c5d4025bf13f6e965e",
+   "source": "venue6234",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "735ee7382e3bd6d289c7",
+   "ai": {
+    "rank": 0.217
+   }
+  },
+  {
    "title": "COLOURS",
    "url": "https://tanzhaus-west.de/veranstaltungen/colours-41/",
-   "start": "2027-02-20T23:00:00+01:00",
+   "start": "2027-02-20T22:00:00+01:00",
    "genre": "Elektronik",
    "info": "mit Mark Dekoda, Sylvie Miles,Nic Lorenz, Ginger",
    "tags": "Club",
@@ -26895,7 +27485,8 @@
    ],
    "address": "Gutleutstraße 294, Frankfurt",
    "venue": "Tanzhaus West",
-   "hash": "70a555a5b53d516730d0",
+   "hash": "fc88038fa8fef20c0534",
+   "changed": "2026-12-28T15:39:07.959319+01:00",
    "ai": {
     "description": "Mit Bassgeflüster sowie den Residents und Local Artists erwartet die Gäste eine abwechslungsreiche Nacht im Tanzhaus West.",
     "lineup": "Mark Dekoda · Sylvie Miles · Daryl Johnson · Flo Circus · Ginger · La Medica · LWYR · Mano Lorenzo · Nic Lorenz · Randandi · Tom Schön · Who Cares · Yannick Möbius"
@@ -26942,7 +27533,12 @@
    "source": "batsch",
    "geo": null,
    "hash": "898622d307efbeaae98b",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "The warrior and the sensei: Joel Hokka and Pauli Rantasalmi form a new band An orphan arrives at the house of the sensei, worn down by the pain of past struggles, carrying a scar on his face.",
+    "genre": "House"
+   }
   },
   {
    "title": "BLIND CHANNEL",
@@ -26962,7 +27558,12 @@
    "source": "batsch",
    "geo": null,
    "hash": "0b7b1064bc861ca40c11",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Nach 1,5 Jahren bewusster Stille kehrt die fünfköpfige Band mit einer gereiften Haltung und dem Hunger nach einem neuen musikalischen Kapitel zurück.",
+    "genre": "Metal"
+   }
   },
   {
    "title": "FLEXFAB & MANU KANN",
@@ -27027,7 +27628,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "7894836390180664579b",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Their most recent sold-out tour across Ireland, the UK, and mainland Europe proved that the same authenticity that draws a crowd on the street can just as easily fill venues across the continent."
+   }
   },
   {
    "title": "THEE MARLOES",
@@ -27069,7 +27674,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "2bab0a45eeaa7bdc8b7d",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Year of the Goat has to date released three albums, two EP’s and two 7” singles."
+   }
   },
   {
    "title": "Escape The Internet Tour II - 2027",
@@ -27089,7 +27698,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "783d2889d22e3b31da16",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Sitzgelegenheiten sind im Außenbereich vorhanden."
+   }
   },
   {
    "title": "Urban Priol - Im Fluss. Täglich quellfrisch, immer aktuell",
@@ -27132,7 +27745,37 @@
    "source": "batsch",
    "geo": null,
    "hash": "d6ce1a9198babbf8d87f",
-   "ai": {}
+   "listen": {
+    "Spotify": "https://open.spotify.com/artist/3CiuMe6mZlqH8TnuzA3AYp"
+   },
+   "checked": true,
+   "ai": {
+    "description": "Im Kontext gesellschaftlicher Spannungsfelder entstehen dabei nahbare Songs, die die Hörer*innen mit auf eine Reise durch errors Gefühlswelt nehmen.",
+    "genre": "Indie"
+   }
+  },
+  {
+   "title": "Les copains d'abord",
+   "start": "2027-02-25T20:00:00+01:00",
+   "venue": "Steinhof",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45984370&date=2027-02-25",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "Paris je t'aime, 25,00€ tags klavier",
+   "channel": "6234",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "66821954ed18f0c58ddc",
+   "source": "venue6234",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "514f9a0de9820214657f",
+   "ai": {
+    "rank": 0.291
+   }
   },
   {
    "title": "ANA LUA CAIANO",
@@ -27174,7 +27817,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "d01649b3c02ca9f89259",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "In einer Welt aus Algorithmus und Außenwirkung von AI wirkt MADELINE JUNO zart und nahbar - und genau darin liegt ihre besondere Stärke."
+   }
   },
   {
    "title": "Theatre du Pain",
@@ -27220,6 +27867,30 @@
    "hash": "1a81f91f0754e30cc0e4",
    "ai": {
     "rank": 0.423
+   }
+  },
+  {
+   "title": "Elton & The Joels",
+   "start": "2027-02-26T20:00:00+01:00",
+   "venue": "Steinhof",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45213750&date=2027-02-26",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "The Music of Elton John & Billy Joel, 26,00€ tags rock , klavier",
+   "channel": "6234",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "63181b2830afb4677605",
+   "source": "venue6234",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "2b9700421231e6f95f78",
+   "ai": {
+    "rank": 0.362,
+    "genre": "Rock"
    }
   },
   {
@@ -27288,7 +27959,12 @@
    "source": "mtw",
    "venue": "MTW",
    "address": "Nordring 131, Offenbach am Main",
-   "geo": null
+   "geo": null,
+   "hash": "6d47dcdb41d1ddc7b8df",
+   "changed": "2026-12-28T15:39:07.959319+01:00",
+   "ai": {
+    "description": "Die Musik, die Stimmung, die Tanzfläche voller Menschen, die einfach nur Spaß hatten?"
+   }
   },
   {
    "title": "FRÜHTANZPARTY",
@@ -27308,8 +27984,10 @@
    "source": "batsch",
    "geo": null,
    "hash": "c0b501d2244087210c07",
+   "listen": {},
+   "checked": true,
    "ai": {
-    "description": "Tanzen und Feiern am frühen Abend"
+    "description": "Tracks, bei denen deine Füße gar nicht anders können als zu tanzen."
    }
   },
   {
@@ -27333,6 +28011,29 @@
    "hash": "47c7d92c196da58b80a8",
    "ai": {
     "rank": 0.423
+   }
+  },
+  {
+   "title": "Kings of Floyd",
+   "start": "2027-02-27T20:00:00+01:00",
+   "venue": "Steinhof",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=44441286&date=2027-02-27",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "Tribute to Pink Floyd - Dark Side Tour, 37,50€",
+   "channel": "6234",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "97249cd03fde5568354f",
+   "source": "venue6234",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "d8edf25cc6d038d5c7ce",
+   "ai": {
+    "rank": 0.327
    }
   },
   {
@@ -27375,7 +28076,11 @@
    "source": "batsch",
    "geo": null,
    "hash": "22af9c23577159740e39",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Dort gibt es eine große Auswahl an Imbissen und Restaurants in der näheren Umgebung."
+   }
   },
   {
    "title": "DEEP METHOD",
@@ -27417,7 +28122,12 @@
    "source": "batsch",
    "geo": null,
    "hash": "62a01460592e7fd58bae",
-   "ai": {}
+   "listen": {},
+   "checked": true,
+   "ai": {
+    "description": "Aus der kleinen, für ihre Musikszene bekannten Stadt Fort Collins stammend, bringt TX2 eine unvergleichliche Intensität in seine Musik.",
+    "genre": "Rock"
+   }
   },
   {
    "title": "DRITTE WAHL - LIVE",
@@ -27648,6 +28358,29 @@
    "ai": {}
   },
   {
+   "title": "SahneMixx",
+   "start": "2027-03-05T20:00:00+01:00",
+   "venue": "Steinhof",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=44837884&date=2027-03-05",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "Das Beste von Udo Jürgens, 36,00€ tags trompete",
+   "channel": "6234",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "6c342c8d9f28c3b8ebbc",
+   "source": "venue6234",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "e69c1d3351416fa95f8d",
+   "ai": {
+    "rank": 0.256
+   }
+  },
+  {
    "title": "Gregor Hilden & Richie Arndt",
    "start": "2027-03-05T20:30:00+01:00",
    "venue": "Jazzclub",
@@ -27756,6 +28489,29 @@
    "ai": {
     "rank": 0.265,
     "genre": "Punk"
+   }
+  },
+  {
+   "title": "Clapton Experience",
+   "start": "2027-03-06T20:00:00+01:00",
+   "venue": "Steinhof",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=44837885&date=2027-03-06",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "Die ultimative Eric Clapton Hommage, 28,00€",
+   "channel": "6234",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "4a230df2043f5a9e3e05",
+   "source": "venue6234",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "47f7ade7d8f4fb9544a9",
+   "ai": {
+    "rank": 0.309
    }
   },
   {
@@ -27932,6 +28688,29 @@
    "geo": null,
    "hash": "83e1fa46b1a335b9ef9f",
    "ai": {}
+  },
+  {
+   "title": "Anjas Singabend",
+   "start": "2027-03-09T20:00:00+01:00",
+   "venue": "Steinhof",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47151251&date=2027-03-09",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "Still the best of ABBA, 13,00€",
+   "channel": "6234",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "27e6d9f03a66e39ec986",
+   "source": "venue6234",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "20a7e3288b93be17b2ee",
+   "ai": {
+    "rank": 0.291
+   }
   },
   {
    "title": "RONI KASPI",
@@ -28169,6 +28948,29 @@
    "ai": {}
   },
   {
+   "title": "Springmaus",
+   "start": "2027-03-12T20:00:00+01:00",
+   "venue": "Steinhof",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=45620882&date=2027-03-12",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "Voll auf Touren, 33,00€",
+   "channel": "6234",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "6b567d93cb0cec37d1a0",
+   "source": "venue6234",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "60048f8b3b7e8dbe81f0",
+   "ai": {
+    "rank": 0.197
+   }
+  },
+  {
    "title": "Don Ross & Julie Malía",
    "start": "2027-03-12T20:30:00+01:00",
    "venue": "Jazzclub",
@@ -28204,6 +29006,53 @@
    "address": "Berlin",
    "geo": null,
    "hash": "6878b5ae3468e6fce90e"
+  },
+  {
+   "title": "CASHMERE",
+   "start": "2027-03-13T20:00:00+01:00",
+   "venue": "Steinhof",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=44837886&date=2027-03-13",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "A TRIBUTE TO ADELE, 27,50€ tags pop",
+   "channel": "6234",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "d39eef7e72fc1b0f5540",
+   "source": "venue6234",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "97a36bbdd8b24169f53d",
+   "ai": {
+    "rank": 0.288,
+    "genre": "Pop"
+   }
+  },
+  {
+   "title": "Mädchenklamotte",
+   "start": "2027-03-14T11:00:00+01:00",
+   "venue": "Steinhof",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47096520&date=2027-03-14",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "",
+   "channel": "6234",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "64599c8afa22ad1c3110",
+   "source": "venue6234",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "f4bbcc1fdf8b1961bac6",
+   "ai": {
+    "rank": 0.238
+   }
   },
   {
    "title": "Zeitlos im Takt",
@@ -28417,6 +29266,29 @@
    "ai": {}
   },
   {
+   "title": "PIK COMEDY",
+   "start": "2027-03-18T19:30:00+01:00",
+   "venue": "Nachtclub Pik Dame",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47924243&date=2027-03-18",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "Comedyshow in der PIK DAME Frankfurt tags comedy",
+   "channel": "26460",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "4ef7053a5d7e97294720",
+   "source": "venue26460",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "b926705ff053e519e9be",
+   "ai": {
+    "rank": 0.236
+   }
+  },
+  {
    "title": "MORGAN WALLEN TRIBUTE UK",
    "start": "2027-03-18T20:00:00+01:00",
    "venue": "Batschkapp",
@@ -28548,6 +29420,29 @@
    }
   },
   {
+   "title": "Ray Wilson & Band",
+   "start": "2027-03-19T20:00:00+01:00",
+   "venue": "Steinhof",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47637135&date=2027-03-19",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "Genesis Classic, 39,50€",
+   "channel": "6234",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "da9cc741ae2500f1f62c",
+   "source": "venue6234",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "792c4bd6d64a0dcd8e2b",
+   "ai": {
+    "rank": 0.399
+   }
+  },
+  {
    "title": "Flash Forward",
    "start": "2027-03-20T19:00:00+01:00",
    "venue": "Nachtleben",
@@ -28609,6 +29504,29 @@
    "ai": {
     "rank": 0.271,
     "genre": "Punk"
+   }
+  },
+  {
+   "title": "Bläck Fööss",
+   "start": "2027-03-20T20:00:00+01:00",
+   "venue": "Steinhof",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=44837887&date=2027-03-20",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "LIVE, 38,50€ tags gitarre , akkordeon",
+   "channel": "6234",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "3855a27a688e8e4fbe9a",
+   "source": "venue6234",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "3e9e133ed8a1aeb707c0",
+   "ai": {
+    "rank": 0.316
    }
   },
   {
@@ -29346,6 +30264,29 @@
    "ai": {}
   },
   {
+   "title": "Hennes Bender",
+   "start": "2027-04-08T20:00:00+02:00",
+   "venue": "Steinhof",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=46402087&date=2027-04-08",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "Alter Falter!, 25,50€",
+   "channel": "6234",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "d07b876c3468a4a7e772",
+   "source": "venue6234",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "7f3b716b288dded30d90",
+   "ai": {
+    "rank": 0.289
+   }
+  },
+  {
    "title": "THE CINEMATIC ORCHESTRA: Counting backwards @ HUXLEYS",
    "start": "2027-04-08T20:30:00+02:00",
    "doors": false,
@@ -29388,6 +30329,29 @@
    "geo": null,
    "hash": "6bcbad8aba49aed8fd31",
    "ai": {}
+  },
+  {
+   "title": "Vanja Sky & Band",
+   "start": "2027-04-09T20:00:00+02:00",
+   "venue": "Schwarzer Adler",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47535248&date=2027-04-09",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "",
+   "channel": "34456",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "a0b28a6806fb79d1e843",
+   "source": "venue34456",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "f505ba43e3754d0cc79e",
+   "ai": {
+    "rank": 0.398
+   }
   },
   {
    "title": "KAZDOURA",
@@ -29498,6 +30462,29 @@
    }
   },
   {
+   "title": "Heroes",
+   "start": "2027-04-10T20:00:00+02:00",
+   "venue": "Steinhof",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=46402088&date=2027-04-10",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "David Bowie Tribute, 27,00€",
+   "channel": "6234",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "dbbd193bf843b2144070",
+   "source": "venue6234",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "8d803d7704892c407afa",
+   "ai": {
+    "rank": 0.212
+   }
+  },
+  {
    "title": "THE KOLORS",
    "start": "2027-04-11T20:00:00+02:00",
    "venue": "Batschkapp",
@@ -29559,6 +30546,29 @@
    "hash": "24c8ca23305e04f9fcf8",
    "ai": {
     "lineup": "Islandman (Rest in Space Rec., Music for Dreams/TR)"
+   }
+  },
+  {
+   "title": "Crazy Monday Comedy",
+   "start": "2027-04-12T19:00:00+02:00",
+   "venue": "Schwarzer Adler",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47439395&date=2027-04-12",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "tags comedy",
+   "channel": "34456",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "9e65ca490aa738d8ca72",
+   "source": "venue34456",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "43a17ac15a7f5f72ae9f",
+   "ai": {
+    "rank": 0.164
    }
   },
   {
@@ -29773,6 +30783,29 @@
    }
   },
   {
+   "title": "NIGHT FEVER",
+   "start": "2027-04-16T20:00:00+02:00",
+   "venue": "Steinhof",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47637136&date=2027-04-16",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "A Tribute To The BEE GEES, 39,50€",
+   "channel": "6234",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "4043f1e18b02433dc0e1",
+   "source": "venue6234",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "12f681d2346d7c3025b5",
+   "ai": {
+    "rank": 0.375
+   }
+  },
+  {
    "title": "JEMBAA GROOVE // Postponed to 20.05.2027",
    "start": "2027-04-16T20:30:00+02:00",
    "doors": false,
@@ -29874,6 +30907,52 @@
    "hash": "fa39194fa03ea6ef618b",
    "ai": {
     "rank": 0.192
+   }
+  },
+  {
+   "title": "NIGHT FEVER",
+   "start": "2027-04-17T20:00:00+02:00",
+   "venue": "Steinhof",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47637137&date=2027-04-17",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "A Tribute To The BEE GEES, 39,50€",
+   "channel": "6234",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "acd29a2f3e3e84bdc126",
+   "source": "venue6234",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "44be4c60782418b98ed3",
+   "ai": {
+    "rank": 0.375
+   }
+  },
+  {
+   "title": "Jürgen B. Hausmann",
+   "start": "2027-04-18T18:00:00+02:00",
+   "venue": "Steinhof",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=46402089&date=2027-04-18",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "25 Jahre - Dat is e Ding!, 45,95€ tags kabarett",
+   "channel": "6234",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "aaffa4e40d6da49b5388",
+   "source": "venue6234",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "4ecc7ea7c5797dbfcd1d",
+   "ai": {
+    "rank": 0.207
    }
   },
   {
@@ -30040,6 +31119,29 @@
    "geo": null,
    "hash": "a3d39e265661e3bc77a1",
    "ai": {}
+  },
+  {
+   "title": "PIK COMEDY",
+   "start": "2027-04-22T19:30:00+02:00",
+   "venue": "Nachtclub Pik Dame",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47924247&date=2027-04-22",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "Comedyshow in der PIK DAME Frankfurt tags comedy",
+   "channel": "26460",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "d2ee20576b2949110a56",
+   "source": "venue26460",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "f23c15f43a3037111e24",
+   "ai": {
+    "rank": 0.236
+   }
   },
   {
    "title": "Teluxe",
@@ -30234,6 +31336,29 @@
    ],
    "hash": "7c78b8fc656e02b79fed",
    "ai": {}
+  },
+  {
+   "title": "Handwerker Peters",
+   "start": "2027-04-24T20:00:00+02:00",
+   "venue": "Schwarzer Adler",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47041795&date=2027-04-24",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "",
+   "channel": "34456",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "40d12ff3ad1eceb2f6ff",
+   "source": "venue34456",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "8017eca77ba84ff0aa58",
+   "ai": {
+    "rank": 0.173
+   }
   },
   {
    "title": "HEAVYSAURUS",
@@ -30623,6 +31748,29 @@
    "geo": null,
    "hash": "9f6c702a281993c1fe18",
    "ai": {}
+  },
+  {
+   "title": "FITO MORALES TRIO - European Tour 2027",
+   "start": "2027-05-03T20:00:00+02:00",
+   "venue": "Sol Kulturbar",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48019714&date=2027-05-03",
+   "genre": "Konzert",
+   "tags": "konzert",
+   "info": "Ak 15,-",
+   "channel": "8233",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "64231c50c1ac577433bc",
+   "source": "venue8233",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "1316f6c75edd6e6d985d",
+   "ai": {
+    "rank": 0.361
+   }
   },
   {
    "title": "Elvana - Elvis Fronted Nirvana",
@@ -31082,6 +32230,29 @@
    "ai": {}
   },
   {
+   "title": "Ryan McGarvey",
+   "start": "2027-05-19T20:00:00+02:00",
+   "venue": "Schwarzer Adler",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47535249&date=2027-05-19",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "",
+   "channel": "34456",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "935a104ec8030e3c1914",
+   "source": "venue34456",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "3c25d6ba29d0765e98fe",
+   "ai": {
+    "rank": 0.268
+   }
+  },
+  {
    "title": "ROBINSON KHOURY - MŸA",
    "start": "2027-05-19T20:30:00+02:00",
    "doors": false,
@@ -31103,6 +32274,29 @@
    "hash": "0635882fc67ec5b6784d",
    "ai": {
     "lineup": "Robinson Khoury - MŸA (ACT Music /FR/LB)"
+   }
+  },
+  {
+   "title": "PIK COMEDY",
+   "start": "2027-05-20T19:30:00+02:00",
+   "venue": "Nachtclub Pik Dame",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47924249&date=2027-05-20",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "Comedyshow in der PIK DAME Frankfurt tags comedy",
+   "channel": "26460",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "cancelled": false,
+   "id": "686c9acb536c6b18f8a2",
+   "source": "venue26460",
+   "address": "Frankfurt am Main · Region",
+   "geo": null,
+   "hash": "aa701129d5b839c488af",
+   "ai": {
+    "rank": 0.236
    }
   },
   {
@@ -31912,6 +33106,29 @@
    }
   },
   {
+   "title": "Thorsten Bär",
+   "start": "2027-08-24T19:00:00+02:00",
+   "venue": "Schwarzer Adler",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47340961&date=2027-08-24",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "",
+   "channel": "34456",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "5704a99aedbc4197c1af",
+   "source": "venue34456",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "60bfbdc6e7d0eb4eaaae",
+   "ai": {
+    "rank": 0.135
+   }
+  },
+  {
    "title": "Der Fluch",
    "start": "2027-08-27T20:00:00+02:00",
    "venue": "Nachtleben",
@@ -32423,6 +33640,52 @@
    "ai": {}
   },
   {
+   "title": "Anja Lerch",
+   "start": "2027-10-07T20:00:00+02:00",
+   "venue": "Schwarzer Adler",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47812944&date=2027-10-07",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "",
+   "channel": "34456",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "4eb139342aefa04790ad",
+   "source": "venue34456",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "4fad5010fcb81797cfd8",
+   "ai": {
+    "rank": 0.233
+   }
+  },
+  {
+   "title": "Anja Lerch",
+   "start": "2027-10-08T20:00:00+02:00",
+   "venue": "Schwarzer Adler",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47812945&date=2027-10-08",
+   "genre": "Sonstige",
+   "tags": "sonstige",
+   "info": "",
+   "channel": "34456",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "02c2f54a4d9337215886",
+   "source": "venue34456",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "a5ffe77cb4efa8c1a449",
+   "ai": {
+    "rank": 0.233
+   }
+  },
+  {
    "title": "Lenge",
    "start": "2027-10-12T20:00:00+02:00",
    "venue": "Nachtleben",
@@ -32545,6 +33808,29 @@
    "geo": null,
    "hash": "b3470ebae4067b0fd789",
    "ai": {}
+  },
+  {
+   "title": "Crazy Monday Comedy",
+   "start": "2027-10-18T19:00:00+02:00",
+   "venue": "Schwarzer Adler",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=47439396&date=2027-10-18",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "tags comedy",
+   "channel": "34456",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "aaa7e9bd5b964690d1aa",
+   "source": "venue34456",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "c6b212fa4a7042865d8d",
+   "ai": {
+    "rank": 0.164
+   }
   },
   {
    "title": "Matterz",
@@ -33202,6 +34488,29 @@
    }
   },
   {
+   "title": "Crazy Monday Comedy",
+   "start": "2027-12-06T19:00:00+01:00",
+   "venue": "Schwarzer Adler",
+   "url": "https://www.wasgehtapp.de/termin_details.php?id=48101947&date=2027-12-06",
+   "genre": "Comedy",
+   "tags": "comedy",
+   "info": "tags comedy",
+   "channel": "34456",
+   "center": [
+    51.339,
+    6.58528
+   ],
+   "cancelled": false,
+   "id": "fe2604dccfa8e0264b1a",
+   "source": "venue34456",
+   "address": "Krefeld · Region",
+   "geo": null,
+   "hash": "ed0fc9e1164ec4baa0ea",
+   "ai": {
+    "rank": 0.164
+   }
+  },
+  {
    "title": "JULI",
    "start": "2027-12-06T20:00:00+01:00",
    "venue": "Batschkapp",
@@ -33364,7 +34673,8 @@
    "id": "ed5758ef4f457fef3d17",
    "source": "batsch",
    "geo": null,
-   "hash": "2137c2277c4c1596cea7"
+   "hash": "2137c2277c4c1596cea7",
+   "ai": {}
   },
   {
    "title": "Atlas",
@@ -33383,7 +34693,8 @@
    "id": "daa7a2fcc94f10a69512",
    "source": "batsch",
    "geo": null,
-   "hash": "49ea38c97dc6de35fc47"
+   "hash": "49ea38c97dc6de35fc47",
+   "ai": {}
   },
   {
    "title": "Roger G",
@@ -33402,7 +34713,8 @@
    "id": "ed02f386596bffd189df",
    "source": "batsch",
    "geo": null,
-   "hash": "3486c228f32796af419a"
+   "hash": "3486c228f32796af419a",
+   "ai": {}
   },
   {
    "title": "Marc Eggers & Rumbombe",
@@ -33421,7 +34733,8 @@
    "id": "cb590157fd9efe6fe39e",
    "source": "batsch",
    "geo": null,
-   "hash": "1f8a16db48453b0857e1"
+   "hash": "1f8a16db48453b0857e1",
+   "ai": {}
   },
   {
    "title": "Eure Mütter",
@@ -33440,7 +34753,8 @@
    "id": "d86cfd7846087965d228",
    "source": "batsch",
    "geo": null,
-   "hash": "41d12d9e6350fe3ffa8e"
+   "hash": "41d12d9e6350fe3ffa8e",
+   "ai": {}
   },
   {
    "title": "Pawel Popolski",
@@ -33459,7 +34773,8 @@
    "id": "6561c9b8a39b6ad067ad",
    "source": "batsch",
    "geo": null,
-   "hash": "3aea61c14f2b71778c7a"
+   "hash": "3aea61c14f2b71778c7a",
+   "ai": {}
   },
   {
    "title": "Frida Gold",
@@ -33478,7 +34793,10 @@
    "id": "c0b1b3f2813de68edc71",
    "source": "batsch",
    "geo": null,
-   "hash": "afec7170e6b9b348d760"
+   "hash": "afec7170e6b9b348d760",
+   "ai": {
+    "description": "Frida Gold WE ARE SONNENAUFGANG TOUR 2028"
+   }
   },
   {
    "title": "Jerry Vsan",
@@ -33497,7 +34815,8 @@
    "id": "3a703b4ca1a8cbadb4b0",
    "source": "batsch",
    "geo": null,
-   "hash": "5cb91fbab5c281a4c682"
+   "hash": "5cb91fbab5c281a4c682",
+   "ai": {}
   },
   {
    "title": "Götz Widmann",
@@ -33516,7 +34835,8 @@
    "id": "b520fd071338159dc466",
    "source": "batsch",
    "geo": null,
-   "hash": "95c085a1f15d2961872d"
+   "hash": "95c085a1f15d2961872d",
+   "ai": {}
   },
   {
    "title": "Ron Bianco & die Abrisszati Boys",
@@ -33535,7 +34855,10 @@
    "id": "db1270eb31e1d818f6d5",
    "source": "batsch",
    "geo": null,
-   "hash": "ddc2bcedd816ec3dae36"
+   "hash": "ddc2bcedd816ec3dae36",
+   "ai": {
+    "description": "Ron Bianco & die Abrisszati Boys Roy Bianco & Die Abbrunzati Boys Tributeband"
+   }
   },
   {
    "title": "Deine Lakaien",
@@ -33554,7 +34877,8 @@
    "id": "fcbea4a599ce3a68d513",
    "source": "batsch",
    "geo": null,
-   "hash": "613100ffccb05b331051"
+   "hash": "613100ffccb05b331051",
+   "ai": {}
   },
   {
    "title": "Julian Sommer",
@@ -33573,7 +34897,10 @@
    "id": "812db81cce9d4a88efaf",
    "source": "batsch",
    "geo": null,
-   "hash": "a7208be3349a26ea5bca"
+   "hash": "a7208be3349a26ea5bca",
+   "ai": {
+    "description": "Julian Sommer Endlich wieder Sommer Tour 2028"
+   }
   },
   {
    "title": "The Baseballs",
@@ -33592,7 +34919,10 @@
    "id": "8a9b915c472e4f5260ab",
    "source": "batsch",
    "geo": null,
-   "hash": "6d18ada15d3b249390f4"
+   "hash": "6d18ada15d3b249390f4",
+   "ai": {
+    "genre": "Rock"
+   }
   },
   {
    "title": "CAMOUFLAGE",
@@ -33611,7 +34941,8 @@
    "id": "9b69e264d75ab05c7a14",
    "source": "batsch",
    "geo": null,
-   "hash": "faaccda507477861be20"
+   "hash": "faaccda507477861be20",
+   "ai": {}
   },
   {
    "title": "Vanessa Mai",
@@ -33630,7 +34961,8 @@
    "id": "e7f4afd9e7153b27c1f1",
    "source": "batsch",
    "geo": null,
-   "hash": "5eff4eefdb7af5640040"
+   "hash": "5eff4eefdb7af5640040",
+   "ai": {}
   },
   {
    "title": "ELVIS",
@@ -33649,7 +34981,10 @@
    "id": "f5da37a6fcffd789da60",
    "source": "batsch",
    "geo": null,
-   "hash": "674c3074957d34c8c57b"
+   "hash": "674c3074957d34c8c57b",
+   "ai": {
+    "genre": "Rock"
+   }
   },
   {
    "title": "Jan Preuß - (V)ERZIEHER",
@@ -33668,7 +35003,10 @@
    "id": "ca278e104fad91c1f170",
    "source": "batsch",
    "geo": null,
-   "hash": "1472d7262d38b4dd2223"
+   "hash": "1472d7262d38b4dd2223",
+   "ai": {
+    "description": "Jan Preuß - (V)ERZIEHER JETZT WIRD AUFGERÄUMT"
+   }
   },
   {
    "title": "Kasalla",
@@ -33687,7 +35025,10 @@
    "id": "f0192e43846d5e99366c",
    "source": "batsch",
    "geo": null,
-   "hash": "bdb281743f9ad7fbcbb7"
+   "hash": "bdb281743f9ad7fbcbb7",
+   "ai": {
+    "description": "Kasalla Ich liebe diese Stadt - Tour 2028"
+   }
   },
   {
    "title": "Krause kommt",
@@ -33706,7 +35047,8 @@
    "id": "532055fa84bc2adafd4a",
    "source": "batsch",
    "geo": null,
-   "hash": "f37f56736968a0ccf8d6"
+   "hash": "f37f56736968a0ccf8d6",
+   "ai": {}
   }
  ],
  "directory": {
@@ -35489,9 +36831,236 @@
      ]
     }
    }
+  },
+  "Kiel": {
+   "center": [
+    54.3227,
+    10.1359
+   ],
+   "feeds": {
+    "OpenStreetMap": {
+     "day": "2026-12-28",
+     "entries": [
+      {
+       "name": "Ben Briggs",
+       "url": "https://benbriggs.de/",
+       "tag": "nightclub",
+       "score": 0.397
+      },
+      {
+       "name": "Schauspielhaus",
+       "url": "https://www.theater-kiel.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Niederdeutsche Bühne",
+       "url": "https://www.niederdeutschebuehne-kiel.de/",
+       "tag": "theatre",
+       "score": 0.525
+      },
+      {
+       "name": "Tucholsky",
+       "url": "https://www.tucholskykiel.de/",
+       "tag": "nightclub",
+       "score": 0.485
+      },
+      {
+       "name": "MAX Nachttheater",
+       "url": "https://www.max-kiel.de/",
+       "tag": "nightclub",
+       "score": 0.557
+      },
+      {
+       "name": "ANNA",
+       "url": "https://www.anna-kiel.de/",
+       "tag": "nightclub",
+       "score": 0.447
+      },
+      {
+       "name": "De Laboer Lachmöwen",
+       "url": "https://www.lachmoewen.de/",
+       "tag": "theatre"
+      },
+      {
+       "name": "Räucherei",
+       "url": "https://www.raeucherei.org/",
+       "tag": "arts_centre",
+       "score": 0.372
+      },
+      {
+       "name": "Netzwerk für revolutionäre Ungeduld e.V.",
+       "url": "https://ungeduld.net/",
+       "tag": "arts_centre",
+       "score": 0.404
+      },
+      {
+       "name": "Theater Die Komödianten",
+       "url": "https://kielertheater.de/",
+       "tag": "theatre",
+       "score": 0.297
+      },
+      {
+       "name": "Siebeneck & Triangel",
+       "url": "https://www.siebeneck-triangel.de/",
+       "tag": "events_venue",
+       "score": 0.276
+      },
+      {
+       "name": "Die Pumpe",
+       "url": "https://www.diepumpe.de/",
+       "tag": "events_venue",
+       "score": 0.28
+      },
+      {
+       "name": "Legienstraße 40",
+       "url": "https://www.opencampus.sh/",
+       "tag": "events_venue",
+       "score": 0.318
+      },
+      {
+       "name": "Kultur- und Kommunikationszentrum Hansa 48 e. V.",
+       "url": "https://hansa48.de/",
+       "tag": "events_venue",
+       "score": 0.511
+      },
+      {
+       "name": "Traum GmbH",
+       "url": "https://traumgmbh.de/kontakt/",
+       "tag": "events_venue",
+       "score": 0.388
+      },
+      {
+       "name": "Zum alten Handelsposten",
+       "url": "https://yggdrasil.cafe/pages/zum-alten-handelsposten",
+       "tag": "events_venue",
+       "score": 0.304
+      },
+      {
+       "name": "KulturEiche e.V.",
+       "url": "https://www.kultureiche.de/",
+       "tag": "events_venue",
+       "score": 0.347
+      },
+      {
+       "name": "Kreatives Kämmerlein",
+       "url": "https://www.kreatives-kaemmerlein.de/",
+       "tag": "arts_centre",
+       "score": 0.295
+      },
+      {
+       "name": "Opernhaus",
+       "url": "https://www.theater-kiel.de/service/spielstaetten/name/opernhaus",
+       "tag": "theatre",
+       "score": 0.403
+      },
+      {
+       "name": "Halle 400",
+       "url": "https://www.halle400-kiel.de/",
+       "tag": "events_venue",
+       "score": 0.166
+      },
+      {
+       "name": "Atrium",
+       "url": "https://atrium-kiel.de/",
+       "tag": "nightclub",
+       "score": 0.475
+      },
+      {
+       "name": "Hochbunker Kiel",
+       "url": "https://www.bunker-kiel.info/",
+       "tag": "nightclub",
+       "score": 0.62
+      },
+      {
+       "name": "Oberdeck",
+       "url": "https://www.oberdeck-laboe.de/",
+       "tag": "events_venue",
+       "score": 0.187
+      },
+      {
+       "name": "Land-Diele",
+       "url": "https://www.land-diele.de/",
+       "tag": "events_venue",
+       "score": 0.166
+      },
+      {
+       "name": "Freilichtbühne Krusenkoppel",
+       "url": "https://www.freilichtbuehne-kiel.de/",
+       "tag": "theatre",
+       "score": 0.468
+      },
+      {
+       "name": "Lore & Lay Theater Schiff",
+       "url": "https://www.loreundlay-theater.de/",
+       "tag": "theatre",
+       "score": 0.288
+      }
+     ]
+    },
+    "Wikidata": {
+     "day": "2026-12-28",
+     "entries": [
+      {
+       "name": "Modelleisenbahnclub Kiel",
+       "url": "https://mec-kiel.de/",
+       "tag": "Kultur",
+       "score": 0.487
+      },
+      {
+       "name": "Kunsthalle Kiel",
+       "url": "https://www.kunsthalle-kiel.de/",
+       "tag": "Kultur",
+       "score": 0.493
+      },
+      {
+       "name": "Studio Filmtheater",
+       "url": "https://www.studio-filmtheater.de/",
+       "tag": "Kultur",
+       "score": 0.46
+      },
+      {
+       "name": "Ostseehalle",
+       "url": "https://www.wunderino-arena.de/",
+       "tag": "Kultur",
+       "score": 0.476
+      },
+      {
+       "name": "Opernhaus Kiel",
+       "url": "https://www.theater-kiel.de/",
+       "tag": "Kultur"
+      },
+      {
+       "name": "Theater Kiel",
+       "url": "https://www.theater-kiel.de/",
+       "tag": "Kultur",
+       "score": 0.505
+      },
+      {
+       "name": "Halle400",
+       "url": "https://www.h400.de/",
+       "tag": "Kultur",
+       "score": 0.258
+      },
+      {
+       "name": "Lachmöwen-Theater",
+       "url": "https://www.lachmoewen.de/",
+       "tag": "Kultur",
+       "score": 0.418
+      },
+      {
+       "name": "Schifffahrtsmuseum Fischhalle",
+       "url": "https://www.kiel.de/de/kultur_freizeit/museum/schifffahrtsmuseum_fischhalle.php",
+       "tag": "Kultur",
+       "score": 0.441
+      }
+     ]
+    }
+   }
   }
  },
- "failed": [],
+ "failed": [
+  "gibson"
+ ],
  "credit": "Quellenverzeichnis: © OpenStreetMap contributors (ODbL), Wikidata (CC0). Sport: OpenLigaDB (www.openligadb.de), ODbL 1.0",
- "updated": "2026-12-28T09:01:08.713276+01:00"
+ "updated": "2026-12-28T15:39:07.959319+01:00"
 }
