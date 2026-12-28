@@ -202,7 +202,47 @@ function Berlin({ items, pick }: { items: Item[]; pick: (v: string) => void }) {
     </section>
   );
 }
+const period = (a: Item) =>
+  +a.start.slice(11, 13) >= 6 && +a.start.slice(11, 13) < 18
+    ? "Daytime"
+    : "Night";
+const normalize = (s: string) =>
+  s
+    .toLowerCase()
+    .normalize("NFKD")
+    .replace(/\p{M}/gu, "")
+    .replace(/ß/g, "ss")
+    .replace(/[^\p{L}\p{N}]+/gu, " ")
+    .trim();
+function matches(a: Item, name: string) {
+  const needle = normalize(name).replace(/^dj /, "");
+  return [a.ai?.lineup, a.info, a.title].some(
+    (t) => t && normalize(t).includes(needle),
+  );
+}
+// @ts-ignore Vite raw import
+import placesText from "./places.txt?raw";
+const places = (placesText as string).split("\n");
 function App() {
+  const [place, selectPlace] = state(localStorage.place || ""),
+    [editing, edit] = state(false),
+    [term, enter] = state("");
+  const point = (row: string): Point | undefined =>
+    row ? [+row.split("|")[1], +row.split("|")[2]] : undefined;
+  function choose(row: string) {
+    selectPlace(row);
+    localStorage.place = row;
+    loc(point(row));
+    radius(row ? "25" : "");
+    edit(false);
+    enter("");
+    msg("");
+  }
+
+  const [dj, searchDJ] = state(""),
+    [sort, order] = state("Datum"),
+    [slot, when] = state("");
+
   const [feed, load] = state<Feed>(),
     [error, fail] = state(false),
     [mode, view] = state(0),
@@ -212,12 +252,15 @@ function App() {
     [genre, setGenre] = state(""),
     [venue, setVenue] = state(""),
     [price, max] = state(""),
-    [rad, radius] = state(""),
-    [pos, loc] = state<Point>(),
+    [rad, radius] = state(place ? localStorage.range || "25" : ""),
+    [pos, loc] = state<Point>(point(place)),
     [note, msg] = state(""),
     [id, open] = state(location.hash.slice(1)),
     [light, theme] = state(localStorage.theme === "light"),
     [fav, save] = state<string[]>(JSON.parse(localStorage.fav || "[]"));
+  useEffect(() => {
+    if (place) localStorage.range = rad;
+  }, [rad, place]);
   const dialog = useRef<HTMLDialogElement>(null);
   useEffect(() => {
     document.documentElement.classList.toggle("light", light);
@@ -252,11 +295,14 @@ function App() {
     localStorage.fav = JSON.stringify(next);
   }
   function reset() {
+    searchDJ("");
+    when("");
+    order("Datum");
     setDate("");
     setGenre("");
     setVenue("");
     max("");
-    radius("");
+    choose("");
     query("");
     msg("");
   }
@@ -266,6 +312,8 @@ function App() {
   }
   const chosen = items.filter(
     (a) =>
+      (!slot || slot === period(a)) &&
+      matches(a, dj) &&
       (mode !== 3 || fav.includes(a.id)) &&
       (!genre || genre === type(a)) &&
       (!venue || a.venue === venue) &&
@@ -276,7 +324,21 @@ function App() {
         .toLowerCase()
         .includes(q.trim().toLowerCase()),
   );
-  const list = chosen.filter((a) => !date || day(a) === date);
+  const list = chosen
+    .filter((a) => !date || day(a) === date)
+    .sort((a, b) => {
+      const group = (e: Item) =>
+        sort === "Genre"
+          ? type(e)
+          : sort === "Datum"
+            ? ""
+            : period(e) === sort
+              ? "0"
+              : "1";
+      return (
+        group(a).localeCompare(group(b), "de") || a.start.localeCompare(b.start)
+      );
+    });
   const heart = (a: Item) => (
     <button
       aria-label="Favorit"
@@ -304,12 +366,62 @@ function App() {
         <div className="flex items-center gap-2 text-3xl tracking-tighter font-black">
           <AudioLines className="active rounded-xl p-1" size={38} />
           takt
-          <span className="muted tracking-normal font-normal">/ Berlin</span>
+          <button
+            className="text-sm tracking-normal font-normal"
+            onClick={() => edit(!editing)}
+          >
+            <MapPin size={16} />
+            {place ? place.split("|")[0] : pos ? "GPS" : "Standort"}
+          </button>
         </div>
         <button aria-label="Farbschema" onClick={() => theme(!light)}>
           {light ? <Moon /> : <Sun />}
         </button>
       </header>
+      {editing && (
+        <section className="p-4 mt-4 grid gap-2">
+          <label>
+            Stadt oder PLZ in Deutschland
+            <input
+              autoFocus
+              placeholder="z. B. Berlin oder 10115"
+              value={term}
+              onChange={(v) => enter(v.target.value)}
+            />
+          </label>
+          {term.trim().length >= 2 &&
+            places
+              .filter((row) =>
+                row
+                  .split("|")[0]
+                  .toLowerCase()
+                  .includes(term.trim().toLowerCase()),
+              )
+              .slice(0, 8)
+              .map((row) => (
+                <button key={row} onClick={() => choose(row)}>
+                  {row.split("|")[0]}
+                </button>
+              ))}
+          <small>
+            25 km ab PLZ-Mittelpunkt · aktuell nur Events in Berlin. Daten von{" "}
+            <a href="https://www.geonames.org/">GeoNames</a> (CC BY 4.0).
+          </small>
+          <button onClick={() => choose("")}>Standort zurücksetzen</button>
+        </section>
+      )}
+      {place && (
+        <label className="block mt-3">
+          Suchradius
+          <select value={rad} onChange={(v) => radius(v.target.value)}>
+            {[1, 3, 5, 10, 25, 50, 100, 250, 500, 1000].map((n) => (
+              <option key={n} value={n}>
+                {n} km
+              </option>
+            ))}
+          </select>
+        </label>
+      )}
       <h1 className="text-[clamp(36px,7vw,64px)] leading-none my-7 font-black tracking-[-.06em]">
         {
           [
@@ -338,6 +450,33 @@ function App() {
           <SlidersHorizontal size={18} />
           Filter
         </button>
+      </div>
+      <div className="grid grid-cols-2 gap-2 mb-4">
+        <label className="col-span-2">
+          DJ-Suche · KI-Line-ups und Programm
+          <input
+            placeholder="DJ-Name, z. B. Mala"
+            value={dj}
+            onChange={(v) => searchDJ(v.target.value)}
+          />
+        </label>
+        <label>
+          Sortieren nach
+          <select value={sort} onChange={(v) => order(v.target.value)}>
+            <option>Datum</option>
+            <option>Genre</option>
+            <option value="Daytime">Daytime zuerst</option>
+            <option value="Night">Night zuerst</option>
+          </select>
+        </label>
+        <label>
+          Tageszeit
+          <select value={slot} onChange={(v) => when(v.target.value)}>
+            <option value="">Alle Zeiten</option>
+            <option value="Daytime">Daytime · 06–18</option>
+            <option value="Night">Night · 18–06</option>
+          </select>
+        </label>
       </div>
       {filters && (
         <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 mb-4">
@@ -383,6 +522,7 @@ function App() {
               value={rad}
               onChange={(v) => {
                 const r = v.target.value;
+                if (!r && place) return choose("");
                 if (!r || pos) return radius(r);
                 msg("Standort wird ermittelt …");
                 navigator.geolocation.getCurrentPosition(
@@ -397,7 +537,7 @@ function App() {
               }}
             >
               <option value="">Überall</option>
-              {[1, 3, 5, 10, 25, 50].map((n) => (
+              {[1, 3, 5, 10, 25, 50, 100, 250, 500, 1000].map((n) => (
                 <option value={n} key={n}>
                   {n} km
                 </option>
@@ -419,9 +559,15 @@ function App() {
           {date} {venue} {genre} {price && "≤ " + price + " €"}{" "}
           {rad && rad + " km"}
         </small>
-        {(date || venue || genre || price || rad || q) && (
-          <button onClick={reset}>Zurücksetzen</button>
-        )}
+        {(date ||
+          venue ||
+          genre ||
+          price ||
+          rad ||
+          q ||
+          dj ||
+          slot ||
+          sort !== "Datum") && <button onClick={reset}>Zurücksetzen</button>}
       </div>
       {error && (
         <p>
@@ -438,7 +584,7 @@ function App() {
             <p>
               {mode === 3
                 ? "Markiere Events über das Herz oder prüfe deine Filter."
-                : "Keine passenden Events."}
+                : "Keine passenden Events. Aktuell sind Berliner Quellen angebunden."}
             </p>
           )}
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -448,10 +594,23 @@ function App() {
               <Art e={a} />
               <div className="px-4">
                 <small>
+                  {fmt(day(a), { dateStyle: "medium" })} · {period(a)}
+                  <br />
                   {status(a)} {time(a)} · {type(a)}
                   {a.ai?.genre ? " (KI)" : ""}
                 </small>
                 <h2 className="my-2">{a.title}</h2>
+                {dj && (
+                  <p className="mb-2 text-sm">
+                    {[a.ai?.lineup, a.info, a.title].find(
+                      (t) =>
+                        t &&
+                        normalize(t).includes(
+                          normalize(dj).replace(/^dj /, ""),
+                        ),
+                    )}
+                  </p>
+                )}
                 <div className="flex items-center gap-1 muted">
                   <MapPin size={14} />
                   {a.venue} · {money(a)}

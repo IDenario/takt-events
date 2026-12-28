@@ -25,3 +25,9 @@ Nur [öffentliche Standard-Runner](https://docs.github.com/en/billing/concepts/p
 Python 3.12 und Node 24. In einer virtuellen Umgebung pip install -r requirements.txt, python pipeline.py und python -m unittest ausführen. Für lokale KI siehe Abhängigkeiten im Workflow und LOCAL_AI=1. npm ci und npm run dev starten die Oberfläche. npm run build prüft TypeScript und erstellt dist samt Service Worker. npm test prüft die veröffentlichte App mit Playwright und Chromium (CHROME setzt den Pfad). Der Test simuliert den Standort, prüft die Zwischenablage und sendet keine Nachrichten.
 
 Sportdaten und daraus abgeleitete Spielplandaten von [OpenLigaDB](https://www.openligadb.de), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Vereinfachte Bezirksgrenzen nach [Berliner Morgenpost / m-hoerz / Amt für Statistik Berlin-Brandenburg](https://github.com/funkeinteraktiv/Berlin-Geodaten), CC BY. Veranstaltungsquellen sind pro Termin verlinkt.
+
+## Standort und Musik
+
+Standort öffnet die deutsche Orts- und PLZ-Suche. Die Auswahl und der Radius bleiben in diesem Browser, der Startwert ist 25 km. Der Feed deckt weiterhin Berlin ab. Standorte ohne Koordinaten fehlen bei aktivem Radius. places.txt enthält ausgewählte Felder von [GeoNames](https://www.geonames.org/) über [zauberware](https://github.com/zauberware/postal-codes-json-xml-csv), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Daytime beginnt um 06 Uhr, Night um 18 Uhr (Berliner Beginn oder gekennzeichneter Einlass). Die DJ-Suche vergleicht Namen lokal mit den von MiniLM vorausgewählten Line-ups sowie Programm und Titel. Auch Teiltreffer und andere Acts sind möglich. Eine externe Websuche findet nicht statt.
