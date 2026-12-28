@@ -4769,7 +4769,10 @@
    "source": "WasGehtApp",
    "id": "79a0eef25500010b7cc6",
    "region": "Leipzig",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "fünf minuten stille — in Deutscher Gebärdensprache",
@@ -4845,7 +4848,10 @@
    "source": "WasGehtApp",
    "id": "b7f8368eed63e0a7876f",
    "region": "Mannheim",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "Bach in Space",
@@ -5589,7 +5595,10 @@
    "source": "WasGehtApp",
    "id": "4a53d11671425787f62e",
    "region": "Berlin",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Jazz"
+   },
+   "category": "Jazz"
   },
   {
    "title": "LOKI & DR H. LIVE",
@@ -6449,7 +6458,10 @@
    "source": "WasGehtApp",
    "id": "c653a9658dc13a77d34d",
    "region": "Frankfurt am Main",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "Roy Hammer & die Pralinées & Pfund",
@@ -6834,7 +6846,10 @@
    "source": "WasGehtApp",
    "id": "df8347322b209cff1850",
    "region": "Köln",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "NEW MATERIAL NIGHT",
@@ -9249,12 +9264,17 @@
    "artists": [
     "Richie Hawtin"
    ],
-   "listen": {},
+   "listen": {
+    "Richie Hawtin": "https://music.apple.com/de/album/minus-orange-1/1494252357?i=1494252359&uo=4"
+   },
    "price": null,
    "cancelled": false,
    "source": "Songkick",
    "id": "3a1705b847358a25c262",
    "region": "Berlin",
+   "artistGenres": {
+    "Richie Hawtin": "Techno"
+   },
    "category": "Electronic"
   },
   {
@@ -9856,19 +9876,24 @@
     52.48469,
     13.39142
    ],
-   "genre": "Konzert",
+   "genre": "Pop",
    "info": "Alexa Feser at Columbia Theater at 2026-12-30T20:00:00+0100",
    "tags": "",
    "artists": [
     "Alexa Feser"
    ],
-   "listen": {},
+   "listen": {
+    "Alexa Feser": "https://music.apple.com/de/album/mut/1437175985?i=1437176189&uo=4"
+   },
    "price": null,
    "cancelled": false,
    "source": "Songkick",
    "id": "c4b481c2a170499f8324",
    "region": "Berlin",
-   "category": "Konzert"
+   "artistGenres": {
+    "Alexa Feser": "Pop"
+   },
+   "category": "Pop"
   },
   {
    "title": "VIVALDI - Die Vier Jahreszeiten | Philharmonie der Solisten | Vladik Otaryan",
@@ -10078,12 +10103,17 @@
    "artists": [
     "Unheilig"
    ],
-   "listen": {},
+   "listen": {
+    "Unheilig": "https://music.apple.com/de/album/geboren-um-zu-leben/1445752962?i=1445753295&uo=4"
+   },
    "price": null,
    "cancelled": false,
    "source": "Songkick",
    "id": "23a70d45500178eb0700",
    "region": "Frankfurt am Main",
+   "artistGenres": {
+    "Unheilig": "Rock"
+   },
    "category": "Metal"
   },
   {
@@ -10112,7 +10142,8 @@
    ],
    "listen": {
     "Slime": "https://music.apple.com/de/album/sein-wie-die/1624088792?i=1624089966&uo=4",
-    "Rantanplan": "https://music.apple.com/de/album/stay-rudel-stay-rebel/1442002674?i=1442002907&uo=4"
+    "Rantanplan": "https://music.apple.com/de/album/stay-rudel-stay-rebel/1442002674?i=1442002907&uo=4",
+    "Knochenfabrik": "https://music.apple.com/de/album/steuererkl%C3%A4rung/1624244412?i=1624244842&uo=4"
    },
    "price": null,
    "cancelled": false,
@@ -10121,7 +10152,8 @@
    "region": "München",
    "artistGenres": {
     "Slime": "Rock",
-    "Rantanplan": "Punk"
+    "Rantanplan": "Punk",
+    "Knochenfabrik": "Alternative"
    },
    "category": "Rock"
   },
@@ -10413,12 +10445,17 @@
    "artists": [
     "Kerimcan Durmaz"
    ],
-   "listen": {},
+   "listen": {
+    "Kerimcan Durmaz": "https://music.apple.com/de/album/vida-loca/1733404307?i=1733404308&uo=4"
+   },
    "price": null,
    "cancelled": false,
    "source": "Songkick",
    "id": "807cde4cc429c9b1a218",
    "region": "München",
+   "artistGenres": {
+    "Kerimcan Durmaz": "Dance"
+   },
    "category": "Konzert"
   },
   {
@@ -10618,12 +10655,17 @@
     "Moonbootica",
     "Tom Novy"
    ],
-   "listen": {},
+   "listen": {
+    "Moonbootica": "https://music.apple.com/de/album/june/1800808692?i=1800808975&uo=4"
+   },
    "price": null,
    "cancelled": false,
    "source": "Songkick",
    "id": "a6a5ca39d9e502d50bde",
    "region": "München",
+   "artistGenres": {
+    "Moonbootica": "Dance"
+   },
    "category": "Konzert"
   },
   {
@@ -11458,7 +11500,7 @@
   {
    "title": "WE ARE ONE x MTW – NYE",
    "venue": "MTW",
-   "address": "Nordring 131, Offenbach am Main",
+   "address": "Frankfurt am Main",
    "start": "2026-12-31T23:59:00+01:00",
    "url": "https://www.mtwclub.de/we-are-one-x-mtw-nye/",
    "genre": "Club",
@@ -11477,6 +11519,7 @@
    "dateOnly": true,
    "cancelled": false,
    "price": null,
+   "changed": "2026-12-28T17:57:35.141029+01:00",
    "category": "Club & Party"
   },
   {
@@ -11659,7 +11702,10 @@
    "source": "Songkick",
    "id": "d38ffc676a9c2679a598",
    "region": "München",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "The Munich Philharmonic Orchestra",
@@ -11689,7 +11735,10 @@
    "source": "Songkick",
    "id": "0db485054a89544a4267",
    "region": "München",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "Erobique",
@@ -11866,7 +11915,10 @@
    "source": "Songkick",
    "id": "8dd495e7c00f8d31f7e6",
    "region": "Berlin",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "Orgel",
@@ -11954,7 +12006,10 @@
    "source": "Songkick",
    "id": "e7bc22ed69722f3128eb",
    "region": "München",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "PS2",
@@ -12408,7 +12463,10 @@
    "source": "Songkick",
    "id": "f76e6ec59176a53e9de6",
    "region": "Frankfurt am Main",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "Tim Fischer",
@@ -12495,7 +12553,10 @@
    "source": "Songkick",
    "id": "5f621090035b6b780573",
    "region": "Frankfurt am Main",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "Glamour",
@@ -12649,7 +12710,10 @@
    "source": "Songkick",
    "id": "f66bad678b9552c6aacb",
    "region": "Berlin",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "Bananafishbones",
@@ -13128,7 +13192,10 @@
    "source": "WasGehtApp",
    "id": "78ffa1486f663a59e1f2",
    "region": "Wiesbaden",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "Die Fantastischen Vier",
@@ -13866,7 +13933,10 @@
    "source": "WasGehtApp",
    "id": "668a426a6143e9b8caf5",
    "region": "Düsseldorf",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "Sterne zum Verlieben",
@@ -14429,7 +14499,10 @@
    "source": "Songkick",
    "id": "092309110f402d0a82ac",
    "region": "München",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "Grainne Hunt",
@@ -14554,7 +14627,7 @@
    "dateOnly": false,
    "cancelled": false,
    "price": null,
-   "changed": "2026-12-28T17:56:26.412454+01:00",
+   "changed": "2026-12-28T17:57:35.141029+01:00",
    "category": "Konzert"
   },
   {
@@ -14612,7 +14685,7 @@
    "dateOnly": false,
    "cancelled": false,
    "price": null,
-   "changed": "2026-12-28T17:56:26.412454+01:00",
+   "changed": "2026-12-28T17:57:35.141029+01:00",
    "category": "Konzert"
   },
   {
@@ -14639,7 +14712,7 @@
    "dateOnly": false,
    "cancelled": false,
    "price": null,
-   "changed": "2026-12-28T17:56:26.412454+01:00",
+   "changed": "2026-12-28T17:57:35.141029+01:00",
    "category": "Konzert"
   },
   {
@@ -14984,7 +15057,10 @@
    "source": "Songkick",
    "id": "af85172ec122f97d6243",
    "region": "Frankfurt am Main",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "COP AN ATTITUDE",
@@ -15490,7 +15566,10 @@
    "source": "Songkick",
    "id": "409a1e3e5e04a362d21c",
    "region": "Frankfurt am Main",
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "Fight From Within",
@@ -15603,7 +15682,7 @@
    "dateOnly": false,
    "cancelled": false,
    "price": null,
-   "changed": "2026-12-28T17:56:26.412454+01:00",
+   "changed": "2026-12-28T17:57:35.141029+01:00",
    "category": "Konzert"
   },
   {
@@ -18488,7 +18567,10 @@
    "dateOnly": false,
    "cancelled": false,
    "price": null,
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "Kula Shaker",
@@ -20684,7 +20766,10 @@
    "dateOnly": false,
    "cancelled": false,
    "price": null,
-   "category": "Konzert"
+   "ai": {
+    "genre": "Rock"
+   },
+   "category": "Rock"
   },
   {
    "title": "ELLICE",
@@ -21044,7 +21129,10 @@
    "dateOnly": false,
    "cancelled": false,
    "price": null,
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "DIE ÄRZTE",
@@ -21068,7 +21156,10 @@
    "dateOnly": false,
    "cancelled": false,
    "price": null,
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "Chasing Abbey",
@@ -21815,7 +21906,10 @@
    "dateOnly": false,
    "cancelled": false,
    "price": null,
-   "category": "Konzert"
+   "ai": {
+    "genre": "Metal"
+   },
+   "category": "Metal"
   },
   {
    "title": "Linella",
@@ -21887,7 +21981,10 @@
    "dateOnly": false,
    "cancelled": false,
    "price": null,
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "Rebecca Pap",
@@ -21983,7 +22080,10 @@
    "dateOnly": false,
    "cancelled": false,
    "price": null,
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "Brings",
@@ -22943,7 +23043,10 @@
    "dateOnly": false,
    "cancelled": false,
    "price": null,
-   "category": "Konzert"
+   "ai": {
+    "genre": "Klassik"
+   },
+   "category": "Klassik"
   },
   {
    "title": "LILITH",
@@ -23485,5 +23588,5 @@
   "WasGehtApp",
   "Frankfurt-Tipp"
  ],
- "updated": "2026-12-28T17:55:25.809589+01:00"
+ "updated": "2026-12-28T17:57:35.141029+01:00"
 }
