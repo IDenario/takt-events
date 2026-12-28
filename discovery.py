@@ -43,6 +43,9 @@ def parse_calendar(src, soup, tz, genre, txt):
                 _raw=x["name"],
             )
         return
+    if src.get("channel"):
+        for card in soup.select(".termin.inline"):
+            card["loc"] = src["channel"]
     seen = set()
     for x in soup.select(".termin[loc]"):
         a = x.select_one("a.target[href]")
@@ -50,7 +53,11 @@ def parse_calendar(src, soup, tz, genre, txt):
             continue
         date = parse_qs(urlsplit(a["href"]).query).get("date", [""])[0]
         t = re.search(r"(\d\d?:\d\d)", txt(x.select_one(".zeit")))
-        venue = txt(x.select_one("a.location")).removeprefix("pin ").strip()
+        venue = (
+            src["name"]
+            if src.get("channel")
+            else txt(x.select_one("a.location")).removeprefix("pin ").strip()
+        )
         if not t or not date or not venue or not x["loc"].isdigit():
             continue
         if src["kind"] == "city16601" and venue.lower() == "zoom":

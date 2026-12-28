@@ -55,3 +55,16 @@ class Tests(unittest.TestCase):
                 run()
             self.assertIn("expired", json.loads(Path("archive.json").read_text()))
             self.assertIn("changed", json.loads(file.read_text())["events"][0])
+
+    def test_audio_metadata(self):
+        from scout import audio_links
+        html=BeautifulSoup('<a href="https://soundcloud.com/example/sample"></a><iframe src="https://www.youtube.com/embed/abcdefghijk"></iframe><a href="https://open.spotify.com.fake/artist/123"></a>','html.parser')
+        self.assertEqual(set(audio_links(html)),{'YouTube','SoundCloud'})
+
+    def test_discovered_source(self):
+        from unittest.mock import patch
+        from scout import schema_events
+        doc=BeautifulSoup('<script type="application/ld+json">{"@type":"MusicEvent","name":"Live","startDate":"2027-01-03T22:00:00","performer":{"name":"Sample DJ"}}</script>',"html.parser")
+        with patch("scout.external", return_value=doc):
+            row=next(schema_events(dict(homepage="https://example.org/",center=[50,8],channel="1"),TZ,genre))
+            self.assertEqual(row["artists"],["Sample DJ"])

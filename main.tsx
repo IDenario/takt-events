@@ -21,6 +21,8 @@ import districts from "./districts.json";
 import "./style.css";
 type Point = [number, number];
 type Item = {
+  artists?: string[];
+  listen?: Record<string, string>;
   channel?: string;
   source: string;
   center?: Point;
@@ -221,7 +223,7 @@ const normalize = (s: string) =>
     .trim();
 function matches(a: Item, name: string) {
   const needle = normalize(name).replace(/^dj /, "");
-  return [a.ai?.lineup, a.info, a.title].some(
+  return [a.artists?.join(" · "), a.ai?.lineup, a.info, a.title].some(
     (t) => t && normalize(t).includes(needle),
   );
 }
@@ -235,7 +237,7 @@ const portals = [
     "Eventbrite Frankfurt",
     "https://www.eventbrite.de/d/germany--frankfurt-am-main/events/",
   ],
-  ["Tanzhaus West", "https://tanzhaus-west.de/programm/"],
+
   ["Robert Johnson · Offenbach", "https://www.robert-johnson.de/#events"],
   ["Jahrhunderthalle", "https://www.jahrhunderthalle.de/programm"],
   ["Mousonturm", "https://www.mousonturm.de/"],
@@ -321,8 +323,10 @@ function App() {
   function enabled(a: Item) {
     return (
       picked.includes(a.channel!) ||
-      (a.source === "city16601" &&
-        ["konzert", "disco"].includes(a.tags || "") &&
+      ((a.source === "city16601" ||
+        a.source.startsWith("venue") ||
+        a.source.startsWith("site")) &&
+        ["konzert", "disco", "Programm"].includes(a.tags || "") &&
         !picked.includes("-" + a.channel))
     );
   }
@@ -338,7 +342,7 @@ function App() {
     Math.hypot((pos[0] - 50.1167) * 111, (pos[1] - 8.68333) * 70) <=
       +(rad || 25);
   const direct = all.filter((a) =>
-    ["zoom", "batsch", "gibson"].includes(a.source),
+    ["zoom", "batsch", "gibson", "west", "tip"].includes(a.source),
   );
   const clubs = [...new Set(direct.map((a) => a.venue))].sort();
   const items = all.filter(
@@ -395,7 +399,16 @@ function App() {
       (!genre || genre === type(a)) &&
       (!venue || a.venue === venue) &&
       (!price || (a.price != null && a.price <= +price)) &&
-      [a.title, a.venue, a.info, a.tags, type(a), a.address]
+      [
+        a.title,
+        a.artists?.join(" "),
+        a.ai?.description,
+        a.venue,
+        a.info,
+        a.tags,
+        type(a),
+        a.address,
+      ]
         .join(" ")
         .toLowerCase()
         .includes(q.trim().toLowerCase()),
@@ -507,6 +520,25 @@ function App() {
             <>
               {frankfurt && (
                 <>
+                  <h2>Automatische Quellensuche</h2>
+                  <p>
+                    Die KI bewertet Spielstätten aus regionalen Verzeichnissen.
+                    Takt prüft deren Kalender und Webseiten auf Termine. Neue
+                    Treffer landen im regionalen Feed oder unten in der
+                    Quellenauswahl.
+                  </p>
+                  <small>
+                    {
+                      all
+                        .filter(
+                          (a) =>
+                            a.source.startsWith("venue") ||
+                            a.source.startsWith("site"),
+                        )
+                        .filter(near).length
+                    }{" "}
+                    Termine aus automatisch gefundenen Kalendern im Umkreis
+                  </small>
                   <h2>Frankfurt · Direktlinks</h2>
                   <small>
                     Öffnet externe Programme ohne automatischen Import.
@@ -527,8 +559,8 @@ function App() {
                   <h2 className="mt-4">Clubs & Spielstätten</h2>
                   <small>
                     Automatisch aus den Programmen von Batschkapp, ZOOM und
-                    Gibson. Je nach Kalender ist nur ein Teil der Termine
-                    verfügbar.
+                    Gibson sowie Tanzhaus West und Frankfurt-Tipp. Je nach
+                    Kalender ist nur ein Teil der Termine verfügbar.
                   </small>
                   {clubs.map((v) => {
                     const rows = direct.filter((a) => a.venue === v);
@@ -547,7 +579,11 @@ function App() {
                               ? "Batschkapp"
                               : rows[0].source === "zoom"
                                 ? "ZOOM"
-                                : "Gibson"}
+                                : rows[0].source === "west"
+                                  ? "Tanzhaus West"
+                                  : rows[0].source === "tip"
+                                    ? "Frankfurt-Tipp"
+                                    : "Gibson"}
                           </small>
                         </div>
                         <button
@@ -829,7 +865,12 @@ function App() {
                 <h2 className="my-2">{a.title}</h2>
                 {dj && (
                   <p className="mb-2 text-sm">
-                    {[a.ai?.lineup, a.info, a.title].find(
+                    {[
+                      a.artists?.join(" · "),
+                      a.ai?.lineup,
+                      a.info,
+                      a.title,
+                    ].find(
                       (t) =>
                         t &&
                         normalize(t).includes(
@@ -895,11 +936,72 @@ function App() {
               {e.venue} · {e.address}
             </p>
             <p>
-              {money(e)} · {e.tags || type(e)}
+              {money(e)} · {type(e)} {e.ai?.genre ? "(KI)" : ""}
             </p>
-            <p className="muted my-4">{e.info}</p>
-            {e.ai?.lineup && <p>Line-up (KI-Auswahl) · {e.ai.lineup}</p>}
-            {e.ai?.description && <p>KI-Auszug · {e.ai.description}</p>}
+            {e.ai?.description && (
+              <div className="mt-4">
+                <b>Kurzinfo · KI-Auszug</b>
+                <p>{e.ai.description}</p>
+              </div>
+            )}
+            {e.info &&
+              e.info !== e.ai?.lineup &&
+              !e.info.startsWith("Line Up:") && (
+                <p className="muted my-3">{e.info}</p>
+              )}
+            {e.artists?.length || e.ai?.lineup ? (
+              <div className="my-4">
+                <b>Line-up</b>
+                <p>{e.artists?.join(" · ") || e.ai?.lineup}</p>
+              </div>
+            ) : null}
+            {e.listen && Object.keys(e.listen).length > 0 && (
+              <>
+                <b>Direkt hören · Links vom Veranstalter</b>
+                <div className="flex flex-wrap gap-2 my-3">
+                  {Object.entries(e.listen).map(([name, url]) => (
+                    <a
+                      key={name}
+                      href={url}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="btn"
+                    >
+                      {name} ↗
+                    </a>
+                  ))}
+                </div>
+              </>
+            )}
+            <details className="my-4">
+              <summary className="cursor-pointer">
+                Hörproben nach Act oder Titel suchen
+              </summary>
+              <small>
+                Suchergebnisse der Plattformen, keine bestätigten Aufnahmen.
+              </small>
+              {(e.artists?.length ? e.artists : [e.title]).map((act, i) => (
+                <div className="my-2" key={i}>
+                  <b>{act}</b>
+                  <div className="flex gap-3 text-sm flex-wrap">
+                    {Object.entries({
+                      Spotify: "https://open.spotify.com/search/",
+                      SoundCloud: "https://soundcloud.com/search/sounds?q=",
+                      YouTube: "https://www.youtube.com/results?search_query=",
+                    }).map(([name, base]) => (
+                      <a
+                        key={name}
+                        href={base + encodeURIComponent(act)}
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        {name} ↗
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </details>
             <div className="flex flex-wrap gap-2 my-4">
               <a className="btn" href={e.url} target="_blank" rel="noreferrer">
                 Zur Quelle

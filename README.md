@@ -39,3 +39,8 @@ Die Suche verwendet die öffentliche Städteübersicht von [Was geht?](https://w
 
 ## Frankfurt · Programme und Direktlinks
 Batschkapp liefert auch Termine anderer Spielstätten, darunter Nachtleben, das Bett und Festhalle. Gibson liefert zusätzlich Line-ups, sofern veröffentlicht. Die Schalter blenden eine Spielstätte lokal ein oder aus. Für diese Programme wird die Frankfurter Stadtmitte als regionaler Bezug verwendet. Die separaten Direktlinks einschließlich Eventbrite öffnen Fremdseiten und speisen keine Termine ein.
+
+## Automatische Entdeckung und Kuration
+scout.py durchsucht die Spielstättenverzeichnisse von Was geht? für Frankfurt und rotierende weitere Regionen. MiniLM sortiert Kandidaten nach Musikbezug. Pro Region werden zwei bevorzugte und bis zu fünf wechselnde Kalender geprüft, dazu maximal drei verlinkte Websites auf öffentliches Event-JSON-LD. Nur auslesbare Termine mit Datum und Uhrzeit gelangen in den Feed. Neue Programme ergänzen die feste Auswahl einschließlich Frankfurt-Tipp und Tanzhaus West. Die PLZ filtert den vorberechneten Bestand lokal. Keine Live-Google-Suche, kein Eventbrite-Import.
+
+Pro Lauf werden bis zu 24 weitere Veranstaltungsseiten der bisherigen Clubquellen geprüft. KI-Auszüge wählen einen relevanten Satz aus dem vorliegenden Text aus. Künstlerangaben stammen aus dem Programm. Direkte Hörlinks stammen aus verlinkten oder eingebetteten Medien der Veranstalter, separate Suchlinks verwenden Act oder Eventtitel. Keine Audioübernahme. Umfang und Richtigkeit hängen von den Quellen ab.

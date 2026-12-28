@@ -4,7 +4,11 @@ import httpx, numpy as np, onnxruntime as ort, re
 from tokenizers import Tokenizer
 
 
-def enrich(batch):
+from functools import lru_cache
+
+
+@lru_cache(maxsize=1)
+def encoder():
     base = "https://huggingface.co/Xenova/paraphrase-multilingual-MiniLM-L12-v2/resolve/2c4055b12046f11709e9df2c122e59ffbdc2f900/"
 
     def get(name):
@@ -30,6 +34,11 @@ def enrich(batch):
         v = (v * mask[:, :, None]).sum(axis=1)
         return v / np.maximum(np.linalg.norm(v, axis=1, keepdims=True), 1e-8)
 
+    return embed
+
+
+def enrich(batch):
+    embed = encoder()
     channels = [e for e, _ in batch if e.get("channel")]
     if channels:
         target = embed(
@@ -43,8 +52,11 @@ def enrich(batch):
             )
             for event, score in zip(group, ranks):
                 event["ai"] = {"rank": round(float(score), 3)}
-    batch = [pair for pair in batch if not pair[0].get("channel")]
     labels = [
+        "Techno",
+        "House",
+        "Trance",
+        "Drum and Bass",
         "Jazz",
         "Punk",
         "Rock",
@@ -53,36 +65,46 @@ def enrich(batch):
         "Elektronik",
         "Pop",
         "Soul",
-        "Literatur",
-        "Weitere",
+        "Metal",
+        "Reggae",
+        "Klassik",
     ]
     vectors = embed(
-        [x + " Musik Konzert" for x in labels]
-        + [
-            "auftretende Künstler Band Musiker DJ",
-            "Beschreibung der Veranstaltung Programm",
-        ]
+        [x + " Musik Konzert DJ" for x in labels]
+        + ["Stil, Musik, Künstler, Programm und Besonderheiten des Events"]
     )
     for e, raw in batch:
-        parts = [
-            x.strip()
-            for x in re.split(r" · |\*live\*|[;!]", e["info"])
-            if 3 < len(x.strip()) < 120
-            and not re.search(r"€|doors|show|links|tickets|abendkasse", x, re.I)
+        body = raw or e["info"]
+        sentences = [
+            a.strip()
+            for a in re.split(r"(?<=[.!?])\s+|\n", body)
+            if 38 < len(a.strip()) < 220
+            and not re.search(
+                r"tickets?|https|einlass|kasse|cookie|newsletter|haftung|€", a, re.I
+            )
+        ][:6]
+        topic = " ".join([e.get("tags", ""), e["title"], body[:260]])
+        embeddings = embed([topic] + sentences)
+        scores = embeddings @ vectors.T
+        ai = e.setdefault("ai", {})
+        if sentences and body != e["info"]:
+            rank = scores[1:, -1] + embeddings[1:] @ embeddings[0]
+            ai["description"] = sentences[int(rank.argmax())]
+        explicit = [
+            g
+            for g in labels
+            if re.search(r"(?<!\w)" + re.escape(g) + r"(?!\w)", topic, re.I)
         ]
-        scores = (
-            embed([e["tags"] + " " + e["title"] + " " + raw[:220]] + parts) @ vectors.T
-        )
-        ai = {}
-        rank = scores[0, : len(labels)]
-        if (
-            e["genre"] == "Weitere"
-            and rank.max() > 0.48
-            and np.sort(rank)[-2] < rank.max() - 0.05
+        if explicit:
+            ai["genre"] = max(explicit, key=lambda g: scores[0, labels.index(g)])
+        elif (
+            e["genre"] in ("Weitere", "Konzert", "Club", "Party")
+            and max(scores[0, :-1]) > 0.53
+            and np.sort(scores[0, :-1])[-2] < max(scores[0, :-1]) - 0.06
         ):
-            ai["genre"] = labels[int(rank.argmax())]
-        for col, key in [(-2, "lineup"), (-1, "description")]:
-            if parts and scores[1:, col].max() > 0.42:
-                ai[key] = parts[int(scores[1:, col].argmax())]
-        e["ai"] = ai
+            ai["genre"] = labels[int(scores[0, :-1].argmax())]
+        if e.get("artists"):
+            ai["lineup"] = " · ".join(e["artists"])
+        elif e["source"] == "gretchen" and e["info"]:
+            ai["lineup"] = e["info"]
     print("Embedded", len(batch))

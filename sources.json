@@ -1,5 +1,17 @@
 [
   {
+    "kind": "tip",
+    "name": "Frankfurt-Tipp",
+    "url": "https://www.frankfurt-tipp.de/veranstaltungen.html",
+    "address": "Region Frankfurt"
+  },
+  {
+    "kind": "west",
+    "name": "Tanzhaus West",
+    "url": "https://tanzhaus-west.de/programm/",
+    "address": "Gutleutstraße 294, Frankfurt"
+  },
+  {
     "kind": "zoom",
     "name": "ZOOM Frankfurt",
     "url": "https://zoomfrankfurt.com/programm",

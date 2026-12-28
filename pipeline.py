@@ -47,7 +47,7 @@ def parse(src, r):
 
         yield from frankfurt(src, BeautifulSoup(r.text, "html.parser"), TZ, genre, txt)
         return
-    if k == "zoom" or k.startswith("city"):
+    if k.startswith("venue") or k == "zoom" or k.startswith("city"):
         from discovery import parse_calendar
 
         yield from parse_calendar(
@@ -169,7 +169,29 @@ def valid(e):
 
 
 def fetch(s):
-    for i in range(3):
+    if s["kind"] in ("tip", "west") or s.get("homepage"):
+        from scout import extra, schema_events
+
+        out = []
+        for e in (
+            schema_events(s, TZ, genre)
+            if s.get("homepage")
+            else extra(s, TZ, genre, now)
+        ):
+            e.update(
+                source=s["kind"],
+                id=digest(s["kind"] + e.pop("ref")),
+                center=s.get("center", [50.1167, 8.68333]),
+                address=s["address"],
+            )
+            e.setdefault("venue", s["name"])
+            if valid(e):
+                out.append(e)
+        if not out:
+            raise ValueError("Empty feed")
+        return out
+
+    for i in range(1 if s.get("channel") else 3):
         try:
             u = s["url"].format(season=now.year - int(now.month < 7))
             r = httpx.get(
@@ -196,7 +218,7 @@ def fetch(s):
                 raise ValueError("empty source")
             return rows
         except Exception:
-            if i == 2:
+            if i == 2 or s.get("channel"):
                 raise
             time.sleep(2**i)
 
@@ -238,8 +260,13 @@ def run():
             )
         except Exception as ex:
             print("Directory unavailable", ex)
+    from scout import discover, details
+
+    if os.getenv("LOCAL_AI"):
+        sources.extend(list(discover(sources, now)))
+    remaining = 24
     for s in sources:
-        if s["kind"].startswith("city"):
+        if s["kind"].startswith(("city", "venue")):
             time.sleep(0.7)
         try:
             rows = fetch(s)
@@ -250,19 +277,40 @@ def run():
                 prev = data.get(e["id"], {})
                 e["hash"] = finger
                 if prev.get("hash") == finger:
-                    for field in ("ai", "changed"):
+                    for field in ("ai", "changed", "listen", "checked"):
                         if field in prev:
                             e[field] = prev[field]
                 elif prev:
                     e["changed"] = now.isoformat()
-                if e.get("channel") and "ai" not in e:
+                if (
+                    e["source"] in ("batsch", "gibson", "zoom")
+                    and not e.get("checked")
+                    and remaining
+                    and os.getenv("LOCAL_AI")
+                ):
+                    remaining -= 1
+                    try:
+                        description = details(e)
+                        raw = description or raw
+                        e["checked"] = True
+                        e.pop("ai", None)
+                    except Exception as exc:
+                        print("Detail unavailable", str(exc)[:80])
+                if e["source"] == "gibson" and e.get("info"):
+                    e["artists"] = [
+                        v.strip()
+                        for v in re.split(",| · ", e["info"].split(":", 1)[-1])
+                        if v.strip()
+                    ]
+                if e.get("channel") and "ai" not in e and not raw:
                     pending.append((e, ""))
                 elif raw and "ai" not in e:
                     pending.append((e, raw))
                 fresh[e["id"]] = e
         except Exception as ex:
             print("Source unavailable", s["name"], ex)
-            failed.append(s["kind"])
+            if not s.get("channel"):
+                failed.append(s["kind"])
     if not fresh:
         raise RuntimeError("No valid feeds")
     pending.extend(
@@ -274,7 +322,15 @@ def run():
         try:
             from enrich import enrich
 
-            enrich([x for x in pending if x[1]][:80] + [x for x in pending if not x[1]])
+            enrich(
+                sorted(
+                    [x for x in pending if x[1]],
+                    key=lambda x: not (
+                        x[0].get("checked") or x[0]["source"] in ("west", "tip")
+                    ),
+                )[:90]
+                + [x for x in pending if not x[1]]
+            )
         except Exception as ex:
             print("::warning::AI fallback", ex)
     for id, e in data.items():
