@@ -253,7 +253,7 @@ function App() {
     [venue, setVenue] = state(""),
     [price, max] = state(""),
     [rad, radius] = state(place ? localStorage.range || "25" : ""),
-    [pos, loc] = state<Point>(point(place)),
+    [pos, loc] = state<Point | undefined>(point(place)),
     [note, msg] = state(""),
     [id, open] = state(location.hash.slice(1)),
     [light, theme] = state(localStorage.theme === "light"),
