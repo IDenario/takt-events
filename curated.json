@@ -2057,5 +2057,20 @@
   "info": "Cocoon kehrt ins frühere Cocoon-Club-Gebäude zurück; Sven Väth und Friends auf zwei Floors. Das vollständige Line-up ist noch nicht veröffentlicht; direkte Hörlinks fehlen noch.",
   "artists": ["Sven Väth"],
   "listen": {}
+ },
+ {
+  "key": "https://zoomfrankfurt.com/programm/fluid-reinier-zonneveld-2027",
+  "title": "FLUID presents: Reinier Zonneveld LIVE",
+  "venue": "ZOOM Frankfurt",
+  "address": "Carl-Benz-Straße 21, 60386 Frankfurt am Main",
+  "center": [50.1214604, 8.7506186],
+  "start": "2027-04-23T23:00:00+02:00",
+  "url": "https://zoomfrankfurt.com/programm/fluid-reinier-zonneveld-2027",
+  "genre": "Electronic",
+  "info": "Zweite Ausgabe der FLUID-Reihe mit Reinier Zonneveld live. Weitere Acts sind auf der offiziellen Seite nicht genannt.",
+  "artists": ["Reinier Zonneveld"],
+  "listen": {
+   "Reinier Zonneveld": "https://open.spotify.com/artist/21A7bhIL1m6CNZn8y57PIZ"
+  }
  }
 ]
