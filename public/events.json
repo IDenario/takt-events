@@ -32,6 +32,30 @@
    "category": "EDM"
   },
   {
+   "title": "HEAT NEW YEARS EVE 2026",
+   "venue": "Adam Riese",
+   "address": "Mainzer Landstraße 229, 60327 Frankfurt am Main",
+   "start": "2026-12-31T21:00:00+01:00",
+   "url": "https://watxheat069.ticket.io/VTgpx7bU/?lang=de",
+   "genre": "Electronic",
+   "center": [
+    50.1056,
+    8.6506
+   ],
+   "id": "vedade33d1dcf84ba",
+   "source": "GPT",
+   "exception": true,
+   "ticket": "https://watxheat069.ticket.io/VTgpx7bU/?lang=de",
+   "artists": [],
+   "listen": {},
+   "info": "HEAT-Silvesternacht; laut offizieller Ticketseite sind nur noch begrenzte Tickets verfügbar.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": 45,
+   "category": "Electronic"
+  },
+  {
    "title": "WE ARE ONE x MTW – NYE",
    "venue": "MTW",
    "address": "Nordring 131, 63067 Offenbach am Main",
@@ -704,17 +728,33 @@
    "exception": false,
    "ticket": null,
    "artists": [
-    "Anxhela"
+    "Anxhela",
+    "DeGuzman",
+    "Kacy",
+    "Niikita",
+    "Sodabass",
+    "Tanja Miju",
+    "Belgii",
+    "Charnaux",
+    "Josh Yob.",
+    "Nina:W",
+    "Paranormila",
+    "Juneberry",
+    "Trendy Andy",
+    "DJ Clumsy",
+    "Kass",
+    "Eddytude"
    ],
    "listen": {
-    "Anxhela": "https://www.youtube.com/watch?v=a4wFFpIs4zY"
+    "Anxhela": "https://www.youtube.com/watch?v=a4wFFpIs4zY",
+    "Tanja Miju": "https://soundcloud.com/tanjamiju"
    },
-   "info": "Mit Anxhela, DeGuzman, Kacy und weiteren Acts.",
+   "info": "Vollständiges Line-up laut offizieller Tanzhaus-Seite: Anxhela, DeGuzman, Kacy, Niikita, Sodabass, Tanja Miju, Belgii, Charnaux, Josh Yob., Nina:W, Paranormila, Juneberry b2b Trendy Andy, DJ Clumsy b2b Kass und Eddytude. Für einzelne Acts fehlen noch belastbare direkte Hörlinks.",
    "tags": "",
    "dateOnly": false,
    "cancelled": false,
    "price": null,
-   "changed": "2026-12-29T13:07:52.440847+01:00",
+   "changed": "2026-12-29T18:12:08.604748+01:00",
    "category": "Electronic"
   },
   {
@@ -1212,6 +1252,57 @@
    "category": "Electronic"
   },
   {
+   "title": "Heat x Vendex",
+   "venue": "Adam Riese",
+   "address": "Mainzer Landstraße 229, 60326 Frankfurt am Main",
+   "start": "2027-01-30T23:00:00+01:00",
+   "url": "https://ra.co/events/2523885",
+   "genre": "Electronic",
+   "center": [
+    50.1056,
+    8.6506
+   ],
+   "id": "v6bfab4b9f4a129bb",
+   "source": "GPT",
+   "exception": true,
+   "ticket": "https://ra.co/events/2523885",
+   "artists": [
+    "Vendex",
+    "Sonderlin"
+   ],
+   "listen": {},
+   "info": "",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
+  },
+  {
+   "title": "CIRCLE",
+   "venue": "TOKONOMA",
+   "address": "Gutleutstraße 320, 60327 Frankfurt am Main",
+   "start": "2027-01-30T23:59:00+01:00",
+   "url": "https://xceed.me/frankfurt/event/circle-46/255886",
+   "genre": "Electronic",
+   "center": [
+    50.0977,
+    8.6471
+   ],
+   "id": "v2c3b34ce94c3f938",
+   "source": "GPT",
+   "exception": true,
+   "ticket": "https://xceed.me/frankfurt/event/circle-46/255886",
+   "artists": [],
+   "listen": {},
+   "info": "",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
+  },
+  {
    "title": "EXTATICA - EXCESS EMPIRE",
    "venue": "GOTEC",
    "address": "Gablonzer Straße 11, 76185 Karlsruhe",
@@ -1385,6 +1476,30 @@
    "category": "Metal"
   },
   {
+   "title": "Tanz in Frankfurt",
+   "venue": "TOKONOMA",
+   "address": "Gutleutstraße 320, 60327 Frankfurt am Main",
+   "start": "2027-02-12T23:00:00+01:00",
+   "url": "https://xceed.me/en/frankfurt/event/tanz-in-frankfurt-6/255889",
+   "genre": "Electronic",
+   "center": [
+    50.0977,
+    8.6471
+   ],
+   "id": "vb48215769b2a77b8",
+   "source": "GPT",
+   "exception": true,
+   "ticket": "https://xceed.me/en/frankfurt/event/tanz-in-frankfurt-6/255889",
+   "artists": [],
+   "listen": {},
+   "info": "",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
+  },
+  {
    "title": "Electric Friday / Gabbs / Priku / SAFA",
    "venue": "Robert Johnson",
    "address": "Nordring 131, 63067 Offenbach am Main",
@@ -1501,6 +1616,46 @@
    "category": "Electronic"
   },
   {
+   "title": "AOS x TOKONOMA / Egyptian Lover / Rene Wise / DJ Fuckoff / DJ MELL G & more",
+   "venue": "TOKONOMA",
+   "address": "Gutleutstraße 320, 60327 Frankfurt am Main",
+   "start": "2027-02-19T23:00:00+01:00",
+   "url": "https://xceed.me/en/frankfurt/event/tokonoma-x-aos-w-egyptian-lover-rene-wise-dj-fuckoff-dj-mell-g-more/250213",
+   "genre": "Electronic",
+   "center": [
+    50.0977,
+    8.6471
+   ],
+   "id": "vd5cdf8f16db118e4",
+   "source": "GPT",
+   "exception": true,
+   "ticket": "https://xceed.me/en/frankfurt/event/tokonoma-x-aos-w-egyptian-lover-rene-wise-dj-fuckoff-dj-mell-g-more/250213",
+   "artists": [
+    "Egyptian Lover",
+    "Rene Wise",
+    "DJ Fuckoff",
+    "DJ MELL G",
+    "JSPRV35",
+    "LOVEFOXY",
+    "Inox Traxx",
+    "Maruwa",
+    "Bliss Inc.",
+    "Perra Inmunda"
+   ],
+   "listen": {
+    "Egyptian Lover": "https://open.spotify.com/artist/0YZ91foX4D8LdqaWecWXux",
+    "Rene Wise": "https://open.spotify.com/artist/2KJa509WSY45vlGHjLL3Q9",
+    "DJ MELL G": "https://open.spotify.com/artist/2b7aFZjD6tpoR3fSDB9AoX",
+    "DJ Fuckoff": "https://soundcloud.com/djfuckoff"
+   },
+   "info": "AOS und Tokonoma veranstalten eine Nacht auf drei Floors; laut offizieller Ticketseite läuft sie bis 10:00 Uhr.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
+  },
+  {
    "title": "sunday service.: Kuyateh / Olga Korol / Prâslea",
    "venue": "Robert Johnson",
    "address": "Nordring 131, 63067 Offenbach am Main",
@@ -1579,6 +1734,30 @@
     "Patrik Berg": "https://open.spotify.com/artist/13SB6LyYpsdN2QPEqpYS9l"
    },
    "info": "Audiovisuelle Live-Show von Patrik Berg.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
+  },
+  {
+   "title": "Club Bizarre",
+   "venue": "TOKONOMA",
+   "address": "Gutleutstraße 320, 60327 Frankfurt am Main",
+   "start": "2027-02-20T22:00:00+01:00",
+   "url": "https://xceed.me/de/frankfurt/event/club-bizarre-5/255478",
+   "genre": "Electronic",
+   "center": [
+    50.0977,
+    8.6471
+   ],
+   "id": "v4cea129758224460",
+   "source": "GPT",
+   "exception": true,
+   "ticket": "https://xceed.me/de/frankfurt/event/club-bizarre-5/255478",
+   "artists": [],
+   "listen": {},
+   "info": "Queere Clubnacht bei Tokonoma; die offizielle Ticketseite beschreibt drei Räume und ein noch nicht veröffentlichtes Line-up.",
    "tags": "",
    "dateOnly": false,
    "cancelled": false,
@@ -1695,6 +1874,30 @@
     "MEDUZA": "https://www.youtube.com/watch?v=en8wxIcAJDc"
    },
    "info": "Melodic House auf dem Mainfloor bis 06 Uhr.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
+  },
+  {
+   "title": "CIRCLE x NOT FROM THIS EARTH",
+   "venue": "TOKONOMA",
+   "address": "Gutleutstraße 320, 60327 Frankfurt am Main",
+   "start": "2027-02-26T23:59:00+01:00",
+   "url": "https://xceed.me/en/frankfurt/event/circle-x-not-from-this-earth/258235",
+   "genre": "Electronic",
+   "center": [
+    50.0977,
+    8.6471
+   ],
+   "id": "vd9b65d141cb01493",
+   "source": "GPT",
+   "exception": true,
+   "ticket": "https://xceed.me/en/frankfurt/event/circle-x-not-from-this-earth/258235",
+   "artists": [],
+   "listen": {},
+   "info": "Tokonoma-Circle-Edition mit Not From This Earth; die offizielle Seite beschreibt treibenden House-Sound und druckvollen Low-End-Fokus.",
    "tags": "",
    "dateOnly": false,
    "cancelled": false,
@@ -1838,6 +2041,35 @@
    "category": "Electronic"
   },
   {
+   "title": "Heat Schranz Sesh with Nachtigaller, RYX & Vlace",
+   "venue": "Adam Riese",
+   "address": "Mainzer Landstraße 229, 60326 Frankfurt am Main",
+   "start": "2027-03-06T23:00:00+01:00",
+   "url": "https://ra.co/events/2580272",
+   "genre": "Electronic",
+   "center": [
+    50.1056,
+    8.6506
+   ],
+   "id": "v5a159d6ccf041a1f",
+   "source": "GPT",
+   "exception": true,
+   "ticket": "https://ra.co/events/2580272",
+   "artists": [
+    "Nachtigaller",
+    "RYX",
+    "VLACE",
+    "MISHA"
+   ],
+   "listen": {},
+   "info": "",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": 25,
+   "category": "Electronic"
+  },
+  {
    "title": "PA Sports",
    "venue": "Batschkapp",
    "address": "Gwinnerstrasse 5 60388 Frankfurt",
@@ -1938,6 +2170,35 @@
    "dateOnly": false,
    "cancelled": false,
    "price": 19,
+   "category": "Electronic"
+  },
+  {
+   "title": "Faster x Hitmilow im Adam Riese",
+   "venue": "Adam Riese",
+   "address": "Mainzer Landstraße 229, 60326 Frankfurt am Main",
+   "start": "2027-03-13T23:00:00+01:00",
+   "url": "https://ra.co/events/2605905",
+   "genre": "Electronic",
+   "center": [
+    50.1056,
+    8.6506
+   ],
+   "id": "vd0e9ee8e0ba5e0ea",
+   "source": "GPT",
+   "exception": true,
+   "ticket": "https://ra.co/events/2605905",
+   "artists": [
+    "Hitmilow",
+    "Jozh",
+    "Pau",
+    "Ciz"
+   ],
+   "listen": {},
+   "info": "",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": 21,
    "category": "Electronic"
   },
   {
@@ -2342,5 +2603,5 @@
   }
  ],
  "failed": [],
- "updated": "2026-12-29T13:07:52.440847+01:00"
+ "updated": "2026-12-29T18:12:08.604748+01:00"
 }
