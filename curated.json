@@ -1825,5 +1825,94 @@
   "exception": true,
   "info": "Queere Clubnacht bei Tokonoma; die offizielle Ticketseite beschreibt drei Räume und ein noch nicht veröffentlichtes Line-up.",
   "ticket": "https://xceed.me/de/frankfurt/event/club-bizarre-5/255478"
+ },
+ {
+  "key": "https://tanzhaus-west.de/veranstaltungen/forward-8/",
+  "title": "FORWARD",
+  "venue": "Tanzhaus West",
+  "address": "Gutleutstraße 294, 60327 Frankfurt am Main",
+  "center": [50.0977, 8.6471],
+  "start": "2027-01-08T23:00:00+01:00",
+  "url": "https://tanzhaus-west.de/veranstaltungen/forward-8/",
+  "genre": "Electronic",
+  "info": "Techno-Event mit BRUCHRILLE, JD DEEW, HÜBNOTICA, ARIX, F.A.B.I(RNO), HELSKI und DER TONTECHNIKER. Für einzelne Acts fehlen noch belastbare direkte Hörlinks.",
+  "artists": ["BRUCHRILLE", "JD DEEW", "HÜBNOTICA", "ARIX", "F.A.B.I(RNO)", "HELSKI", "DER TONTECHNIKER"],
+  "listen": {
+   "BRUCHRILLE": "https://soundcloud.com/bruchrille/krawallzonernodejavu",
+   "HÜBNOTICA": "https://soundcloud.com/sandra-wallace-11"
+  }
+ },
+ {
+  "key": "https://tanzhaus-west.de/veranstaltungen/apex-23/",
+  "title": "RAWK",
+  "venue": "Tanzhaus West",
+  "address": "Gutleutstraße 294, 60327 Frankfurt am Main",
+  "center": [50.0977, 8.6471],
+  "start": "2027-01-09T23:00:00+01:00",
+  "url": "https://tanzhaus-west.de/veranstaltungen/apex-23/",
+  "genre": "Electronic",
+  "info": "Line-up noch nicht vollständig veröffentlicht; die offizielle Tanzhaus-Seite führt das Line-up derzeit als tba.",
+  "artists": []
+ },
+ {
+  "key": "https://tanzhaus-west.de/veranstaltungen/colours-40/",
+  "title": "COLOURS – 14 Jahre COLOURS",
+  "venue": "Tanzhaus West",
+  "address": "Gutleutstraße 294, 60327 Frankfurt am Main",
+  "center": [50.0977, 8.6471],
+  "start": "2027-01-16T23:00:00+01:00",
+  "url": "https://tanzhaus-west.de/veranstaltungen/colours-40/",
+  "genre": "Electronic",
+  "info": "14-jähriges COLOURS-Jubiläum mit Klanglos, OLEA, Alex D-Part, Animée, CALITA, Flo Circus, Franksen, LWYR, Mano Lorenzo, Monsieur Vide, Paul Brtschitsch, Randandi, Tom Schön und Yannick Möbius. Für einzelne Acts fehlen noch belastbare direkte Hörlinks.",
+  "artists": ["Klanglos", "OLEA", "Alex D-Part", "Animée", "CALITA", "Flo Circus", "Franksen", "LWYR", "Mano Lorenzo", "Monsieur Vide", "Paul Brtschitsch", "Randandi", "Tom Schön", "Yannick Möbius"],
+  "listen": {}
+ },
+ {
+  "key": "https://tanzhaus-west.de/veranstaltungen/move-54/",
+  "title": "MOVE PT.1",
+  "venue": "Tanzhaus West",
+  "address": "Gutleutstraße 294, 60327 Frankfurt am Main",
+  "center": [50.0977, 8.6471],
+  "start": "2027-01-22T23:00:00+01:00",
+  "url": "https://tanzhaus-west.de/veranstaltungen/move-54/",
+  "genre": "Electronic",
+  "info": "Line-up noch nicht vollständig veröffentlicht; die offizielle Tanzhaus-Seite führt das Line-up derzeit als tba.",
+  "artists": []
+ },
+ {
+  "key": "https://tanzhaus-west.de/veranstaltungen/move-53/",
+  "title": "MOVE PT.2",
+  "venue": "Tanzhaus West",
+  "address": "Gutleutstraße 294, 60327 Frankfurt am Main",
+  "center": [50.0977, 8.6471],
+  "start": "2027-01-23T23:00:00+01:00",
+  "url": "https://tanzhaus-west.de/veranstaltungen/move-53/",
+  "genre": "Electronic",
+  "info": "Line-up noch nicht vollständig veröffentlicht; die offizielle Tanzhaus-Seite führt das Line-up derzeit als tba.",
+  "artists": []
+ },
+ {
+  "key": "https://tanzhaus-west.de/veranstaltungen/rawk-50/",
+  "title": "APEX",
+  "venue": "Tanzhaus West",
+  "address": "Gutleutstraße 294, 60327 Frankfurt am Main",
+  "center": [50.0977, 8.6471],
+  "start": "2027-01-29T23:00:00+01:00",
+  "url": "https://tanzhaus-west.de/veranstaltungen/rawk-50/",
+  "genre": "Electronic",
+  "info": "Line-up noch nicht vollständig veröffentlicht; die offizielle Tanzhaus-Seite führt das Line-up derzeit als tba.",
+  "artists": []
+ },
+ {
+  "key": "https://tanzhaus-west.de/veranstaltungen/kuddelmuddel-9/",
+  "title": "KUDDELMUDDEL",
+  "venue": "Tanzhaus West",
+  "address": "Gutleutstraße 294, 60327 Frankfurt am Main",
+  "center": [50.0977, 8.6471],
+  "start": "2027-02-05T23:00:00+01:00",
+  "url": "https://tanzhaus-west.de/veranstaltungen/kuddelmuddel-9/",
+  "genre": "Electronic",
+  "info": "Line-up noch nicht vollständig veröffentlicht; die offizielle Tanzhaus-Seite führt das Line-up derzeit als tba.",
+  "artists": []
  }
 ]
