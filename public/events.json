@@ -942,6 +942,30 @@
    "category": "Electronic"
   },
   {
+   "title": "POLYMANIE - TEKK",
+   "venue": "MTW",
+   "address": "Nordring 131, 63067 Offenbach am Main",
+   "start": "2027-01-16T23:00:00+01:00",
+   "url": "https://xceed.me/de/frankfurt/event/polymanie-tekk/256211",
+   "genre": "Electronic",
+   "center": [
+    50.116,
+    8.74
+   ],
+   "id": "v73a37dad2ddbbe50",
+   "source": "GPT",
+   "exception": false,
+   "ticket": "https://xceed.me/de/frankfurt/event/polymanie-tekk/256211",
+   "artists": [],
+   "listen": {},
+   "info": "Techno-/Rave-Event von Brave Events. Line-up noch nicht vollständig veröffentlicht; Tickets werden bereits verkauft.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
+  },
+  {
    "title": "ICY",
    "venue": "Gibson",
    "address": "Frankfurt am Main",
@@ -1694,6 +1718,30 @@
    "category": "Electronic"
   },
   {
+   "title": "raum2000",
+   "venue": "Tanzhaus West",
+   "address": "Gutleutstraße 294, 60327 Frankfurt am Main",
+   "start": "2027-02-12T23:00:00+01:00",
+   "url": "https://xceed.me/de/frankfurt/event/raum2000-1/257846",
+   "genre": "Electronic",
+   "center": [
+    50.0977,
+    8.6471
+   ],
+   "id": "vd3d403d76f1727e6",
+   "source": "GPT",
+   "exception": false,
+   "ticket": "https://xceed.me/de/frankfurt/event/raum2000-1/257846",
+   "artists": [],
+   "listen": {},
+   "info": "Neue Eventreihe des früheren HYPERTRANCE-Konzepts mit Trance, Hardgroove, Speedhouse und Hard House. Line-up noch nicht vollständig veröffentlicht; der Vorverkauf läuft vor der Line-up-Ankündigung.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
+  },
+  {
    "title": "Electric Friday / Gabbs / Priku / SAFA",
    "venue": "Robert Johnson",
    "address": "Nordring 131, 63067 Offenbach am Main",
@@ -2075,6 +2123,30 @@
    "category": "Electronic"
   },
   {
+   "title": "Synthlab: ETHER V6",
+   "venue": "Tanzhaus West",
+   "address": "Gutleutstraße 294, 60327 Frankfurt am Main",
+   "start": "2027-02-26T23:00:00+01:00",
+   "url": "https://xceed.me/en/frankfurt/event/synthlab-ether-v6/257599",
+   "genre": "Electronic",
+   "center": [
+    50.0977,
+    8.6471
+   ],
+   "id": "vc1724b4eb67f59a8",
+   "source": "GPT",
+   "exception": false,
+   "ticket": "https://xceed.me/en/frankfurt/event/synthlab-ether-v6/257599",
+   "artists": [],
+   "listen": {},
+   "info": "Techno-, Melodic-House-&-Techno- und Hardgroove-Event. Line-up noch nicht vollständig veröffentlicht; es werden Blind Tickets angeboten.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
+  },
+  {
    "title": "CIRCLE x NOT FROM THIS EARTH",
    "venue": "TOKONOMA",
    "address": "Gutleutstraße 320, 60327 Frankfurt am Main",
@@ -2172,6 +2244,30 @@
     "Nicolas Julian": "https://www.youtube.com/watch?v=MMRqny8MwSc"
    },
    "info": "Nicolas Julian spielt von 23 bis 06 Uhr auf dem Mainfloor.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
+  },
+  {
+   "title": "BRAVE x MTW - 2027 OPENING",
+   "venue": "MTW",
+   "address": "Nordring 131, 63067 Offenbach am Main",
+   "start": "2027-02-27T23:00:00+01:00",
+   "url": "https://xceed.me/de/frankfurt/event/brave-x-mtw-2027-opening/254410",
+   "genre": "Electronic",
+   "center": [
+    50.116,
+    8.74
+   ],
+   "id": "v8b233916374e416d",
+   "source": "GPT",
+   "exception": false,
+   "ticket": "https://xceed.me/de/frankfurt/event/brave-x-mtw-2027-opening/254410",
+   "artists": [],
+   "listen": {},
+   "info": "Hard-Techno-, Techno- und Trance-Event. Line-up noch nicht vollständig veröffentlicht; Tickets werden bereits verkauft.",
    "tags": "",
    "dateOnly": false,
    "cancelled": false,
@@ -2797,5 +2893,5 @@
   }
  ],
  "failed": [],
- "updated": "2026-12-29T18:18:41.074821+01:00"
+ "updated": "2026-12-29T18:37:15.738180+01:00"
 }
