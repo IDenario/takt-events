@@ -2072,5 +2072,83 @@
   "listen": {
    "Reinier Zonneveld": "https://open.spotify.com/artist/21A7bhIL1m6CNZn8y57PIZ"
   }
+ },
+ {
+  "key": "https://www.weareonekollektiv.de/events/2027/titan/",
+  "title": "WE ARE ONE x MTW - TITAN",
+  "venue": "MTW",
+  "address": "Nordring 131, 63067 Offenbach am Main",
+  "center": [50.1167, 8.74],
+  "start": "2027-02-06T23:00:00+01:00",
+  "url": "https://www.weareonekollektiv.de/events/2027/titan/",
+  "genre": "Electronic",
+  "info": "Techno-Event von WE ARE ONE, 23:00–08:00 Uhr. AVE wird in der offiziellen Veranstaltungsübersicht genannt; die Detailseite führt das übrige Line-up noch als ausstehend.",
+  "artists": ["AVE"],
+  "listen": {}
+ },
+ {
+  "key": "https://www.weareonekollektiv.de/events/2027/069-tanzhaus-02-19/",
+  "title": "069 ZERO SIX NINE",
+  "venue": "Tanzhaus West",
+  "address": "Gutleutstraße 294, 60327 Frankfurt am Main",
+  "center": [50.0977, 8.6471],
+  "start": "2027-02-19T23:00:00+01:00",
+  "url": "https://www.weareonekollektiv.de/events/2027/069-tanzhaus-02-19/",
+  "genre": "Electronic",
+  "info": "Techno-Event von WE ARE ONE. Line-up und Tickets werden laut offizieller Detailseite noch angekündigt.",
+  "artists": [],
+  "listen": {}
+ },
+ {
+  "key": "https://www.weareonekollektiv.de/events/2027/signal/",
+  "title": "WE ARE ONE x K39 - SIGNAL",
+  "venue": "K39",
+  "address": "Kaiserstraße 39, 60329 Frankfurt am Main",
+  "center": [50.108758, 8.67066],
+  "start": "2027-03-06T23:00:00+01:00",
+  "url": "https://www.weareonekollektiv.de/events/2027/signal/",
+  "genre": "Electronic",
+  "info": "Techno-Event von WE ARE ONE, 23:00–06:00 Uhr. AMBAM wird in der offiziellen Veranstaltungsübersicht genannt; die Detailseite führt das weitere Line-up noch als ausstehend.",
+  "artists": ["AMBAM"],
+  "listen": {}
+ },
+ {
+  "key": "https://www.weareonekollektiv.de/events/2027/chrom/",
+  "title": "WE ARE ONE x MTW - CHROM",
+  "venue": "MTW",
+  "address": "Nordring 131, 63067 Offenbach am Main",
+  "center": [50.1167, 8.74],
+  "start": "2027-03-20T23:00:00+01:00",
+  "url": "https://www.weareonekollektiv.de/events/2027/chrom/",
+  "genre": "Electronic",
+  "info": "Techno-Event von WE ARE ONE, 23:00–08:00 Uhr, mit OSTEKKE. Weitere Acts sind noch nicht veröffentlicht; direkte Hörlinks fehlen noch.",
+  "artists": ["OSTEKKE"],
+  "listen": {}
+ },
+ {
+  "key": "https://www.weareonekollektiv.de/events/2027/gain/",
+  "title": "WE ARE ONE x K39 - GAIN",
+  "venue": "K39",
+  "address": "Kaiserstraße 39, 60329 Frankfurt am Main",
+  "center": [50.108758, 8.67066],
+  "start": "2027-03-28T23:00:00+01:00",
+  "url": "https://www.weareonekollektiv.de/events/2027/gain/",
+  "genre": "Electronic",
+  "info": "Easter-Techno-Event von WE ARE ONE, 23:00–06:00 Uhr. Line-up wird noch angekündigt.",
+  "artists": [],
+  "listen": {}
+ },
+ {
+  "key": "https://www.weareonekollektiv.de/events/2027/drive/",
+  "title": "WE ARE ONE x K39 - DRIVE",
+  "venue": "K39",
+  "address": "Kaiserstraße 39, 60329 Frankfurt am Main",
+  "center": [50.108758, 8.67066],
+  "start": "2027-05-05T23:00:00+02:00",
+  "url": "https://www.weareonekollektiv.de/events/2027/drive/",
+  "genre": "Electronic",
+  "info": "Techno-Event von WE ARE ONE, 23:00–06:00 Uhr. Line-up wird noch angekündigt.",
+  "artists": [],
+  "listen": {}
  }
 ]
