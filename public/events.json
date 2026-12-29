@@ -574,6 +574,41 @@
    "category": "Electronic"
   },
   {
+   "title": "FORWARD",
+   "venue": "Tanzhaus West",
+   "address": "Gutleutstraße 294, 60327 Frankfurt am Main",
+   "start": "2027-01-08T23:00:00+01:00",
+   "url": "https://tanzhaus-west.de/veranstaltungen/forward-8/",
+   "genre": "Electronic",
+   "center": [
+    50.0977,
+    8.6471
+   ],
+   "id": "v2396da4bdcf079a9",
+   "source": "GPT",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "BRUCHRILLE",
+    "JD DEEW",
+    "HÜBNOTICA",
+    "ARIX",
+    "F.A.B.I(RNO)",
+    "HELSKI",
+    "DER TONTECHNIKER"
+   ],
+   "listen": {
+    "BRUCHRILLE": "https://soundcloud.com/bruchrille/krawallzonernodejavu",
+    "HÜBNOTICA": "https://soundcloud.com/sandra-wallace-11"
+   },
+   "info": "Techno-Event mit BRUCHRILLE, JD DEEW, HÜBNOTICA, ARIX, F.A.B.I(RNO), HELSKI und DER TONTECHNIKER. Für einzelne Acts fehlen noch belastbare direkte Hörlinks.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
+  },
+  {
    "title": "DJ DAG",
    "venue": "Nachtleben",
    "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
@@ -627,6 +662,30 @@
    "cancelled": false,
    "price": null,
    "changed": "2026-12-29T13:07:52.440847+01:00",
+   "category": "Electronic"
+  },
+  {
+   "title": "RAWK",
+   "venue": "Tanzhaus West",
+   "address": "Gutleutstraße 294, 60327 Frankfurt am Main",
+   "start": "2027-01-09T23:00:00+01:00",
+   "url": "https://tanzhaus-west.de/veranstaltungen/apex-23/",
+   "genre": "Electronic",
+   "center": [
+    50.0977,
+    8.6471
+   ],
+   "id": "vfa03a6e8d5636884",
+   "source": "GPT",
+   "exception": false,
+   "ticket": null,
+   "artists": [],
+   "listen": {},
+   "info": "Line-up noch nicht vollständig veröffentlicht; die offizielle Tanzhaus-Seite führt das Line-up derzeit als tba.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
    "category": "Electronic"
   },
   {
@@ -844,6 +903,45 @@
    "category": "Electronic"
   },
   {
+   "title": "COLOURS – 14 Jahre COLOURS",
+   "venue": "Tanzhaus West",
+   "address": "Gutleutstraße 294, 60327 Frankfurt am Main",
+   "start": "2027-01-16T23:00:00+01:00",
+   "url": "https://tanzhaus-west.de/veranstaltungen/colours-40/",
+   "genre": "Electronic",
+   "center": [
+    50.0977,
+    8.6471
+   ],
+   "id": "va43bd7c034d1e7c0",
+   "source": "GPT",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "Klanglos",
+    "OLEA",
+    "Alex D-Part",
+    "Animée",
+    "CALITA",
+    "Flo Circus",
+    "Franksen",
+    "LWYR",
+    "Mano Lorenzo",
+    "Monsieur Vide",
+    "Paul Brtschitsch",
+    "Randandi",
+    "Tom Schön",
+    "Yannick Möbius"
+   ],
+   "listen": {},
+   "info": "14-jähriges COLOURS-Jubiläum mit Klanglos, OLEA, Alex D-Part, Animée, CALITA, Flo Circus, Franksen, LWYR, Mano Lorenzo, Monsieur Vide, Paul Brtschitsch, Randandi, Tom Schön und Yannick Möbius. Für einzelne Acts fehlen noch belastbare direkte Hörlinks.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
+  },
+  {
    "title": "ICY",
    "venue": "Gibson",
    "address": "Frankfurt am Main",
@@ -898,6 +996,30 @@
    "dateOnly": false,
    "cancelled": false,
    "price": 15,
+   "category": "Electronic"
+  },
+  {
+   "title": "MOVE PT.1",
+   "venue": "Tanzhaus West",
+   "address": "Gutleutstraße 294, 60327 Frankfurt am Main",
+   "start": "2027-01-22T23:00:00+01:00",
+   "url": "https://tanzhaus-west.de/veranstaltungen/move-54/",
+   "genre": "Electronic",
+   "center": [
+    50.0977,
+    8.6471
+   ],
+   "id": "v4efdec3afbf133aa",
+   "source": "GPT",
+   "exception": false,
+   "ticket": null,
+   "artists": [],
+   "listen": {},
+   "info": "Line-up noch nicht vollständig veröffentlicht; die offizielle Tanzhaus-Seite führt das Line-up derzeit als tba.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
    "category": "Electronic"
   },
   {
@@ -991,6 +1113,30 @@
    "dateOnly": false,
    "cancelled": false,
    "price": 15,
+   "category": "Electronic"
+  },
+  {
+   "title": "MOVE PT.2",
+   "venue": "Tanzhaus West",
+   "address": "Gutleutstraße 294, 60327 Frankfurt am Main",
+   "start": "2027-01-23T23:00:00+01:00",
+   "url": "https://tanzhaus-west.de/veranstaltungen/move-53/",
+   "genre": "Electronic",
+   "center": [
+    50.0977,
+    8.6471
+   ],
+   "id": "vfad3b637405f929a",
+   "source": "GPT",
+   "exception": false,
+   "ticket": null,
+   "artists": [],
+   "listen": {},
+   "info": "Line-up noch nicht vollständig veröffentlicht; die offizielle Tanzhaus-Seite führt das Line-up derzeit als tba.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
    "category": "Electronic"
   },
   {
@@ -1106,6 +1252,30 @@
    "cancelled": false,
    "price": null,
    "changed": "2026-12-29T13:07:52.440847+01:00",
+   "category": "Electronic"
+  },
+  {
+   "title": "APEX",
+   "venue": "Tanzhaus West",
+   "address": "Gutleutstraße 294, 60327 Frankfurt am Main",
+   "start": "2027-01-29T23:00:00+01:00",
+   "url": "https://tanzhaus-west.de/veranstaltungen/rawk-50/",
+   "genre": "Electronic",
+   "center": [
+    50.0977,
+    8.6471
+   ],
+   "id": "v774bd1a90e325abd",
+   "source": "GPT",
+   "exception": false,
+   "ticket": null,
+   "artists": [],
+   "listen": {},
+   "info": "Line-up noch nicht vollständig veröffentlicht; die offizielle Tanzhaus-Seite führt das Line-up derzeit als tba.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
    "category": "Electronic"
   },
   {
@@ -1352,6 +1522,30 @@
    "dateOnly": false,
    "cancelled": false,
    "price": 15,
+   "category": "Electronic"
+  },
+  {
+   "title": "KUDDELMUDDEL",
+   "venue": "Tanzhaus West",
+   "address": "Gutleutstraße 294, 60327 Frankfurt am Main",
+   "start": "2027-02-05T23:00:00+01:00",
+   "url": "https://tanzhaus-west.de/veranstaltungen/kuddelmuddel-9/",
+   "genre": "Electronic",
+   "center": [
+    50.0977,
+    8.6471
+   ],
+   "id": "vc55f57c2471e9b4d",
+   "source": "GPT",
+   "exception": false,
+   "ticket": null,
+   "artists": [],
+   "listen": {},
+   "info": "Line-up noch nicht vollständig veröffentlicht; die offizielle Tanzhaus-Seite führt das Line-up derzeit als tba.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
    "category": "Electronic"
   },
   {
@@ -2603,5 +2797,5 @@
   }
  ],
  "failed": [],
- "updated": "2026-12-29T18:12:08.604748+01:00"
+ "updated": "2026-12-29T18:18:41.074821+01:00"
 }
