@@ -1166,13 +1166,13 @@
   {
    "title": "Heat Harder Night with Klofama & Nachtigaller",
    "venue": "ZOOM Frankfurt",
-   "address": "Brönnerstraße 5-9, 60313 Frankfurt am Main",
+   "address": "Carl-Benz-Straße 21, 60386 Frankfurt am Main",
    "start": "2027-01-23T23:00:00+01:00",
    "url": "https://ra.co/events/2588028",
    "genre": "Electronic",
    "center": [
-    50.1167,
-    8.68333
+    50.1214604,
+    8.7506186
    ],
    "id": "vb2e41c44b5861ecc",
    "source": "GPT",
@@ -1192,6 +1192,7 @@
    "dateOnly": false,
    "cancelled": false,
    "price": null,
+   "changed": "2026-12-29T20:43:10.833849+01:00",
    "category": "Electronic"
   },
   {
@@ -1506,13 +1507,13 @@
   {
    "title": "Heat with DJ Törke, Lokimitdermaske, Hardwick",
    "venue": "ZOOM Frankfurt",
-   "address": "Brönnerstraße 5-9, 60313 Frankfurt am Main",
+   "address": "Carl-Benz-Straße 21, 60386 Frankfurt am Main",
    "start": "2027-01-30T23:00:00+01:00",
    "url": "https://ra.co/events/2583162",
    "genre": "Electronic",
    "center": [
-    50.1167,
-    8.68333
+    50.1214604,
+    8.7506186
    ],
    "id": "v7e3066d0af885592",
    "source": "GPT",
@@ -1521,14 +1522,18 @@
    "artists": [
     "DJ Törke",
     "Lokimitdermaske",
-    "Hardwick"
+    "Hardwick",
+    "Kotorri",
+    "Luke Madness",
+    "Jozh"
    ],
    "listen": {},
-   "info": "Techno-Nacht von We Are Together mit DJ Törke, Lokimitdermaske und Hardwick. Für die Acts fehlen noch belastbare direkte Hörlinks.",
+   "info": "Techno-Nacht von We Are Together mit DJ Törke, Lokimitdermaske, Hardwick sowie den Special Guests Kotorri, Luke Madness und Jozh. Für die Acts fehlen noch belastbare direkte Hörlinks.",
    "tags": "",
    "dateOnly": false,
    "cancelled": false,
    "price": null,
+   "changed": "2026-12-29T20:43:10.833849+01:00",
    "category": "Electronic"
   },
   {
@@ -1577,6 +1582,33 @@
    "dateOnly": false,
    "cancelled": false,
    "price": 32.5,
+   "category": "Electronic"
+  },
+  {
+   "title": "FLUID x CHRIS LIEBING + ANNA REUSCH",
+   "venue": "ZOOM Frankfurt",
+   "address": "Carl-Benz-Straße 21, 60386 Frankfurt am Main",
+   "start": "2027-02-05T22:00:00+01:00",
+   "url": "https://zoomfrankfurt.com/programm/fluid-x-chris-liebing-anna-reusch-2027",
+   "genre": "Electronic",
+   "center": [
+    50.1214604,
+    8.7506186
+   ],
+   "id": "v9b641aec78c7f952",
+   "source": "GPT",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "Chris Liebing",
+    "Anna Reusch"
+   ],
+   "listen": {},
+   "info": "Auftakt der neuen elektronischen Reihe FLUID mit Chris Liebing und Anna Reusch. Das vollständige Line-up folgt laut offizieller ZOOM-Seite; direkte Hörlinks fehlen noch.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
    "category": "Electronic"
   },
   {
@@ -1803,13 +1835,13 @@
   {
    "title": "Heat Half Night Long with Paracek b2b DJ Dreckisch",
    "venue": "ZOOM Frankfurt",
-   "address": "Brönnerstraße 5-9, 60313 Frankfurt am Main",
+   "address": "Carl-Benz-Straße 21, 60386 Frankfurt am Main",
    "start": "2027-02-12T23:00:00+01:00",
    "url": "https://ra.co/events/2605899",
    "genre": "Electronic",
    "center": [
-    50.1167,
-    8.68333
+    50.1214604,
+    8.7506186
    ],
    "id": "v5e69762467611a44",
    "source": "GPT",
@@ -1826,6 +1858,7 @@
    "dateOnly": false,
    "cancelled": false,
    "price": null,
+   "changed": "2026-12-29T20:43:10.833849+01:00",
    "category": "Electronic"
   },
   {
@@ -1978,6 +2011,33 @@
     "DJ Fuckoff": "https://soundcloud.com/djfuckoff"
    },
    "info": "AOS und Tokonoma veranstalten eine Nacht auf drei Floors; laut offizieller Ticketseite läuft sie bis 10:00 Uhr.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
+  },
+  {
+   "title": "Heat x Half Night Long with Paracek b2b DJ Dreckisch",
+   "venue": "ZOOM Frankfurt",
+   "address": "Carl-Benz-Straße 21, 60386 Frankfurt am Main",
+   "start": "2027-02-19T23:00:00+01:00",
+   "url": "https://zoomfrankfurt.com/programm/we-are-together-presents-heat-x-half-night-long-x-paracek-dj-dreckisch",
+   "genre": "Electronic",
+   "center": [
+    50.1214604,
+    8.7506186
+   ],
+   "id": "vbcdea682fd9098f8",
+   "source": "GPT",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "Paracek",
+    "DJ Dreckisch"
+   ],
+   "listen": {},
+   "info": "Techno-Nacht mit Paracek und DJ Dreckisch. Line-up laut offizieller ZOOM-Seite derzeit auf diese beiden Acts begrenzt; direkte Hörlinks fehlen noch.",
    "tags": "",
    "dateOnly": false,
    "cancelled": false,
@@ -2236,13 +2296,13 @@
   {
    "title": "Heat with Natte Visstick, A.N.I & Kotorri",
    "venue": "ZOOM Frankfurt",
-   "address": "Brönnerstraße 5-9, 60313 Frankfurt am Main",
+   "address": "Carl-Benz-Straße 21, 60386 Frankfurt am Main",
    "start": "2027-02-26T23:00:00+01:00",
    "url": "https://ra.co/events/2524153",
    "genre": "Electronic",
    "center": [
-    50.1167,
-    8.68333
+    50.1214604,
+    8.7506186
    ],
    "id": "v85f6ca831835b546",
    "source": "GPT",
@@ -2260,6 +2320,7 @@
    "dateOnly": false,
    "cancelled": false,
    "price": null,
+   "changed": "2026-12-29T20:43:10.833849+01:00",
    "category": "Electronic"
   },
   {
@@ -2384,6 +2445,32 @@
    "artists": [],
    "listen": {},
    "info": "Hard-Techno-, Techno- und Trance-Event. Line-up noch nicht vollständig veröffentlicht; Tickets werden bereits verkauft.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
+  },
+  {
+   "title": "COCOON FRANKFURT – SVEN VÄTH & FRIENDS",
+   "venue": "ZOOM Frankfurt",
+   "address": "Carl-Benz-Straße 21, 60386 Frankfurt am Main",
+   "start": "2027-03-05T23:00:00+01:00",
+   "url": "https://zoomfrankfurt.com/programm/cocoon-frankfurt-sven-vath-friends-2027",
+   "genre": "Electronic",
+   "center": [
+    50.1214604,
+    8.7506186
+   ],
+   "id": "vb91ba5e1b0ca7485",
+   "source": "GPT",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "Sven Väth"
+   ],
+   "listen": {},
+   "info": "Cocoon kehrt ins frühere Cocoon-Club-Gebäude zurück; Sven Väth und Friends auf zwei Floors. Das vollständige Line-up ist noch nicht veröffentlicht; direkte Hörlinks fehlen noch.",
    "tags": "",
    "dateOnly": false,
    "cancelled": false,
@@ -3009,5 +3096,5 @@
   }
  ],
  "failed": [],
- "updated": "2026-12-29T19:45:36.782650+01:00"
+ "updated": "2026-12-29T20:43:10.833849+01:00"
 }
