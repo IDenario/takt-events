@@ -1966,5 +1966,57 @@
   "info": "Neue Eventreihe des früheren HYPERTRANCE-Konzepts mit Trance, Hardgroove, Speedhouse und Hard House. Line-up noch nicht vollständig veröffentlicht; der Vorverkauf läuft vor der Line-up-Ankündigung.",
   "artists": [],
   "ticket": "https://xceed.me/de/frankfurt/event/raum2000-1/257846"
+ },
+ {
+  "key": "https://ra.co/events/2588028",
+  "title": "Heat Harder Night with Klofama & Nachtigaller",
+  "venue": "ZOOM Frankfurt",
+  "address": "Brönnerstraße 5-9, 60313 Frankfurt am Main",
+  "center": [50.1167, 8.68333],
+  "start": "2027-01-23T23:00:00+01:00",
+  "url": "https://ra.co/events/2588028",
+  "genre": "Electronic",
+  "info": "Schranz-, Hard-Techno-, Industrial- und Trance-Nacht von We Are Together mit Klofama, Nachtigaller, Gospel b2b Kntrlvrlst, Calamity und Misha. Für die Acts fehlen noch belastbare direkte Hörlinks.",
+  "artists": ["Klofama", "Nachtigaller", "Gospel", "Kntrlvrlst", "Calamity", "Misha"],
+  "listen": {}
+ },
+ {
+  "key": "https://ra.co/events/2583162",
+  "title": "Heat with DJ Törke, Lokimitdermaske, Hardwick",
+  "venue": "ZOOM Frankfurt",
+  "address": "Brönnerstraße 5-9, 60313 Frankfurt am Main",
+  "center": [50.1167, 8.68333],
+  "start": "2027-01-30T23:00:00+01:00",
+  "url": "https://ra.co/events/2583162",
+  "genre": "Electronic",
+  "info": "Techno-Nacht von We Are Together mit DJ Törke, Lokimitdermaske und Hardwick. Für die Acts fehlen noch belastbare direkte Hörlinks.",
+  "artists": ["DJ Törke", "Lokimitdermaske", "Hardwick"],
+  "listen": {}
+ },
+ {
+  "key": "https://ra.co/events/2605899",
+  "title": "Heat Half Night Long with Paracek b2b DJ Dreckisch",
+  "venue": "ZOOM Frankfurt",
+  "address": "Brönnerstraße 5-9, 60313 Frankfurt am Main",
+  "center": [50.1167, 8.68333],
+  "start": "2027-02-12T23:00:00+01:00",
+  "url": "https://ra.co/events/2605899",
+  "genre": "Electronic",
+  "info": "Techno-Nacht mit Paracek und DJ Dreckisch als Solo-Sets und B2B sowie Nikush als Support. Für die Acts fehlen noch belastbare direkte Hörlinks.",
+  "artists": ["Paracek", "DJ Dreckisch", "Nikush"],
+  "listen": {}
+ },
+ {
+  "key": "https://ra.co/events/2524153",
+  "title": "Heat with Natte Visstick, A.N.I & Kotorri",
+  "venue": "ZOOM Frankfurt",
+  "address": "Brönnerstraße 5-9, 60313 Frankfurt am Main",
+  "center": [50.1167, 8.68333],
+  "start": "2027-02-26T23:00:00+01:00",
+  "url": "https://ra.co/events/2524153",
+  "genre": "Electronic",
+  "info": "Trance-/Techno-Nacht mit A.N.I., Natte Visstick, Kotorri und Étienne Musti. Für die Acts fehlen noch belastbare direkte Hörlinks.",
+  "artists": ["A.N.I.", "Natte Visstick", "Kotorri", "Étienne Musti"],
+  "listen": {}
  }
 ]
