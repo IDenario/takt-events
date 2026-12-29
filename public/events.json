@@ -1725,6 +1725,32 @@
    "category": "Electronic"
   },
   {
+   "title": "WE ARE ONE x MTW - TITAN",
+   "venue": "MTW",
+   "address": "Nordring 131, 63067 Offenbach am Main",
+   "start": "2027-02-06T23:00:00+01:00",
+   "url": "https://www.weareonekollektiv.de/events/2027/titan/",
+   "genre": "Electronic",
+   "center": [
+    50.1167,
+    8.74
+   ],
+   "id": "vae85ae88111c5149",
+   "source": "GPT",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "AVE"
+   ],
+   "listen": {},
+   "info": "Techno-Event von WE ARE ONE, 23:00–08:00 Uhr. AVE wird in der offiziellen Veranstaltungsübersicht genannt; die Detailseite führt das übrige Line-up noch als ausstehend.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
+  },
+  {
    "title": "Lifesaver Saturday – Cecilia Tosh, FJAAK, Vincent Neumann",
    "venue": "Robert Johnson",
    "address": "Nordring 131, 63067 Offenbach am Main",
@@ -2038,6 +2064,30 @@
    ],
    "listen": {},
    "info": "Techno-Nacht mit Paracek und DJ Dreckisch. Line-up laut offizieller ZOOM-Seite derzeit auf diese beiden Acts begrenzt; direkte Hörlinks fehlen noch.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
+  },
+  {
+   "title": "069 ZERO SIX NINE",
+   "venue": "Tanzhaus West",
+   "address": "Gutleutstraße 294, 60327 Frankfurt am Main",
+   "start": "2027-02-19T23:00:00+01:00",
+   "url": "https://www.weareonekollektiv.de/events/2027/069-tanzhaus-02-19/",
+   "genre": "Electronic",
+   "center": [
+    50.0977,
+    8.6471
+   ],
+   "id": "v023fa335575fc568",
+   "source": "GPT",
+   "exception": false,
+   "ticket": null,
+   "artists": [],
+   "listen": {},
+   "info": "Techno-Event von WE ARE ONE. Line-up und Tickets werden laut offizieller Detailseite noch angekündigt.",
    "tags": "",
    "dateOnly": false,
    "cancelled": false,
@@ -2563,6 +2613,32 @@
    "category": "Electronic"
   },
   {
+   "title": "WE ARE ONE x K39 - SIGNAL",
+   "venue": "K39",
+   "address": "Kaiserstraße 39, 60329 Frankfurt am Main",
+   "start": "2027-03-06T23:00:00+01:00",
+   "url": "https://www.weareonekollektiv.de/events/2027/signal/",
+   "genre": "Electronic",
+   "center": [
+    50.108758,
+    8.67066
+   ],
+   "id": "v8ef731b89232fa49",
+   "source": "GPT",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "AMBAM"
+   ],
+   "listen": {},
+   "info": "Techno-Event von WE ARE ONE, 23:00–06:00 Uhr. AMBAM wird in der offiziellen Veranstaltungsübersicht genannt; die Detailseite führt das weitere Line-up noch als ausstehend.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
+  },
+  {
    "title": "PA Sports",
    "venue": "Batschkapp",
    "address": "Gwinnerstrasse 5 60388 Frankfurt",
@@ -2746,6 +2822,32 @@
    "category": "Electronic"
   },
   {
+   "title": "WE ARE ONE x MTW - CHROM",
+   "venue": "MTW",
+   "address": "Nordring 131, 63067 Offenbach am Main",
+   "start": "2027-03-20T23:00:00+01:00",
+   "url": "https://www.weareonekollektiv.de/events/2027/chrom/",
+   "genre": "Electronic",
+   "center": [
+    50.1167,
+    8.74
+   ],
+   "id": "vcb13028ce5f69100",
+   "source": "GPT",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "OSTEKKE"
+   ],
+   "listen": {},
+   "info": "Techno-Event von WE ARE ONE, 23:00–08:00 Uhr, mit OSTEKKE. Weitere Acts sind noch nicht veröffentlicht; direkte Hörlinks fehlen noch.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
+  },
+  {
    "title": "Carpenter Brut",
    "venue": "Kulturzentrum Schlachthof",
    "address": "Murnaustraße 1, 65189 Wiesbaden",
@@ -2820,6 +2922,30 @@
    ],
    "listen": {},
    "info": "Trance Attack presents DJ DRECKISCH; Doors 23 Uhr, Ende 05 Uhr.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
+  },
+  {
+   "title": "WE ARE ONE x K39 - GAIN",
+   "venue": "K39",
+   "address": "Kaiserstraße 39, 60329 Frankfurt am Main",
+   "start": "2027-03-28T23:00:00+01:00",
+   "url": "https://www.weareonekollektiv.de/events/2027/gain/",
+   "genre": "Electronic",
+   "center": [
+    50.108758,
+    8.67066
+   ],
+   "id": "v7febf461f936782e",
+   "source": "GPT",
+   "exception": false,
+   "ticket": null,
+   "artists": [],
+   "listen": {},
+   "info": "Easter-Techno-Event von WE ARE ONE, 23:00–06:00 Uhr. Line-up wird noch angekündigt.",
    "tags": "",
    "dateOnly": false,
    "cancelled": false,
@@ -3096,6 +3222,30 @@
    "category": "Electronic"
   },
   {
+   "title": "WE ARE ONE x K39 - DRIVE",
+   "venue": "K39",
+   "address": "Kaiserstraße 39, 60329 Frankfurt am Main",
+   "start": "2027-05-05T23:00:00+02:00",
+   "url": "https://www.weareonekollektiv.de/events/2027/drive/",
+   "genre": "Electronic",
+   "center": [
+    50.108758,
+    8.67066
+   ],
+   "id": "vc8a0c89135f19d50",
+   "source": "GPT",
+   "exception": false,
+   "ticket": null,
+   "artists": [],
+   "listen": {},
+   "info": "Techno-Event von WE ARE ONE, 23:00–06:00 Uhr. Line-up wird noch angekündigt.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
+  },
+  {
    "title": "Electric Friday / Christian AB b2b Francesco del Garda - all night long",
    "venue": "Robert Johnson",
    "address": "Nordring 131, 63067 Offenbach am Main",
@@ -3124,5 +3274,5 @@
   }
  ],
  "failed": [],
- "updated": "2026-12-29T21:39:33.355245+01:00"
+ "updated": "2026-12-29T22:40:10.500734+01:00"
 }
