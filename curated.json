@@ -909,12 +909,28 @@
   "start": "2027-01-15T23:00:00+01:00",
   "url": "https://tanzhaus-west.de/veranstaltungen/hard-bock-drauf-49/",
   "genre": "Electronic",
-  "info": "Mit Anxhela, DeGuzman, Kacy und weiteren Acts.",
+  "info": "Vollständiges Line-up laut offizieller Tanzhaus-Seite: Anxhela, DeGuzman, Kacy, Niikita, Sodabass, Tanja Miju, Belgii, Charnaux, Josh Yob., Nina:W, Paranormila, Juneberry b2b Trendy Andy, DJ Clumsy b2b Kass und Eddytude. Für einzelne Acts fehlen noch belastbare direkte Hörlinks.",
   "artists": [
-   "Anxhela"
+   "Anxhela",
+   "DeGuzman",
+   "Kacy",
+   "Niikita",
+   "Sodabass",
+   "Tanja Miju",
+   "Belgii",
+   "Charnaux",
+   "Josh Yob.",
+   "Nina:W",
+   "Paranormila",
+   "Juneberry",
+   "Trendy Andy",
+   "DJ Clumsy",
+   "Kass",
+   "Eddytude"
   ],
   "listen": {
-   "Anxhela": "https://www.youtube.com/watch?v=a4wFFpIs4zY"
+   "Anxhela": "https://www.youtube.com/watch?v=a4wFFpIs4zY",
+   "Tanja Miju": "https://soundcloud.com/tanjamiju"
   }
  },
  {
@@ -1672,5 +1688,142 @@
   "info": "Sexpositives Event laut offizieller Ticketseite.",
   "ticket": "https://gotogotec.ticket.io/NjaTBMUQ/?lang=de",
   "price": 45
+ },
+ {
+  "key": "https://xceed.me/en/frankfurt/event/tokonoma-x-aos-w-egyptian-lover-rene-wise-dj-fuckoff-dj-mell-g-more/250213",
+  "title": "AOS x TOKONOMA / Egyptian Lover / Rene Wise / DJ Fuckoff / DJ MELL G & more",
+  "venue": "TOKONOMA",
+  "address": "Gutleutstraße 320, 60327 Frankfurt am Main",
+  "center": [50.0977, 8.6471],
+  "start": "2027-02-19T23:00:00+01:00",
+  "url": "https://xceed.me/en/frankfurt/event/tokonoma-x-aos-w-egyptian-lover-rene-wise-dj-fuckoff-dj-mell-g-more/250213",
+  "genre": "Electronic",
+  "exception": true,
+  "info": "AOS und Tokonoma veranstalten eine Nacht auf drei Floors; laut offizieller Ticketseite läuft sie bis 10:00 Uhr.",
+  "ticket": "https://xceed.me/en/frankfurt/event/tokonoma-x-aos-w-egyptian-lover-rene-wise-dj-fuckoff-dj-mell-g-more/250213",
+  "artists": [
+   "Egyptian Lover",
+   "Rene Wise",
+   "DJ Fuckoff",
+   "DJ MELL G",
+   "JSPRV35",
+   "LOVEFOXY",
+   "Inox Traxx",
+   "Maruwa",
+   "Bliss Inc.",
+   "Perra Inmunda"
+  ],
+  "listen": {
+   "Egyptian Lover": "https://open.spotify.com/artist/0YZ91foX4D8LdqaWecWXux",
+   "Rene Wise": "https://open.spotify.com/artist/2KJa509WSY45vlGHjLL3Q9",
+   "DJ MELL G": "https://open.spotify.com/artist/2b7aFZjD6tpoR3fSDB9AoX",
+   "DJ Fuckoff": "https://soundcloud.com/djfuckoff"
+  }
+ },
+ {
+  "key": "https://watxheat069.ticket.io/VTgpx7bU/?lang=de",
+  "title": "HEAT NEW YEARS EVE 2026",
+  "venue": "Adam Riese",
+  "address": "Mainzer Landstraße 229, 60327 Frankfurt am Main",
+  "center": [50.1056, 8.6506],
+  "start": "2026-12-31T21:00:00+01:00",
+  "url": "https://watxheat069.ticket.io/VTgpx7bU/?lang=de",
+  "genre": "Electronic",
+  "exception": true,
+  "info": "HEAT-Silvesternacht; laut offizieller Ticketseite sind nur noch begrenzte Tickets verfügbar.",
+  "ticket": "https://watxheat069.ticket.io/VTgpx7bU/?lang=de",
+  "price": 45
+ },
+ {
+  "key": "https://ra.co/events/2523885",
+  "title": "Heat x Vendex",
+  "venue": "Adam Riese",
+  "address": "Mainzer Landstraße 229, 60326 Frankfurt am Main",
+  "center": [50.1056, 8.6506],
+  "start": "2027-01-30T23:00:00+01:00",
+  "url": "https://ra.co/events/2523885",
+  "genre": "Electronic",
+  "exception": true,
+  "mainAct": "Vendex",
+  "ticket": "https://ra.co/events/2523885",
+  "artists": ["Vendex", "Sonderlin"]
+ },
+ {
+  "key": "https://ra.co/events/2580272",
+  "title": "Heat Schranz Sesh with Nachtigaller, RYX & Vlace",
+  "venue": "Adam Riese",
+  "address": "Mainzer Landstraße 229, 60326 Frankfurt am Main",
+  "center": [50.1056, 8.6506],
+  "start": "2027-03-06T23:00:00+01:00",
+  "url": "https://ra.co/events/2580272",
+  "genre": "Electronic",
+  "exception": true,
+  "ticket": "https://ra.co/events/2580272",
+  "price": 25,
+  "artists": ["Nachtigaller", "RYX", "VLACE", "MISHA"]
+ },
+ {
+  "key": "https://ra.co/events/2605905",
+  "title": "Faster x Hitmilow im Adam Riese",
+  "venue": "Adam Riese",
+  "address": "Mainzer Landstraße 229, 60326 Frankfurt am Main",
+  "center": [50.1056, 8.6506],
+  "start": "2027-03-13T23:00:00+01:00",
+  "url": "https://ra.co/events/2605905",
+  "genre": "Electronic",
+  "exception": true,
+  "ticket": "https://ra.co/events/2605905",
+  "price": 21,
+  "artists": ["Hitmilow", "Jozh", "Pau", "Ciz"]
+ },
+ {
+  "key": "https://xceed.me/frankfurt/event/circle-46/255886",
+  "title": "CIRCLE",
+  "venue": "TOKONOMA",
+  "address": "Gutleutstraße 320, 60327 Frankfurt am Main",
+  "center": [50.0977, 8.6471],
+  "start": "2027-01-30T23:59:00+01:00",
+  "url": "https://xceed.me/frankfurt/event/circle-46/255886",
+  "genre": "Electronic",
+  "exception": true,
+  "ticket": "https://xceed.me/frankfurt/event/circle-46/255886"
+ },
+ {
+  "key": "https://xceed.me/en/frankfurt/event/tanz-in-frankfurt-6/255889",
+  "title": "Tanz in Frankfurt",
+  "venue": "TOKONOMA",
+  "address": "Gutleutstraße 320, 60327 Frankfurt am Main",
+  "center": [50.0977, 8.6471],
+  "start": "2027-02-12T23:00:00+01:00",
+  "url": "https://xceed.me/en/frankfurt/event/tanz-in-frankfurt-6/255889",
+  "genre": "Electronic",
+  "exception": true,
+  "ticket": "https://xceed.me/en/frankfurt/event/tanz-in-frankfurt-6/255889"
+ },
+ {
+  "key": "https://xceed.me/en/frankfurt/event/circle-x-not-from-this-earth/258235",
+  "title": "CIRCLE x NOT FROM THIS EARTH",
+  "venue": "TOKONOMA",
+  "address": "Gutleutstraße 320, 60327 Frankfurt am Main",
+  "center": [50.0977, 8.6471],
+  "start": "2027-02-26T23:59:00+01:00",
+  "url": "https://xceed.me/en/frankfurt/event/circle-x-not-from-this-earth/258235",
+  "genre": "Electronic",
+  "exception": true,
+  "info": "Tokonoma-Circle-Edition mit Not From This Earth; die offizielle Seite beschreibt treibenden House-Sound und druckvollen Low-End-Fokus.",
+  "ticket": "https://xceed.me/en/frankfurt/event/circle-x-not-from-this-earth/258235"
+ },
+ {
+  "key": "https://xceed.me/de/frankfurt/event/club-bizarre-5/255478",
+  "title": "Club Bizarre",
+  "venue": "TOKONOMA",
+  "address": "Gutleutstraße 320, 60327 Frankfurt am Main",
+  "center": [50.0977, 8.6471],
+  "start": "2027-02-20T22:00:00+01:00",
+  "url": "https://xceed.me/de/frankfurt/event/club-bizarre-5/255478",
+  "genre": "Electronic",
+  "exception": true,
+  "info": "Queere Clubnacht bei Tokonoma; die offizielle Ticketseite beschreibt drei Räume und ein noch nicht veröffentlichtes Line-up.",
+  "ticket": "https://xceed.me/de/frankfurt/event/club-bizarre-5/255478"
  }
 ]
