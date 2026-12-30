@@ -2416,5 +2416,20 @@
   "price": 22,
   "artists": ["SERGIO TYLER", "CUENNI", "DOMMY DEAN", "LILLET LUBE", "MARK HARTMANN"],
   "listen": {}
+ },
+ {
+  "key": "https://freud-club.ticket.io/eBwRTB4B/?lang=de&redirectFromEventInPast=1",
+  "title": "WHEN IN ROME JANUAR 2027",
+  "venue": "Adam Riese",
+  "address": "Mainzer Landstraße 229, 60327 Frankfurt am Main",
+  "center": [50.1056, 8.6506],
+  "start": "2027-01-09T22:00:00+01:00",
+  "url": "https://freud-club.ticket.io/eBwRTB4B/?lang=de&redirectFromEventInPast=1",
+  "genre": "Electronic",
+  "info": "Kinky-Techno-Event des FREUD Club. Die Veranstalterankündigung nennt Sidney Spaeth und Shady Miles sowie weitere Gäste; das Line-up ist noch nicht vollständig veröffentlicht. Laut offizieller Ticketseite sind Early-Bird-Tickets für 20 € und ein 2-Freundinnen-Ticket für 30 € gelistet. Direkte Hörlinks für die Acts fehlen noch.",
+  "ticket": "https://freud-club.ticket.io/eBwRTB4B/?lang=de&redirectFromEventInPast=1",
+  "price": 30,
+  "artists": ["Sidney Spaeth", "Shady Miles"],
+  "listen": {}
  }
 ]
