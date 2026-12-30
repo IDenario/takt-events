@@ -48,7 +48,7 @@
    "ticket": "https://watxheat069.ticket.io/VTgpx7bU/?lang=de",
    "artists": [],
    "listen": {},
-   "info": "HEAT-Silvesternacht; laut offizieller Ticketseite sind nur noch begrenzte Tickets verfügbar.",
+   "info": "HEAT-Silvesternacht mit 25 € Eintritt und 20 € Mindestverzehr. Laut offizieller Ticketseite sind aktuell noch 28 Tickets der Phase 2 für 45 € verfügbar.",
    "tags": "",
    "dateOnly": false,
    "cancelled": false,
@@ -311,6 +311,37 @@
    "category": "Electronic"
   },
   {
+   "title": "SILVESTER with Niconé, Claudius, Johann Starck & Ms. Romanow",
+   "venue": "PRACHT",
+   "address": "Niddastraße 54, 60329 Frankfurt am Main",
+   "start": "2026-12-31T22:00:00+01:00",
+   "url": "https://pracht.bar/events",
+   "genre": "Electronic",
+   "center": [
+    50.1104,
+    8.6596
+   ],
+   "id": "v135d03024946a843",
+   "source": "GPT",
+   "exception": false,
+   "ticket": "https://pracht.ticket.io/Tl8cqv0P/?redirectFromEventInPast=1",
+   "artists": [
+    "Niconé",
+    "Claudius",
+    "Johann Starck",
+    "Ms. Romanow"
+   ],
+   "listen": {
+    "Niconé": "https://open.spotify.com/artist/70s3JhU9Ai0cIowagibjNI"
+   },
+   "info": "Progressive- und Deep-House-Silvesternacht, 22:00–05:00 Uhr, mit Niconé, Claudius, Johann Starck und Ms. Romanow. Laut offizieller Ticketseite sind die frühen Ticketstufen ausverkauft; Phase 2 für 27,75 € ist aktuell gelistet. Für Claudius, Johann Starck und Ms. Romanow fehlen noch belastbare direkte Hörlinks.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": 27.75,
+   "category": "Electronic"
+  },
+  {
    "title": "NYE - GOTEC",
    "venue": "GOTEC",
    "address": "Gablonzer Straße 11, 76185 Karlsruhe",
@@ -403,6 +434,39 @@
    "dateOnly": false,
    "cancelled": false,
    "price": null,
+   "category": "Electronic"
+  },
+  {
+   "title": "BAMBAM On The Run X Bad Boys Club",
+   "venue": "K39",
+   "address": "Kaiserstraße 39, 60329 Frankfurt am Main",
+   "start": "2026-12-31T23:59:00+01:00",
+   "url": "https://www.toxicfamily.de/event/bambam-on-the-run-x-bad-boys-club/",
+   "genre": "Electronic",
+   "center": [
+    50.108758,
+    8.67066
+   ],
+   "id": "v66724d65c62e8787",
+   "source": "GPT",
+   "exception": false,
+   "ticket": "https://ra.co/events/2586283",
+   "artists": [
+    "Chris Wood",
+    "Gregor Tresher",
+    "INAN BATMAN",
+    "Joe Arabica",
+    "Meat",
+    "Merissa Mahilaa",
+    "Musti Nero",
+    "Max Reggiannini"
+   ],
+   "listen": {},
+   "info": "Techno- und House-Silvesterveranstaltung des Veranstalters Toxic Family mit Chris Wood, Gregor Tresher, INAN BATMAN, Joe Arabica, Meat, Merissa Mahilaa, Musti Nero und Max Reggiannini. Die Veranstalterseite weist darauf hin, dass weitere Acts angekündigt werden können; für die genannten Acts fehlen noch belastbare direkte Hörlinks.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": 20,
    "category": "Electronic"
   },
   {
@@ -3483,5 +3547,5 @@
   }
  ],
  "failed": [],
- "updated": "2026-12-30T01:38:22.203670+01:00"
+ "updated": "2026-12-30T02:43:39.997453+01:00"
 }
