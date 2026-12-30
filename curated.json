@@ -253,7 +253,8 @@
    8.36
   ],
   "genre": "Electronic",
-  "price": 35,
+  "info": "Die offizielle Ticketseite führt Phase 2 für 40 € als ausverkauft; Phase 3 für 45 € ist aktuell gelistet. Das Line-up ist noch nicht veröffentlicht.",
+  "price": 45,
   "cancelled": false,
   "mainAct": null,
   "exception": true
@@ -1779,15 +1780,17 @@
   "key": "https://ra.co/events/2523885",
   "title": "Heat x Vendex",
   "venue": "Adam Riese",
-  "address": "Mainzer Landstraße 229, 60326 Frankfurt am Main",
+  "address": "Mainzer Landstraße 229, 60327 Frankfurt am Main",
   "center": [50.1056, 8.6506],
   "start": "2027-01-30T23:00:00+01:00",
   "url": "https://ra.co/events/2523885",
   "genre": "Electronic",
   "exception": true,
   "mainAct": "Vendex",
-  "ticket": "https://ra.co/events/2523885",
-  "artists": ["Vendex", "Sonderlin"]
+  "info": "Schranz-Sesh-Seasonopening mit Vendex; die offizielle Ticketseite führt aktuell Final Tickets für 25 €. Das vollständige Line-up ist dort nicht weiter ausdifferenziert; für Vendex fehlt noch ein belastbarer direkter Hörlink.",
+  "ticket": "https://watxheat069.ticket.io/qImsrUhr/?lang=de",
+  "price": 25,
+  "artists": ["Vendex"]
  },
  {
   "key": "https://ra.co/events/2580272",
@@ -2017,7 +2020,9 @@
   "start": "2027-01-23T23:00:00+01:00",
   "url": "https://ra.co/events/2588028",
   "genre": "Electronic",
-  "info": "Schranz-, Hard-Techno-, Industrial- und Trance-Nacht von We Are Together mit Klofama, Nachtigaller, Gospel b2b Kntrlvrlst, Calamity und Misha. Für die Acts fehlen noch belastbare direkte Hörlinks.",
+  "info": "Schranz-, Hard-Techno-, Industrial- und Trance-Nacht von We Are Together mit Klofama, Nachtigaller, Gospel b2b Kntrlvrlst, Calamity und Misha. Laut offizieller Ticketseite sind aktuell noch 30 Tickets der Phase 3 für 33 € verfügbar; für die Acts fehlen noch belastbare direkte Hörlinks.",
+  "ticket": "https://watxheat069.ticket.io/caueNkRm/?lang=de&redirectFromEventInPast=1",
+  "price": 33,
   "artists": ["Klofama", "Nachtigaller", "Gospel", "Kntrlvrlst", "Calamity", "Misha"],
   "listen": {}
  },
@@ -2030,7 +2035,9 @@
   "start": "2027-01-30T23:00:00+01:00",
   "url": "https://ra.co/events/2583162",
   "genre": "Electronic",
-  "info": "Techno-Nacht von We Are Together mit DJ Törke, Lokimitdermaske, Hardwick sowie den Special Guests Kotorri, Luke Madness und Jozh. Für die Acts fehlen noch belastbare direkte Hörlinks.",
+  "info": "Techno-Nacht von We Are Together mit DJ Törke, Lokimitdermaske, Hardwick sowie den Special Guests Kotorri, Luke Madness und Jozh. Laut offizieller Ticketübersicht sind aktuell noch 21 Tickets ab 35 € verfügbar; für die Acts fehlen noch belastbare direkte Hörlinks.",
+  "ticket": "https://watxheat069.ticket.io/L4ARYIeE/?lang=de&redirectFromEventInPast=1",
+  "price": 35,
   "artists": ["DJ Törke", "Lokimitdermaske", "Hardwick", "Kotorri", "Luke Madness", "Jozh"],
   "listen": {}
  },
@@ -2044,6 +2051,8 @@
   "url": "https://ra.co/events/2605899",
   "genre": "Electronic",
   "info": "Techno-Nacht mit Paracek und DJ Dreckisch als Solo-Sets und B2B sowie Nikush als Support. Für die Acts fehlen noch belastbare direkte Hörlinks.",
+  "ticket": "https://watxheat069.ticket.io/BZ9qeZii/?lang=de",
+  "price": 30,
   "artists": ["Paracek", "DJ Dreckisch", "Nikush"],
   "listen": {}
  },
@@ -2056,7 +2065,9 @@
   "start": "2027-02-26T23:00:00+01:00",
   "url": "https://ra.co/events/2524153",
   "genre": "Electronic",
-  "info": "Trance-/Techno-Nacht mit A.N.I., Natte Visstick, Kotorri und Étienne Musti. Für die Acts fehlen noch belastbare direkte Hörlinks.",
+  "info": "Trance-/Techno-Nacht mit A.N.I., Natte Visstick, Kotorri und Étienne Musti. Laut offizieller Ticketübersicht sind aktuell 161 Tickets gelistet; Phase 3 kostet 30 €. Für die Acts fehlen noch belastbare direkte Hörlinks.",
+  "ticket": "https://watxheat069.ticket.io/yKYbFGP7/?lang=de",
+  "price": 30,
   "artists": ["A.N.I.", "Natte Visstick", "Kotorri", "Étienne Musti"],
   "listen": {}
  },
@@ -2357,5 +2368,23 @@
   "price": 21,
   "artists": ["OBI"],
   "listen": {}
+ },
+ {
+  "key": "https://watxheat069.ticket.io/xAqY6gvO/?lang=de&redirectFromEventInPast=1",
+  "title": "Heat x Azzel 447",
+  "venue": "Adam Riese",
+  "address": "Mainzer Landstraße 229, 60327 Frankfurt am Main",
+  "center": [50.1056, 8.6506],
+  "start": "2027-02-12T23:00:00+01:00",
+  "url": "https://watxheat069.ticket.io/xAqY6gvO/?lang=de&redirectFromEventInPast=1",
+  "genre": "Electronic",
+  "info": "HEAT im Adam Riese mit AZZEL 447, Nachtigaller, Gustav Organo und JEAZY. Laut offizieller Ticketseite sind aktuell Final Tickets für 29 € gelistet; für Nachtigaller und JEAZY fehlen noch belastbare direkte Hörlinks.",
+  "ticket": "https://watxheat069.ticket.io/xAqY6gvO/?lang=de&redirectFromEventInPast=1",
+  "price": 29,
+  "artists": ["AZZEL 447", "NACHTIGALLER", "GUSTAV ORGANO", "JEAZY"],
+  "listen": {
+   "AZZEL 447": "https://www.youtube.com/watch?v=3wTcOrtUUG0",
+   "GUSTAV ORGANO": "https://www.youtube.com/watch?v=yUL83NMrGrs"
+  }
  }
 ]
