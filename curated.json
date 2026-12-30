@@ -354,8 +354,8 @@
   "start": "2027-01-09T23:00:00+01:00",
   "venue": "Nachtleben",
   "address": "Kurt-Schumacher-Str. 45 60313 Frankfurt",
-  "url": "https://batschkapp.net/events/dj-dag-frankfurt-nachtleben-2026-12-30-1011",
-  "info": "All Night Long",
+  "url": "https://www.toxicfamily.de/event/dj-dag-all-night-long-3/",
+  "info": "All Night Long laut aktueller offizieller Veranstalterseite. Direkter Hörlink zum Act ist hinterlegt.",
   "tags": "Trance",
   "genre": "Electronic",
   "center": [
@@ -366,7 +366,10 @@
   "key": "3056192f-7458-419c-838d-b22f89fa9a75",
   "artists": [
    "DJ DAG"
-  ]
+  ],
+  "listen": {
+   "DJ DAG": "https://www.youtube.com/watch?v=bKo6a4EDylc"
+  }
  },
  {
   "title": "U.D.O.",
@@ -2499,6 +2502,47 @@
   "info": "House-Nacht laut offizieller Veranstalterseite mit Tereza und Matthias Vogt. Eintritt 12 €; Studierende/Azubis/Schüler*innen 7 €. Direkte Hörlinks für die Acts fehlen noch.",
   "price": 12,
   "artists": ["Tereza", "Matthias Vogt"],
+  "listen": {}
+ },
+ {
+  "key": "https://www.toxicfamily.de/event/blank-state-5/",
+  "title": "Blank State",
+  "venue": "Silbergold",
+  "address": "Heiligkreuzgasse 22, 60313 Frankfurt am Main",
+  "center": [50.1147, 8.6867],
+  "start": "2027-01-22T23:59:00+01:00",
+  "url": "https://www.toxicfamily.de/event/blank-state-5/",
+  "genre": "Electronic",
+  "info": "Techno-, House- und Electro-Nacht mit Max Best und weiteren noch nicht namentlich veröffentlichten Acts (u.a.). Eintritt 12 €; Studierende/Azubis/Schüler*innen 7 €. Direkter Hörlink für Max Best fehlt noch.",
+  "price": 12,
+  "artists": ["Max Best"],
+  "listen": {}
+ },
+ {
+  "key": "https://www.toxicfamily.de/event/hiccups-12/",
+  "title": "Hiccups",
+  "venue": "Silbergold",
+  "address": "Heiligkreuzgasse 22, 60313 Frankfurt am Main",
+  "center": [50.1147, 8.6867],
+  "start": "2027-01-30T23:59:00+01:00",
+  "url": "https://www.toxicfamily.de/event/hiccups-12/",
+  "genre": "Electronic",
+  "info": "Techno- und Dark-Disco-Nacht mit Cosima und weiteren noch nicht namentlich veröffentlichten Acts (u.a.). Eintritt 12 €; Studierende 7 €. Direkter Hörlink für Cosima fehlt noch.",
+  "price": 12,
+  "artists": ["Cosima"],
+  "listen": {}
+ },
+ {
+  "key": "https://www.toxicfamily.de/event/tanzbarer-samstag-12/",
+  "title": "Tanzbarer Samstag",
+  "venue": "Tanzbar",
+  "address": "Arnsburger Straße 24, 60385 Frankfurt am Main",
+  "center": [50.1167, 8.68333],
+  "start": "2027-01-09T21:00:00+01:00",
+  "url": "https://www.toxicfamily.de/event/tanzbarer-samstag-12/",
+  "genre": "Electronic",
+  "info": "House-&-Disco-Nacht mit Marco Sönke laut offizieller Veranstalterseite. Eintrittspreis ist auf der Originalquelle nicht ausgewiesen. Direkter Hörlink für Marco Sönke fehlt noch.",
+  "artists": ["Marco Sönke"],
   "listen": {}
  }
 ]
