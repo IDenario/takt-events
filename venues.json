@@ -5925,5 +5925,16 @@
     ],
     "url": "https://www.krzwl.de/",
     "kind": "nightclub"
+  },
+  {
+    "name": "Silbergold",
+    "city": "Frankfurt am Main",
+    "address": "Heiligkreuzgasse 22, 60313 Frankfurt am Main",
+    "center": [
+      50.1147,
+      8.6867
+    ],
+    "url": "https://www.toxicfamily.de/event/silvester-aquarium/",
+    "kind": "nightclub"
   }
 ]
