@@ -1771,7 +1771,7 @@
   "url": "https://watxheat069.ticket.io/VTgpx7bU/?lang=de",
   "genre": "Electronic",
   "exception": true,
-  "info": "HEAT-Silvesternacht; laut offizieller Ticketseite sind nur noch begrenzte Tickets verfügbar.",
+  "info": "HEAT-Silvesternacht mit 25 € Eintritt und 20 € Mindestverzehr. Laut offizieller Ticketseite sind aktuell noch 28 Tickets der Phase 2 für 45 € verfügbar.",
   "ticket": "https://watxheat069.ticket.io/VTgpx7bU/?lang=de",
   "price": 45
  },
@@ -2282,5 +2282,35 @@
   "info": "Techno-, Trance-, Hardtechno- und Tekk-Nacht von WE ARE ONE x HANGOVER, 23:00–06:30 Uhr. Line-up wird noch angekündigt.",
   "artists": [],
   "listen": {}
+ },
+ {
+  "key": "https://www.toxicfamily.de/event/bambam-on-the-run-x-bad-boys-club/",
+  "title": "BAMBAM On The Run X Bad Boys Club",
+  "venue": "K39",
+  "address": "Kaiserstraße 39, 60329 Frankfurt am Main",
+  "center": [50.108758, 8.67066],
+  "start": "2026-12-31T23:59:00+01:00",
+  "url": "https://www.toxicfamily.de/event/bambam-on-the-run-x-bad-boys-club/",
+  "genre": "Electronic",
+  "info": "Techno- und House-Silvesterveranstaltung des Veranstalters Toxic Family mit Chris Wood, Gregor Tresher, INAN BATMAN, Joe Arabica, Meat, Merissa Mahilaa, Musti Nero und Max Reggiannini. Die Veranstalterseite weist darauf hin, dass weitere Acts angekündigt werden können; für die genannten Acts fehlen noch belastbare direkte Hörlinks.",
+  "ticket": "https://ra.co/events/2586283",
+  "price": 20,
+  "artists": ["Chris Wood", "Gregor Tresher", "INAN BATMAN", "Joe Arabica", "Meat", "Merissa Mahilaa", "Musti Nero", "Max Reggiannini"],
+  "listen": {}
+ },
+ {
+  "key": "https://pracht.ticket.io/Tl8cqv0P/?redirectFromEventInPast=1",
+  "title": "SILVESTER with Niconé, Claudius, Johann Starck & Ms. Romanow",
+  "venue": "PRACHT",
+  "address": "Niddastraße 54, 60329 Frankfurt am Main",
+  "center": [50.1104, 8.6596],
+  "start": "2026-12-31T22:00:00+01:00",
+  "url": "https://pracht.bar/events",
+  "genre": "Electronic",
+  "info": "Progressive- und Deep-House-Silvesternacht, 22:00–05:00 Uhr, mit Niconé, Claudius, Johann Starck und Ms. Romanow. Laut offizieller Ticketseite sind die frühen Ticketstufen ausverkauft; Phase 2 für 27,75 € ist aktuell gelistet. Für Claudius, Johann Starck und Ms. Romanow fehlen noch belastbare direkte Hörlinks.",
+  "ticket": "https://pracht.ticket.io/Tl8cqv0P/?redirectFromEventInPast=1",
+  "price": 27.75,
+  "artists": ["Niconé", "Claudius", "Johann Starck", "Ms. Romanow"],
+  "listen": {"Niconé": "https://open.spotify.com/artist/70s3JhU9Ai0cIowagibjNI"}
  }
 ]
