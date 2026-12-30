@@ -1790,10 +1790,25 @@
   "genre": "Electronic",
   "exception": true,
   "mainAct": "Vendex",
-  "info": "Schranz-Sesh-Seasonopening mit Vendex; die offizielle Ticketseite führt aktuell Final Tickets für 25 €. Das vollständige Line-up ist dort nicht weiter ausdifferenziert; für Vendex fehlt noch ein belastbarer direkter Hörlink.",
+  "info": "Schranz-Sesh-Seasonopening mit Vendex; die offizielle Ticketseite führt aktuell Phase-3-Tickets für 23 € und Final Tickets für 25 €. Das vollständige Line-up ist dort nicht weiter ausdifferenziert; für Vendex fehlt noch ein belastbarer direkter Hörlink.",
   "ticket": "https://watxheat069.ticket.io/qImsrUhr/?lang=de",
-  "price": 25,
+  "price": 23,
   "artists": ["Vendex"]
+ },
+ {
+  "key": "https://watxheat069.ticket.io/L4ARYIeE/?lang=de&redirectFromEventInPast=1",
+  "title": "Heat Takeover/ DJ TÖRKE, LOKIMITDERMAKSE, HARDWICK & KOTORRI",
+  "venue": "ZOOM Frankfurt",
+  "address": "Carl-Benz-Straße 21, 60386 Frankfurt am Main",
+  "center": [50.1167, 8.68333],
+  "start": "2027-01-30T22:00:00+01:00",
+  "url": "https://zoomfrankfurt.com/programm/we-are-together-heat-x-dj-torke-lokimitdermakse-hardwick",
+  "genre": "Electronic",
+  "info": "Offizielle Zoom-Seite nennt als Line-up DJ TÖRKE, LOKIMITDERMASKE und HARDWICK sowie als Special Guests KOTORRI, LUKE MADNESS und JOZH. Ticketseite listet Phase 3 für 35 €, Phase 4 für 40 € und Backstage für 65 €. Für alle sechs Acts fehlen noch belastbare direkte Track-, Set- oder Video-Links; die gefundenen Künstlerkanäle sind keine ausreichenden Direktlinks für Takt.",
+  "ticket": "https://watxheat069.ticket.io/L4ARYIeE/?lang=de&redirectFromEventInPast=1",
+  "price": 35,
+  "artists": ["DJ TÖRKE", "LOKIMITDERMASKE", "HARDWICK", "KOTORRI", "LUKE MADNESS", "JOZH"],
+  "listen": {}
  },
  {
   "key": "https://ra.co/events/2580272",
