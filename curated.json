@@ -2312,5 +2312,50 @@
   "price": 27.75,
   "artists": ["Niconé", "Claudius", "Johann Starck", "Ms. Romanow"],
   "listen": {"Niconé": "https://open.spotify.com/artist/70s3JhU9Ai0cIowagibjNI"}
+ },
+ {
+  "key": "https://watxheat069.ticket.io/l5zUNGz2/?redirectFromEventInPast=1",
+  "title": "Heat x Vieze Asbak & Kotorri",
+  "venue": "ZOOM Frankfurt",
+  "address": "Carl-Benz-Straße 21, 60386 Frankfurt am Main",
+  "center": [50.1214604, 8.7506186],
+  "start": "2027-03-20T23:00:00+01:00",
+  "url": "https://watxheat069.ticket.io/l5zUNGz2/?redirectFromEventInPast=1",
+  "genre": "Electronic",
+  "info": "Techno-/Trance-Nacht mit Vieze Asbak und Kotorri. Die offizielle Ticketseite listet Phase 1 sowie Backstage-Tickets; direkte Hörlinks für beide Acts fehlen noch.",
+  "ticket": "https://watxheat069.ticket.io/l5zUNGz2/?redirectFromEventInPast=1",
+  "price": 27,
+  "artists": ["Vieze Asbak", "Kotorri"],
+  "listen": {}
+ },
+ {
+  "key": "https://watxheat069.ticket.io/0OnbSLBj/?lang=de",
+  "title": "Heat presents: Restricted Moments All Night Long Tour",
+  "venue": "ZOOM Frankfurt",
+  "address": "Carl-Benz-Straße 21, 60386 Frankfurt am Main",
+  "center": [50.1214604, 8.7506186],
+  "start": "2027-04-10T23:00:00+02:00",
+  "url": "https://watxheat069.ticket.io/0OnbSLBj/?lang=de",
+  "genre": "Electronic",
+  "info": "All-Night-Long-Tour mit Restricted Moments. Die offizielle Ticketseite führt Phase 2 und Phase 3; das vollständige Line-up ist nicht weiter ausdifferenziert. Direkter Hörlink für Restricted Moments fehlt noch.",
+  "ticket": "https://watxheat069.ticket.io/0OnbSLBj/?lang=de",
+  "price": 36,
+  "artists": ["Restricted Moments"],
+  "listen": {}
+ },
+ {
+  "key": "https://watxheat069.ticket.io/YSVw5RkI/?lang=de&redirectFromEventInPast=1",
+  "title": "Heat x Adam Riese presents: OBI All Night Long",
+  "venue": "Adam Riese",
+  "address": "Mainzer Landstraße 229, 60327 Frankfurt am Main",
+  "center": [50.1056, 8.6506],
+  "start": "2027-05-15T23:00:00+02:00",
+  "url": "https://watxheat069.ticket.io/YSVw5RkI/?lang=de&redirectFromEventInPast=1",
+  "genre": "Electronic",
+  "info": "All-Night-Long-Event mit OBI. Die offizielle Ticketseite listet Phase 1 für 21 €; weitere Line-up-Informationen sind noch nicht veröffentlicht. Direkter Hörlink für OBI fehlt noch.",
+  "ticket": "https://watxheat069.ticket.io/YSVw5RkI/?lang=de&redirectFromEventInPast=1",
+  "price": 21,
+  "artists": ["OBI"],
+  "listen": {}
  }
 ]
