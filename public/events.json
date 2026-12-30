@@ -1939,6 +1939,37 @@
    "category": "Electronic"
   },
   {
+   "title": "Heat Takeover/ DJ TÖRKE, LOKIMITDERMAKSE, HARDWICK & KOTORRI",
+   "venue": "ZOOM Frankfurt",
+   "address": "Carl-Benz-Straße 21, 60386 Frankfurt am Main",
+   "start": "2027-01-30T22:00:00+01:00",
+   "url": "https://zoomfrankfurt.com/programm/we-are-together-heat-x-dj-torke-lokimitdermakse-hardwick",
+   "genre": "Electronic",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "id": "v6b3c6d039161ff01",
+   "source": "GPT",
+   "exception": false,
+   "ticket": "https://watxheat069.ticket.io/L4ARYIeE/?lang=de&redirectFromEventInPast=1",
+   "artists": [
+    "DJ TÖRKE",
+    "LOKIMITDERMASKE",
+    "HARDWICK",
+    "KOTORRI",
+    "LUKE MADNESS",
+    "JOZH"
+   ],
+   "listen": {},
+   "info": "Offizielle Zoom-Seite nennt als Line-up DJ TÖRKE, LOKIMITDERMASKE und HARDWICK sowie als Special Guests KOTORRI, LUKE MADNESS und JOZH. Ticketseite listet Phase 3 für 35 €, Phase 4 für 40 € und Backstage für 65 €. Für alle sechs Acts fehlen noch belastbare direkte Track-, Set- oder Video-Links; die gefundenen Künstlerkanäle sind keine ausreichenden Direktlinks für Takt.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": 35,
+   "category": "Electronic"
+  },
+  {
    "title": "NICOLAS JULIAN ALL NIGHT LONG PRES. BY HIVE",
    "venue": "GOTEC",
    "address": "Karlsruhe",
@@ -2042,12 +2073,12 @@
     "Vendex"
    ],
    "listen": {},
-   "info": "Schranz-Sesh-Seasonopening mit Vendex; die offizielle Ticketseite führt aktuell Final Tickets für 25 €. Das vollständige Line-up ist dort nicht weiter ausdifferenziert; für Vendex fehlt noch ein belastbarer direkter Hörlink.",
+   "info": "Schranz-Sesh-Seasonopening mit Vendex; die offizielle Ticketseite führt aktuell Phase-3-Tickets für 23 € und Final Tickets für 25 €. Das vollständige Line-up ist dort nicht weiter ausdifferenziert; für Vendex fehlt noch ein belastbarer direkter Hörlink.",
    "tags": "",
    "dateOnly": false,
    "cancelled": false,
-   "price": 25,
-   "changed": "2026-12-30T07:45:02.031343+01:00",
+   "price": 23,
+   "changed": "2026-12-30T20:00:32.062407+01:00",
    "category": "Electronic"
   },
   {
@@ -4054,5 +4085,5 @@
   }
  ],
  "failed": [],
- "updated": "2026-12-30T18:04:34.147532+01:00"
+ "updated": "2026-12-30T20:00:32.062407+01:00"
 }
