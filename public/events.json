@@ -470,6 +470,30 @@
    "category": "Electronic"
   },
   {
+   "title": "Silvester Aquarium",
+   "venue": "Silbergold",
+   "address": "Heiligkreuzgasse 22, 60313 Frankfurt am Main",
+   "start": "2027-01-01T00:30:00+01:00",
+   "url": "https://www.toxicfamily.de/event/silvester-aquarium/",
+   "genre": "Electronic",
+   "center": [
+    50.1147,
+    8.6867
+   ],
+   "id": "vbed5a99a3bd292d0",
+   "source": "GPT",
+   "exception": false,
+   "ticket": null,
+   "artists": [],
+   "listen": {},
+   "info": "Techno-, Breaks- und Electro-Nacht laut offizieller Veranstalterseite. Kein Line-up veröffentlicht; der Event ist dennoch aufgenommen, weil Termin, Venue, Genre und Originalquelle verifiziert sind. Eintritt 12 € an der Abendkasse, kein Vorverkauf.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": 12,
+   "category": "Electronic"
+  },
+  {
    "title": "(NYE) – CIRCLE: Final Cut",
    "venue": "Tokonoma",
    "address": "Gutleutstraße 320, 60327, Frankfurt",
@@ -538,6 +562,30 @@
    "category": "Electronic"
   },
   {
+   "title": "KURIOSES BEBEN – HELLO 2027",
+   "venue": "Roof 175",
+   "address": "Rheinallee 175, 55120 Mainz",
+   "start": "2027-01-02T22:00:00+01:00",
+   "url": "https://www.toxicfamily.de/event/kurioses-beben-hello-2027/",
+   "genre": "Electronic",
+   "center": [
+    50.0226566,
+    8.237189
+   ],
+   "id": "v51b28a6ec6c840bb",
+   "source": "GPT",
+   "exception": false,
+   "ticket": null,
+   "artists": [],
+   "listen": {},
+   "info": "Elektronische Nacht im ROOF 175. Laut offizieller Veranstalterseite ist das Line-up noch geheim; keine Acts ergänzt. Eintrittspreis ist auf der Originalquelle nicht belastbar ausgewiesen.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
+  },
+  {
    "title": "GIBSON LOVES SATURDAYS",
    "venue": "Gibson",
    "address": "Frankfurt am Main",
@@ -564,6 +612,32 @@
    "price": null,
    "changed": "2026-12-28T18:29:45.120637+01:00",
    "category": "Club & Party"
+  },
+  {
+   "title": "Fachmann & Friends",
+   "venue": "Silbergold",
+   "address": "Heiligkreuzgasse 22, 60313 Frankfurt am Main",
+   "start": "2027-01-02T23:59:00+01:00",
+   "url": "https://www.toxicfamily.de/event/fachmann-friends/",
+   "genre": "Electronic",
+   "center": [
+    50.1147,
+    8.6867
+   ],
+   "id": "vd40fee73bb3df7af",
+   "source": "GPT",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "Fachmann"
+   ],
+   "listen": {},
+   "info": "Techno-Nacht laut offizieller Veranstalterseite mit Fachmann und weiteren, noch nicht namentlich veröffentlichten Acts (u.a.). Eintritt 12 €; Studierende/Azubis/Schüler*innen 7 €. Direkter Hörlink für Fachmann fehlt noch.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": 12,
+   "category": "Electronic"
   },
   {
    "title": "HARD FEIERABEND.",
@@ -738,6 +812,30 @@
    "category": "Electronic"
   },
   {
+   "title": "Tba",
+   "venue": "Silbergold",
+   "address": "Heiligkreuzgasse 22, 60313 Frankfurt am Main",
+   "start": "2027-01-08T23:59:00+01:00",
+   "url": "https://www.toxicfamily.de/event/tba-8/",
+   "genre": "Electronic",
+   "center": [
+    50.1147,
+    8.6867
+   ],
+   "id": "vcb27c529666eae1f",
+   "source": "GPT",
+   "exception": false,
+   "ticket": null,
+   "artists": [],
+   "listen": {},
+   "info": "Techno-/House-Nacht laut offizieller Veranstalterseite. Das Line-up ist noch nicht veröffentlicht; der Event ist wegen verifiziertem Termin, Venue, Genre und Originalquelle bereits aufgenommen. Eintritt 12 €; Studierende/Azubis/Schüler*innen 7 €.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": 12,
+   "category": "Electronic"
+  },
+  {
    "title": "WHEN IN ROME JANUAR 2027",
    "venue": "Adam Riese",
    "address": "Mainzer Landstraße 229, 60327 Frankfurt am Main",
@@ -842,6 +940,33 @@
    "dateOnly": false,
    "cancelled": false,
    "price": null,
+   "category": "Electronic"
+  },
+  {
+   "title": "Zimt",
+   "venue": "Silbergold",
+   "address": "Heiligkreuzgasse 22, 60313 Frankfurt am Main",
+   "start": "2027-01-09T23:59:00+01:00",
+   "url": "https://www.toxicfamily.de/event/zimt-10/",
+   "genre": "Electronic",
+   "center": [
+    50.1147,
+    8.6867
+   ],
+   "id": "v83fd09cce01b4bf4",
+   "source": "GPT",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "Tereza",
+    "Matthias Vogt"
+   ],
+   "listen": {},
+   "info": "House-Nacht laut offizieller Veranstalterseite mit Tereza und Matthias Vogt. Eintritt 12 €; Studierende/Azubis/Schüler*innen 7 €. Direkte Hörlinks für die Acts fehlen noch.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": 12,
    "category": "Electronic"
   },
   {
@@ -3745,5 +3870,5 @@
   }
  ],
  "failed": [],
- "updated": "2026-12-30T12:43:23.568706+01:00"
+ "updated": "2026-12-30T13:45:16.643785+01:00"
 }
