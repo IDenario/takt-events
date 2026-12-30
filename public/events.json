@@ -1095,6 +1095,36 @@
    "category": "Electronic"
   },
   {
+   "title": "GRIND – DAS ORIGINAL",
+   "venue": "K39",
+   "address": "Kaiserstraße 39, 60329 Frankfurt am Main",
+   "start": "2027-01-16T23:00:00+01:00",
+   "url": "https://grind.ticket.io/D6bscx12/?lang=de",
+   "genre": "Electronic",
+   "center": [
+    50.108758,
+    8.67066
+   ],
+   "id": "v7a12ae54163e6010",
+   "source": "GPT",
+   "exception": false,
+   "ticket": "https://grind.ticket.io/D6bscx12/?lang=de",
+   "artists": [
+    "SERGIO TYLER",
+    "CUENNI",
+    "DOMMY DEAN",
+    "LILLET LUBE",
+    "MARK HARTMANN"
+   ],
+   "listen": {},
+   "info": "Techno-, Circuit-, Pop- und House-Nacht auf zwei Floors mit SERGIO TYLER, CUENNI, DOMMY DEAN, LILLET LUBE und MARK HARTMANN. Das Early-Bird-Ticket für 16 € ist ausverkauft; reguläre Tickets für 22 € und Youngster-Tickets für 18 € sind gelistet. Direkte Hörlinks für die Acts fehlen noch.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": 22,
+   "category": "Electronic"
+  },
+  {
    "title": "HARD FEIERABEND.",
    "venue": "PRACHT",
    "address": "Niddastraße 54, 60329 Frankfurt am Main",
@@ -3688,5 +3718,5 @@
   }
  ],
  "failed": [],
- "updated": "2026-12-30T09:40:34.330723+01:00"
+ "updated": "2026-12-30T11:41:48.722123+01:00"
 }
