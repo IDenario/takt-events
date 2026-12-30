@@ -772,7 +772,8 @@
       8.68333
     ],
     "url": "https://www.tanzbar-frankfurt.de/",
-    "kind": "nightclub"
+    "kind": "nightclub",
+    "address": "Arnsburger Straße 24, 60385 Frankfurt am Main"
   },
   {
     "name": "Frankfurt.LAB",
@@ -2582,7 +2583,8 @@
       8.6875129
     ],
     "url": "https://batschkapp.tickets.de/de/customer/blogs/index/2-Nachtleben_Partys",
-    "kind": "nightclub"
+    "kind": "nightclub",
+    "address": "Kurt-Schumacher-Straße 45, 60313 Frankfurt am Main"
   },
   {
     "name": "Marionettentheater Schartenhof",
