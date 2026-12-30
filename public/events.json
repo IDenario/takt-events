@@ -1200,6 +1200,35 @@
    "category": "Electronic"
   },
   {
+   "title": "BCCO x FASTER w/ Fenimore, Glia, Jozh & Aemn",
+   "venue": "Adam Riese",
+   "address": "Mainzer Landstraße 229, 60327 Frankfurt am Main",
+   "start": "2027-01-22T23:00:00+01:00",
+   "url": "https://watxheat069.ticket.io/gahagUEX/?lang=de",
+   "genre": "Electronic",
+   "center": [
+    50.1056,
+    8.6506
+   ],
+   "id": "vd6dda16e6567e111",
+   "source": "GPT",
+   "exception": false,
+   "ticket": "https://watxheat069.ticket.io/gahagUEX/?lang=de",
+   "artists": [
+    "Fenimore",
+    "Glia",
+    "Jozh",
+    "Aemn"
+   ],
+   "listen": {},
+   "info": "Electronic-/Techno-Nacht mit Fenimore, Glia, Jozh und Aemn. Die offizielle Ticketseite listet reguläre Tickets für 20 €; direkte Hörlinks für die Acts fehlen noch.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": 20,
+   "category": "Electronic"
+  },
+  {
    "title": "Electric Friday – Âme DJ & JAMIIE",
    "venue": "Robert Johnson",
    "address": "Nordring 131, 63067 Offenbach am Main",
@@ -1256,7 +1285,7 @@
     "Gustav Ørgano": "https://www.youtube.com/watch?v=yUL83NMrGrs",
     "Dasstudach": "https://www.youtube.com/watch?v=JqwFCbAC2Rk"
    },
-   "info": "Zum Auftakt spielen unter anderem Alex Farell, DYEN und Gustav Ørgano b2b Dasstudach.",
+   "info": "Zum Auftakt spielen unter anderem Alex Farell, DYEN und Gustav Ørgano b2b Dasstudach. Die Early-Bird-Tickets sind laut offizieller Ticketseite ausverkauft; Phase 1 für 21 € und ein Final-Ticket für 25 € sind gelistet.",
    "tags": "",
    "dateOnly": false,
    "cancelled": false,
@@ -3659,5 +3688,5 @@
   }
  ],
  "failed": [],
- "updated": "2026-12-30T08:38:13.808813+01:00"
+ "updated": "2026-12-30T09:40:34.330723+01:00"
 }
