@@ -749,6 +749,32 @@
    "category": "Rock"
   },
   {
+   "title": "Tanzbarer Freitag",
+   "venue": "Tanzbar",
+   "address": "Arnsburger Straße 24, 60385 Frankfurt am Main",
+   "start": "2027-01-08T21:00:00+01:00",
+   "url": "https://www.toxicfamily.de/event/tanzbarer-freitag-11/",
+   "genre": "Electronic",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "id": "v55a5954795c806a7",
+   "source": "GPT",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "Alexander Antonakis"
+   ],
+   "listen": {},
+   "info": "Mixed-Electronic-Nacht mit Alexander Antonakis laut offizieller Veranstalterseite. Eintrittspreis ist auf der Originalquelle nicht ausgewiesen. Direkter Hörlink für Alexander Antonakis fehlt noch.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
+  },
+  {
    "title": "Gerd Janson – Extended Night",
    "venue": "Das Zimmer",
    "address": "Q5 Passage 14–22, 68161 Mannheim",
@@ -1183,6 +1209,34 @@
    "category": "Electronic"
   },
   {
+   "title": "Tanzbarer Samstag",
+   "venue": "Tanzbar",
+   "address": "Arnsburger Straße 24, 60385 Frankfurt am Main",
+   "start": "2027-01-16T21:00:00+01:00",
+   "url": "https://www.toxicfamily.de/event/tanzbarer-samstag-11/",
+   "genre": "Electronic",
+   "center": [
+    50.1167,
+    8.68333
+   ],
+   "id": "v3a73820c1b292194",
+   "source": "GPT",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "C-Rock"
+   ],
+   "listen": {
+    "C-Rock": "https://www.youtube.com/watch?v=e79_8VELqXw"
+   },
+   "info": "Elektronische Nacht mit C-Rock laut offizieller Veranstalterseite. Eintrittspreis ist auf der Originalquelle nicht ausgewiesen. Ein direkter C-Rock-Hörlink ist hinterlegt.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
+  },
+  {
    "title": "Moonbootica",
    "venue": "Das Zimmer",
    "address": "Q5 Passage 14–22, 68161 Mannheim",
@@ -1302,6 +1356,32 @@
    "dateOnly": false,
    "cancelled": false,
    "price": 22,
+   "category": "Electronic"
+  },
+  {
+   "title": "Rush",
+   "venue": "Silbergold",
+   "address": "Heiligkreuzgasse 22, 60313 Frankfurt am Main",
+   "start": "2027-01-16T23:59:00+01:00",
+   "url": "https://www.toxicfamily.de/event/rush-2/",
+   "genre": "Electronic",
+   "center": [
+    50.1147,
+    8.6867
+   ],
+   "id": "va07fb8052235b798",
+   "source": "GPT",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "DJ Textor"
+   ],
+   "listen": {},
+   "info": "Hypertrance-, Bounce- und Hard-House-Nacht mit DJ Textor und weiteren noch nicht namentlich veröffentlichten Acts (u.a.). Eintritt 12 €; Studierende/Azubis/Schüler*innen 7 €. Direkter Hörlink für DJ Textor fehlt noch.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": 12,
    "category": "Electronic"
   },
   {
@@ -1635,6 +1715,30 @@
    "dateOnly": false,
    "cancelled": false,
    "price": null,
+   "category": "Electronic"
+  },
+  {
+   "title": "Zaunreiter",
+   "venue": "Silbergold",
+   "address": "Heiligkreuzgasse 22, 60313 Frankfurt am Main",
+   "start": "2027-01-23T23:59:00+01:00",
+   "url": "https://www.toxicfamily.de/event/zaunreiter-3/",
+   "genre": "Electronic",
+   "center": [
+    50.1147,
+    8.6867
+   ],
+   "id": "v4431dc608fc53e66",
+   "source": "GPT",
+   "exception": false,
+   "ticket": null,
+   "artists": [],
+   "listen": {},
+   "info": "Techno-Nacht laut offizieller Veranstalterseite. Das Line-up ist noch nicht veröffentlicht; keine Acts ergänzt. Eintritt 12 €; Studierende 7 €.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": 12,
    "category": "Electronic"
   },
   {
@@ -3950,5 +4054,5 @@
   }
  ],
  "failed": [],
- "updated": "2026-12-30T14:40:42.116040+01:00"
+ "updated": "2026-12-30T18:04:34.147532+01:00"
 }
