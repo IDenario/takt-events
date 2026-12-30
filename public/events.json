@@ -3121,6 +3121,33 @@
    "category": "Electronic"
   },
   {
+   "title": "Heat x Vieze Asbak & Kotorri",
+   "venue": "ZOOM Frankfurt",
+   "address": "Carl-Benz-Straße 21, 60386 Frankfurt am Main",
+   "start": "2027-03-20T23:00:00+01:00",
+   "url": "https://watxheat069.ticket.io/l5zUNGz2/?redirectFromEventInPast=1",
+   "genre": "Electronic",
+   "center": [
+    50.1214604,
+    8.7506186
+   ],
+   "id": "va1f1a98010bf94ab",
+   "source": "GPT",
+   "exception": false,
+   "ticket": "https://watxheat069.ticket.io/l5zUNGz2/?redirectFromEventInPast=1",
+   "artists": [
+    "Vieze Asbak",
+    "Kotorri"
+   ],
+   "listen": {},
+   "info": "Techno-/Trance-Nacht mit Vieze Asbak und Kotorri. Die offizielle Ticketseite listet Phase 1 sowie Backstage-Tickets; direkte Hörlinks für beide Acts fehlen noch.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": 27,
+   "category": "Electronic"
+  },
+  {
    "title": "Carpenter Brut",
    "venue": "Kulturzentrum Schlachthof",
    "address": "Murnaustraße 1, 65189 Wiesbaden",
@@ -3329,6 +3356,32 @@
    "category": "Electronic"
   },
   {
+   "title": "Heat presents: Restricted Moments All Night Long Tour",
+   "venue": "ZOOM Frankfurt",
+   "address": "Carl-Benz-Straße 21, 60386 Frankfurt am Main",
+   "start": "2027-04-10T23:00:00+02:00",
+   "url": "https://watxheat069.ticket.io/0OnbSLBj/?lang=de",
+   "genre": "Electronic",
+   "center": [
+    50.1214604,
+    8.7506186
+   ],
+   "id": "v03b7f7ec6e3031a8",
+   "source": "GPT",
+   "exception": false,
+   "ticket": "https://watxheat069.ticket.io/0OnbSLBj/?lang=de",
+   "artists": [
+    "Restricted Moments"
+   ],
+   "listen": {},
+   "info": "All-Night-Long-Tour mit Restricted Moments. Die offizielle Ticketseite führt Phase 2 und Phase 3; das vollständige Line-up ist nicht weiter ausdifferenziert. Direkter Hörlink für Restricted Moments fehlt noch.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": 36,
+   "category": "Electronic"
+  },
+  {
    "title": "Lifesaver Saturday / BASHKKA / Chloé Caillet",
    "venue": "Robert Johnson",
    "address": "Nordring 131, 63067 Offenbach am Main",
@@ -3519,6 +3572,32 @@
    "category": "Electronic"
   },
   {
+   "title": "Heat x Adam Riese presents: OBI All Night Long",
+   "venue": "Adam Riese",
+   "address": "Mainzer Landstraße 229, 60327 Frankfurt am Main",
+   "start": "2027-05-15T23:00:00+02:00",
+   "url": "https://watxheat069.ticket.io/YSVw5RkI/?lang=de&redirectFromEventInPast=1",
+   "genre": "Electronic",
+   "center": [
+    50.1056,
+    8.6506
+   ],
+   "id": "v722ce1272128cf0c",
+   "source": "GPT",
+   "exception": false,
+   "ticket": "https://watxheat069.ticket.io/YSVw5RkI/?lang=de&redirectFromEventInPast=1",
+   "artists": [
+    "OBI"
+   ],
+   "listen": {},
+   "info": "All-Night-Long-Event mit OBI. Die offizielle Ticketseite listet Phase 1 für 21 €; weitere Line-up-Informationen sind noch nicht veröffentlicht. Direkter Hörlink für OBI fehlt noch.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": 21,
+   "category": "Electronic"
+  },
+  {
    "title": "Electric Friday / Christian AB b2b Francesco del Garda - all night long",
    "venue": "Robert Johnson",
    "address": "Nordring 131, 63067 Offenbach am Main",
@@ -3547,5 +3626,5 @@
   }
  ],
  "failed": [],
- "updated": "2026-12-30T05:44:14.016778+01:00"
+ "updated": "2026-12-30T06:46:31.979353+01:00"
 }
