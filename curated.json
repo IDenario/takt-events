@@ -45,7 +45,7 @@
   "url": "https://gotogotec.ticket.io/XRPZRMLR/",
   "genre": "Electronic",
   "exception": true,
-  "info": "Zum Auftakt spielen unter anderem Alex Farell, DYEN und Gustav Ørgano b2b Dasstudach.",
+  "info": "Zum Auftakt spielen unter anderem Alex Farell, DYEN und Gustav Ørgano b2b Dasstudach. Die Early-Bird-Tickets sind laut offizieller Ticketseite ausverkauft; Phase 1 für 21 € und ein Final-Ticket für 25 € sind gelistet.",
   "ticket": "https://gotogotec.ticket.io/XRPZRMLR/",
   "price": 21,
   "artists": [
@@ -2386,5 +2386,20 @@
    "AZZEL 447": "https://www.youtube.com/watch?v=3wTcOrtUUG0",
    "GUSTAV ORGANO": "https://www.youtube.com/watch?v=yUL83NMrGrs"
   }
+ },
+ {
+  "key": "https://watxheat069.ticket.io/gahagUEX/?lang=de",
+  "title": "BCCO x FASTER w/ Fenimore, Glia, Jozh & Aemn",
+  "venue": "Adam Riese",
+  "address": "Mainzer Landstraße 229, 60327 Frankfurt am Main",
+  "center": [50.1056, 8.6506],
+  "start": "2027-01-22T23:00:00+01:00",
+  "url": "https://watxheat069.ticket.io/gahagUEX/?lang=de",
+  "genre": "Electronic",
+  "info": "Electronic-/Techno-Nacht mit Fenimore, Glia, Jozh und Aemn. Die offizielle Ticketseite listet reguläre Tickets für 20 €; direkte Hörlinks für die Acts fehlen noch.",
+  "ticket": "https://watxheat069.ticket.io/gahagUEX/?lang=de",
+  "price": 20,
+  "artists": ["Fenimore", "Glia", "Jozh", "Aemn"],
+  "listen": {}
  }
 ]
