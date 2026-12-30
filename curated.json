@@ -2401,5 +2401,20 @@
   "price": 20,
   "artists": ["Fenimore", "Glia", "Jozh", "Aemn"],
   "listen": {}
+ },
+ {
+  "key": "https://grind.ticket.io/D6bscx12/?lang=de",
+  "title": "GRIND – DAS ORIGINAL",
+  "venue": "K39",
+  "address": "Kaiserstraße 39, 60329 Frankfurt am Main",
+  "center": [50.108758, 8.67066],
+  "start": "2027-01-16T23:00:00+01:00",
+  "url": "https://grind.ticket.io/D6bscx12/?lang=de",
+  "genre": "Electronic",
+  "info": "Techno-, Circuit-, Pop- und House-Nacht auf zwei Floors mit SERGIO TYLER, CUENNI, DOMMY DEAN, LILLET LUBE und MARK HARTMANN. Das Early-Bird-Ticket für 16 € ist ausverkauft; reguläre Tickets für 22 € und Youngster-Tickets für 18 € sind gelistet. Direkte Hörlinks für die Acts fehlen noch.",
+  "ticket": "https://grind.ticket.io/D6bscx12/?lang=de",
+  "price": 22,
+  "artists": ["SERGIO TYLER", "CUENNI", "DOMMY DEAN", "LILLET LUBE", "MARK HARTMANN"],
+  "listen": {}
  }
 ]
