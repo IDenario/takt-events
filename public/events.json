@@ -2127,7 +2127,7 @@
    "category": "Electronic"
   },
   {
-   "title": "Heat x Vendex",
+   "title": "Heat Schranz Sesh Seasonopening 2027 w/ Vendex",
    "venue": "Adam Riese",
    "address": "Mainzer Landstraße 229, 60327 Frankfurt am Main",
    "start": "2027-01-30T23:00:00+01:00",
@@ -2144,13 +2144,15 @@
    "artists": [
     "Vendex"
    ],
-   "listen": {},
-   "info": "Schranz-Sesh-Seasonopening mit Vendex; die offizielle Ticketseite führt aktuell Phase-3-Tickets für 23 € und Final Tickets für 25 €. Das vollständige Line-up ist dort nicht weiter ausdifferenziert; für Vendex fehlt noch ein belastbarer direkter Hörlink.",
+   "listen": {
+    "Vendex": "https://open.spotify.com/artist/2kqP3BXfLgo74OpfoC9cf7"
+   },
+   "info": "Schranz-Sesh-Seasonopening mit Vendex laut offizieller Ticketseite. Aktuell sind Final Tickets für 25 € gelistet; das vollständige Line-up ist dort nicht weiter ausdifferenziert. Ein direkter Spotify-Hörlink für Vendex ist hinterlegt.",
    "tags": "",
    "dateOnly": false,
    "cancelled": false,
-   "price": 23,
-   "changed": "2026-12-30T20:00:32.062407+01:00",
+   "price": 25,
+   "changed": "2026-12-31T18:05:00.303443+01:00",
    "category": "Electronic"
   },
   {
@@ -3119,13 +3121,17 @@
     "Kotorri",
     "Étienne Musti"
    ],
-   "listen": {},
-   "info": "Trance-/Techno-Nacht mit A.N.I., Natte Visstick, Kotorri und Étienne Musti laut offizieller ZOOM-Programmseite. Laut offizieller Ticketübersicht sind aktuell 161 Tickets gelistet; Phase 3 kostet 30 €. Für die Acts fehlen noch belastbare direkte Hörlinks.",
+   "listen": {
+    "A.N.I.": "https://open.spotify.com/track/3rfA35c0G1uNKXGYyc1kYz",
+    "Natte Visstick": "https://open.spotify.com/artist/5hUbXqyif2dZ3ArU1v9Rli",
+    "Kotorri": "https://www.youtube.com/watch?v=wELB4ynndsU"
+   },
+   "info": "Trance-/Techno-Nacht mit A.N.I., Natte Visstick, Kotorri und Étienne Musti laut offizieller ZOOM-Programmseite. Die aktuelle Ticketübersicht listet Tickets ab 33 €. Direkte Hörlinks für A.N.I., Natte Visstick und Kotorri sind hinterlegt; für Étienne Musti fehlt weiterhin ein belastbarer direkter Hörlink.",
    "tags": "",
    "dateOnly": false,
    "cancelled": false,
-   "price": 30,
-   "changed": "2026-12-30T07:45:02.031343+01:00",
+   "price": 33,
+   "changed": "2026-12-31T18:05:00.303443+01:00",
    "category": "Electronic"
   },
   {
@@ -3389,19 +3395,24 @@
    "id": "v5a159d6ccf041a1f",
    "source": "GPT",
    "exception": true,
-   "ticket": "https://ra.co/events/2580272",
+   "ticket": "https://watxheat069.ticket.io/UIsKsCEQ/?lang=de",
    "artists": [
     "Nachtigaller",
     "RYX",
     "VLACE",
     "MISHA"
    ],
-   "listen": {},
-   "info": "",
+   "listen": {
+    "Nachtigaller": "https://open.spotify.com/track/1ekFsyeJHp940rHM7hWLIB",
+    "RYX": "https://open.spotify.com/track/1ekFsyeJHp940rHM7hWLIB",
+    "VLACE": "https://open.spotify.com/artist/4ZY8YRSlpQjiajlKEPRG7a"
+   },
+   "info": "HEAT Schranz Sesh mit Nachtigaller, RYX, VLACE und MISHA. Die aktuelle offizielle Ticketseite listet Phase-2-Tickets ab 22 €; 14 Tickets werden als verfügbar angezeigt. Direkte Hörlinks für Nachtigaller, RYX und VLACE sind hinterlegt; für MISHA fehlt weiterhin ein belastbarer direkter Hörlink.",
    "tags": "",
    "dateOnly": false,
    "cancelled": false,
-   "price": 25,
+   "price": 22,
+   "changed": "2026-12-31T18:05:00.303443+01:00",
    "category": "Electronic"
   },
   {
@@ -3683,12 +3694,16 @@
     "Vieze Asbak",
     "Kotorri"
    ],
-   "listen": {},
-   "info": "Techno-/Trance-Nacht mit Vieze Asbak und Kotorri. Die offizielle Ticketseite listet Phase 1 sowie Backstage-Tickets; direkte Hörlinks für beide Acts fehlen noch.",
+   "listen": {
+    "Vieze Asbak": "https://open.spotify.com/artist/66FZq0wsY6770bc4O9Dlig",
+    "Kotorri": "https://www.youtube.com/watch?v=wELB4ynndsU"
+   },
+   "info": "Techno-/Trance-Nacht mit Vieze Asbak und Kotorri. Die aktuelle Ticketübersicht listet Tickets ab 30 €. Ein direkter Spotify-Hörlink für Vieze Asbak und ein direkter YouTube-Set-Link für Kotorri sind hinterlegt.",
    "tags": "",
    "dateOnly": false,
    "cancelled": false,
-   "price": 27,
+   "price": 30,
+   "changed": "2026-12-31T18:05:00.303443+01:00",
    "category": "Electronic"
   },
   {
@@ -4170,5 +4185,5 @@
   }
  ],
  "failed": [],
- "updated": "2026-12-31T16:05:55.641640+01:00"
+ "updated": "2026-12-31T18:05:00.303443+01:00"
 }
