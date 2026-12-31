@@ -1385,6 +1385,36 @@
    "category": "Electronic"
   },
   {
+   "title": "Lifesaver Saturday / Elli Acula / The Tunegirl live",
+   "venue": "Robert Johnson",
+   "address": "Nordring 131, 63067 Offenbach am Main",
+   "start": "2027-01-16T23:59:00+01:00",
+   "url": "https://robertjohnson.ticket.io/gtdKqvXV/",
+   "genre": "Electronic",
+   "center": [
+    50.11,
+    8.74
+   ],
+   "id": "v94d01e44fd2ec7da",
+   "source": "GPT",
+   "exception": false,
+   "ticket": "https://robertjohnson.ticket.io/gtdKqvXV/",
+   "artists": [
+    "Elli Acula",
+    "The TuneGirl"
+   ],
+   "listen": {
+    "Elli Acula": "https://open.spotify.com/artist/4SttkjM3Nv9VUc7BNtJTQT",
+    "The TuneGirl": "https://open.spotify.com/artist/3FvGAyK4C2Va00OrOP8Xwk"
+   },
+   "info": "Lifesaver Saturday mit Elli Acula und The TuneGirl live laut offiziellem Robert-Johnson-Ticketshop. Ticketpreis aktuell 23 €. Direkte Hörlinks für beide Acts sind hinterlegt.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": 23,
+   "category": "Electronic"
+  },
+  {
    "title": "HARD FEIERABEND.",
    "venue": "PRACHT",
    "address": "Niddastraße 54, 60329 Frankfurt am Main",
@@ -1739,6 +1769,34 @@
    "dateOnly": false,
    "cancelled": false,
    "price": 12,
+   "category": "Electronic"
+  },
+  {
+   "title": "Lifesaver Saturday / Omar S",
+   "venue": "Robert Johnson",
+   "address": "Nordring 131, 63067 Offenbach am Main",
+   "start": "2027-01-23T23:59:00+01:00",
+   "url": "https://www.robert-johnson.de/",
+   "genre": "Electronic",
+   "center": [
+    50.11,
+    8.74
+   ],
+   "id": "v59ff6aa5f0e1cb05",
+   "source": "GPT",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "Omar S"
+   ],
+   "listen": {
+    "Omar S": "https://open.spotify.com/artist/3vPTaNyxNLU9CvsjqrPhkN"
+   },
+   "info": "Lifesaver Saturday mit Omar S laut aktuellem offiziellen Robert-Johnson-Programm. Der Ticketpreis ist auf der offiziellen Programmseite nicht ausgewiesen. Ein direkter Hörlink für Omar S ist hinterlegt.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
    "category": "Electronic"
   },
   {
@@ -4098,5 +4156,5 @@
   }
  ],
  "failed": [],
- "updated": "2026-12-31T12:01:21.843084+01:00"
+ "updated": "2026-12-31T14:04:56.997144+01:00"
 }
