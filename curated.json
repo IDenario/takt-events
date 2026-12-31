@@ -2624,5 +2624,38 @@
   "price": 12,
   "artists": [],
   "listen": {}
+ },
+ {
+  "key": "https://robertjohnson.ticket.io/gtdKqvXV/",
+  "title": "Lifesaver Saturday / Elli Acula / The Tunegirl live",
+  "venue": "Robert Johnson",
+  "address": "Nordring 131, 63067 Offenbach am Main",
+  "center": [50.11, 8.74],
+  "start": "2027-01-16T23:59:00+01:00",
+  "url": "https://robertjohnson.ticket.io/gtdKqvXV/",
+  "genre": "Electronic",
+  "info": "Lifesaver Saturday mit Elli Acula und The TuneGirl live laut offiziellem Robert-Johnson-Ticketshop. Ticketpreis aktuell 23 €. Direkte Hörlinks für beide Acts sind hinterlegt.",
+  "ticket": "https://robertjohnson.ticket.io/gtdKqvXV/",
+  "price": 23,
+  "artists": ["Elli Acula", "The TuneGirl"],
+  "listen": {
+   "Elli Acula": "https://open.spotify.com/artist/4SttkjM3Nv9VUc7BNtJTQT",
+   "The TuneGirl": "https://open.spotify.com/artist/3FvGAyK4C2Va00OrOP8Xwk"
+  }
+ },
+ {
+  "key": "https://www.robert-johnson.de/#2027-01-23-lifesaver-saturday-omar-s",
+  "title": "Lifesaver Saturday / Omar S",
+  "venue": "Robert Johnson",
+  "address": "Nordring 131, 63067 Offenbach am Main",
+  "center": [50.11, 8.74],
+  "start": "2027-01-23T23:59:00+01:00",
+  "url": "https://www.robert-johnson.de/",
+  "genre": "Electronic",
+  "info": "Lifesaver Saturday mit Omar S laut aktuellem offiziellen Robert-Johnson-Programm. Der Ticketpreis ist auf der offiziellen Programmseite nicht ausgewiesen. Ein direkter Hörlink für Omar S ist hinterlegt.",
+  "artists": ["Omar S"],
+  "listen": {
+   "Omar S": "https://open.spotify.com/artist/3vPTaNyxNLU9CvsjqrPhkN"
+  }
  }
 ]
