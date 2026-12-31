@@ -1781,7 +1781,7 @@
  },
  {
   "key": "https://ra.co/events/2523885",
-  "title": "Heat x Vendex",
+  "title": "Heat Schranz Sesh Seasonopening 2027 w/ Vendex",
   "venue": "Adam Riese",
   "address": "Mainzer Landstraße 229, 60327 Frankfurt am Main",
   "center": [50.1056, 8.6506],
@@ -1790,10 +1790,13 @@
   "genre": "Electronic",
   "exception": true,
   "mainAct": "Vendex",
-  "info": "Schranz-Sesh-Seasonopening mit Vendex; die offizielle Ticketseite führt aktuell Phase-3-Tickets für 23 € und Final Tickets für 25 €. Das vollständige Line-up ist dort nicht weiter ausdifferenziert; für Vendex fehlt noch ein belastbarer direkter Hörlink.",
+  "info": "Schranz-Sesh-Seasonopening mit Vendex laut offizieller Ticketseite. Aktuell sind Final Tickets für 25 € gelistet; das vollständige Line-up ist dort nicht weiter ausdifferenziert. Ein direkter Spotify-Hörlink für Vendex ist hinterlegt.",
   "ticket": "https://watxheat069.ticket.io/qImsrUhr/?lang=de",
-  "price": 23,
-  "artists": ["Vendex"]
+  "price": 25,
+  "artists": ["Vendex"],
+  "listen": {
+   "Vendex": "https://open.spotify.com/artist/2kqP3BXfLgo74OpfoC9cf7"
+  }
  },
  {
   "key": "https://watxheat069.ticket.io/L4ARYIeE/?lang=de&redirectFromEventInPast=1",
@@ -1821,8 +1824,15 @@
   "genre": "Electronic",
   "exception": true,
   "ticket": "https://ra.co/events/2580272",
-  "price": 25,
-  "artists": ["Nachtigaller", "RYX", "VLACE", "MISHA"]
+  "info": "HEAT Schranz Sesh mit Nachtigaller, RYX, VLACE und MISHA. Die aktuelle offizielle Ticketseite listet Phase-2-Tickets ab 22 €; 14 Tickets werden als verfügbar angezeigt. Direkte Hörlinks für Nachtigaller, RYX und VLACE sind hinterlegt; für MISHA fehlt weiterhin ein belastbarer direkter Hörlink.",
+  "ticket": "https://watxheat069.ticket.io/UIsKsCEQ/?lang=de",
+  "price": 22,
+  "artists": ["Nachtigaller", "RYX", "VLACE", "MISHA"],
+  "listen": {
+   "Nachtigaller": "https://open.spotify.com/track/1ekFsyeJHp940rHM7hWLIB",
+   "RYX": "https://open.spotify.com/track/1ekFsyeJHp940rHM7hWLIB",
+   "VLACE": "https://open.spotify.com/artist/4ZY8YRSlpQjiajlKEPRG7a"
+  }
  },
  {
   "key": "https://ra.co/events/2605905",
@@ -2095,11 +2105,15 @@
   "start": "2027-02-26T23:00:00+01:00",
   "url": "https://zoomfrankfurt.com/programm/we-are-together-heat-natte-visstick-2027",
   "genre": "Electronic",
-  "info": "Trance-/Techno-Nacht mit A.N.I., Natte Visstick, Kotorri und Étienne Musti laut offizieller ZOOM-Programmseite. Laut offizieller Ticketübersicht sind aktuell 161 Tickets gelistet; Phase 3 kostet 30 €. Für die Acts fehlen noch belastbare direkte Hörlinks.",
+  "info": "Trance-/Techno-Nacht mit A.N.I., Natte Visstick, Kotorri und Étienne Musti laut offizieller ZOOM-Programmseite. Die aktuelle Ticketübersicht listet Tickets ab 33 €. Direkte Hörlinks für A.N.I., Natte Visstick und Kotorri sind hinterlegt; für Étienne Musti fehlt weiterhin ein belastbarer direkter Hörlink.",
   "ticket": "https://watxheat069.ticket.io/yKYbFGP7/?lang=de",
-  "price": 30,
+  "price": 33,
   "artists": ["A.N.I.", "Natte Visstick", "Kotorri", "Étienne Musti"],
-  "listen": {}
+  "listen": {
+   "A.N.I.": "https://open.spotify.com/track/3rfA35c0G1uNKXGYyc1kYz",
+   "Natte Visstick": "https://open.spotify.com/artist/5hUbXqyif2dZ3ArU1v9Rli",
+   "Kotorri": "https://www.youtube.com/watch?v=wELB4ynndsU"
+  }
  },
  {
   "key": "https://zoomfrankfurt.com/programm/we-are-together-presents-heat-x-half-night-long-x-paracek-dj-dreckisch",
@@ -2372,11 +2386,14 @@
   "start": "2027-03-20T23:00:00+01:00",
   "url": "https://watxheat069.ticket.io/l5zUNGz2/?redirectFromEventInPast=1",
   "genre": "Electronic",
-  "info": "Techno-/Trance-Nacht mit Vieze Asbak und Kotorri. Die offizielle Ticketseite listet Phase 1 sowie Backstage-Tickets; direkte Hörlinks für beide Acts fehlen noch.",
+  "info": "Techno-/Trance-Nacht mit Vieze Asbak und Kotorri. Die aktuelle Ticketübersicht listet Tickets ab 30 €. Ein direkter Spotify-Hörlink für Vieze Asbak und ein direkter YouTube-Set-Link für Kotorri sind hinterlegt.",
   "ticket": "https://watxheat069.ticket.io/l5zUNGz2/?redirectFromEventInPast=1",
-  "price": 27,
+  "price": 30,
   "artists": ["Vieze Asbak", "Kotorri"],
-  "listen": {}
+  "listen": {
+   "Vieze Asbak": "https://open.spotify.com/artist/66FZq0wsY6770bc4O9Dlig",
+   "Kotorri": "https://www.youtube.com/watch?v=wELB4ynndsU"
+  }
  },
  {
   "key": "https://watxheat069.ticket.io/0OnbSLBj/?lang=de",
