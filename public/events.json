@@ -977,7 +977,7 @@
    "venue": "Tanzhaus West",
    "address": "Gutleutstraße 294, 60327 Frankfurt am Main",
    "start": "2027-01-09T23:00:00+01:00",
-   "url": "https://tanzhaus-west.de/veranstaltungen/apex-23/",
+   "url": "https://rawk.ticket.io/8jK1MtBj/?redirectFromEventInPast=1",
    "genre": "Electronic",
    "center": [
     50.0977,
@@ -986,14 +986,21 @@
    "id": "vfa03a6e8d5636884",
    "source": "GPT",
    "exception": false,
-   "ticket": null,
-   "artists": [],
-   "listen": {},
-   "info": "Line-up noch nicht vollständig veröffentlicht; die offizielle Tanzhaus-Seite führt das Line-up derzeit als tba.",
+   "ticket": "https://rawk.ticket.io/8jK1MtBj/?redirectFromEventInPast=1",
+   "artists": [
+    "Dasstudach",
+    "Ornella"
+   ],
+   "listen": {
+    "Dasstudach": "https://open.spotify.com/artist/53T6qtB8VvMstwMKCaXJM8",
+    "Ornella": "https://open.spotify.com/artist/49EwfOwlFch1P6NP8nr7Ma"
+   },
+   "info": "RAWK pres. Dasstudach, Ornella & Residents. Das offizielle Tanzhaus-Programm führt die Ausgabe weiterhin als tba; der aktuelle RAWK-Ticketshop nennt Dasstudach und Ornella sowie weitere Residents. Line-up noch nicht vollständig veröffentlicht. Ticketpreis aktuell ab 12 €; direkte Hörlinks für Dasstudach und Ornella sind hinterlegt.",
    "tags": "",
    "dateOnly": false,
    "cancelled": false,
-   "price": null,
+   "price": 12,
+   "changed": "2026-12-31T16:05:55.641640+01:00",
    "category": "Electronic"
   },
   {
@@ -1915,11 +1922,11 @@
    "category": "Electronic"
   },
   {
-   "title": "APEX",
+   "title": "RAWK",
    "venue": "Tanzhaus West",
    "address": "Gutleutstraße 294, 60327 Frankfurt am Main",
    "start": "2027-01-29T23:00:00+01:00",
-   "url": "https://tanzhaus-west.de/veranstaltungen/rawk-50/",
+   "url": "https://rawk.ticket.io/",
    "genre": "Electronic",
    "center": [
     50.0977,
@@ -1928,14 +1935,21 @@
    "id": "v774bd1a90e325abd",
    "source": "GPT",
    "exception": false,
-   "ticket": null,
-   "artists": [],
-   "listen": {},
-   "info": "Line-up noch nicht vollständig veröffentlicht; die offizielle Tanzhaus-Seite führt das Line-up derzeit als tba.",
+   "ticket": "https://rawk.ticket.io/",
+   "artists": [
+    "Callush",
+    "Noise Not War"
+   ],
+   "listen": {
+    "Callush": "https://open.spotify.com/artist/7mD8JtA3uI7BI0CoGdKcid",
+    "Noise Not War": "https://open.spotify.com/artist/5M50PhU7eSL7ZYStP0dCgc"
+   },
+   "info": "RAWK pres. Callush, Noise Not War & Residents. Das offizielle Tanzhaus-Programm führt die Ausgabe weiterhin als tba; der aktuelle RAWK-Ticketshop nennt Callush und Noise Not War sowie weitere Residents. Line-up noch nicht vollständig veröffentlicht. Ticketpreis aktuell ab 12 €; direkte Hörlinks für Callush und Noise Not War sind hinterlegt.",
    "tags": "",
    "dateOnly": false,
    "cancelled": false,
-   "price": null,
+   "price": 12,
+   "changed": "2026-12-31T16:05:55.641640+01:00",
    "category": "Electronic"
   },
   {
@@ -4156,5 +4170,5 @@
   }
  ],
  "failed": [],
- "updated": "2026-12-31T14:04:56.997144+01:00"
+ "updated": "2026-12-31T16:05:55.641640+01:00"
 }
