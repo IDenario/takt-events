@@ -2117,16 +2117,25 @@
  },
  {
   "key": "https://zoomfrankfurt.com/programm/cocoon-frankfurt-sven-vath-friends-2027",
-  "title": "COCOON FRANKFURT – SVEN VÄTH & FRIENDS",
+  "title": "COCOON FRANKFURT SVEN VÄTH & FRIENDS",
   "venue": "ZOOM Frankfurt",
   "address": "Carl-Benz-Straße 21, 60386 Frankfurt am Main",
   "center": [50.1214604, 8.7506186],
   "start": "2027-03-05T23:00:00+01:00",
   "url": "https://zoomfrankfurt.com/programm/cocoon-frankfurt-sven-vath-friends-2027",
   "genre": "Electronic",
-  "info": "Cocoon kehrt ins frühere Cocoon-Club-Gebäude zurück; Sven Väth und Friends auf zwei Floors. Das vollständige Line-up ist noch nicht veröffentlicht; direkte Hörlinks fehlen noch.",
-  "artists": ["Sven Väth"],
-  "listen": {}
+  "info": "Cocoon-Nacht auf zwei Floors mit Sven Väth, Helena Hauff, Steve Bug, Dana Ruh, Maruwa und Ricardo Baez. Das vollständige Line-up ist auf der offiziellen Cocoon-Seite veröffentlicht. Eventim listet Tickets aktuell ab 47 €. Direkte Hörlinks für alle sechs Acts sind hinterlegt.",
+  "ticket": "https://www.eventim.de/event/cocoon-frankfurt-w-sven-vaeth-friends-zoom-22475628/",
+  "price": 47,
+  "artists": ["Sven Väth", "Helena Hauff", "Steve Bug", "Dana Ruh", "Maruwa", "Ricardo Baez"],
+  "listen": {
+   "Sven Väth": "https://open.spotify.com/artist/5TQaBSTOSypp7S4jfSnN3F",
+   "Helena Hauff": "https://open.spotify.com/track/3F331VB5Ft0VMrLIL0NSkB",
+   "Steve Bug": "https://open.spotify.com/artist/4SoC2HfA0nGk3xCJ3hRG3J",
+   "Dana Ruh": "https://open.spotify.com/artist/0MNEcUdSdPy3a15bQJHJDT",
+   "Maruwa": "https://open.spotify.com/artist/6jvVhsNfiC1BXMtZHKpgHF",
+   "Ricardo Baez": "https://open.spotify.com/artist/2g9Ig4tDOxRLr4thFN5yWq"
+  }
  },
  {
   "key": "https://zoomfrankfurt.com/programm/fluid-reinier-zonneveld-2027",
