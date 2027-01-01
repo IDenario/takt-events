@@ -1138,12 +1138,26 @@
   "start": "2027-01-30T23:00:00+01:00",
   "url": "https://tanzhaus-west.de/veranstaltungen/berliner-naechte-27/",
   "genre": "Electronic",
-  "info": "Showcase mit Nina Hepburn, Atric, Anna Reinhard und weiteren Acts.",
+  "info": "Berliner-Naechte-Showcase von Rebellion der Träumer mit Anna Reinhard, Atric, Bait & Switch, Carlo Bonanza, Ele Luz, ELSA, felix b2b Cuenni, Horst Haller, niCOlodeon b2b Francesco Framor, Nina Hepburn und Otis laut offizieller Veranstalterseite. B2B-Konstellationen sind einzeln erfasst. Direkte Hörlinks für Atric, Ele Luz und Nina Hepburn sind hinterlegt; für Anna Reinhard, Bait & Switch, Carlo Bonanza, ELSA, felix, Cuenni, Horst Haller, niCOlodeon, Francesco Framor und Otis fehlen weiterhin belastbare Direktlinks.",
   "artists": [
-   "Nina Hepburn"
+    "Anna Reinhard",
+    "Atric",
+    "Bait & Switch",
+    "Carlo Bonanza",
+    "Ele Luz",
+    "ELSA",
+    "felix",
+    "Cuenni",
+    "Horst Haller",
+    "niCOlodeon",
+    "Francesco Framor",
+    "Nina Hepburn",
+    "Otis"
   ],
   "listen": {
-   "Nina Hepburn": "https://www.youtube.com/watch?v=whOJTRKawm0"
+    "Atric": "https://open.spotify.com/artist/5JGnzT3iv4izDNPbH8cUj3",
+    "Ele Luz": "https://open.spotify.com/artist/6CAmOOikxXb6SmPODWGN5d",
+    "Nina Hepburn": "https://www.youtube.com/watch?v=whOJTRKawm0"
   }
  },
  {
