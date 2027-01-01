@@ -1879,6 +1879,39 @@
    "category": "Electronic"
   },
   {
+   "title": "Rikhter x Elysium",
+   "venue": "Adam Riese",
+   "address": "Mainzer Landstraße 229, 60327 Frankfurt am Main",
+   "start": "2027-02-06T22:00:00+01:00",
+   "url": "https://www.tickettailor.com/events/elysiumevents/2494329",
+   "genre": "Electronic",
+   "center": [
+    50.1056,
+    8.6506
+   ],
+   "id": "vb3c7210cd84582e5",
+   "source": "GPT",
+   "exception": false,
+   "ticket": "https://www.tickettailor.com/events/elysiumevents/2494329",
+   "artists": [
+    "RIKHTER",
+    "ADAN",
+    "BME",
+    "CALAMITY",
+    "JOZH",
+    "CONTEST WINNER"
+   ],
+   "listen": {
+    "RIKHTER": "https://open.spotify.com/artist/01wXJJ2iH73waMzLrINVY6"
+   },
+   "info": "Rikhter x Elysium im Adam Riese laut offizieller Elysium-Ticketseite; angekündigte Stilrichtungen sind Hard Groove, Hard Techno, Schranz, Industrial und Reverse Bass. Vollständig veröffentlichtes Line-up: RIKHTER (LIVE), ADAN, BME, CALAMITY, JOZH und Contest Winner. Ein direkter Spotify-Hörlink für Rikhter ist hinterlegt; für ADAN, BME, CALAMITY, JOZH und den Contest Winner fehlen weiterhin belastbare Direktlinks.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
+  },
+  {
    "title": "WE ARE ONE x MTW - TITAN",
    "venue": "MTW",
    "address": "Nordring 131, 63067 Offenbach am Main",
@@ -3638,5 +3671,5 @@
   }
  ],
  "failed": [],
- "updated": "2027-01-01T12:02:30.188550+01:00"
+ "updated": "2027-01-01T16:00:44.201982+01:00"
 }
