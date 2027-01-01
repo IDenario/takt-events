@@ -2338,6 +2338,30 @@
    "category": "Electronic"
   },
   {
+   "title": "Kabinett der Kuriositäten",
+   "venue": "Tanzhaus West",
+   "address": "Gutleutstraße 294, 60327 Frankfurt am Main",
+   "start": "2027-02-13T23:00:00+01:00",
+   "url": "https://www.atelier-obskur.de/kabinett-der-kuriositaeten/13-02-2027/",
+   "genre": "Electronic",
+   "center": [
+    50.1017,
+    8.6548
+   ],
+   "id": "vf33e05cfd26c4a7c",
+   "source": "GPT",
+   "exception": false,
+   "ticket": "https://www.atelier-obskur.de/kabinett-der-kuriositaeten/13-02-2027/",
+   "artists": [],
+   "listen": {},
+   "info": "Atelier-Obskur-Nacht mit fünf Räumen laut offizieller Veranstalterseite: Stellarum mit hypnotischem Techno, Roter Salon mit Disco/Slowhouse/House/Weltmusik und Kapelle mit Techno/Trance; weitere Räume für Workshops, Kunst und Downtempo. Das Line-up ist noch nicht veröffentlicht. Eintritt ab 20 €, Einlass ab 21 Jahren, kurioser Dresscode. Keine Acts ergänzt.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": 20,
+   "category": "Electronic"
+  },
+  {
    "title": "CIRCLE",
    "venue": "TOKONOMA",
    "address": "Gutleutstraße 320, 60327 Frankfurt am Main",
@@ -3867,5 +3891,5 @@
   }
  ],
  "failed": [],
- "updated": "2027-01-01T18:08:23.890547+01:00"
+ "updated": "2027-01-01T20:04:18.078358+01:00"
 }
