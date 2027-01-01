@@ -2716,5 +2716,100 @@
   "listen": {
    "RIKHTER": "https://open.spotify.com/artist/01wXJJ2iH73waMzLrINVY6"
   }
+ },
+ {
+  "key": "https://www.toxicfamily.de/event/tanzbarer-samstag-16/",
+  "title": "Tanzbarer Samstag",
+  "venue": "Tanzbar",
+  "address": "Arnsburger Straße 24, 60385 Frankfurt am Main",
+  "center": [50.1167, 8.68333],
+  "start": "2027-02-06T21:00:00+01:00",
+  "url": "https://www.toxicfamily.de/event/tanzbarer-samstag-16/",
+  "genre": "Electronic",
+  "info": "House-/Electronic-Nacht mit Kosmik Kat laut offizieller Toxic-Family-Veranstalterseite. Direkter Hörlink für Kosmik Kat fehlt weiterhin.",
+  "artists": ["Kosmik Kat"],
+  "listen": {}
+ },
+ {
+  "key": "https://www.toxicfamily.de/event/rave-flashback-trance-techno-der-90er-und-2000er/",
+  "title": "Rave Flashback – Trance & Techno der 90er und 2000er",
+  "venue": "Wagenhalle Griesheim",
+  "address": "Wilhelm-Leuschner-Straße 58 A, 64347 Griesheim",
+  "center": [49.861, 8.555],
+  "start": "2027-02-06T20:00:00+01:00",
+  "url": "https://www.toxicfamily.de/event/rave-flashback-trance-techno-der-90er-und-2000er/",
+  "genre": "Electronic",
+  "info": "Trance- und Techno-Classics-Nacht laut offizieller Toxic-Family-Veranstalterseite. Vollständig veröffentlichtes Line-up: Phil i.p. (vinyl set) und kvn_k. Belastbare direkte Hörlinks für beide Acts fehlen weiterhin.",
+  "artists": ["Phil i.p. (vinyl set)", "kvn_k"],
+  "listen": {}
+ },
+ {
+  "key": "https://www.toxicfamily.de/event/techno-classix-2027/",
+  "title": "Techno Classix 2027",
+  "venue": "Neue Stadthalle Langen",
+  "address": "Südliche Ringstraße 77, 63225 Langen",
+  "center": [49.9862261, 8.6667118],
+  "start": "2027-02-12T20:00:00+01:00",
+  "url": "https://www.toxicfamily.de/event/techno-classix-2027/",
+  "genre": "Electronic",
+  "info": "Techno-/Trance-Classics-Event mit Laser-Show laut offizieller Toxic-Family-Veranstalterseite. Vollständiges Line-up: TALLA 2XLC, DJ DAG, ULLI BRENNER und BERNHARD KUNZ. Direkte Hörlinks für TALLA 2XLC und DJ DAG sind hinterlegt; für ULLI BRENNER und BERNHARD KUNZ fehlen weiterhin belastbare Direktlinks.",
+  "artists": ["TALLA 2XLC", "DJ DAG", "ULLI BRENNER", "BERNHARD KUNZ"],
+  "listen": {
+   "TALLA 2XLC": "https://open.spotify.com/artist/4cc7cII4mEQqKtczWKQVjJ",
+   "DJ DAG": "https://www.youtube.com/watch?v=bKo6a4EDylc"
+  }
+ },
+ {
+  "key": "https://www.toxicfamily.de/event/der-gebrochene-freitag-5/",
+  "title": "Der Gebrochene Freitag",
+  "venue": "Kreativfabrik Wiesbaden",
+  "address": "Murnaustraße 2, 65189 Wiesbaden",
+  "center": [50.071, 8.246],
+  "start": "2027-02-12T23:00:00+01:00",
+  "url": "https://www.toxicfamily.de/event/der-gebrochene-freitag-5/",
+  "genre": "Electronic",
+  "info": "Drum-&-Bass-Nacht laut offizieller Toxic-Family-Veranstalterseite. Aktuell veröffentlichtes Line-up: Flatline, Tigger, Nicolas Dorwig und Guests TBA; das Line-up ist noch nicht vollständig veröffentlicht. Direkte Hörlinks für die genannten Acts fehlen weiterhin.",
+  "artists": ["Flatline", "Tigger", "Nicolas Dorwig", "Guests TBA"],
+  "listen": {}
+ },
+ {
+  "key": "https://www.toxicfamily.de/event/2y-raging-night-owls-feat-ralphas-birthday/",
+  "title": "2Y Raging Night Owls feat. Ralpha's Birthday",
+  "venue": "Bellini Club Mainz",
+  "address": "Rheinallee 159, 55120 Mainz",
+  "center": [50.012, 8.258],
+  "start": "2027-02-06T22:00:00+01:00",
+  "url": "https://www.toxicfamily.de/event/2y-raging-night-owls-feat-ralphas-birthday/",
+  "genre": "Electronic",
+  "info": "Elektronische Nacht mit treibenden Beats und Techno laut offizieller Toxic-Family-Veranstalterseite. Vollständiges Line-up: PAPPENHEIMER, Blissfull, David Pluta, Marco Stylez, Ralpha und Suchtechno. Direkte Hörlinks für die Acts fehlen weiterhin.",
+  "artists": ["PAPPENHEIMER", "Blissfull", "David Pluta", "Marco Stylez", "Ralpha", "Suchtechno"],
+  "listen": {}
+ },
+ {
+  "key": "https://www.toxicfamily.de/event/we-are-one-x-mtw-titan-xxii/",
+  "title": "WE ARE ONE x MTW – TITAN [XXII]",
+  "venue": "MTW",
+  "address": "Nordring 131, 63067 Offenbach am Main",
+  "center": [50.1167, 8.68333],
+  "start": "2027-02-06T23:00:00+01:00",
+  "url": "https://www.toxicfamily.de/event/we-are-one-x-mtw-titan-xxii/",
+  "genre": "Electronic",
+  "info": "WE ARE ONE x MTW laut offizieller Toxic-Family-Veranstalterseite. Aktuell veröffentlicht: TITAN [XXII] und TBA; Line-up noch nicht vollständig veröffentlicht. Direkter Hörlink für TITAN [XXII] fehlt.",
+  "artists": ["TITAN [XXII]", "TBA"],
+  "listen": {}
+ },
+ {
+  "key": "https://xceed.me/de/frankfurt/event/circle-47/258431",
+  "title": "CIRCLE",
+  "venue": "TOKONOMA",
+  "address": "Gutleutstraße 320, 60327 Frankfurt am Main",
+  "center": [50.0977, 8.6471],
+  "start": "2027-02-13T23:59:00+01:00",
+  "url": "https://xceed.me/de/frankfurt/event/circle-47/258431",
+  "genre": "Electronic",
+  "info": "Tokonoma-eigene CIRCLE-Nacht laut offizieller Ticketseite. Das Line-up ist noch nicht veröffentlicht; keine Acts ergänzt.",
+  "ticket": "https://xceed.me/de/frankfurt/event/circle-47/258431",
+  "artists": [],
+  "listen": {}
  }
 ]
