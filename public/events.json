@@ -1270,12 +1270,12 @@
     "Felix Kröcher": "https://www.youtube.com/watch?v=x65gs0bWt70",
     "Per Pleks": "https://www.youtube.com/watch?v=t8M9NalLsmQ"
    },
-   "info": "Schranz mit Felix Kröcher, DRAKK, Per Pleks und weiteren Acts.",
+   "info": "Schranz mit Felix Kröcher, DRAKK, Per Pleks und weiteren Acts. Der aktuelle GOTEC-Programmstand listet Tickets ab 24 €.",
    "tags": "",
    "dateOnly": false,
    "cancelled": false,
-   "price": 18,
-   "changed": "2026-12-28T18:18:17.404443+01:00",
+   "price": 24,
+   "changed": "2027-01-01T12:02:30.188550+01:00",
    "category": "Electronic"
   },
   {
@@ -3638,5 +3638,5 @@
   }
  ],
  "failed": [],
- "updated": "2027-01-01T10:02:15.880075+01:00"
+ "updated": "2027-01-01T12:02:30.188550+01:00"
 }
