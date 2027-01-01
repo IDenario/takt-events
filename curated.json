@@ -2700,5 +2700,21 @@
   "listen": {
    "Omar S": "https://open.spotify.com/artist/3vPTaNyxNLU9CvsjqrPhkN"
   }
+ },
+ {
+  "key": "https://www.tickettailor.com/events/elysiumevents/2494329",
+  "title": "Rikhter x Elysium",
+  "venue": "Adam Riese",
+  "address": "Mainzer Landstraße 229, 60327 Frankfurt am Main",
+  "center": [50.1056, 8.6506],
+  "start": "2027-02-06T22:00:00+01:00",
+  "url": "https://www.tickettailor.com/events/elysiumevents/2494329",
+  "genre": "Electronic",
+  "info": "Rikhter x Elysium im Adam Riese laut offizieller Elysium-Ticketseite; angekündigte Stilrichtungen sind Hard Groove, Hard Techno, Schranz, Industrial und Reverse Bass. Vollständig veröffentlichtes Line-up: RIKHTER (LIVE), ADAN, BME, CALAMITY, JOZH und Contest Winner. Ein direkter Spotify-Hörlink für Rikhter ist hinterlegt; für ADAN, BME, CALAMITY, JOZH und den Contest Winner fehlen weiterhin belastbare Direktlinks.",
+  "ticket": "https://www.tickettailor.com/events/elysiumevents/2494329",
+  "artists": ["RIKHTER", "ADAN", "BME", "CALAMITY", "JOZH", "CONTEST WINNER"],
+  "listen": {
+   "RIKHTER": "https://open.spotify.com/artist/01wXJJ2iH73waMzLrINVY6"
+  }
  }
 ]
