@@ -5393,6 +5393,22 @@
   "kind": "nightclub"
  },
  {
+  "name": "MOMEM – Museum Of Modern Electronic Music",
+  "city": "Frankfurt am Main",
+  "address": "An der Hauptwache 15, 60313 Frankfurt am Main",
+  "center": [50.1137, 8.6796],
+  "url": "https://momem.org/",
+  "kind": "museum"
+ },
+ {
+  "name": "Studio 21",
+  "city": "Darmstadt",
+  "address": "Zweifalltorweg 15, 64293 Darmstadt",
+  "center": [49.872, 8.629],
+  "url": "https://www.toxicfamily.de/event/why-family-why-pres-run-darmstadt/",
+  "kind": "events_venue"
+ },
+ {
   "name": "Kunsthalle Jesuitenkirche",
   "city": "Aschaffenburg",
   "center": [
