@@ -2826,5 +2826,46 @@
   "price": 20,
   "artists": [],
   "listen": {}
+ },
+ {
+  "key": "https://www.toxicfamily.de/event/friday-frequencies-54/",
+  "title": "Friday Frequencies",
+  "venue": "MOMEM – Museum Of Modern Electronic Music",
+  "address": "An der Hauptwache 15, 60313 Frankfurt am Main",
+  "center": [50.1137, 8.6796],
+  "start": "2027-01-08T18:00:00+01:00",
+  "url": "https://www.toxicfamily.de/event/friday-frequencies-54/",
+  "genre": "Electronic",
+  "info": "Kostenloses Social-Clubbing/Pre-Clubbing laut offizieller Toxic-Family-Veranstalterseite. Vollständiges Line-up: Daniele casa, Federico guglielmi und JOE JAM (iFeelRecords). Direkte Hörlinks für alle drei Acts fehlen weiterhin.",
+  "price": 0,
+  "artists": ["Daniele casa", "Federico guglielmi", "JOE JAM (iFeelRecords)"],
+  "listen": {}
+ },
+ {
+  "key": "https://www.toxicfamily.de/event/why-family-why-pres-run-darmstadt/",
+  "title": "WHY FAMILY & WHY pres. RUN DARMSTADT",
+  "venue": "Studio 21",
+  "address": "Zweifalltorweg 15, 64293 Darmstadt",
+  "center": [49.872, 8.629],
+  "start": "2027-01-08T23:00:00+01:00",
+  "url": "https://www.toxicfamily.de/event/why-family-why-pres-run-darmstadt/",
+  "genre": "Electronic",
+  "info": "Electronic-Nacht auf zwei Floors mit Live-Premiere laut offizieller Toxic-Family-Veranstalterseite. Vollständiges veröffentlichtes Line-up: Silvano scarpetta, Pik fein, Djane sun, La lima, MysTeriös, FRANK LEICHER, Apefunk, Max boll und M. vanseegen. Eintritt an der Abendkasse 15 €. Direkte Hörlinks für alle Acts fehlen weiterhin.",
+  "price": 15,
+  "artists": ["Silvano scarpetta", "Pik fein", "Djane sun", "La lima", "MysTeriös", "FRANK LEICHER", "Apefunk", "Max boll", "M. vanseegen"],
+  "listen": {}
+ },
+ {
+  "key": "https://www.toxicfamily.de/event/endless-energy-rave-001/",
+  "title": "Endless Energy Rave 001",
+  "venue": "ROOF 175",
+  "address": "Rheinallee 175, 55120 Mainz",
+  "center": [50.0226566, 8.237189],
+  "start": "2027-01-08T23:00:00+01:00",
+  "url": "https://www.toxicfamily.de/event/endless-energy-rave-001/",
+  "genre": "Electronic",
+  "info": "Dark-Techno-, Hypnotic-, Groovy-, Percussive- und Schranz-Nacht laut offizieller Toxic-Family-Veranstalterseite. Vollständiges Line-up: Andrenalin, ZÖ, Eastwood, Albrecht und Penelope. Direkte Hörlinks für die Acts fehlen weiterhin.",
+  "artists": ["Andrenalin", "ZÖ", "Eastwood", "Albrecht", "Penelope"],
+  "listen": {}
  }
 ]
