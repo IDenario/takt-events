@@ -161,6 +161,34 @@
    "category": "Club & Party"
   },
   {
+   "title": "Friday Frequencies",
+   "venue": "MOMEM – Museum Of Modern Electronic Music",
+   "address": "An der Hauptwache 15, 60313 Frankfurt am Main",
+   "start": "2027-01-08T18:00:00+01:00",
+   "url": "https://www.toxicfamily.de/event/friday-frequencies-54/",
+   "genre": "Electronic",
+   "center": [
+    50.1137,
+    8.6796
+   ],
+   "id": "v0dfd7e3d3716c247",
+   "source": "GPT",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "Daniele casa",
+    "Federico guglielmi",
+    "JOE JAM (iFeelRecords)"
+   ],
+   "listen": {},
+   "info": "Kostenloses Social-Clubbing/Pre-Clubbing laut offizieller Toxic-Family-Veranstalterseite. Vollständiges Line-up: Daniele casa, Federico guglielmi und JOE JAM (iFeelRecords). Direkte Hörlinks für alle drei Acts fehlen weiterhin.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": 0,
+   "category": "Electronic"
+  },
+  {
    "title": "BAROCK - the AC/DC Tribute Show",
    "venue": "Batschkapp",
    "address": "Gwinnerstrasse 5 60388 Frankfurt",
@@ -270,6 +298,70 @@
     "HÜBNOTICA": "https://soundcloud.com/sandra-wallace-11"
    },
    "info": "Techno-Event mit BRUCHRILLE, JD DEEW, HÜBNOTICA, ARIX, F.A.B.I(RNO), HELSKI und DER TONTECHNIKER. Für einzelne Acts fehlen noch belastbare direkte Hörlinks.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": null,
+   "category": "Electronic"
+  },
+  {
+   "title": "WHY FAMILY & WHY pres. RUN DARMSTADT",
+   "venue": "Studio 21",
+   "address": "Zweifalltorweg 15, 64293 Darmstadt",
+   "start": "2027-01-08T23:00:00+01:00",
+   "url": "https://www.toxicfamily.de/event/why-family-why-pres-run-darmstadt/",
+   "genre": "Electronic",
+   "center": [
+    49.872,
+    8.629
+   ],
+   "id": "vde73de3b603e1eb1",
+   "source": "GPT",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "Silvano scarpetta",
+    "Pik fein",
+    "Djane sun",
+    "La lima",
+    "MysTeriös",
+    "FRANK LEICHER",
+    "Apefunk",
+    "Max boll",
+    "M. vanseegen"
+   ],
+   "listen": {},
+   "info": "Electronic-Nacht auf zwei Floors mit Live-Premiere laut offizieller Toxic-Family-Veranstalterseite. Vollständiges veröffentlichtes Line-up: Silvano scarpetta, Pik fein, Djane sun, La lima, MysTeriös, FRANK LEICHER, Apefunk, Max boll und M. vanseegen. Eintritt an der Abendkasse 15 €. Direkte Hörlinks für alle Acts fehlen weiterhin.",
+   "tags": "",
+   "dateOnly": false,
+   "cancelled": false,
+   "price": 15,
+   "category": "Electronic"
+  },
+  {
+   "title": "Endless Energy Rave 001",
+   "venue": "ROOF 175",
+   "address": "Rheinallee 175, 55120 Mainz",
+   "start": "2027-01-08T23:00:00+01:00",
+   "url": "https://www.toxicfamily.de/event/endless-energy-rave-001/",
+   "genre": "Electronic",
+   "center": [
+    50.0226566,
+    8.237189
+   ],
+   "id": "v8a8f1519eb28a7c0",
+   "source": "GPT",
+   "exception": false,
+   "ticket": null,
+   "artists": [
+    "Andrenalin",
+    "ZÖ",
+    "Eastwood",
+    "Albrecht",
+    "Penelope"
+   ],
+   "listen": {},
+   "info": "Dark-Techno-, Hypnotic-, Groovy-, Percussive- und Schranz-Nacht laut offizieller Toxic-Family-Veranstalterseite. Vollständiges Line-up: Andrenalin, ZÖ, Eastwood, Albrecht und Penelope. Direkte Hörlinks für die Acts fehlen weiterhin.",
    "tags": "",
    "dateOnly": false,
    "cancelled": false,
@@ -3891,5 +3983,5 @@
   }
  ],
  "failed": [],
- "updated": "2027-01-01T20:04:18.078358+01:00"
+ "updated": "2027-01-02T10:03:01.266093+01:00"
 }
